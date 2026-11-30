@@ -51,7 +51,7 @@ assert.deepEqual(badges('.game-badge').map((_,e)=>badges(e).attr('data-kind')).g
 assert.equal(badges('.named-person.game-badge').length,1);assert.equal(badges('.named-class.game-badge').length,1);
 console.log('통과: 그림이 붙는 말은 값과 함께 배지 하나');
 // 2026-11-30: 이름은 낱말 첫머리에서만 잡는다(스카이 헌터의 "카이", 프롤로그의 "로그", 콜로이오스의 "이오", 나타난·검사한다·카이론역).
-{const inside=load(renderToStaticMarkup(createElement(GameText,{text:'스카이 헌터 · 3부 프롤로그 · 콜로이오스 요새 · 명단에 나타난 사람 · 순서를 검사한다 · 카이론역 · 대무희의 후계자'})),null,false);
+{const inside=load(renderToStaticMarkup(createElement(GameText,{text:'스카이 헌터 · 3부 프롤로그 · 콜로이오스 요새 · 명단에 나타난 사람 · 순서를 검사한다 · 카이론역 · 대무희의 후계자 · 로그인 기록 · 결과를 검사해 · 검사기의 줄 · 뜻을 나타낸다'})),null,false);
  assert.equal(inside('.named-person,.named-class').length,0,'다른 낱말 속 이름은 배지가 아님');
  const real=load(renderToStaticMarkup(createElement(GameText,{text:'카이와 레다판, 이오는 검사로, 나타 합류'})),null,false);
  assert.deepEqual(real('.named-person .badge-label,.named-class .badge-label').map((_,e)=>real(e).text()).get(),['카이','레다','이오','검사','나타'],'조사·판이 붙은 이름은 배지');}
