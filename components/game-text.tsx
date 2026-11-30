@@ -34,7 +34,11 @@ for(const n of yuphasItemNames)if(n.length>=2&&!portraits[n]&&!classImages[n]&&!
 const escape=(n:string)=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 /** 두 글자 물품 이름(로카·성수·루나 등)은 다른 낱말 속에서 잡히지 않게 한글 경계를 둔다. */
 const itemPattern=Array.from(itemByName.keys()).sort((a,b)=>b.length-a.length).map(n=>(n.length<=2||itemByName.get(n)!.bounded?`(?<![가-힣])${escape(n)}(?![가-힣])`:escape(n))+(itemByName.get(n)!.kind==='seal'?sealCount:count)).join('|');
-const pattern=new RegExp('('+names.map(escape).join('|')+'|'+itemPattern+'|'+basePattern.source+')','g');
+/** 인물·병종 이름은 낱말 첫머리에서만 잡는다(스카이의 "카이", 프롤로그의 "로그", 콜로이오스의 "이오"를 막는다). 뒤에는 조사·"편"·"판"이 붙을 수 있다.
+ * 이름 뒤에 붙으면 다른 낱말이 되는 글: 나타나다, 검사하다, 카이론역(2026-11-30). */
+const nameStops:Record<string,string>={'나타':'[나난날났]','검사':'하|했|한(?!테)|합','카이':'론'};
+const namePattern='(?<![가-힣])(?:'+names.map(n=>escape(n)+(nameStops[n]?`(?!${nameStops[n]})`:'')).join('|')+')';
+const pattern=new RegExp('('+namePattern+'|'+itemPattern+'|'+basePattern.source+')','g');
 const itemNameRe=new RegExp('^('+Array.from(itemByName.keys()).sort((a,b)=>b.length-a.length).map(escape).join('|')+')(\\s*(?:[×x]\\s*)?\\d+(?:개|마리|자루|장|매)?)?$');
 const fileName=(src:string)=>src.replace(/^\/+/,'').replace(/^assets\/portraits\/post-timeskip\//,'assets/portraits/');
 export const portraitNames=new Map<string,string>(Object.entries(portraits).map(([name,v])=>[fileName(v.portrait),name]));
