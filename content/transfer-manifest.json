@@ -94,7 +94,7 @@
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "67aa2e9367d22ccfea7d2ae964341780a4c84c041ddb0be4d036c54c2b2704ed"
+      "sha256": "2aaa1e1a0acbfef64517efa4a9f0d7a3c1ab724081ea2851b3f535df2a88ebea"
     },
     {
       "source": "data/purchase-plan.json",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "de2471d46ccbf9f662b9a660e66d064214920bfc37c3a69d7a5087d9710147f0"
+      "sha256": "0ab432657c7570febc7fc17ac9ba77a4a59dd1776b516f72c2ba49e15386af36"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "de2471d46ccbf9f662b9a660e66d064214920bfc37c3a69d7a5087d9710147f0",
+  "generatedSourceSha256": "0ab432657c7570febc7fc17ac9ba77a4a59dd1776b516f72c2ba49e15386af36",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {
