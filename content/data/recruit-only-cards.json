@@ -4,17 +4,6 @@
   "cards": [
     {
       "route": "theodora",
-      "name": "자코네",
-      "chapter": "6장",
-      "pairs": [],
-      "pairs3": [
-        "게이츠–자코네",
-        "시몬–자코네",
-        "하르빈–자코네"
-      ]
-    },
-    {
-      "route": "theodora",
       "name": "누디누",
       "chapter": "7장",
       "pairs": [
@@ -131,6 +120,16 @@
       "pairs3": [
         "버커니어–자스민",
         "올림피아–자스민"
+      ]
+    },
+    {
+      "route": "theodora",
+      "name": "마지데",
+      "chapter": "11장",
+      "pairs": [],
+      "pairs3": [
+        "나타–마지데",
+        "오르헬–마지데"
       ]
     },
     {
@@ -267,6 +266,17 @@
     },
     {
       "route": "dietrich",
+      "name": "자코네",
+      "chapter": "9장",
+      "pairs": [],
+      "pairs3": [
+        "게이츠–자코네",
+        "시몬–자코네",
+        "하르빈–자코네"
+      ]
+    },
+    {
+      "route": "dietrich",
       "name": "골라이어스",
       "chapter": "9장",
       "pairs": [
@@ -397,16 +407,6 @@
       "pairs3": [
         "아나톨리아–양계",
         "사란–양계"
-      ]
-    },
-    {
-      "route": "cai",
-      "name": "마지데",
-      "chapter": "7장",
-      "pairs": [],
-      "pairs3": [
-        "오르헬–마지데",
-        "나타–마지데"
       ]
     },
     {

@@ -2,6 +2,7 @@ import people from '@/content/data/people-display.json';
 import classes from '@/assets/classes/manifest.json';
 import { personPortrait } from '@/lib/portraits';
 import items from '@/assets/items/manifest.json';
+import abilities from '@/assets/abilities/manifest.json';
 import { Fragment } from 'react';
 import { yuphasItem, yuphasItemNames, itemUrl } from '@/lib/yuphas';
 import { YLink, useFirstLink } from './yuphas';
@@ -38,7 +39,11 @@ const itemPattern=Array.from(itemByName.keys()).sort((a,b)=>b.length-a.length).m
  * 이름 뒤에 붙으면 다른 낱말이 되는 글: 나타나다·나타내다, 검사하다·검사기, 카이론역, 로그인(2026-11-30). */
 const nameStops:Record<string,string>={'나타':'[나난날났내낸냈]','검사':'하|해|했|한(?!테)|합|기','카이':'론','로그':'인'};
 const namePattern='(?<![가-힣])(?:'+names.map(n=>escape(n)+(nameStops[n]?`(?!${nameStops[n]})`:'')).join('|')+')';
-const pattern=new RegExp('('+namePattern+'|'+itemPattern+'|'+basePattern.source+')','g');
+/** 전투 기술(마스터 보상 포함)은 글 어디에 나와도 게임 그림을 붙인다(2026-12-01 사용자 지시). 그림은 assets/abilities(Game8). */
+const combatArtEn=new Set(['Sky Hunter',"War Master's Strike","Hunter's Cross",'Dropshadow Blade','Fierce Spear','Astra','Strike and Heal']);
+const combatArts=new Map(Object.entries((abilities as {abilities:Record<string,{en:string;file:string|null}>}).abilities).filter(([,e])=>combatArtEn.has(e.en)&&e.file).map(([n,e])=>[n,e.file as string]));
+const artPattern=Array.from(combatArts.keys()).sort((a,b)=>b.length-a.length).map(n=>`(?<![가-힣A-Za-z])${escape(n)}(?![A-Za-z])`).join('|');
+const pattern=new RegExp('('+artPattern+'|'+namePattern+'|'+itemPattern+'|'+basePattern.source+')','g');
 const itemNameRe=new RegExp('^('+Array.from(itemByName.keys()).sort((a,b)=>b.length-a.length).map(escape).join('|')+')(\\s*(?:[×x]\\s*)?\\d+(?:개|마리|자루|장|매)?)?$');
 const fileName=(src:string)=>src.replace(/^\/+/,'').replace(/^assets\/portraits\/post-timeskip\//,'assets/portraits/');
 export const portraitNames=new Map<string,string>(Object.entries(portraits).map(([name,v])=>[fileName(v.portrait),name]));
@@ -84,6 +89,7 @@ export function GameText({text,withSkills=false,part='1',skip}:{text:string;with
   const shown=new Set<string>(),words=text.replaceAll('백마법','백마술').split(pattern),first=useFirstLink();
   const nodes=words.map((word,i)=>{
     if(!word)return null;
+    if(combatArts.has(word))return <Badge key={i} kind="skill" icon={<img className="game-skill" src={'/'+combatArts.get(word)} alt="" loading="lazy" width={22} height={22}/>} label={word}/>;
     if((portraits[word]||classImages[word])&&(skip?.has(word)||shown.has(word)))return classImages[word]&&!portraits[word]?<strong key={i}>{word}</strong>:word;
     if(portraits[word]||classImages[word])shown.add(word);
     if(portraits[word])return <Badge key={i} kind="person" className="named-person" icon={<img className={final25Class(word)} src={'/'+personPortrait(portraits[word].portrait,part,word)} alt="" loading="lazy"/>} label={word}/>;

@@ -1917,65 +1917,6 @@
       "route": "theodora"
     },
     {
-      "id": "recruit-all-theodora-zarcone-20261112",
-      "stage": "theodora-plan",
-      "title": "6장 무렵 · 명성4·지원1 뒤 자코네 영입(지원 대화)",
-      "people": [
-        "자코네"
-      ],
-      "actions": [
-        {
-          "id": "recruit-all-theodora-zarcone-20261112--cond",
-          "category": "조건 확인",
-          "text": "세오도라와 지원1·명성4을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-theodora-zarcone-20261112--need1",
-          "category": "영입 준비",
-          "text": "영입 전에 준비한다: 교섭에서 「거절」을 반복해 10G까지 낮춘 뒤 지급.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-theodora-zarcone-20261112--scout",
-          "category": "스카우트",
-          "text": "자코네에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-theodora-zarcone-20261112--join",
-          "category": "합류 확인",
-          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
-          "inheritLegacy": false
-        }
-      ],
-      "figures": [],
-      "notes": [
-        {
-          "category": "지원 대화",
-          "text": "같은 루트에서 볼 대화: ."
-        },
-        {
-          "category": "지양 인물",
-          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
-        }
-      ],
-      "curated": true,
-      "referenceLinks": [
-        {
-          "url": "notes/support-pairs-by-route.md",
-          "label": "루트별 지원 대화"
-        },
-        {
-          "url": "notes/recruit-all-review.md",
-          "label": "전원 영입 검토"
-        }
-      ],
-      "route": "theodora",
-      "earliestChapter": 6,
-      "requiredRenown": 4
-    },
-    {
       "id": "sequential-dungeon-theodora-7-20261108",
       "stage": "theodora-plan",
       "title": "7장 · 시험 직전 부족한 기능만 던전에서 보충",
@@ -5314,6 +5255,65 @@
       "requiredRenown": 8
     },
     {
+      "id": "recruit-all-theodora-majide-20261201",
+      "stage": "theodora-plan",
+      "title": "11장 무렵 · 명성8·지원3 뒤 마지데 영입(지원 대화)",
+      "people": [
+        "마지데"
+      ],
+      "actions": [
+        {
+          "id": "recruit-all-theodora-majide-20261201--cond",
+          "category": "조건 확인",
+          "text": "세오도라와 지원3·명성8을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-majide-20261201--need1",
+          "category": "영입 준비",
+          "text": "영입 전에 준비한다: 스카우트 3번: 「필요하다」 → 「필요하다」 → 「진심으로 필요하다」.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-majide-20261201--scout",
+          "category": "스카우트",
+          "text": "마지데에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-majide-20261201--join",
+          "category": "합류 확인",
+          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
+          "inheritLegacy": false
+        }
+      ],
+      "figures": [],
+      "notes": [
+        {
+          "category": "지원 대화",
+          "text": "같은 루트에서 볼 대화: 나타–마지데(3부에서도 열린다). 오르헬–마지데는 3부에서만 열린다."
+        },
+        {
+          "category": "지양 인물",
+          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
+        }
+      ],
+      "curated": true,
+      "referenceLinks": [
+        {
+          "url": "notes/support-pairs-by-route.md",
+          "label": "루트별 지원 대화"
+        },
+        {
+          "url": "notes/recruit-all-review.md",
+          "label": "전원 영입 검토"
+        }
+      ],
+      "route": "theodora",
+      "earliestChapter": 11,
+      "requiredRenown": 8
+    },
+    {
       "id": "sequential-dungeon-theodora-12-20261108",
       "stage": "theodora-plan",
       "title": "12장 · 시험 직전 부족한 기능만 던전에서 보충",
@@ -6010,7 +6010,6 @@
         "로레타",
         "루루디아",
         "누조",
-        "자코네",
         "누디누",
         "대도",
         "나타",
@@ -6021,7 +6020,8 @@
         "피아나",
         "하르빈",
         "자스민",
-        "버커니어"
+        "버커니어",
+        "마지데"
       ],
       "actions": [
         {
@@ -16064,6 +16064,65 @@
       "requiredRenown": 7
     },
     {
+      "id": "recruit-all-dietrich-zarcone-20261201",
+      "stage": "dietrich-plan",
+      "title": "9장 무렵 · 명성7·지원3 뒤 자코네 영입(지원 대화)",
+      "people": [
+        "자코네"
+      ],
+      "actions": [
+        {
+          "id": "recruit-all-dietrich-zarcone-20261201--cond",
+          "category": "조건 확인",
+          "text": "디트리히와 지원3·명성7을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-dietrich-zarcone-20261201--need1",
+          "category": "영입 준비",
+          "text": "영입 전에 준비한다: 교섭에서 「거절」을 반복해 10G까지 낮춘 뒤 지급.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-dietrich-zarcone-20261201--scout",
+          "category": "스카우트",
+          "text": "자코네에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-dietrich-zarcone-20261201--join",
+          "category": "합류 확인",
+          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
+          "inheritLegacy": false
+        }
+      ],
+      "figures": [],
+      "notes": [
+        {
+          "category": "지원 대화",
+          "text": "같은 루트에서 볼 대화: 게이츠–자코네(2부부터), 시몬–자코네, 하르빈–자코네. 세 쌍 모두 3부에서도 열린다."
+        },
+        {
+          "category": "지양 인물",
+          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
+        }
+      ],
+      "curated": true,
+      "referenceLinks": [
+        {
+          "url": "notes/support-pairs-by-route.md",
+          "label": "루트별 지원 대화"
+        },
+        {
+          "url": "notes/recruit-all-review.md",
+          "label": "전원 영입 검토"
+        }
+      ],
+      "route": "dietrich",
+      "earliestChapter": 9,
+      "requiredRenown": 7
+    },
+    {
       "id": "recruit-all-dietrich-goliath-20261112",
       "stage": "dietrich-plan",
       "title": "9장 무렵 · 명성6·지원3 뒤 골라이어스 영입(지원 대화)",
@@ -18502,6 +18561,7 @@
         "하르빈",
         "라이선더",
         "시몬",
+        "자코네",
         "무우",
         "누조"
       ],
@@ -21290,65 +21350,6 @@
       }
     },
     {
-      "id": "recruit-all-cai-majide-20261112",
-      "stage": "cai-plan",
-      "title": "7장 무렵 · 명성5·지원2 뒤 마지데 영입(지원 대화)",
-      "people": [
-        "마지데"
-      ],
-      "actions": [
-        {
-          "id": "recruit-all-cai-majide-20261112--cond",
-          "category": "조건 확인",
-          "text": "카이와 지원2·명성5을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-cai-majide-20261112--need1",
-          "category": "영입 준비",
-          "text": "영입 전에 준비한다: 스카우트 3번: 「필요하다」 → 「필요하다」 → 「진심으로 필요하다」.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-cai-majide-20261112--scout",
-          "category": "스카우트",
-          "text": "마지데에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
-          "inheritLegacy": false
-        },
-        {
-          "id": "recruit-all-cai-majide-20261112--join",
-          "category": "합류 확인",
-          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
-          "inheritLegacy": false
-        }
-      ],
-      "figures": [],
-      "notes": [
-        {
-          "category": "지원 대화",
-          "text": "같은 루트에서 볼 대화: ."
-        },
-        {
-          "category": "지양 인물",
-          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
-        }
-      ],
-      "curated": true,
-      "referenceLinks": [
-        {
-          "url": "notes/support-pairs-by-route.md",
-          "label": "루트별 지원 대화"
-        },
-        {
-          "url": "notes/recruit-all-review.md",
-          "label": "전원 영입 검토"
-        }
-      ],
-      "route": "cai",
-      "earliestChapter": 7,
-      "requiredRenown": 5
-    },
-    {
       "id": "sequential-dungeon-cai-8-20261108",
       "stage": "cai-plan",
       "title": "8장 · 시험 직전 부족한 기능만 던전에서 보충",
@@ -23938,7 +23939,6 @@
         "로레타",
         "알렉산드라",
         "이오",
-        "마지데",
         "녹투라",
         "골라이어스",
         "에스메랄다",
@@ -26268,7 +26268,7 @@
         {
           "id": "p3-import-base-safety--cai-list",
           "category": "카이판 기준",
-          "text": "카이판을 기준판으로 고를 동료: 무우·에스메랄다·미카엘라·티아라·피터르·울턴드·리네·알렉산드라·로레타·그자람·이오·녹투라·누조·세테스·양계·골라이어스. 카이 루트에서만 영입한 페페·마지데는 카이판뿐이다.",
+          "text": "카이판을 기준판으로 고를 동료: 무우·에스메랄다·미카엘라·티아라·피터르·울턴드·리네·알렉산드라·로레타·그자람·이오·녹투라·누조·세테스·양계·골라이어스. 카이 루트에서만 영입한 페페는 카이판뿐이다.",
           "inheritLegacy": false
         },
         {
@@ -31001,6 +31001,126 @@
         }
       ],
       "retiredReason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "recruit-all-theodora-zarcone-20261112",
+      "stage": "theodora-plan",
+      "title": "6장 무렵 · 명성4·지원1 뒤 자코네 영입(지원 대화)",
+      "people": [
+        "자코네"
+      ],
+      "actions": [
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--cond",
+          "category": "조건 확인",
+          "text": "세오도라와 지원1·명성4을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--need1",
+          "category": "영입 준비",
+          "text": "영입 전에 준비한다: 교섭에서 「거절」을 반복해 10G까지 낮춘 뒤 지급.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--scout",
+          "category": "스카우트",
+          "text": "자코네에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--join",
+          "category": "합류 확인",
+          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
+          "inheritLegacy": false
+        }
+      ],
+      "figures": [],
+      "notes": [
+        {
+          "category": "지원 대화",
+          "text": "같은 루트에서 볼 대화: ."
+        },
+        {
+          "category": "지양 인물",
+          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
+        }
+      ],
+      "curated": true,
+      "referenceLinks": [
+        {
+          "url": "notes/support-pairs-by-route.md",
+          "label": "루트별 지원 대화"
+        },
+        {
+          "url": "notes/recruit-all-review.md",
+          "label": "전원 영입 검토"
+        }
+      ],
+      "route": "theodora",
+      "earliestChapter": 6,
+      "requiredRenown": 4,
+      "retiredReason": "2026-12-01 지원 대화용 영입 루트 이동(자코네 디트리히·마지데 세오도라)으로 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "recruit-all-cai-majide-20261112",
+      "stage": "cai-plan",
+      "title": "7장 무렵 · 명성5·지원2 뒤 마지데 영입(지원 대화)",
+      "people": [
+        "마지데"
+      ],
+      "actions": [
+        {
+          "id": "recruit-all-cai-majide-20261112--cond",
+          "category": "조건 확인",
+          "text": "카이와 지원2·명성5을 확인한다. 지원은 공유 수치라 앞 루트에서 올린 만큼 이어진다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--need1",
+          "category": "영입 준비",
+          "text": "영입 전에 준비한다: 스카우트 3번: 「필요하다」 → 「필요하다」 → 「진심으로 필요하다」.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--scout",
+          "category": "스카우트",
+          "text": "마지데에게 말을 걸어 스카우트를 고르고 요구를 전달한다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--join",
+          "category": "합류 확인",
+          "text": "동료 목록에서 합류를 확인한다. 이미 영입했으면 반복하지 않는다.",
+          "inheritLegacy": false
+        }
+      ],
+      "figures": [],
+      "notes": [
+        {
+          "category": "지원 대화",
+          "text": "같은 루트에서 볼 대화: ."
+        },
+        {
+          "category": "지양 인물",
+          "text": "영입만 한다. 출격·막타·시험·훈련에 쓰지 않는다."
+        }
+      ],
+      "curated": true,
+      "referenceLinks": [
+        {
+          "url": "notes/support-pairs-by-route.md",
+          "label": "루트별 지원 대화"
+        },
+        {
+          "url": "notes/recruit-all-review.md",
+          "label": "전원 영입 검토"
+        }
+      ],
+      "route": "cai",
+      "earliestChapter": 7,
+      "requiredRenown": 5,
+      "retiredReason": "2026-12-01 지원 대화용 영입 루트 이동(자코네 디트리히·마지데 세오도라)으로 제외. 체크 이력은 보존."
     }
   ]
 }

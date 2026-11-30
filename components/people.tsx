@@ -3,7 +3,7 @@ import { usePreference } from './preferences';
 import { characterSummary, plainCharacterText } from '@/lib/character-summary';
 import { displayText } from '@/lib/display';
 import { GameText, GameIcon } from './game-text';
-import { ClipboardCopy, Gift, Search } from 'lucide-react';
+import { ClipboardCopy, Gift, Search, Sword } from 'lucide-react';
 import { useState } from 'react';
 import { buildText } from '@/lib/build-text';
 import { classBySlug } from '@/lib/yuphas-classes';
@@ -79,10 +79,15 @@ export function PersonInfo({person,classes,part="1"}:{person:Person;classes:Reco
       {/* 원문 기록은 화면에서 뺐다(docs/reference/people-original.md, 2026-11-27). 선호 선물·음식과 지원은 yuphastemple 모양. */}
     </Accordion></>;
 }
+/** 영입 목적 배지(2026-12-01 사용자 요청 U82): 목적마다 이미 쓰는 배지 색으로 나눈다. 지원 대화용 = 지원(분홍·하트), 지참품용 = 물품, 던전 회복용 = 백마술. */
+function PurposeBadge({label}:{label:string}){
+  const [kind,icon]=/지원 대화/.test(label)?['bond',<GameIcon key="i" kind="bond"/>]:/지참품|소드/.test(label)?['item',<Sword key="i" className="game-icon game-icon-item" size={22} aria-hidden="true"/>]:/회복/.test(label)?['skill',<img key="i" className="game-skill" src="/assets/skills/white-magic.webp" alt="" loading="lazy"/>]:[null,null];
+  return kind?<span className="game-badge purpose-badge" data-kind={kind}>{icon}<span className="badge-label">{label}</span></span>:<Badge>{label}</Badge>;
+}
 /** 역할·최종 25인·영입 목적·지원/명성 배지. 카드 머리와 인물 서랍이 함께 쓴다(2026-11-15 검토 11 L3). */
 export function PersonTags({person,part}:{person:Person;part:string}){
   const gate=person.recruitment as {sup?:string|number;fame?:string|number};
-  return <div className="tags"><Badge variant="strong">{person.role}</Badge>{isFinal25(person.name)&&<span className="final25-badge">최종 25인</span>}{part==='3'&&<Badge>{routeNames[person.route]}에서 준비 · {person.kind}</Badge>}{person.data.avoid&&<Badge>{person.badge||(person.name==='누조'?'선더 소드 지참품용 영입':'지원 대화용 영입')}</Badge>}{person.joinLabel&&<Badge>{part==='1'?person.joinLabel:`1부: ${person.joinLabel}`}</Badge>}{gate?.sup!=='0'&&gate?.sup!==0&&<span className="game-badge" data-kind="bond"><GameIcon kind="bond"/><span className="badge-label">지원</span> <b className="badge-value">{gate?.sup??'미확인'}</b></span>}{gate?.fame!=='0'&&gate?.fame!==0&&<span className="game-badge" data-kind="renown"><GameIcon kind="renown"/><span className="badge-label">명성</span> <b className="badge-value">{gate?.fame??'미확인'}</b></span>}</div>;
+  return <div className="tags"><Badge variant="strong">{person.role}</Badge>{isFinal25(person.name)&&<span className="final25-badge">최종 25인</span>}{part==='3'&&<Badge>{routeNames[person.route]}에서 준비 · {person.kind}</Badge>}{person.data.avoid&&<PurposeBadge label={person.badge||(person.name==='누조'?'선더 소드 지참품용 영입':'지원 대화용 영입')}/>}{person.joinLabel&&<Badge>{part==='1'?person.joinLabel:`1부: ${person.joinLabel}`}</Badge>}{gate?.sup!=='0'&&gate?.sup!==0&&<span className="game-badge" data-kind="bond"><GameIcon kind="bond"/><span className="badge-label">지원</span> <b className="badge-value">{gate?.sup??'미확인'}</b></span>}{gate?.fame!=='0'&&gate?.fame!==0&&<span className="game-badge" data-kind="renown"><GameIcon kind="renown"/><span className="badge-label">명성</span> <b className="badge-value">{gate?.fame??'미확인'}</b></span>}</div>;
 }
 export function People({people,part,onDoc,onPerson}:{people:Person[];part:string;onDoc:(url:string)=>void;onPerson:(id:string)=>void}){
   // 인물 탭(2026-11-27 사용자 요청, U68): 서랍 머리 카드 격자. 자세한 표·선물·지원은 카드를 눌러 여는 인물 서랍에만 둔다.

@@ -4,6 +4,7 @@ import { GameText, glueDots } from './game-text';
 import type { Tree } from '@/lib/content';
 import { Sheet,SheetContent,SheetTitle } from './ui/sheet';
 import { useState, ViewTransition } from 'react';
+import { usePageTitle, useTabUrl } from './tab-url';
 import Link from 'next/link';
 import { ArrowLeft, SlidersHorizontal } from 'lucide-react';
 import type { teamData, TeamUnit } from '@/lib/team';
@@ -41,6 +42,9 @@ export function Team({data,classes,docs}:{data:Data;classes:Record<string,ClassI
   const [spell,setSpell]=useState<string|null>(null);
   const [unit,setUnit]=useState<string|null>(null);
   const tab=tabs.some(([id])=>id===savedTab)?savedTab:'final';
+  // 탭마다 주소(?tab=)와 브라우저 제목(2026-12-01 사용자 요청 U83).
+  const selectTab=useTabUrl(tab,setTab,tabs.map(([id])=>id),'final');
+  usePageTitle(`${tabs.find(([id])=>id===tab)?.[1]} · 만자천홍 · 나의 공략`);
   function findSpell(nodes:Tree[],id:string):Tree[]{for(const n of nodes){if(typeof n==='string')continue;if(n.attrs.id===id)return [n];const found=findSpell(n.children,id);if(found.length)return found;}return [];}
   const spellNodes=spell?findSpell(data.sections.spells.tree,spell):[];
   useReadingMemory(`team-${tab}`);
@@ -64,7 +68,7 @@ export function Team({data,classes,docs}:{data:Data;classes:Record<string,ClassI
   const selected=unit?data.units[unit]:undefined,selectedOut=unit?outgoingOf(unit):undefined;
   const trialLabel=(label:string)=>label.split(' · ')[0];
   const options=<><ToggleGroup type="multiple" value={trials} onValueChange={v=>change(()=>setTrials(v))} aria-label="체험 교체">{data.proposal.trials.map(t=><ToggleGroupItem key={t.id} value={t.id} aria-label={t.label}>{trialLabel(t.label)}</ToggleGroupItem>)}</ToggleGroup><Toggle pressed={timeskip} onPressedChange={v=>change(()=>setTimeskip(v))}>시간 경과 후 초상화</Toggle></>;
-  return <ViewTransition default="page-fade"><Tabs value={tab} onValueChange={v=>change(()=>setTab(v))} asChild><main className="team-page" data-tab={tab}>
+  return <ViewTransition default="page-fade"><Tabs value={tab} onValueChange={v=>change(()=>selectTab(v))} asChild><main className="team-page" data-tab={tab}>
     <header className="team-head">
       <div className="team-row">
         <Link href="/" className="back-link" aria-label="루트 선택으로"><ArrowLeft size={22}/><span className="team-back-label">루트 선택</span></Link>
@@ -101,7 +105,7 @@ function UnitSheet({name,u,out,data,classes,part,onDoc,semanticProps}:{name:stri
     <CharacterHeader name={name} profile={u.yuphas&&part==='3'?{...u.yuphas,portrait:''}:u.yuphas} portrait={'/'+personPortrait(u.portrait,part,name)}><p className="unit-sheet-role">{u.role}</p><div className="tags">{u.favorite&&<Badge variant="strong">희망 인물</Badge>}{out&&<Badge variant="swap">{out} 대신</Badge>}</div></CharacterHeader>
     <dl className="detail-pairs">
       <div><dt>최종 병종</dt><dd className="route-unit-class">{classes[u.class]&&<img src={'/'+classes[u.class].file} alt=""/>}<button className="text-link" onClick={()=>onDoc(`notes/classes/${u.classSlug}.md`)}>{u.class}</button><Badge>{u.classTier}</Badge></dd></div>
-      {e&&<div><dt>시험 조건</dt><dd><p>{[e.tier,/^\d/.test(e.level)?`권장 Lv${e.level}`:'',/^\d/.test(e.renown)?`명성 ${e.renown}`:'',e.required&&`필수 ${e.required}`,e.choice&&`선택 ${e.choice}`].filter(Boolean).join(' · ')}</p>{e.unlock&&<p>해금 {e.unlock.replace(/^[\s·]+/,'')}</p>}</dd></div>}
+      {e&&<div><dt>시험 조건</dt><dd><p><GameText text={[e.tier,/^\d/.test(e.level)?`권장 Lv${e.level}`:'',/^\d/.test(e.renown)?`명성 ${e.renown}`:'',e.required&&`필수 ${e.required}`,e.choice&&`선택 ${e.choice}`].filter(Boolean).join(' · ')} withSkills part={part} skip={skip}/></p>{e.unlock&&<p>해금 {e.unlock.replace(/^[\s·]+/,'')}</p>}</dd></div>}
       <div><dt>병과의 사용 가능 무기</dt><dd className="route-weapons">{(u.usableWeapons||u.weapons).map(w=><span className="game-badge" data-kind="skill" key={w.label}><img src={'/'+w.icon} alt=""/>{w.label.replace('백마법','백마술')}</span>)}</dd></div>
       <div><dt>주요 무기·마법</dt><dd>{u.signatureWeapons.map(w=><div key={w.name} className="signature"><p><img className="game-skill" src={'/'+w.icon} alt=""/><strong>{w.name}</strong> · {w.rank}{(()=>{const y=yuphasItem(w.name);return y?<> <YLink en={y.en} href={itemUrl(y.slug)}/></>:null;})()}</p><Records value={{$prose:w.note.split(/(?<=[.!?。])\s+|(?<=[.!?。])(?=[가-힣])/u)}} disclose={false}/></div>)}</dd></div>
       {data.white[name]?.tree.length>0&&(()=>{const w=whiteParts(data.white[name].tree);return <div><dt>{w.title}</dt><dd><Semantic nodes={w.body} {...semanticProps}/></dd></div>;})()}

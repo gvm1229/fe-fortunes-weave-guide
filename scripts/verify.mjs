@@ -28,7 +28,7 @@ const parity=read('content/display-parity.json');
 const ids=read('content/check-ids.json');
 const hash=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
 assert.equal(playbook.groups.flatMap(g=>g.actions).length,1965);
-assert.equal(new Set(ids).size,2958);
+assert.equal(new Set(ids).size,2968);// 2026-12-01 +10: 자코네 디트리히·마지데 세오도라 새 영입 묶음(옛 ID는 은퇴로 보존)
 assert.equal(read('content/data/recruit-all-plan.json').assignments.length,63);
 assert.equal(playbook.stages.length,9);
 {const old=read('content/source/react-content.json');assert.deepEqual(new Set(ids),new Set(old.allTaskIds));const actionIds=[...old.stages.flatMap(s=>s.blocks.flatMap(b=>[...b.html.matchAll(/data-task-id="([^"]+)"/g)].map(m=>m[1])))];assert.deepEqual(new Set(actionIds),new Set(playbook.groups.flatMap(g=>g.actions.map(a=>a.id))));}

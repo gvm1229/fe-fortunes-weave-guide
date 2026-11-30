@@ -24,7 +24,7 @@
     {
       "source": "data/chapter-gold.json",
       "target": "content/data/chapter-gold.json",
-      "sha256": "6b2f1e901d48b3a8e1ce3cea552550d30bc5c879c0f0a496da76a6eede3ce5f1"
+      "sha256": "8a4b23c3312e23842e1361e5802fbf6dfd372ade1ad07c104c04c7e8777df9cf"
     },
     {
       "source": "data/chapter-progression.json",
@@ -49,7 +49,7 @@
     {
       "source": "data/final-roster.json",
       "target": "content/data/final-roster.json",
-      "sha256": "40855dcce3d272f70752f5f9455cbc5807a939ff4c3000b57e89557f4ef212ae"
+      "sha256": "a466c67d328afd4bdaab3046ded7bcb0f0204b44c65d5bd4de790d151b7d8a31"
     },
     {
       "source": "data/god-service-plan.json",
@@ -94,7 +94,7 @@
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "2aaa1e1a0acbfef64517efa4a9f0d7a3c1ab724081ea2851b3f535df2a88ebea"
+      "sha256": "db1c297cf03869fa17f463b5436cf8312493b8a440e3485587413ac4da0f4eff"
     },
     {
       "source": "data/purchase-plan.json",
@@ -109,7 +109,7 @@
     {
       "source": "data/recruit-all-plan.json",
       "target": "content/data/recruit-all-plan.json",
-      "sha256": "05fb434ffa41cf781ce0f088ea8993ce33b8513f1294719d5cb02201f417903e"
+      "sha256": "2ebd15f0759b7ce65f6358b833e6bb32cc9b55fc1e6d24fd42633e611046e156"
     },
     {
       "source": "data/recruit-materials.json",
@@ -129,7 +129,7 @@
     {
       "source": "data/roster-plan.json",
       "target": "content/data/roster-plan.json",
-      "sha256": "dba09ff2d7226e45da52590a792c5c16d3e9514bbb1bf1a909c8e49f8eec10b5"
+      "sha256": "cf15ba2ea99abd28d6bc43495452ca6c59977a27185b52c82eef22bd2d4dd37c"
     },
     {
       "source": "data/roster-selection-sources.json",
@@ -154,7 +154,7 @@
     {
       "source": "data/team-reference-sections.json",
       "target": "content/data/team-reference-sections.json",
-      "sha256": "68991001d4409534c1ef13a6b216a40309b0801d34a8e029f901eb8835fbd3a5"
+      "sha256": "59e24b6400a58cad1c86d520d3a182bc0b0259b01ad90ea6a9d2eeb53d8ca472"
     },
     {
       "source": "data/team-signature-learning.json",
@@ -294,7 +294,7 @@
     {
       "source": "notes/chapter-route-plan.md",
       "target": "content/notes/chapter-route-plan.md",
-      "sha256": "58accdb68084afc1b639c37854198d08691846cb2184c18dcdaf15e55aa800c4"
+      "sha256": "16596228d5beac3d24076afd1ed8502b3ae3faa94f25fe4e3ddea415caee3273"
     },
     {
       "source": "notes/checklist-full-review.md",
@@ -1244,7 +1244,7 @@
     {
       "source": "notes/recruit-all-review.md",
       "target": "content/notes/recruit-all-review.md",
-      "sha256": "049136816665ae9d8f2e55637f6330dbea14c73e997671ed63effd82b5e1838f"
+      "sha256": "fbd951c7096d33b428c41b28e3a41dff35d47bc96c9d57418f32b55b5c9cb12f"
     },
     {
       "source": "notes/recruit-material-review.md",
@@ -1419,7 +1419,7 @@
     {
       "source": "notes/support-pairs-by-route.md",
       "target": "content/notes/support-pairs-by-route.md",
-      "sha256": "a0ace048ce3021fa9e860b0d46f1574daf5419fcbe59d23b786b9c9dae7cec34"
+      "sha256": "c8ab273c11f6abb3675600cf5d020acc9e16f44b50a1517b8b0fa6a382354ad4"
     },
     {
       "source": "notes/sword-xp-review.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "0ab432657c7570febc7fc17ac9ba77a4a59dd1776b516f72c2ba49e15386af36"
+      "sha256": "7b5d4b59e29a8a07e80ab4f34ab2ec43bd6f31819890420ad915305c61427e6f"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "0ab432657c7570febc7fc17ac9ba77a4a59dd1776b516f72c2ba49e15386af36",
+  "generatedSourceSha256": "7b5d4b59e29a8a07e80ab4f34ab2ec43bd6f31819890420ad915305c61427e6f",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {
@@ -2002,8 +2002,8 @@
   "oldBlockCounts": {
     "theodora-plan": 180,
     "leda-plan": 179,
-    "dietrich-plan": 201,
-    "cai-plan": 169,
+    "dietrich-plan": 202,
+    "cai-plan": 168,
     "theodora-war-plan": 17,
     "leda-war-plan": 24,
     "dietrich-war-plan": 16,

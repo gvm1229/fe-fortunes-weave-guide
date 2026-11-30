@@ -927,9 +927,9 @@
     },
     {
       "name": "자코네",
-      "route": "theodora",
-      "fame": 4,
-      "sup": 1,
+      "route": "dietrich",
+      "fame": 7,
+      "sup": 3,
       "items": [],
       "gold": 10,
       "prerequisite": "교섭에서 '거절'을 반복해 10G까지 낮춘 뒤 지급",
@@ -939,7 +939,7 @@
       },
       "role": "수집·육성 안 함",
       "avoid": true,
-      "reason": "가장 쉬움. 대화 상대(게이츠 2부~, 시몬·하르빈 어느 부든)가 3부에서도 열린다.",
+      "reason": "대화 상대 게이츠·시몬·하르빈이 모두 디트리히에 있어 한 루트에서 세 대화를 다 볼 수 있다(세오도라는 하르빈뿐). 세 쌍 모두 3부에서도 열린다. 2026-12-01 사용자 결정: 지원 대화용 영입은 대화 상대가 가장 많이 모이는 루트 한 곳(조건은 세오도라 4/1이 더 쉽다).",
       "sources": [
         "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
         "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
@@ -1123,9 +1123,9 @@
     },
     {
       "name": "마지데",
-      "route": "cai",
-      "fame": 5,
-      "sup": 2,
+      "route": "theodora",
+      "fame": 8,
+      "sup": 3,
       "items": [],
       "gold": 0,
       "prerequisite": "스카우트 3회: '필요하다'×2 → '진심으로 필요하다'",
@@ -1135,7 +1135,7 @@
       },
       "role": "수집·육성 안 함",
       "avoid": true,
-      "reason": "가장 쉬움. 대화 상대(오르헬 3부, 나타 어느 부든)는 3부에서 열린다.",
+      "reason": "카이에는 대화 상대가 없다. 세오도라에서 나타–마지데 C를 볼 수 있다(오르헬–마지데는 3부만). 2026-12-01 사용자 결정: 지원 대화용 영입은 대화 상대가 가장 많이 모이는 루트 한 곳(조건은 카이 5/2가 더 쉽다).",
       "sources": [
         "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
         "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
@@ -2363,7 +2363,6 @@
         "로레타",
         "루루디아",
         "누조",
-        "자코네",
         "누디누",
         "대도",
         "나타",
@@ -2374,7 +2373,8 @@
         "피아나",
         "하르빈",
         "자스민",
-        "버커니어"
+        "버커니어",
+        "마지데"
       ],
       "leda": [
         "레다",
@@ -2426,6 +2426,7 @@
         "하르빈",
         "라이선더",
         "시몬",
+        "자코네",
         "무우",
         "누조"
       ],
@@ -2442,7 +2443,6 @@
         "로레타",
         "알렉산드라",
         "이오",
-        "마지데",
         "녹투라",
         "골라이어스",
         "에스메랄다",

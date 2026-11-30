@@ -11,6 +11,7 @@ const source=readFileSync('components/game-text.tsx','utf8')
  .replace("import people from '@/content/data/people-display.json';",'const people='+readFileSync('content/data/people-display.json','utf8')+';')
  .replace("import classes from '@/assets/classes/manifest.json';",'const classes='+readFileSync('assets/classes/manifest.json','utf8')+';')
  .replace("import items from '@/assets/items/manifest.json';",'const items='+readFileSync('assets/items/manifest.json','utf8')+';')
+ .replace("import abilities from '@/assets/abilities/manifest.json';",'const abilities='+readFileSync('assets/abilities/manifest.json','utf8')+';')
  // 2026-11-27 yuphastemple 이름 규칙: 영어 단추는 화면 글에 더해지는 링크다. 원문 보존은 단추([data-yuphas-link])를 뺀 글로 본다.
  .replace("import { yuphasItem, yuphasItemNames, itemUrl } from '@/lib/yuphas';",'const yLinks='+readFileSync('content/data/yuphas-links.json','utf8')+';const yuphasItem=ko=>{const r=yLinks.items[ko];return r?{ko,en:r[0],slug:r[1],kind:r[2],icon:r[3]}:undefined;};const yuphasItemNames=Object.keys(yLinks.items);const itemUrl=s=>"https://yuphastemple.com/?item="+s;')
  .replace("import { YLink, useFirstLink } from './yuphas';","import { createElement as yCe } from 'react';const YLink=({en,href})=>yCe('a',{'data-yuphas-link':'',href,lang:'en'},en);const useFirstLink=()=>()=>true;")
@@ -62,7 +63,13 @@ console.log('통과: 다른 낱말 속 인물·병종 이름은 배지로 만들
   for(const sec of ['병과 스킬','마스터 보상']){const body=md.split(`## ${sec}`)[1]?.split(/\n## /)[0]||'';
    for(const line of body.split('\n').filter(l=>/^\| /.test(l)&&!/^\|[-| ]+\|$/.test(l)).slice(1)){const text=line.split('|')[1].trim(),e=ab[text]||ab[text.replace(/ · [^·]+$/,'')];rows++;
     assert.ok(e,`${c.slug} ${sec}: 기능 그림 목록에 없는 이름 ${text}`);if(e.file){icons++;assert.ok(existsSync(e.file),e.file);}}}}
- console.log(`통과: 병종 문서 ${Object.keys(cls).length}개 · 기능 줄 ${rows}개 · 그림 ${icons}개`);}
+ // 2026-12-01 [U80]: 전투 기술(마스터 보상 포함)은 모두 그림이 있어야 한다. 그림이 없는 것은 Game8에 그림이 없는 일반 스킬 5개뿐.
+ for(const en of ['Sky Hunter',"War Master's Strike","Hunter's Cross",'Dropshadow Blade','Fierce Spear','Astra','Strike and Heal'])assert.ok(Object.values(ab).some(e=>e.en===en&&e.file),`전투 기술 그림 없음 ${en}`);
+ assert.deepEqual(JSON.parse(readFileSync('assets/abilities/manifest.json','utf8')).missing,['Ambush','Fierce Shield','Lightning Reflexes','Makeshift','Overtake'],'그림 없는 기능 목록이 바뀜');
+ const gt=readFileSync('components/game-text.tsx','utf8');assert.ok(gt.includes('combatArts.has(word)')&&gt.includes("'Sky Hunter'"),'[U80] 글 속 전투 기술 이름에도 그림 배지');
+ console.log(`통과: 병종 문서 ${Object.keys(cls).length}개 · 기능 줄 ${rows}개 · 그림 ${icons}개 · [U80] 전투 기술 그림`);}
+// 2026-12-01 [U79]: 팀 화면 시험 조건의 기능(백마술 C, 격투술 S 등)은 그림 배지로 보인다.
+{const t=readFileSync('components/team.tsx','utf8'),line=t.split('\n').find(l=>l.includes('<dt>시험 조건</dt>'));assert.ok(line&&/<p><GameText text=\{\[e\.tier.*withSkills/.test(line),'[U79] 시험 조건 기능 배지');console.log('통과: [U79] 시험 조건 기능 배지');}
 // 2026-11-30: 할 일 글의 영입 물품 단추는 그 루트에서 쓰는 물품이어야 한다(세오도라 6장의 재계의 검이 파비오 물품으로 이어졌던 문제).
 {const mats=JSON.parse(readFileSync('content/data/recruit-materials.json','utf8')),list=JSON.parse(readFileSync('content/derived/checklist.json','utf8'));const bad=[];
  const walk=(n,route,where)=>{if(Array.isArray(n))return n.forEach(x=>walk(x,route,where));if(!n||typeof n!=='object')return;const id=n.attrs?.['data-recruit-material'];if(id&&mats[id]?.routeDetails?.[route]?.relevant===false)bad.push(`${where} ${mats[id].name}`);for(const v of Object.values(n))if(v&&typeof v==='object')walk(v,route,where);};
@@ -89,3 +96,17 @@ console.log('통과: 최종 25인 초상화 빨간 테두리');
  assert.equal(team.units['아스완'].class,'보우 나이트','[U78] 팀 화면 아스완 보우 나이트');
  for(const name of ['피터르','로레타'])assert.equal(team.proposal.finalClassOverrides[name],'보우 나이트',`[U78] 팀 화면 ${name} 최종 병종`);
  console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트 · 팀 화면 아스완·피터르·로레타`);}
+// 2026-12-01 [U81]: 지원 대화용 영입은 대화 상대가 모이는 루트 한 곳. 자코네는 디트리히에서만, 마지데는 세오도라에서만 영입한다(recruit-all-plan assignments·routeRoster·playbook 영입 묶음).
+{const plan=JSON.parse(readFileSync('content/data/recruit-all-plan.json','utf8')),pb=JSON.parse(readFileSync('content/data/playbook.json','utf8')),rr=plan.pairCoverage.routeRoster;
+ for(const [name,route] of [['자코네','dietrich'],['마지데','theodora']]){
+  assert.equal(plan.assignments.find(a=>a.name===name)?.route,route,`[U81] ${name} 배정 루트`);
+  assert.deepEqual(Object.keys(rr).filter(r=>rr[r].includes(name)),[route],`[U81] ${name} routeRoster`);
+  const groups=pb.groups.filter(g=>/^recruit-all-/.test(g.id)&&(g.people||[]).includes(name));
+  assert.deepEqual(groups.map(g=>g.route),[route],`[U81] ${name} 영입 묶음 루트`);}
+ console.log('통과: [U81] 자코네 디트리히·마지데 세오도라 영입');}
+// 2026-12-01 [U82]: 영입 목적 배지는 목적별 배지 색(지원 대화용 bond·지참품용 item·던전 회복용 skill).
+{const p=readFileSync('components/people.tsx','utf8');assert.ok(p.includes('function PurposeBadge')&&p.includes("['bond'")&&p.includes("['item'")&&p.includes("['skill'")&&p.includes('<PurposeBadge label='),'[U82] 영입 목적 배지 색');console.log('통과: [U82] 영입 목적 배지 색');}
+// 2026-12-01 [U83]: 탭마다 주소(?tab=)·브라우저 제목. 개인화 공략과 팀 화면 모두.
+{const g=readFileSync('components/guide.tsx','utf8'),t=readFileSync('components/team.tsx','utf8'),u=readFileSync('components/tab-url.tsx','utf8');
+ for(const [n,s] of [['개인화 공략',g],['팀 화면',t]])assert.ok(s.includes('useTabUrl(')&&s.includes('usePageTitle('),`[U83] ${n} 탭 주소·제목`);
+ assert.ok(u.includes("searchParams.set('tab'")&&u.includes("'popstate'")&&u.includes('pushState'),'[U83] 주소 갱신·뒤로 가기');console.log('통과: [U83] 탭 주소·제목');}

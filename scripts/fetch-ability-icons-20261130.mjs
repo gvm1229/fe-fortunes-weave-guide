@@ -50,6 +50,11 @@ const urls = {
   'Charger': '2mie6e8ytllrn5ttehfzedod28f1', 'Countershot': 'rbnmsa7pup1h4mtuomqcqegergk9', 'Dark Moon': '06n6xh3hibqniirj803jc24yrdfk',
   'Divine Adornment': '6temojn0rjdkh3hhbyxp4e3ha5ra', 'Divine Dexterity': 'envqtnt0hflg0kddwk70kivw9jlt', 'Divine Insight': 'u37trxrgrlr8tih7fpnapxit9je2',
   'Divine Might': 'izfixiisphklhjmsaxcfd63m3p7v', 'Divine Will': 'kerns6pwp701ooaz68xm22eysz52', 'Pavise': 'iivffn2bzl61do6ubvycgtgm59j6',
+  // 2026-12-01 보충: 기능 목록(623691) 행의 그림(Charioteer's Path·Elephant Rider's Path·Hunter's Eye).
+  "Charioteer's Path": '2l1lh0zmzj228dc5e1q7dgbiy04r', "Elephant Rider's Path": '4633732/d19a52395a5096251fb0fc5404e960a4.png', "Hunter's Eye": '4633380/6955021a267b758673d59b955c308766.png',
+  // 전투 기술은 게임처럼 무기 종류 그림을 쓴다(전투 기술 목록 620961: 202개가 무기 그림 6종). Hunter's Cross·War Master's Strike는 목록 행 그림,
+  // Sky Hunter는 목록에 없어 마스터 아치(활) 전투 기술(Game8 일본어 818786: 威力+7 등 전투 기술 수치)로 활 그림을 쓴다.
+  "Hunter's Cross": '4613409/bfb81c2f2a0aa971ee3fbeb7a6972a55.png', 'Sky Hunter': '4613409/bfb81c2f2a0aa971ee3fbeb7a6972a55.png', "War Master's Strike": '4613388/dfe4b66d30fc2daa31f995a33aecea8e.png',
 };
 // Game8에 같은 기능의 다른 영어 이름.
 const alias = { 'Defense +5 (defending)': 'Strike-Last Def +5' };

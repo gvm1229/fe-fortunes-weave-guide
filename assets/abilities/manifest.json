@@ -3,16 +3,10 @@
   "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620256",
   "missing": [
     "Ambush",
-    "Charioteer's Path",
-    "Elephant Rider's Path",
     "Fierce Shield",
-    "Hunter's Cross",
-    "Hunter's Eye",
     "Lightning Reflexes",
     "Makeshift",
-    "Overtake",
-    "Sky Hunter",
-    "War Master's Strike"
+    "Overtake"
   ],
   "abilities": {
     "방위의 기본": {
@@ -142,7 +136,8 @@
     },
     "전차병의 길": {
       "en": "Charioteer's Path",
-      "file": null
+      "file": "assets/abilities/charioteer-s-path.webp",
+      "source": "https://img.game8.co/2l1lh0zmzj228dc5e1q7dgbiy04r"
     },
     "돌격 태세": {
       "en": "Charger",
@@ -299,7 +294,8 @@
     },
     "Elephant Rider's Path": {
       "en": "Elephant Rider's Path",
-      "file": null
+      "file": "assets/abilities/elephant-rider-s-path.webp",
+      "source": "https://img.game8.co/4633732/d19a52395a5096251fb0fc5404e960a4.png"
     },
     "Elephant Vanguard": {
       "en": "Elephant Vanguard",
@@ -313,7 +309,8 @@
     },
     "사냥꾼의 눈": {
       "en": "Hunter's Eye",
-      "file": null
+      "file": "assets/abilities/hunter-s-eye.webp",
+      "source": "https://img.game8.co/4633380/6955021a267b758673d59b955c308766.png"
     },
     "후공 수비 +5": {
       "en": "Defense +5 (defending)",
@@ -355,7 +352,8 @@
     },
     "스카이 헌터": {
       "en": "Sky Hunter",
-      "file": null
+      "file": "assets/abilities/sky-hunter.webp",
+      "source": "https://img.game8.co/4613409/bfb81c2f2a0aa971ee3fbeb7a6972a55.png"
     },
     "Song of Calm": {
       "en": "Song of Calm",
@@ -374,7 +372,8 @@
     },
     "전귀의 일격": {
       "en": "War Master's Strike",
-      "file": null
+      "file": "assets/abilities/war-master-s-strike.webp",
+      "source": "https://img.game8.co/4613388/dfe4b66d30fc2daa31f995a33aecea8e.png"
     },
     "격투 회피 +7": {
       "en": "Brawl Avo +7",
@@ -388,7 +387,8 @@
     },
     "Hunter's Cross": {
       "en": "Hunter's Cross",
-      "file": null
+      "file": "assets/abilities/hunter-s-cross.webp",
+      "source": "https://img.game8.co/4613409/bfb81c2f2a0aa971ee3fbeb7a6972a55.png"
     },
     "최상급 탐색술": {
       "en": "Master Search",
