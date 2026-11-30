@@ -63,6 +63,11 @@ console.log('통과: 다른 낱말 속 인물·병종 이름은 배지로 만들
    for(const line of body.split('\n').filter(l=>/^\| /.test(l)&&!/^\|[-| ]+\|$/.test(l)).slice(1)){const text=line.split('|')[1].trim(),e=ab[text]||ab[text.replace(/ · [^·]+$/,'')];rows++;
     assert.ok(e,`${c.slug} ${sec}: 기능 그림 목록에 없는 이름 ${text}`);if(e.file){icons++;assert.ok(existsSync(e.file),e.file);}}}}
  console.log(`통과: 병종 문서 ${Object.keys(cls).length}개 · 기능 줄 ${rows}개 · 그림 ${icons}개`);}
+// 2026-11-30: 할 일 글의 영입 물품 단추는 그 루트에서 쓰는 물품이어야 한다(세오도라 6장의 재계의 검이 파비오 물품으로 이어졌던 문제).
+{const mats=JSON.parse(readFileSync('content/data/recruit-materials.json','utf8')),list=JSON.parse(readFileSync('content/derived/checklist.json','utf8'));const bad=[];
+ const walk=(n,route,where)=>{if(Array.isArray(n))return n.forEach(x=>walk(x,route,where));if(!n||typeof n!=='object')return;const id=n.attrs?.['data-recruit-material'];if(id&&mats[id]?.routeDetails?.[route]?.relevant===false)bad.push(`${where} ${mats[id].name}`);for(const v of Object.values(n))if(v&&typeof v==='object')walk(v,route,where);};
+ for(const st of list.stages)walk(st.chapters,st.id.split('-')[0],st.id);
+ assert.deepEqual(bad,[],'루트에 맞지 않는 영입 물품 단추');console.log('통과: 할 일의 영입 물품 단추는 모두 그 루트의 물품');}
 
 const prose=load(renderToStaticMarkup(createElement(GameText,{text:'창을 쓰는 초반 전열 · 활 사거리 밖에서 행동 · 성수를 쓴다',withSkills:true})),null,false);
 assert.equal(prose('.game-badge').length,0,'값 모양이 아닌 문장은 배지가 아니다');

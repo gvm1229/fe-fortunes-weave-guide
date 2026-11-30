@@ -94,7 +94,7 @@
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "ecfe30961b2729a35acfc096fe74f5c601f82dcf516fb6122aa08f1db803e134"
+      "sha256": "83b928d52b4f67f366b542323d93f1c3dd695720ddc33a0617ffcdc5fb841add"
     },
     {
       "source": "data/purchase-plan.json",
@@ -114,7 +114,7 @@
     {
       "source": "data/recruit-materials.json",
       "target": "content/data/recruit-materials.json",
-      "sha256": "96751b9353913dd8d93e5eb82c2e5b4a5d04a8c74db8ee0a7272cfa1d1e6e9d2"
+      "sha256": "68ad76aba7648acfb5813880fd28944903ec2467d3dabd5188d3891a7a3066cd"
     },
     {
       "source": "data/recruitment-build-audit.json",
@@ -124,7 +124,7 @@
     {
       "source": "data/recruitment-gates.json",
       "target": "content/data/recruitment-gates.json",
-      "sha256": "e92ea1a08cbaf19009433d2b663e2d18b78d824e75a364b746dd5fa1e4125b24"
+      "sha256": "7f7fc680980ab71704c1cca9dea910283a9fb41d5780a83f1ac1b15417a243a8"
     },
     {
       "source": "data/roster-plan.json",
@@ -189,7 +189,7 @@
     {
       "source": "data/theodora-timing.json",
       "target": "content/data/theodora-timing.json",
-      "sha256": "c04f4da45c778364257c5e08618a038ed83138e4a6510bf620bdcf66066f6dab"
+      "sha256": "1e61d068a713a370bec85ac582e5443a096c6387ee6490a99f3d40ca5d28dfc9"
     },
     {
       "source": "data/timed-acquisitions.json",
@@ -294,7 +294,7 @@
     {
       "source": "notes/chapter-route-plan.md",
       "target": "content/notes/chapter-route-plan.md",
-      "sha256": "1ad28189eae1cc0f26cb17f17676034d0c80d996cd9d799a16c92fb2462dc0ec"
+      "sha256": "58accdb68084afc1b639c37854198d08691846cb2184c18dcdaf15e55aa800c4"
     },
     {
       "source": "notes/checklist-full-review.md",
@@ -1274,7 +1274,7 @@
     {
       "source": "notes/recruitment/fabio-proof.md",
       "target": "content/notes/recruitment/fabio-proof.md",
-      "sha256": "b22756852b60c10a3657e3bff8c6367a58bad07fb86fabcb0e78d4b5c05d7a2e"
+      "sha256": "bf2462bd15b34e23b91caba30130803485572104f02ba44e6357f07a13aae99a"
     },
     {
       "source": "notes/recruitment/fabled-ginji.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "b3a4519408e59f3ec87cbe5e97f4a21d326d474cf6afb9bdee86a7ec566f7c4f"
+      "sha256": "054d6087a422fbf27f9d12d1f6b1d3892b5ff2a85e1974dd33a7cbc1c6915de9"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "b3a4519408e59f3ec87cbe5e97f4a21d326d474cf6afb9bdee86a7ec566f7c4f",
+  "generatedSourceSha256": "054d6087a422fbf27f9d12d1f6b1d3892b5ff2a85e1974dd33a7cbc1c6915de9",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {

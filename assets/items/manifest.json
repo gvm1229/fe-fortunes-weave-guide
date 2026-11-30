@@ -596,7 +596,9 @@
       "source": "https://game8.jp/fe-banshisenko/819533",
       "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
       "kind": "weapon",
-      "aliases": [],
+      "aliases": [
+        "정화의 검"
+      ],
       "japanese": "清めの剣",
       "english": "Cleansing Blade"
     },
@@ -1144,16 +1146,6 @@
       "japanese": "青銅の斧",
       "english": "Bronze Axe",
       "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
-    },
-    "정화의 검": {
-      "file": "assets/weapons/item-3e8974379abc.webp",
-      "source": "https://game8.jp/fe-banshisenko/819521",
-      "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
-      "kind": "weapon",
-      "aliases": [],
-      "japanese": null,
-      "english": null,
-      "note": "저장소의 영입 재료(fabio-proof) 표기. 재계의 검(Cleansing Blade)과 같은 물건인지 미확정 · 어느 쪽이든 검 공용 아이콘"
     },
     "테프 페이스트리": {
       "file": "assets/gifts/gift-1.png",

@@ -1558,6 +1558,9 @@
         "assets/items/manifest.json",
         "content/data/team-signature-weapons.json",
         "content/data/weapon-buy-sources.json"
+      ],
+      "aliases": [
+        "정화의 검"
       ]
     },
     "아우로라의 성창": {
@@ -2423,17 +2426,6 @@
       "aliases": [
         "청동의 도끼"
       ],
-      "usedIn": [
-        "assets/items/manifest.json"
-      ]
-    },
-    "정화의 검": {
-      "ko": "정화의 검",
-      "en": null,
-      "slug": null,
-      "kind": "weapon",
-      "koGrade": "unverified",
-      "linkVerified": false,
       "usedIn": [
         "assets/items/manifest.json"
       ]
