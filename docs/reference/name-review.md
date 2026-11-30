@@ -180,7 +180,6 @@
 | 스미르노스 보상 건틀릿 | Smyrnos's Channels | 무기 | 물품 목록(manifest), weapon-buy-sources.json | 우리 표기와 도감 제목(스미르노스의 뇌갑)이 다름 |
 | 아살 | Assal | 무기 | 물품 목록(manifest), team-signature-weapons.json, weapon-buy-sources.json | 우리 표기와 도감 제목(성스러운 창 아살)이 다름 |
 | 아스완 지참 활 | Idah's Bow | 무기 | weapon-buy-sources.json | 우리 표기와 도감 제목(이데아의 활)이 다름 |
-| 정화의 검 | — | 무기 | 물품 목록(manifest) | 도감에서 같은 제목을 찾지 못함 · yuphastemple에서 같은 이름을 찾지 못해 링크 없음 |
 | 청동 도끼 | Bronze Axe | 무기 | 물품 목록(manifest) | 우리 표기와 도감 제목(청동의 도끼)이 다름 |
 | 체르베루스 | Zerberus | 무기 | 물품 목록(manifest), team-signature-weapons.json, weapon-buy-sources.json, team-korean-name-sources.json | 우리 표기와 도감 제목(체르베르스)이 다름 |
 | 카이 9장 지급창 | Star Spear | 무기 | weapon-buy-sources.json | 우리 표기와 도감 제목(아우로라의 성창)이 다름 |

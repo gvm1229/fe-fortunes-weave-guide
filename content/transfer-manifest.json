@@ -114,7 +114,7 @@
     {
       "source": "data/recruit-materials.json",
       "target": "content/data/recruit-materials.json",
-      "sha256": "68ad76aba7648acfb5813880fd28944903ec2467d3dabd5188d3891a7a3066cd"
+      "sha256": "d52f9e57e5692b975880478fb76d824a8a72a356bbc434b0e28481e4d33b8f25"
     },
     {
       "source": "data/recruitment-build-audit.json",
@@ -124,7 +124,7 @@
     {
       "source": "data/recruitment-gates.json",
       "target": "content/data/recruitment-gates.json",
-      "sha256": "7f7fc680980ab71704c1cca9dea910283a9fb41d5780a83f1ac1b15417a243a8"
+      "sha256": "d1d7d4a3ffde1bf5a0e2ec1184b3f0375d9c710f90be8b923fd241a18fbf96a5"
     },
     {
       "source": "data/roster-plan.json",
@@ -1274,7 +1274,7 @@
     {
       "source": "notes/recruitment/fabio-proof.md",
       "target": "content/notes/recruitment/fabio-proof.md",
-      "sha256": "bf2462bd15b34e23b91caba30130803485572104f02ba44e6357f07a13aae99a"
+      "sha256": "82457fcdf6790666daf1ec2893909105540b85ff45aa9db915dcf936938ada6d"
     },
     {
       "source": "notes/recruitment/fabled-ginji.md",

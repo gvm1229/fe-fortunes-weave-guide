@@ -224,7 +224,7 @@
 - [푸른 심장 · 영입 물품](../../content/notes/recruitment/azure-heart.md)
 - [청동 도끼 · 영입 물품](../../content/notes/recruitment/bronze-axe.md)
 - [대추야자 · 영입 물품](../../content/notes/recruitment/dates.md)
-- [정화의 검 · 영입 물품](../../content/notes/recruitment/fabio-proof.md)
+- [재계의 검 · 영입 물품](../../content/notes/recruitment/fabio-proof.md)
 - [환상의 긴지 · 영입 물품](../../content/notes/recruitment/fabled-ginji.md)
 - [거대 고기 · 영입 물품](../../content/notes/recruitment/giant-meat.md)
 - [선물 상자 · 영입 물품](../../content/notes/recruitment/gift-box.md)

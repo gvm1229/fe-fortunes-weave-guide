@@ -1434,12 +1434,6 @@
       "yuphas": "/yuphas/items/bronze-axe.webp",
       "yuphasTypeIcon": "/yuphas/icons/items/axe.webp"
     },
-    "정화의 검": {
-      "en": null,
-      "ours": "assets/weapons/item-3e8974379abc.webp",
-      "yuphas": null,
-      "yuphasTypeIcon": null
-    },
     "테프 페이스트리": {
       "en": "Coffee Pastries",
       "ours": "assets/gifts/gift-1.png",
