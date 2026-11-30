@@ -124,7 +124,7 @@
     {
       "source": "data/recruitment-gates.json",
       "target": "content/data/recruitment-gates.json",
-      "sha256": "e12c15a737b7fb9b4f1f87649fcae8cb87cf8afe47431ddec1ecf9506a6f8ac9"
+      "sha256": "8a1763f0917834b55dc895b07f74d688429edffc443a7198dfe0446fe5d6fce7"
     },
     {
       "source": "data/roster-plan.json",
