@@ -1,0 +1,548 @@
+{
+  "reviewed": "2026-11-30",
+  "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620256",
+  "missing": [
+    "Ambush",
+    "Charioteer's Path",
+    "Elephant Rider's Path",
+    "Fierce Shield",
+    "Hunter's Cross",
+    "Hunter's Eye",
+    "Lightning Reflexes",
+    "Makeshift",
+    "Overtake",
+    "Sky Hunter",
+    "War Master's Strike"
+  ],
+  "abilities": {
+    "방위의 기본": {
+      "en": "Defense Basics",
+      "file": "assets/abilities/defense-basics.webp",
+      "source": "https://img.game8.co/4630565/c0598b6be2b9b67621270d1b35785c84.png"
+    },
+    "타기 내리기": {
+      "en": "Mount/Dismount",
+      "file": "assets/abilities/mount-dismount.webp",
+      "source": "https://img.game8.co/4613693/71629b24c2f241f62aa44c5370441402.png"
+    },
+    "공세의 기본": {
+      "en": "Offense Basics",
+      "file": "assets/abilities/offense-basics.webp",
+      "source": "https://img.game8.co/4614911/171d2a254fb554ec37ed7c3cfb54a866.png"
+    },
+    "수렵의 기본": {
+      "en": "Hunting Basics",
+      "file": "assets/abilities/hunting-basics.webp",
+      "source": "https://img.game8.co/4623411/7b0194b2029dcd06e5bc25c59ab3504f.png"
+    },
+    "마도의 기본": {
+      "en": "Magic Basics",
+      "file": "assets/abilities/magic-basics.webp",
+      "source": "https://img.game8.co/4614902/9c261afb0da3b4ec6cfa50b7eb6fba37.png"
+    },
+    "공격의 기본": {
+      "en": "Attack Basics",
+      "file": "assets/abilities/attack-basics.webp",
+      "source": "https://img.game8.co/4614919/92abcad4e267d89672af3c52eab3c217.png"
+    },
+    "전투 기술 장비 +1": {
+      "en": "Combat Arts +1",
+      "file": "assets/abilities/combat-arts-plus-1.webp",
+      "source": "https://img.game8.co/4614908/61ef7af3a18df945323bb61b82eab0a7.png"
+    },
+    "검 필살 +3": {
+      "en": "Sword Crit +3",
+      "file": "assets/abilities/sword-crit-plus-3.webp",
+      "source": "https://img.game8.co/zogsuvneqxsnh1qxtsoe92re91cw"
+    },
+    "뛰어난 기술": {
+      "en": "Ravaging Arts",
+      "file": "assets/abilities/ravaging-arts.webp",
+      "source": "https://img.game8.co/4655756/1cf8c2c89ba6f238dd70d4c33f5c4738.png"
+    },
+    "체력의 강화": {
+      "en": "Bolster Health",
+      "file": "assets/abilities/bolster-health.webp",
+      "source": "https://img.game8.co/4633731/4cf896f95a361cdbcb1f9b72dfa52a02.png"
+    },
+    "위협 감지": {
+      "en": "Sense Threat",
+      "file": "assets/abilities/sense-threat.webp",
+      "source": "https://img.game8.co/4630546/d6ee0597199221093cd86f8259a92c43.png"
+    },
+    "자물쇠 열기": {
+      "en": "Locktouch",
+      "file": "assets/abilities/locktouch.webp",
+      "source": "https://img.game8.co/4630859/81dc2be096850bbfeb7e122a8ea3d0f4.png"
+    },
+    "탐색술": {
+      "en": "Search",
+      "file": "assets/abilities/search.webp",
+      "source": "https://img.game8.co/4630858/aec98a56091ce77cf9b85de7f9017ccf.png"
+    },
+    "그림자 숨기": {
+      "en": "In Shadow",
+      "file": "assets/abilities/in-shadow.webp",
+      "source": "https://img.game8.co/4630846/5d9884d61ff08827251cd61306b1797e.png"
+    },
+    "도끼 명중 +3": {
+      "en": "Axe Hit +3",
+      "file": "assets/abilities/axe-hit-plus-3.webp",
+      "source": "https://img.game8.co/4633728/237f4f46d5d7ba23f3cac117c6b3df1b.png"
+    },
+    "재정비": {
+      "en": "Regroup",
+      "file": "assets/abilities/regroup.webp",
+      "source": "https://img.game8.co/4633739/0aec2543996cdc7cc9a4f7752156fa3c.png"
+    },
+    "흑마술의 탐구": {
+      "en": "Black-Magic Seeker",
+      "file": "assets/abilities/black-magic-seeker.webp",
+      "source": "https://img.game8.co/4613699/8f6e79f12f186a9696545222eeecb7cb.png"
+    },
+    "마법 명중 +3": {
+      "en": "Magic Hit +3",
+      "file": "assets/abilities/magic-hit-plus-3.webp",
+      "source": "https://img.game8.co/4630701/d85d8fda7e5b36e87949eadce17cb6d1.png"
+    },
+    "기술의 주박": {
+      "en": "Bind Dexterity",
+      "file": "assets/abilities/bind-dexterity.webp",
+      "source": "https://img.game8.co/4630718/7d579104126bac710a767e6d4afb930d.png"
+    },
+    "격투 회피 +3": {
+      "en": "Brawl Avo +3",
+      "file": "assets/abilities/brawl-avo-plus-3.webp",
+      "source": "https://img.game8.co/4614915/d644ecfafcd8182535f9266178ffdeba.png"
+    },
+    "히트&어웨이": {
+      "en": "Attack, Get Back",
+      "file": "assets/abilities/attack-get-back.webp",
+      "source": "https://img.game8.co/4614904/054580ec9941a18f4d157a866edfea1a.png"
+    },
+    "활 명중 +5": {
+      "en": "Bow Hit +5",
+      "file": "assets/abilities/bow-hit-plus-5.webp",
+      "source": "https://img.game8.co/4614914/5279917825d4c8308f6a0a64c564f7dd.png"
+    },
+    "호조": {
+      "en": "Crescendo",
+      "file": "assets/abilities/crescendo.webp",
+      "source": "https://img.game8.co/4614913/109c46d9155942e3d735c9d7a8571543.png"
+    },
+    "전차의 장갑": {
+      "en": "Chariot Armor",
+      "file": "assets/abilities/chariot-armor.webp",
+      "source": "https://img.game8.co/a51tquvas3snn19b1xjozlf5mveu"
+    },
+    "전차병의 전술": {
+      "en": "Charioteer Tactics",
+      "file": "assets/abilities/charioteer-tactics.webp",
+      "source": "https://img.game8.co/2xdhhflrh6h2ezhm5yrcjut95tv4"
+    },
+    "전차병의 길": {
+      "en": "Charioteer's Path",
+      "file": null
+    },
+    "돌격 태세": {
+      "en": "Charger",
+      "file": "assets/abilities/charger.webp",
+      "source": "https://img.game8.co/2mie6e8ytllrn5ttehfzedod28f1"
+    },
+    "후공 수비 +3": {
+      "en": "Strike-Last Def +3",
+      "file": "assets/abilities/strike-last-def-plus-3.webp",
+      "source": "https://img.game8.co/4613700/aba9b811aa4bdee5ed3de3ca9dea31cb.png"
+    },
+    "대반격": {
+      "en": "Great Counter",
+      "file": "assets/abilities/great-counter.webp",
+      "source": "https://img.game8.co/4630570/370e139d2cf77fa6cbeb6123529e4773.png"
+    },
+    "천마의 가호": {
+      "en": "Protecting Wings",
+      "file": "assets/abilities/protecting-wings.webp",
+      "source": "https://img.game8.co/4631228/0730c6284a227833764b9bef978cf313.png"
+    },
+    "백마술의 탐구": {
+      "en": "White-Magic Seeker",
+      "file": "assets/abilities/white-magic-seeker.webp",
+      "source": "https://img.game8.co/4630765/2c0f06f87c912ede939c2940590ed2be.png"
+    },
+    "마법 회복 +5": {
+      "en": "Magic Heal +5",
+      "file": "assets/abilities/magic-heal-plus-5.webp",
+      "source": "https://img.game8.co/4630766/5aaa2ffe859b5e9b199c8f9cd337202d.png"
+    },
+    "신앙심": {
+      "en": "Piety",
+      "file": "assets/abilities/piety.webp",
+      "source": "https://img.game8.co/4630795/57aa3fe11aea0f31c7cd99cf3312b072.png"
+    },
+    "전투 기술 장비 +2": {
+      "en": "Combat Arts +2",
+      "file": "assets/abilities/combat-arts-plus-2.webp",
+      "source": "https://img.game8.co/4613703/32ced889d0505ae77b87e2458a4118e8.png"
+    },
+    "마법 회복 +10": {
+      "en": "Magic Heal +10",
+      "file": "assets/abilities/magic-heal-plus-10.webp",
+      "source": "https://img.game8.co/4632796/4e4a19b139b4e99dddf988a6853e7b51.png"
+    },
+    "가다듬기": {
+      "en": "Brace",
+      "file": "assets/abilities/brace.webp",
+      "source": "https://img.game8.co/4632799/0bebae1dfa0e84f12e4defbefdf569f5.png"
+    },
+    "도끼 명중 +5": {
+      "en": "Axe Hit +5",
+      "file": "assets/abilities/axe-hit-plus-5.webp",
+      "source": "https://img.game8.co/4633943/0f676650ea6f7de0995aea726811bcd7.png"
+    },
+    "즉석 수리": {
+      "en": "Makeshift",
+      "file": null
+    },
+    "농성 무너트리기": {
+      "en": "Besieger",
+      "file": "assets/abilities/besieger.webp",
+      "source": "https://img.game8.co/haq4x8m30icbx0nsqph380msrrms"
+    },
+    "상급 탐색술": {
+      "en": "Advanced Search",
+      "file": "assets/abilities/advanced-search.webp",
+      "source": "https://img.game8.co/e46w7942s1cxhxnt62oy8b0ikg6n"
+    },
+    "반격 사격": {
+      "en": "Countershot",
+      "file": "assets/abilities/countershot.webp",
+      "source": "https://img.game8.co/rbnmsa7pup1h4mtuomqcqegergk9"
+    },
+    "춤추기": {
+      "en": "Dance",
+      "file": "assets/abilities/dance.webp",
+      "source": "https://img.game8.co/4635654/565c84394ac71c78593d2cc33c4b8d54.png"
+    },
+    "특별한 춤": {
+      "en": "Special Dance",
+      "file": "assets/abilities/special-dance.webp",
+      "source": "https://img.game8.co/4635681/ffb73ae0b7273ab5c0d31e17929006d2.png"
+    },
+    "성스러운 방패": {
+      "en": "Aegis",
+      "file": "assets/abilities/aegis.webp",
+      "source": "https://img.game8.co/4613696/79a663f275d0daa982397ee28713f298.png"
+    },
+    "마법 명중 +5": {
+      "en": "Magic Hit +5",
+      "file": "assets/abilities/magic-hit-plus-5.webp",
+      "source": "https://img.game8.co/4613702/79c5635b84b61a69fdd23e0088c1316d.png"
+    },
+    "속도의 주박": {
+      "en": "Bind Speed",
+      "file": "assets/abilities/bind-speed.webp",
+      "source": "https://img.game8.co/4613695/eba7047f10925f7bc82038867285ce8e.png"
+    },
+    "결계": {
+      "en": "Barrier",
+      "file": "assets/abilities/barrier.webp",
+      "source": "https://img.game8.co/4633369/02923667796b6314e73932e19fb643f3.png"
+    },
+    "검 필살 +5": {
+      "en": "Sword Crit +5",
+      "file": "assets/abilities/sword-crit-plus-5.webp",
+      "source": "https://img.game8.co/4655780/638d8dcb499e33ef5c941a7fab53a360.png"
+    },
+    "후비심": {
+      "en": "Ever Vigilant",
+      "file": "assets/abilities/ever-vigilant.webp",
+      "source": "https://img.game8.co/4655706/94364b16a1bf3632f0bbf6690ce51d34.png"
+    },
+    "활 명중 +10": {
+      "en": "Bow Hit +10",
+      "file": "assets/abilities/bow-hit-plus-10.webp",
+      "source": "https://img.game8.co/4631892/ccf6109de8ec1adb2c5e950b8382c9c5.png"
+    },
+    "사격의 달인": {
+      "en": "Marksmanship",
+      "file": "assets/abilities/marksmanship.webp",
+      "source": "https://img.game8.co/4643471/04774279cbe51bd07caf87a2df4553ff.png"
+    },
+    "격투 명중 +5": {
+      "en": "Brawl Hit +5",
+      "file": "assets/abilities/brawl-hit-plus-5.webp",
+      "source": "https://img.game8.co/4633945/6aa9647d247573373d39534ea4a8cbd3.png"
+    },
+    "숙련된 기술": {
+      "en": "Practiced Art",
+      "file": "assets/abilities/practiced-art.webp",
+      "source": "https://img.game8.co/4633946/826853c18211f273a4330c1616c2b521.png"
+    },
+    "Pavise": {
+      "en": "Pavise",
+      "file": "assets/abilities/pavise.webp",
+      "source": "https://img.game8.co/iivffn2bzl61do6ubvycgtgm59j6"
+    },
+    "빠져나가기": {
+      "en": "Overtake",
+      "file": null
+    },
+    "War-Elephant Boots": {
+      "en": "War-Elephant Boots",
+      "file": "assets/abilities/war-elephant-boots.webp",
+      "source": "https://img.game8.co/4633727/a797cb1259edee348d860728497b4386.png"
+    },
+    "Elephant Tactics": {
+      "en": "Elephant Tactics",
+      "file": "assets/abilities/elephant-tactics.webp",
+      "source": "https://img.game8.co/4633742/57dcf3e4906d1228e6d8a97546f79cbd.png"
+    },
+    "Elephant Rider's Path": {
+      "en": "Elephant Rider's Path",
+      "file": null
+    },
+    "Elephant Vanguard": {
+      "en": "Elephant Vanguard",
+      "file": "assets/abilities/elephant-vanguard.webp",
+      "source": "https://img.game8.co/4633733/fa7183247983beaa4efbcf8c98181ed7.png"
+    },
+    "용기의 노래": {
+      "en": "Song of Courage",
+      "file": "assets/abilities/song-of-courage.webp",
+      "source": "https://img.game8.co/4614941/f689965810eaaae824a204058a2ce012.png"
+    },
+    "사냥꾼의 눈": {
+      "en": "Hunter's Eye",
+      "file": null
+    },
+    "후공 수비 +5": {
+      "en": "Defense +5 (defending)",
+      "file": "assets/abilities/strike-last-def-plus-5.webp",
+      "source": "https://img.game8.co/4613692/3f6410213912659880328c079a87d7cc.png"
+    },
+    "집중 반격": {
+      "en": "Focused Counter",
+      "file": "assets/abilities/focused-counter.webp",
+      "source": "https://img.game8.co/4613704/f4793fff16d49fc34ab87aa8663e2d34.png"
+    },
+    "Fierce Shield": {
+      "en": "Fierce Shield",
+      "file": null
+    },
+    "습격": {
+      "en": "Ambush",
+      "file": null
+    },
+    "마법 명중 +7": {
+      "en": "Magic Hit +7",
+      "file": "assets/abilities/magic-hit-plus-7.webp",
+      "source": "https://img.game8.co/4633374/7837152fc536ea969dab191ff15f6f03.png"
+    },
+    "마방의 주박": {
+      "en": "Bind Resistance",
+      "file": "assets/abilities/bind-resistance.webp",
+      "source": "https://img.game8.co/4655839/a995760efb6c11c7cf1aa5cf6906cb78.png"
+    },
+    "전투 기술 장비 +3": {
+      "en": "Combat Arts +3",
+      "file": "assets/abilities/combat-arts-plus-3.webp",
+      "source": "https://img.game8.co/4632798/29a6f73863273eb9672a3e8887ba7846.png"
+    },
+    "활 명중 +15": {
+      "en": "Bow Hit +15",
+      "file": "assets/abilities/bow-hit-plus-15.webp",
+      "source": "https://img.game8.co/4633379/b4f962558130bfe3ec2dd1dcc63ae8e1.png"
+    },
+    "스카이 헌터": {
+      "en": "Sky Hunter",
+      "file": null
+    },
+    "Song of Calm": {
+      "en": "Song of Calm",
+      "file": "assets/abilities/song-of-calm.webp",
+      "source": "https://img.game8.co/4614941/f689965810eaaae824a204058a2ce012.png"
+    },
+    "도끼 명중 +7": {
+      "en": "Axe Hit +7",
+      "file": "assets/abilities/axe-hit-plus-7.webp",
+      "source": "https://img.game8.co/4633049/5bb686c3df243dba6e407851b32e93ff.png"
+    },
+    "격투 명중 +7": {
+      "en": "Brawl Hit +7",
+      "file": "assets/abilities/brawl-hit-plus-7.webp",
+      "source": "https://img.game8.co/4633050/6dc1f80e246141a3b5c86fb5c3f0fed0.png"
+    },
+    "전귀의 일격": {
+      "en": "War Master's Strike",
+      "file": null
+    },
+    "격투 회피 +7": {
+      "en": "Brawl Avo +7",
+      "file": "assets/abilities/brawl-avo-plus-7.webp",
+      "source": "https://img.game8.co/4655856/2e10b73993405d6816b5497ffa3caa76.png"
+    },
+    "Strike and Heal": {
+      "en": "Strike and Heal",
+      "file": "assets/abilities/strike-and-heal.webp",
+      "source": "https://img.game8.co/4613844/ddb1f34cf46cd4025f13ff065894adb8.png"
+    },
+    "Hunter's Cross": {
+      "en": "Hunter's Cross",
+      "file": null
+    },
+    "최상급 탐색술": {
+      "en": "Master Search",
+      "file": "assets/abilities/master-search.webp",
+      "source": "https://img.game8.co/rr1d6kdo3jofwtmzc45s4ys15dp6"
+    },
+    "낙영의 칼날": {
+      "en": "Dropshadow Blade",
+      "file": "assets/abilities/dropshadow-blade.webp",
+      "source": "https://img.game8.co/4613842/7924e49ef6e81e41cc9a78b8f2f46cc1.png"
+    },
+    "비행 회피 +7": {
+      "en": "Flying Avo +7",
+      "file": "assets/abilities/flying-avo-plus-7.webp",
+      "source": "https://img.game8.co/4633362/11d85cef0db0be8c77d1e37fa1609f4f.png"
+    },
+    "신뢰 풍렬": {
+      "en": "Lightning Reflexes",
+      "file": null
+    },
+    "검 필살 +7": {
+      "en": "Sword Crit +7",
+      "file": "assets/abilities/sword-crit-plus-7.webp",
+      "source": "https://img.game8.co/4655748/397ed03a2b4834fdfb37361f6c947ea4.png"
+    },
+    "Astra": {
+      "en": "Astra",
+      "file": "assets/abilities/astra.webp",
+      "source": "https://img.game8.co/4613842/7924e49ef6e81e41cc9a78b8f2f46cc1.png"
+    },
+    "기사 열창": {
+      "en": "Fierce Spear",
+      "file": "assets/abilities/fierce-spear.webp",
+      "source": "https://img.game8.co/4613389/1f8e121003379ba3745f80660d9063a6.png"
+    },
+    "마법 회복 +15": {
+      "en": "Magic Heal +15",
+      "file": "assets/abilities/magic-heal-plus-15.webp",
+      "source": "https://img.game8.co/4633735/faa43dc482c6e8e7c02ccbfc6dd597da.png"
+    },
+    "마력 장악": {
+      "en": "Dominate Magic",
+      "file": "assets/abilities/dominate-magic.webp",
+      "source": "https://img.game8.co/4633378/755933a67fe30d5f2c69bcb00eda4d98.png"
+    },
+    "후공 수비 +7": {
+      "en": "Strike-Last Def +7",
+      "file": "assets/abilities/strike-last-def-plus-7.webp",
+      "source": "https://img.game8.co/4631561/10491d66a7b7406a127b2330946714e6.png"
+    },
+    "차단": {
+      "en": "Intercept",
+      "file": "assets/abilities/intercept.webp",
+      "source": "https://img.game8.co/4631229/efe17eda00b7ecf378aa7edaa62d6600.png"
+    },
+    "Dark Moon": {
+      "en": "Dark Moon",
+      "file": "assets/abilities/dark-moon.webp",
+      "source": "https://img.game8.co/06n6xh3hibqniirj803jc24yrdfk"
+    },
+    "불굴의 자세": {
+      "en": "Resolute Stance",
+      "file": "assets/abilities/resolute-stance.webp",
+      "source": "https://img.game8.co/4632802/f86e2bdc09f6f41e19efceca23fcc64f.png"
+    },
+    "격투 회피 +10": {
+      "en": "Brawl Avo +10",
+      "file": "assets/abilities/brawl-avo-plus-10.webp",
+      "source": "https://img.game8.co/4633043/e54d234e1f2ced160288a2ab78a55504.png"
+    },
+    "White-Magic Zenith": {
+      "en": "White-Magic Zenith",
+      "file": "assets/abilities/white-magic-zenith.webp",
+      "source": "https://img.game8.co/4632797/ac43204c93fbe2d353d11bc8bae2530b.png"
+    },
+    "Divine Adornment": {
+      "en": "Divine Adornment",
+      "file": "assets/abilities/divine-adornment.webp",
+      "source": "https://img.game8.co/6temojn0rjdkh3hhbyxp4e3ha5ra"
+    },
+    "검 필살 +10": {
+      "en": "Sword Crit +10",
+      "file": "assets/abilities/sword-crit-plus-10.webp",
+      "source": "https://img.game8.co/h5706vveif204c06gus93xgak7t2"
+    },
+    "Divine Insight": {
+      "en": "Divine Insight",
+      "file": "assets/abilities/divine-insight.webp",
+      "source": "https://img.game8.co/u37trxrgrlr8tih7fpnapxit9je2"
+    },
+    "Golden Ride": {
+      "en": "Golden Ride",
+      "file": "assets/abilities/golden-ride.webp",
+      "source": "https://img.game8.co/4633040/1e67d6a527bf191112a60c12c0bb328d.png"
+    },
+    "Divine Dexterity": {
+      "en": "Divine Dexterity",
+      "file": "assets/abilities/divine-dexterity.webp",
+      "source": "https://img.game8.co/envqtnt0hflg0kddwk70kivw9jlt"
+    },
+    "Ultimate Search": {
+      "en": "Ultimate Search",
+      "file": "assets/abilities/ultimate-search.webp",
+      "source": "https://img.game8.co/4633373/f27b714bfbb7ecaa5143de60e0425715.png"
+    },
+    "Divine Will": {
+      "en": "Divine Will",
+      "file": "assets/abilities/divine-will.webp",
+      "source": "https://img.game8.co/kerns6pwp701ooaz68xm22eysz52"
+    },
+    "Divine Wall": {
+      "en": "Divine Wall",
+      "file": "assets/abilities/divine-wall.webp",
+      "source": "https://img.game8.co/4635370/333798dc54bce12c02cac5f02b1b1ddd.png"
+    },
+    "마법 명중 +10": {
+      "en": "Magic Hit +10",
+      "file": "assets/abilities/magic-hit-plus-10.webp",
+      "source": "https://img.game8.co/4633375/18afa2f26a4aa3a81a88e756d186e77f.png"
+    },
+    "마법 회복 +20": {
+      "en": "Magic Heal +20",
+      "file": "assets/abilities/magic-heal-plus-20.webp",
+      "source": "https://img.game8.co/4633363/b1a267f48427d295ea408b25d6908f89.png"
+    },
+    "All-Magic Zenith": {
+      "en": "All-Magic Zenith",
+      "file": "assets/abilities/all-magic-zenith.webp",
+      "source": "https://img.game8.co/4633367/94e402bc871729654ed2153a2d36e867.png"
+    },
+    "Divine Law": {
+      "en": "Divine Law",
+      "file": "assets/abilities/divine-law.webp",
+      "source": "https://img.game8.co/4635747/1ca49cee9663a989345e77c9a570575a.png"
+    },
+    "Divine Dance": {
+      "en": "Divine Dance",
+      "file": "assets/abilities/divine-dance.webp",
+      "source": "https://img.game8.co/4635678/6143400df1b02de8826be84c788cd448.png"
+    },
+    "도끼 명중 +10": {
+      "en": "Axe Hit +10",
+      "file": "assets/abilities/axe-hit-plus-10.webp",
+      "source": "https://img.game8.co/jqf7su1bhjx2r0x7mp74o00tqlgz"
+    },
+    "격투 명중 +10": {
+      "en": "Brawl Hit +10",
+      "file": "assets/abilities/brawl-hit-plus-10.webp",
+      "source": "https://img.game8.co/uh7ffabbhr1elou66zddme3zzbb1"
+    },
+    "Divine Might": {
+      "en": "Divine Might",
+      "file": "assets/abilities/divine-might.webp",
+      "source": "https://img.game8.co/izfixiisphklhjmsaxcfd63m3p7v"
+    }
+  }
+}

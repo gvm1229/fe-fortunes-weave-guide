@@ -18,6 +18,17 @@ import { pairNames, filterPairs } from '@/lib/pair-filter';
 import people from '@/content/data/people-display.json';
 import { personPortrait } from '@/lib/portraits';
 import { SupportLink } from './yuphas';
+import abilities from '@/assets/abilities/manifest.json';
+const abilityIcons=abilities.abilities as Record<string,{file:string|null}>;
+/** 병종 문서 표의 병과 스킬·마스터 보상 이름 칸: 게임 속 기능 그림(Game8)을 붙인다. "스카이 헌터 · 전투 기술"처럼 종류가 붙어도 이름으로 찾는다(2026-11-30).
+ * Game8에 그림이 없는 기능은 이름 글만 둔다(이름 속 "전차병"을 병종 배지로 바꾸지 않게). */
+function abilityCell(children:ReactNode):ReactNode|null{
+  const kids=Children.toArray(children);if(kids.length!==1||typeof kids[0]!=='string')return null;
+  const text=kids[0].trim(),name=text.replace(/ · [^·]+$/,''),icon=abilityIcons[text]||abilityIcons[name];if(!icon)return null;
+  if(!icon.file)return text;
+  const rest=text.slice(abilityIcons[text]?text.length:name.length);
+  return <><span className="game-badge" data-kind="skill"><img className="game-skill" src={'/'+icon.file} alt="" loading="lazy" width={22} height={22}/><span className="badge-label">{abilityIcons[text]?text:name}</span></span>{rest}</>;
+}
 function annotated(children:ReactNode,part:string){return Children.map(children,c=>typeof c==='string'?<GameText text={c} withSkills part={part}/>:c);}
 export { resolveDoc } from '@/lib/document-links';
 
@@ -98,6 +109,6 @@ export function DocumentSheet({docs,current,onOpen,onClose,route,part='3'}:{docs
   }
   return <Sheet open={current!==null} onOpenChange={open=>{if(!open)close();}}><SheetContent themeRoute={route}><div className="sheet-heading"><Button variant="ghost" onClick={back} disabled={!history.length}><ArrowLeft size={20}/> 뒤로</Button><SheetTitle>{doc?.title||'문서 확인'}</SheetTitle></div><div className="sheet-scroll" ref={scroll} onScroll={e=>{if(url)positions.current.set(url,e.currentTarget.scrollTop);}}>
     {names.length>1&&<div className="pair-filter" role="group" aria-label="인물로 거르기"><p className="pair-filter-label">인물로 거르기{selected.length>0&&<> · {selected.length}명</>}</p><div className="pair-filter-chips"><button type="button" className="pair-chip" aria-pressed={!selected.length} onClick={()=>setPick({path,names:[]})}>전체</button>{names.map(n=>{const src=(people as Record<string,{portrait:string}>)[n]?.portrait;return <button type="button" key={n} className="pair-chip" aria-pressed={selected.includes(n)} onClick={()=>toggle(n)}>{src&&<img src={'/'+personPortrait(src,part,n)} alt="" loading="lazy"/>}{n}</button>;})}</div></div>}
-    {classInfo&&<div className="class-document-heading"><img src={'/'+classInfo.file} alt=""/><span className="role-chip">{classInfo.tier}</span></div>}{doc?doc.tree?<Semantic nodes={doc.tree} route={route} part={part} onDoc={follow} canOpen={canOpen}/>:<Markdown remarkPlugins={[[remarkGfm,{singleTilde:false}],documentAnchors]} components={{table:DocumentTable,h1:({children})=>classInfo?null:<h1>{annotated(children,part)}</h1>,h2:({children})=>classInfo&&Children.toArray(children).join('')===classInfo.tier?null:<h2>{annotated(children,part)}</h2>,strong:({children})=><strong>{annotated(children,part)}</strong>,td:({children})=><td>{Children.map(children,c=>typeof c==='string'?<GameText text={c} withSkills part={part}/>:c)}</td>,p:({children})=><ReadMore><p>{annotated(children,part)}</p></ReadMore>,li:({children})=><li>{annotated(children,part)}</li>,th:({children})=><th>{annotated(children,part)}</th>,a:({href,children})=>link(href||'',children),img:({src,alt})=>{const s=String(src||'');return <GuideImage src={s.includes('assets/')?'/'+s.slice(s.indexOf('assets/')):s} alt={alt||'참고 그림'}/>;}}}>{body}</Markdown>:<p>이 문서는 현재 루트·부에 없습니다.</p>}
+    {classInfo&&<div className="class-document-heading"><img src={'/'+classInfo.file} alt=""/><span className="role-chip">{classInfo.tier}</span></div>}{doc?doc.tree?<Semantic nodes={doc.tree} route={route} part={part} onDoc={follow} canOpen={canOpen}/>:<Markdown remarkPlugins={[[remarkGfm,{singleTilde:false}],documentAnchors]} components={{table:DocumentTable,h1:({children})=>classInfo?null:<h1>{annotated(children,part)}</h1>,h2:({children})=>classInfo&&Children.toArray(children).join('')===classInfo.tier?null:<h2>{annotated(children,part)}</h2>,strong:({children})=><strong>{annotated(children,part)}</strong>,td:({children})=><td>{(classInfo&&abilityCell(children))||Children.map(children,c=>typeof c==='string'?<GameText text={c} withSkills part={part}/>:c)}</td>,p:({children})=><ReadMore><p>{annotated(children,part)}</p></ReadMore>,li:({children})=><li>{annotated(children,part)}</li>,th:({children})=><th>{annotated(children,part)}</th>,a:({href,children})=>link(href||'',children),img:({src,alt})=>{const s=String(src||'');return <GuideImage src={s.includes('assets/')?'/'+s.slice(s.indexOf('assets/')):s} alt={alt||'참고 그림'}/>;}}}>{body}</Markdown>:<p>이 문서는 현재 루트·부에 없습니다.</p>}
   </div></SheetContent></Sheet>;
 }

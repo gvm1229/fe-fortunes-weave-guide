@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
 import ts from 'typescript';
@@ -56,6 +56,13 @@ console.log('통과: 그림이 붙는 말은 값과 함께 배지 하나');
  const real=load(renderToStaticMarkup(createElement(GameText,{text:'카이와 레다판, 이오는 검사로, 나타 합류'})),null,false);
  assert.deepEqual(real('.named-person .badge-label,.named-class .badge-label').map((_,e)=>real(e).text()).get(),['카이','레다','이오','검사','나타'],'조사·판이 붙은 이름은 배지');}
 console.log('통과: 다른 낱말 속 인물·병종 이름은 배지로 만들지 않음');
+// 2026-11-30: 모든 병종 문서의 병과 스킬·마스터 보상 줄은 기능 그림 목록(assets/abilities)에 있어야 한다. 그림 파일도 있어야 한다.
+{const ab=JSON.parse(readFileSync('assets/abilities/manifest.json','utf8')).abilities,cls=JSON.parse(readFileSync('assets/classes/manifest.json','utf8')).classes;let rows=0,icons=0;
+ for(const c of Object.values(cls)){const md=readFileSync(`content/notes/classes/${c.slug}.md`,'utf8');
+  for(const sec of ['병과 스킬','마스터 보상']){const body=md.split(`## ${sec}`)[1]?.split(/\n## /)[0]||'';
+   for(const line of body.split('\n').filter(l=>/^\| /.test(l)&&!/^\|[-| ]+\|$/.test(l)).slice(1)){const text=line.split('|')[1].trim(),e=ab[text]||ab[text.replace(/ · [^·]+$/,'')];rows++;
+    assert.ok(e,`${c.slug} ${sec}: 기능 그림 목록에 없는 이름 ${text}`);if(e.file){icons++;assert.ok(existsSync(e.file),e.file);}}}}
+ console.log(`통과: 병종 문서 ${Object.keys(cls).length}개 · 기능 줄 ${rows}개 · 그림 ${icons}개`);}
 
 const prose=load(renderToStaticMarkup(createElement(GameText,{text:'창을 쓰는 초반 전열 · 활 사거리 밖에서 행동 · 성수를 쓴다',withSkills:true})),null,false);
 assert.equal(prose('.game-badge').length,0,'값 모양이 아닌 문장은 배지가 아니다');
