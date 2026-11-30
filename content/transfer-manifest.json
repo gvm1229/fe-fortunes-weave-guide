@@ -24,7 +24,7 @@
     {
       "source": "data/chapter-gold.json",
       "target": "content/data/chapter-gold.json",
-      "sha256": "86f1ae4bc86bb40fd925b36a04e7410f2fca8a5be0ccf0f7e3b303c7d1a385cc"
+      "sha256": "6b2f1e901d48b3a8e1ce3cea552550d30bc5c879c0f0a496da76a6eede3ce5f1"
     },
     {
       "source": "data/chapter-progression.json",
@@ -44,12 +44,12 @@
     {
       "source": "data/class-path-reasons.json",
       "target": "content/data/class-path-reasons.json",
-      "sha256": "af2d23102a0e8f825d424c4443b2b80ac0937266d235aec963a7f07254642ec8"
+      "sha256": "ab73f7576c49e2a72b8be501dbf8f8b4a5b0d77ed3681f05363d69dd9d3bb97a"
     },
     {
       "source": "data/final-roster.json",
       "target": "content/data/final-roster.json",
-      "sha256": "cca4140cd6b11accdae5125c7a371c0564793dfe02fd66b72858f54b3b7dfdb3"
+      "sha256": "40855dcce3d272f70752f5f9455cbc5807a939ff4c3000b57e89557f4ef212ae"
     },
     {
       "source": "data/god-service-plan.json",
@@ -89,12 +89,12 @@
     {
       "source": "data/phase-goals.json",
       "target": "content/data/phase-goals.json",
-      "sha256": "0ed37c5ba4b8376dda282000f1395095d5049729bf5fa43c1fd2fd218511882d"
+      "sha256": "912e9955ef031eadf463b4f1fed6ac38ff30ef0afa13d2bc9f4b7f2b931e362d"
     },
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "83b928d52b4f67f366b542323d93f1c3dd695720ddc33a0617ffcdc5fb841add"
+      "sha256": "1424ca1c4108bf8eb6146951395b0d5e48f4189ae708a1328ca7e29606a8cf9f"
     },
     {
       "source": "data/purchase-plan.json",
@@ -129,7 +129,7 @@
     {
       "source": "data/roster-plan.json",
       "target": "content/data/roster-plan.json",
-      "sha256": "2f95c9c05211c3d57e0f7d442579c323ef869a9ad6e244155162ad1205241494"
+      "sha256": "dba09ff2d7226e45da52590a792c5c16d3e9514bbb1bf1a909c8e49f8eec10b5"
     },
     {
       "source": "data/roster-selection-sources.json",
@@ -139,7 +139,7 @@
     {
       "source": "data/roster-selection.json",
       "target": "content/data/roster-selection.json",
-      "sha256": "c5a5e63ad3ea3e69ecb68771a7fd21f1f0e90210615b6b3f344fde1dd0d71002"
+      "sha256": "f57a4c839b801d7d7896038458d8d8a69f9e77900db5a36467ddd9be8aea9d16"
     },
     {
       "source": "data/starter-handoffs.json",
@@ -169,7 +169,7 @@
     {
       "source": "data/team-specialty-review.json",
       "target": "content/data/team-specialty-review.json",
-      "sha256": "2d2090e47009556f9f5a8f3c9442472bd00af5c90e9139df6328cbabc0b6f87f"
+      "sha256": "50d003cd1abd2c6dfcc8a88e0139efc9a1d7d233725848598bdd6cdcc77eb55f"
     },
     {
       "source": "data/team-specialty-sources.json",
@@ -199,7 +199,7 @@
     {
       "source": "data/training-priorities.json",
       "target": "content/data/training-priorities.json",
-      "sha256": "cc15be9411c447a6d4784bf8219a839d9e365589bc3f090e551fdb60ed63b07a"
+      "sha256": "183e84a69940cee411f4ed74d98d2692835dfcb654c19577354adbae98b81029"
     },
     {
       "source": "data/training-sources.json",
@@ -209,7 +209,7 @@
     {
       "source": "data/unit-readiness.json",
       "target": "content/data/unit-readiness.json",
-      "sha256": "b70ee51f625daa3784c71047a02d80259336f587d4f809c246bb05c0f57152f7"
+      "sha256": "fcfe74adf0307ac4c1d3c6b8bee96b9017b3680034da617fdb559a69e3d38686"
     },
     {
       "source": "data/weapon-buy-sources.json",
@@ -924,7 +924,7 @@
     {
       "source": "notes/final25-team-guide.md",
       "target": "content/notes/final25-team-guide.md",
-      "sha256": "67341d03b862bb6d3e8a4423b66b9b59f7a22167f7934a76d071e3d0119fff98"
+      "sha256": "bafc75df83f92c357cb5dcc22227ac6c387c7c7ae8a94331cd20267216d1242d"
     },
     {
       "source": "notes/game8-final25-review-plan.md",
@@ -999,7 +999,7 @@
     {
       "source": "notes/knowledge/final25-targets.md",
       "target": "content/notes/knowledge/final25-targets.md",
-      "sha256": "2cdaa1302a42e79d8824072aaf50e420b7fc544b4fadc16b354af998fc46ce71"
+      "sha256": "19a840bc39586d1cf11c55507c4d09e1c25a6801315796956eb78019d2fffd11"
     },
     {
       "source": "notes/knowledge/guide-workflow.md",
@@ -1044,7 +1044,7 @@
     {
       "source": "notes/knowledge/team-results-page.md",
       "target": "content/notes/knowledge/team-results-page.md",
-      "sha256": "f2845f81265665e88dca08888ac019c3b1e0ba30fa63b3e50d687163e8bdcef4"
+      "sha256": "225840ac21404410b75cc10b2a9c739107340ea8f1e47b80c96341aef1a5210c"
     },
     {
       "source": "notes/knowledge/training-advice-guardrails.md",
@@ -1089,7 +1089,7 @@
     {
       "source": "notes/loretta-archer-build.md",
       "target": "content/notes/loretta-archer-build.md",
-      "sha256": "9436824612a9d604c2c1cfa59addfa4d8b88ac3bf1aac75ac6fdff9d708ca37d"
+      "sha256": "6df96c08835d22e97cd4172b0abbf5ec240bd8596a70b60c8c5742b56bab39c1"
     },
     {
       "source": "notes/loretta-calamity-research-plan.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "054d6087a422fbf27f9d12d1f6b1d3892b5ff2a85e1974dd33a7cbc1c6915de9"
+      "sha256": "13ec09b5d3890a89490d078fb0f512424395621d729b1930f5162973dae0f092"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1824,7 +1824,7 @@
     {
       "source": "notes/team-specialty/aswan.html",
       "target": "content/reference-source/notes/team-specialty/aswan.html",
-      "sha256": "679acfa89b005e7abf4c0addeff2be502975cb2c44c417767b1dcc21d6f96d2c"
+      "sha256": "de279d4abb3284ea1f401ede3f8aebdc47834bf57876b00c0605e9afe38d779f"
     },
     {
       "source": "notes/team-specialty/bertrand.html",
@@ -1904,7 +1904,7 @@
     {
       "source": "notes/team-specialty/loretta.html",
       "target": "content/reference-source/notes/team-specialty/loretta.html",
-      "sha256": "3c9e06a0783ffe7d3e9b5bafd1d678c65bebcd0c2524aa249ab5d8b40dfbb60b"
+      "sha256": "f2368e5743e6c006878ece2fecc8356708ddaa3fe5e284b2c0c07c7c5fec6bec"
     },
     {
       "source": "notes/team-specialty/mikaela.html",
@@ -1934,7 +1934,7 @@
     {
       "source": "notes/team-specialty/peter.html",
       "target": "content/reference-source/notes/team-specialty/peter.html",
-      "sha256": "07718f6b3428b7e7bc9bbabf597d6595d5b0d29d4bef3a576c54174087a7446a"
+      "sha256": "f0bf022d757b74e83f6c014eec9ff10fa47945642793baaa0e0aced771d4117f"
     },
     {
       "source": "notes/team-specialty/sirocco.html",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "054d6087a422fbf27f9d12d1f6b1d3892b5ff2a85e1974dd33a7cbc1c6915de9",
+  "generatedSourceSha256": "13ec09b5d3890a89490d078fb0f512424395621d729b1930f5162973dae0f092",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {

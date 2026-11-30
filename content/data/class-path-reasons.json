@@ -2861,17 +2861,17 @@
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "3",
-                "class": "보우 나이트",
+                "class": "마스터 아치",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "기마술 D, 궁술 A",
+                "required": "궁술 A",
                 "choice": "–",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
-                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
                 "optional": false,
                 "tier": "최상급직"
               },
@@ -2914,17 +2914,17 @@
               "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
               "next": {
                 "phase": "3",
-                "class": "보우 나이트",
+                "class": "마스터 아치",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "기마술 D, 궁술 A",
+                "required": "궁술 A",
                 "choice": "–",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
-                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
                 "optional": false,
                 "tier": "최상급직"
               },
@@ -2940,6 +2940,53 @@
         "3": {
           "mode": "progression",
           "steps": [
+            {
+              "class": "마스터 아치",
+              "label": "3부 1구간 뒤 · 선택 경유",
+              "purposes": [
+                "활 전투",
+                "성장"
+              ],
+              "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다.",
+              "growthPoints": {
+                "속도": 20,
+                "기술": 15
+              },
+              "movement": 5,
+              "masterPurpose": true,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "스카이 헌터",
+                  "effect": "적이 비행 병과이면 명중 +50.",
+                  "originalName": "Sky Hunter",
+                  "originalEffect": "If foe is flying, grants Hit +50.",
+                  "kind": "전투 기술"
+                }
+              ],
+              "skip": "돈·시간이 모자라면 건너뛰고 3구간에서 바로 보우 나이트(잃는 것은 스카이 헌터뿐)",
+              "next": {
+                "phase": "3",
+                "class": "보우 나이트",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "기마술 D, 궁술 A",
+                "choice": "–",
+                "recommendedLevel": "45",
+                "renown": "–",
+                "license": "최상급 시험 증표",
+                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "optional": false,
+                "tier": "최상급직"
+              },
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
+              "compact": {
+                "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다",
+                "exceptions": []
+              }
+            },
             {
               "class": "보우 나이트",
               "label": "최종 운용 목표",
@@ -2964,7 +3011,7 @@
                   "kind": "마스터 보상"
                 }
               ],
-              "skip": "칼라 신전3구간 해금 전에는 스나이퍼 유지 · 포레스트 나이트 선행 시험·마스터 불필요",
+              "skip": "칼라 신전 3구간 해금 전에는 마스터 아치(없으면 스나이퍼) 유지 · 포레스트 나이트 선행 시험·마스터 불필요",
               "next": null,
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
               "compact": {
@@ -5199,18 +5246,18 @@
           "steps": [
             {
               "class": "마스터 아치",
-              "label": "최종 목표",
+              "label": "3부 1구간 뒤 · 선택 경유",
               "purposes": [
                 "활 전투",
                 "성장"
               ],
-              "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다.",
+              "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다.",
               "growthPoints": {
                 "속도": 20,
                 "기술": 15
               },
               "movement": 5,
-              "masterPurpose": false,
+              "masterPurpose": true,
               "masterRequired": false,
               "masterRewards": [
                 {
@@ -5221,11 +5268,58 @@
                   "kind": "전투 기술"
                 }
               ],
-              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
-              "next": null,
+              "skip": "돈·시간이 모자라면 건너뛰고 3구간에서 바로 보우 나이트(잃는 것은 스카이 헌터뿐)",
+              "next": {
+                "phase": "3",
+                "class": "보우 나이트",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "기마술 D, 궁술 A",
+                "choice": "–",
+                "recommendedLevel": "45",
+                "renown": "–",
+                "license": "최상급 시험 증표",
+                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "optional": false,
+                "tier": "최상급직"
+              },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
               "compact": {
-                "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다",
+                "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다",
+                "exceptions": []
+              }
+            },
+            {
+              "class": "보우 나이트",
+              "label": "최종 목표",
+              "purposes": [
+                "이동",
+                "활 전투"
+              ],
+              "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다.",
+              "growthPoints": {
+                "속도": 15,
+                "힘": 10
+              },
+              "movement": 7,
+              "masterPurpose": false,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "Hunter's Cross",
+                  "effect": "명중·필살이 높습니다. 원문에 구체 수치는 없습니다.",
+                  "originalName": "Hunter's Cross",
+                  "originalEffect": "High Hit/Crit",
+                  "kind": "마스터 보상"
+                }
+              ],
+              "skip": "칼라 신전 3구간 서브 퀘스트 전에는 마스터 아치 유지 · 포레스트 나이트 선행 시험·마스터 불필요",
+              "next": null,
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+              "compact": {
+                "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다",
                 "exceptions": []
               }
             }
@@ -12880,17 +12974,17 @@
               "skip": "이 성장판을 만들지 않을 때만 생략한다. 실전용 상급 자격을 따도 레벨업은 한혈마 전차병을 유지한다.",
               "next": {
                 "phase": "3",
-                "class": "보우 나이트",
+                "class": "마스터 아치",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "기마술 D, 궁술 A",
+                "required": "궁술 A",
                 "choice": "–",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
-                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
                 "optional": false,
                 "tier": "최상급직"
               },
@@ -12910,18 +13004,18 @@
           "steps": [
             {
               "class": "마스터 아치",
-              "label": "최종 목표",
+              "label": "3부 1구간 뒤 · 선택 경유",
               "purposes": [
                 "활 전투",
                 "성장"
               ],
-              "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다.",
+              "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다.",
               "growthPoints": {
                 "속도": 20,
                 "기술": 15
               },
               "movement": 5,
-              "masterPurpose": false,
+              "masterPurpose": true,
               "masterRequired": false,
               "masterRewards": [
                 {
@@ -12932,11 +13026,58 @@
                   "kind": "전투 기술"
                 }
               ],
-              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
-              "next": null,
+              "skip": "돈·시간이 모자라면 건너뛰고 3구간에서 바로 보우 나이트(잃는 것은 스카이 헌터뿐)",
+              "next": {
+                "phase": "3",
+                "class": "보우 나이트",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "기마술 D, 궁술 A",
+                "choice": "–",
+                "recommendedLevel": "45",
+                "renown": "–",
+                "license": "최상급 시험 증표",
+                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "optional": false,
+                "tier": "최상급직"
+              },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
               "compact": {
-                "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다",
+                "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다",
+                "exceptions": []
+              }
+            },
+            {
+              "class": "보우 나이트",
+              "label": "최종 목표",
+              "purposes": [
+                "이동",
+                "활 전투"
+              ],
+              "reason": "기마 이동과 탈것 친밀도 스킬로 활 기술 사거리+1 저격 위치를 넓힌다.",
+              "growthPoints": {
+                "속도": 15,
+                "힘": 10
+              },
+              "movement": 7,
+              "masterPurpose": false,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "Hunter's Cross",
+                  "effect": "명중·필살이 높습니다. 원문에 구체 수치는 없습니다.",
+                  "originalName": "Hunter's Cross",
+                  "originalEffect": "High Hit/Crit",
+                  "kind": "마스터 보상"
+                }
+              ],
+              "skip": "칼라 신전 3구간 서브 퀘스트 전에는 마스터 아치 유지 · 포레스트 나이트 선행 시험·마스터 불필요",
+              "next": null,
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+              "compact": {
+                "reason": "기마 이동과 탈것 친밀도 스킬로 활 기술 사거리+1 저격 위치를 넓힌다",
                 "exceptions": []
               }
             }
@@ -15065,18 +15206,18 @@
           "steps": [
             {
               "class": "마스터 아치",
-              "label": "최종 목표",
+              "label": "3부 1구간 뒤 · 선택 경유",
               "purposes": [
                 "활 전투",
                 "성장"
               ],
-              "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다.",
+              "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다.",
               "growthPoints": {
                 "속도": 20,
                 "기술": 15
               },
               "movement": 5,
-              "masterPurpose": false,
+              "masterPurpose": true,
               "masterRequired": false,
               "masterRewards": [
                 {
@@ -15087,11 +15228,58 @@
                   "kind": "전투 기술"
                 }
               ],
-              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
-              "next": null,
+              "skip": "돈·시간이 모자라면 건너뛰고 3구간에서 바로 보우 나이트(잃는 것은 스카이 헌터뿐)",
+              "next": {
+                "phase": "3",
+                "class": "보우 나이트",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "기마술 D, 궁술 A",
+                "choice": "–",
+                "recommendedLevel": "45",
+                "renown": "–",
+                "license": "최상급 시험 증표",
+                "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+                "optional": false,
+                "tier": "최상급직"
+              },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
               "compact": {
-                "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다",
+                "reason": "3부 1구간 뒤 먼저 전직해 마스터하고 스카이 헌터를 배운다. 3구간 「칼라 신전」 서브 퀘스트 뒤 보우 나이트로 바꾼다",
+                "exceptions": []
+              }
+            },
+            {
+              "class": "보우 나이트",
+              "label": "최종 목표",
+              "purposes": [
+                "이동",
+                "활 전투"
+              ],
+              "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다.",
+              "growthPoints": {
+                "속도": 15,
+                "힘": 10
+              },
+              "movement": 7,
+              "masterPurpose": false,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "Hunter's Cross",
+                  "effect": "명중·필살이 높습니다. 원문에 구체 수치는 없습니다.",
+                  "originalName": "Hunter's Cross",
+                  "originalEffect": "High Hit/Crit",
+                  "kind": "마스터 보상"
+                }
+              ],
+              "skip": "칼라 신전 3구간 서브 퀘스트 전에는 마스터 아치 유지 · 포레스트 나이트 선행 시험·마스터 불필요",
+              "next": null,
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+              "compact": {
+                "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다",
                 "exceptions": []
               }
             }

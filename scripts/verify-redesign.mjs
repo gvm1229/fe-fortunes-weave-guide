@@ -80,3 +80,9 @@ console.log('통과: 문장 오탐 없음 · 수량 포함 · 마법은 기능 �
 const f25=load(renderToStaticMarkup(createElement(GameText,{text:'세오도라 · 토비아스'})),null,false);
 assert.deepEqual(f25('.named-person img').map((_,e)=>f25(e).attr('class')||'').get(),['final25-portrait',''],'최종 25인 범위만 빨간 테두리(2026-11-14 금색→빨강)');
 console.log('통과: 최종 25인 초상화 빨간 테두리');
+// 2026-12-01 [U78]: 최종 명단에서 활이 주력인 인물은 이니오니·우술라·춤 병종(무희·디 압사라스)을 빼고 모두 최종 보우 나이트다.
+{const fr=JSON.parse(readFileSync('content/data/final-roster.json','utf8')),keep=['이니오니','우술라'],dance=['무희','디 압사라스'],bad=[];let n=0;
+ for(const u of [...fr.final25Example,...fr.backup]){if(!u||typeof u!=='object'||keep.includes(u.name)||dance.includes(u.class))continue;
+  if(u.weapons?.some(w=>w.skill==='궁술'&&w.priority==='주력')){n++;if(u.class!=='보우 나이트')bad.push(`${u.name} ${u.class}`);}}
+ assert.deepEqual(bad,[],'[U78] 활 주력 인물의 최종 병종은 보우 나이트');assert.ok(n>=3,'[U78] 대상 인물 수');
+ console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트`);}

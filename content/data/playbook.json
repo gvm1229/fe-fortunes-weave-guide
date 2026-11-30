@@ -26722,9 +26722,23 @@
       "stage": "part3-plan",
       "title": "3부 2구간 이후 · 릴리안 보우 나이트 시험",
       "people": [
-        "릴리안"
+        "릴리안",
+        "피터르",
+        "로레타"
       ],
       "actions": [
+        {
+          "id": "team-p3-lilian--20261201-master-arch",
+          "category": "시험",
+          "text": "3부 1구간을 끝내면 릴리안·피터르·로레타는 먼저 마스터 아치에 응시한다(최상급 증서 1장). 마스터해 스카이 헌터(비행 적 명중 +50)를 배운다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "team-p3-lilian--20261201-skip",
+          "category": "선택",
+          "text": "돈이나 시간이 모자라면 마스터 아치를 건너뛰고 3구간에서 바로 보우 나이트에 응시한다. 잃는 것은 스카이 헌터뿐이다.",
+          "inheritLegacy": false
+        },
         {
           "id": "team-p3-lilian--20261107-unlock",
           "category": "해금",
@@ -26735,6 +26749,18 @@
           "id": "team-p3-lilian--20261107-exam",
           "category": "시험",
           "text": "릴리안 궁술 A·기마술 D·최상급 증서·권장Lv45·합격률 확인 후 보우 나이트 응시 · 포레스트 나이트 중간 시험·마스터 생략",
+          "inheritLegacy": false
+        },
+        {
+          "id": "team-p3-lilian--20261201-mounts",
+          "category": "탈것",
+          "text": "보우 나이트가 되면 탈것 친밀도 5를 노린다. 한혈마는 Canto(전투 뒤 이동 +2), 로시난은 Paired Run(이동 +2)이다. 로시난은 이오가 데려오는 1마리뿐이라 1명만 탄다.",
+          "inheritLegacy": false
+        },
+        {
+          "id": "team-p3-lilian--20261201-aswan",
+          "category": "교체 후보",
+          "text": "아스완을 쓰면 5구간 합류 뒤 기마술 D를 확인하고 바로 보우 나이트에 응시한다. 마스터 아치 단계는 선택이다.",
           "inheritLegacy": false
         }
       ],
