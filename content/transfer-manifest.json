@@ -44,7 +44,7 @@
     {
       "source": "data/class-path-reasons.json",
       "target": "content/data/class-path-reasons.json",
-      "sha256": "ab73f7576c49e2a72b8be501dbf8f8b4a5b0d77ed3681f05363d69dd9d3bb97a"
+      "sha256": "8005c18ae1a460aacf866224eae6b3f20716b58434792755ebeb9905324414f4"
     },
     {
       "source": "data/final-roster.json",
@@ -89,12 +89,12 @@
     {
       "source": "data/phase-goals.json",
       "target": "content/data/phase-goals.json",
-      "sha256": "912e9955ef031eadf463b4f1fed6ac38ff30ef0afa13d2bc9f4b7f2b931e362d"
+      "sha256": "83564420b56d49afb5083a1ce15c415aee3ab9800c064d9574935264e4309b11"
     },
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "1424ca1c4108bf8eb6146951395b0d5e48f4189ae708a1328ca7e29606a8cf9f"
+      "sha256": "67aa2e9367d22ccfea7d2ae964341780a4c84c041ddb0be4d036c54c2b2704ed"
     },
     {
       "source": "data/purchase-plan.json",
@@ -999,7 +999,7 @@
     {
       "source": "notes/knowledge/final25-targets.md",
       "target": "content/notes/knowledge/final25-targets.md",
-      "sha256": "19a840bc39586d1cf11c55507c4d09e1c25a6801315796956eb78019d2fffd11"
+      "sha256": "388273c5704ff54915c0897dc07d386b410725b5c8857c1140bdad3c72f06447"
     },
     {
       "source": "notes/knowledge/guide-workflow.md",
@@ -1089,7 +1089,7 @@
     {
       "source": "notes/loretta-archer-build.md",
       "target": "content/notes/loretta-archer-build.md",
-      "sha256": "6df96c08835d22e97cd4172b0abbf5ec240bd8596a70b60c8c5742b56bab39c1"
+      "sha256": "7ad383dc99ed0dc525c29a3aabf9b47a92130ff75003febf60664baba5fee42a"
     },
     {
       "source": "notes/loretta-calamity-research-plan.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "13ec09b5d3890a89490d078fb0f512424395621d729b1930f5162973dae0f092"
+      "sha256": "de2471d46ccbf9f662b9a660e66d064214920bfc37c3a69d7a5087d9710147f0"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1824,7 +1824,7 @@
     {
       "source": "notes/team-specialty/aswan.html",
       "target": "content/reference-source/notes/team-specialty/aswan.html",
-      "sha256": "de279d4abb3284ea1f401ede3f8aebdc47834bf57876b00c0605e9afe38d779f"
+      "sha256": "c390dbf22ca68246df3f3dda9ee21102a2cfa1f2d95d78cea00a2e2c0b4fd31d"
     },
     {
       "source": "notes/team-specialty/bertrand.html",
@@ -1904,7 +1904,7 @@
     {
       "source": "notes/team-specialty/loretta.html",
       "target": "content/reference-source/notes/team-specialty/loretta.html",
-      "sha256": "f2368e5743e6c006878ece2fecc8356708ddaa3fe5e284b2c0c07c7c5fec6bec"
+      "sha256": "aea3b85991d2af95cbb7354d4ec8f6fb1d22ce20933018c0c02761f8d1ae0e4c"
     },
     {
       "source": "notes/team-specialty/mikaela.html",
@@ -1934,7 +1934,7 @@
     {
       "source": "notes/team-specialty/peter.html",
       "target": "content/reference-source/notes/team-specialty/peter.html",
-      "sha256": "f0bf022d757b74e83f6c014eec9ff10fa47945642793baaa0e0aced771d4117f"
+      "sha256": "f6c5bd1591fc61edf69683b6e0fdfcf5c3936023ebb786ba9b9b268f791dcaf9"
     },
     {
       "source": "notes/team-specialty/sirocco.html",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "13ec09b5d3890a89490d078fb0f512424395621d729b1930f5162973dae0f092",
+  "generatedSourceSha256": "de2471d46ccbf9f662b9a660e66d064214920bfc37c3a69d7a5087d9710147f0",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {

@@ -2872,7 +2872,7 @@
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
                 "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
-                "optional": false,
+                "optional": true,
                 "tier": "최상급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624036",
@@ -2925,7 +2925,7 @@
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
                 "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
-                "optional": false,
+                "optional": true,
                 "tier": "최상급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624036",
@@ -2989,7 +2989,7 @@
             },
             {
               "class": "보우 나이트",
-              "label": "최종 운용 목표",
+              "label": "최종 목표",
               "purposes": [
                 "이동",
                 "활 전투"
@@ -12985,7 +12985,7 @@
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
                 "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
-                "optional": false,
+                "optional": true,
                 "tier": "최상급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624047",
@@ -15191,7 +15191,7 @@
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
                 "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
-                "optional": false
+                "optional": true
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624036",
               "compact": {

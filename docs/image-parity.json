@@ -2385,7 +2385,7 @@
       "part": "3",
       "chapter": "2구간",
       "old": {
-        "portraits": 47,
+        "portraits": 49,
         "skills": 65,
         "gods": 0,
         "classes": 11,
@@ -2393,7 +2393,7 @@
         "locations": 31
       },
       "expected": {
-        "portraits": 47,
+        "portraits": 49,
         "skills": 65,
         "gods": 0,
         "classes": 11,
@@ -2401,7 +2401,7 @@
         "locations": 31
       },
       "rendered": {
-        "portraits": 47,
+        "portraits": 49,
         "skills": 65,
         "gods": 0,
         "classes": 11,

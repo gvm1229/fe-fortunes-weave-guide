@@ -85,4 +85,7 @@ console.log('통과: 최종 25인 초상화 빨간 테두리');
  for(const u of [...fr.final25Example,...fr.backup]){if(!u||typeof u!=='object'||keep.includes(u.name)||dance.includes(u.class))continue;
   if(u.weapons?.some(w=>w.skill==='궁술'&&w.priority==='주력')){n++;if(u.class!=='보우 나이트')bad.push(`${u.name} ${u.class}`);}}
  assert.deepEqual(bad,[],'[U78] 활 주력 인물의 최종 병종은 보우 나이트');assert.ok(n>=3,'[U78] 대상 인물 수');
- console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트`);}
+ const team=JSON.parse(readFileSync('content/source/react-content.json','utf8')).team;
+ assert.equal(team.units['아스완'].class,'보우 나이트','[U78] 팀 화면 아스완 보우 나이트');
+ for(const name of ['피터르','로레타'])assert.equal(team.proposal.finalClassOverrides[name],'보우 나이트',`[U78] 팀 화면 ${name} 최종 병종`);
+ console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트 · 팀 화면 아스완·피터르·로레타`);}
