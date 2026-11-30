@@ -375,7 +375,7 @@
         "gods": 178,
         "classes": 55,
         "guides": 45,
-        "locations": 71
+        "locations": 70
       },
       "duplicateChipIcons": [],
       "orphanStatusLines": 0,
@@ -853,7 +853,7 @@
         "gods": 178,
         "classes": 55,
         "guides": 45,
-        "locations": 71
+        "locations": 70
       },
       "duplicateChipIcons": [],
       "orphanStatusLines": 0,
@@ -1018,7 +1018,7 @@
       "height": 812,
       "theme": "dark",
       "check": "load-current-chapter",
-      "scrollY": 1447,
+      "scrollY": 1528,
       "current": "7장",
       "top": 104.03125,
       "toolbarBottom": 88
