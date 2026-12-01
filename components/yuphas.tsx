@@ -56,7 +56,7 @@ function GiftRow({ g, person, cheap }: { g: YGift; person: string; cheap?: boole
 function FoodTile({ m, person, grade }: { m: YName; person: string; grade: 'great' | 'good' | 'bad' }) {
   return <li className="y-food" data-grade={grade}>
     <img className="y-food-ribbon" src={`/yuphas/icons/ui/foodHeaders-${grade}.png`} alt={grade === 'great' ? '매우 좋아함' : grade === 'good' ? '좋아함' : '싫어함'} />
-    <img className="y-food-photo" src={`/yuphas/meals/${m.slug === 'madazins' ? 'mazadins' : m.slug}.webp`} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }} />
+    <img className="y-food-photo" src={`/yuphas/meals/${m.slug}.webp`} alt="" loading="lazy" />
     {m.ko && <KoBadge ko={m.ko} kind="gift" />}
     <YLink en={m.en} href={giftUrl(person, m.slug)} />
   </li>;

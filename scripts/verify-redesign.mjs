@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync , readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
 import ts from 'typescript';
@@ -110,3 +110,19 @@ console.log('통과: 최종 25인 초상화 빨간 테두리');
 {const g=readFileSync('components/guide.tsx','utf8'),t=readFileSync('components/team.tsx','utf8'),u=readFileSync('components/tab-url.tsx','utf8');
  for(const [n,s] of [['개인화 공략',g],['팀 화면',t]])assert.ok(s.includes('useTabUrl(')&&s.includes('usePageTitle('),`[U83] ${n} 탭 주소·제목`);
  assert.ok(u.includes("searchParams.set('tab'")&&u.includes("'popstate'")&&u.includes('pushState'),'[U83] 주소 갱신·뒤로 가기');console.log('통과: [U83] 탭 주소·제목');}
+// 2026-12-01 [U84]: 그림 빠짐 없음. 음식 그림은 slug 그대로(옛 코드가 madazins를 mazadins로 바꿔 그림이 빠졌고, onError가 숨겨 브라우저 검사도 못 잡았다).
+// 자료(content/data)의 /yuphas/ 그림과 코드가 만드는 그림 경로가 모두 public에 글자 그대로 있어야 한다(배포처는 대소문자를 가린다).
+{const y=readFileSync('components/yuphas.tsx','utf8');assert.ok(y.includes('src={`/yuphas/meals/${m.slug}.webp`}'),'[U84] 음식 그림 경로는 slug 그대로');
+ assert.ok(!/visibility\s*=\s*'hidden'/.test(y),'[U84] 깨진 그림을 숨기지 않는다');
+ const dirCache=new Map(),has=p=>{const parts=p.replace(/^\//,'').split('/'),file=parts.pop(),dir='public/'+parts.join('/');if(!dirCache.has(dir))dirCache.set(dir,existsSync(dir)?new Set(readdirSync(dir)):new Set());return dirCache.get(dir).has(file);};
+ const ch=JSON.parse(readFileSync('content/data/yuphas-characters.json','utf8')),meals=new Set();
+ const w=o=>{if(Array.isArray(o))return o.forEach(w);if(o&&typeof o==='object'){if(o.meals)for(const k of ['loved','liked','disliked','neutral'])(o.meals[k]||[]).forEach(m=>meals.add(m.slug));Object.values(o).forEach(w);}};w(ch);
+ assert.ok(meals.size>=12,'[U84] 음식 slug를 모으지 못함');
+ const paths=new Set([...meals].map(s=>`/yuphas/meals/${s}.webp`));
+ for(const f of readdirSync('content/data').filter(f=>f.endsWith('.json')))for(const m of readFileSync('content/data/'+f,'utf8').matchAll(/\/yuphas\/[A-Za-z0-9_.\/-]+\.(?:webp|png)/g))paths.add(m[0]);
+ for(const s of ['sword','spear','axe','bow','gauntlet','authority','riding','flying','armor','infantry','black_magic','white_magic'])for(const t of ['','_boon','_bane'])paths.add(`/yuphas/icons/skills/${s}${t}.png`);
+ for(const s of ['infantry','riding','flying','armor'])paths.add(`/yuphas/icons/skills/${s}-flat.png`);
+ for(const g of ['great','good','bad'])paths.add(`/yuphas/icons/ui/foodHeaders-${g}.png`);
+ for(const g of ['Loved','Liked'])paths.add(`/yuphas/icons/ui/gifts-gift${g}.png`);paths.add('/yuphas/icons/items/gift_common-v2.png');
+ const miss=[...paths].filter(p=>!has(p));assert.deepEqual(miss,[],'[U84] 그림 파일 없음');
+ console.log(`통과: [U84] 음식 ${meals.size}종 · /yuphas/ 그림 ${paths.size}개 파일 있음(대소문자 포함)`);}
