@@ -370,7 +370,7 @@
       ],
       "partialLines": [],
       "sourceCounts": {
-        "portraits": 500,
+        "portraits": 496,
         "skills": 360,
         "gods": 178,
         "classes": 55,
@@ -662,9 +662,9 @@
           "icons": [
             {
               "left": 66,
-              "top": 19980.171875,
+              "top": 20236.109375,
               "right": 86,
-              "bottom": 20000.171875,
+              "bottom": 20256.109375,
               "width": 20,
               "height": 20
             }
@@ -678,9 +678,9 @@
           "icons": [
             {
               "left": 216.578125,
-              "top": 19980.171875,
+              "top": 20236.109375,
               "right": 236.578125,
-              "bottom": 20000.171875,
+              "bottom": 20256.109375,
               "width": 20,
               "height": 20
             }
@@ -694,9 +694,9 @@
           "icons": [
             {
               "left": 111.765625,
-              "top": 21459,
+              "top": 21714.9375,
               "right": 131.765625,
-              "bottom": 21479,
+              "bottom": 21734.9375,
               "width": 20,
               "height": 20
             }
@@ -710,9 +710,9 @@
           "icons": [
             {
               "left": 236.5,
-              "top": 21459,
+              "top": 21714.9375,
               "right": 256.5,
-              "bottom": 21479,
+              "bottom": 21734.9375,
               "width": 20,
               "height": 20
             }
@@ -726,9 +726,9 @@
           "icons": [
             {
               "left": 38,
-              "top": 21907.65625,
+              "top": 22163.59375,
               "right": 58,
-              "bottom": 21927.65625,
+              "bottom": 22183.59375,
               "width": 20,
               "height": 20
             }
@@ -742,9 +742,9 @@
           "icons": [
             {
               "left": 91.46875,
-              "top": 22057.15625,
+              "top": 22313.09375,
               "right": 111.46875,
-              "bottom": 22077.15625,
+              "bottom": 22333.09375,
               "width": 20,
               "height": 20
             }
@@ -758,9 +758,9 @@
           "icons": [
             {
               "left": 66,
-              "top": 25168.421875,
+              "top": 25424.359375,
               "right": 86,
-              "bottom": 25188.421875,
+              "bottom": 25444.359375,
               "width": 20,
               "height": 20
             }
@@ -848,7 +848,7 @@
       ],
       "partialLines": [],
       "sourceCounts": {
-        "portraits": 500,
+        "portraits": 496,
         "skills": 360,
         "gods": 178,
         "classes": 55,
