@@ -106,17 +106,7 @@
     "ready-dietrich-mikaela--readiness-middle": "8장 종료 전까지 미카엘라의 Lv20·아처 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
     "ready-dietrich-ultand--readiness-middle": "8장 종료 전까지 울턴드의 Lv20·천익병(비행술 D·창술 C) 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
     "ready-dietrich-ursula--readiness-middle": "9장 종료 전까지 우술라의 Lv20·전차병(기마술 D·궁술 C) 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
-    "ready-dietrich-esmeralda--readiness-skills": "에스메랄다의 창술 B · 비행술 D를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-dietrich-mikaela--readiness-skills": "미카엘라의 궁술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-dietrich-ultand--readiness-skills": "울턴드의 비행술 D · 창술 C를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-dietrich-ursula--readiness-skills": "우술라의 궁술 B · 기마술 D를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-dietrich-fabio--readiness-skills": "파비오의 흑마술 B · 기마술 D를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-dietrich-dante--readiness-skills": "단테의 흑마술 B · 기마술 D를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "team-cai-war--3": "카이판 미카엘라는 한혈마·전차병 성장 자료를 유지한다. 도끼·격투 기능은 옛 디트리히 완료 자료(워리어)에서 합쳐 받고, 디트리히 재진행판은 레인저로 속도·기술·마방을 맡는다.",
-    "ready-theodora-theodora--readiness-skills": "세오도라의 창술 B · 기마술 D(경기병 시험)를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-theodora-dante--readiness-skills": "단테의 흑마술 B · 기마술 D(3부 발키리움 시험을 미리)를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-leda-catania--readiness-skills": "카타냐의 검술 B · 비행술 C(3부 성천익병 시험을 미리, 2부까지)를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
-    "ready-cai-tialla--readiness-skills": "티아라의 백마술 B · 궁술 B(3부 무희 시험을 미리, 2부까지)를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지"
+    "team-cai-war--3": "카이판 미카엘라는 한혈마·전차병 성장 자료를 유지한다. 도끼·격투 기능은 옛 디트리히 완료 자료(워리어)에서 합쳐 받고, 디트리히 재진행판은 레인저로 속도·기술·마방을 맡는다."
   },
   "groups": {
     "prep-no-old-skip": "시작 전 · 기존 완료와 이번 직접 진행 구분",

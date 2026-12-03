@@ -356,7 +356,7 @@
       "chapter": "12장",
       "old": {
         "portraits": 83,
-        "skills": 37,
+        "skills": 39,
         "gods": 8,
         "classes": 4,
         "guides": 2,
@@ -364,7 +364,7 @@
       },
       "expected": {
         "portraits": 83,
-        "skills": 37,
+        "skills": 39,
         "gods": 8,
         "classes": 4,
         "guides": 2,
@@ -372,7 +372,7 @@
       },
       "rendered": {
         "portraits": 83,
-        "skills": 37,
+        "skills": 39,
         "gods": 8,
         "classes": 4,
         "guides": 2,
@@ -733,7 +733,7 @@
       "chapter": "12장",
       "old": {
         "portraits": 81,
-        "skills": 65,
+        "skills": 66,
         "gods": 21,
         "classes": 2,
         "guides": 2,
@@ -741,7 +741,7 @@
       },
       "expected": {
         "portraits": 81,
-        "skills": 65,
+        "skills": 66,
         "gods": 21,
         "classes": 2,
         "guides": 2,
@@ -749,7 +749,7 @@
       },
       "rendered": {
         "portraits": 81,
-        "skills": 65,
+        "skills": 66,
         "gods": 21,
         "classes": 2,
         "guides": 2,
@@ -1110,7 +1110,7 @@
       "chapter": "12장",
       "old": {
         "portraits": 109,
-        "skills": 57,
+        "skills": 61,
         "gods": 20,
         "classes": 2,
         "guides": 8,
@@ -1118,7 +1118,7 @@
       },
       "expected": {
         "portraits": 107,
-        "skills": 57,
+        "skills": 61,
         "gods": 20,
         "classes": 2,
         "guides": 8,
@@ -1126,7 +1126,7 @@
       },
       "rendered": {
         "portraits": 107,
-        "skills": 57,
+        "skills": 61,
         "gods": 20,
         "classes": 2,
         "guides": 8,
@@ -1487,7 +1487,7 @@
       "chapter": "12장",
       "old": {
         "portraits": 83,
-        "skills": 70,
+        "skills": 71,
         "gods": 13,
         "classes": 5,
         "guides": 3,
@@ -1495,7 +1495,7 @@
       },
       "expected": {
         "portraits": 81,
-        "skills": 70,
+        "skills": 71,
         "gods": 13,
         "classes": 5,
         "guides": 3,
@@ -1503,7 +1503,7 @@
       },
       "rendered": {
         "portraits": 81,
-        "skills": 70,
+        "skills": 71,
         "gods": 13,
         "classes": 5,
         "guides": 3,

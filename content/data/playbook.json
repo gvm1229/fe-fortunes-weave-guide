@@ -5387,7 +5387,7 @@
         {
           "id": "ready-theodora-theodora--readiness-skills",
           "category": "준비",
-          "text": "세오도라의 창술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "세오도라의 창술 B · 기마술 D(경기병 시험)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -5487,7 +5487,7 @@
         {
           "id": "ready-theodora-dante--readiness-skills",
           "category": "준비",
-          "text": "단테의 흑마술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "단테의 흑마술 B · 기마술 D(3부 발키리움 시험을 미리)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -11569,7 +11569,7 @@
         {
           "id": "ready-leda-catania--readiness-skills",
           "category": "준비",
-          "text": "카타냐의 검술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "카타냐의 검술 B · 비행술 C(3부 성천익병 시험을 미리, 2부까지)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17758,7 +17758,7 @@
         {
           "id": "ready-dietrich-fabio--readiness-skills",
           "category": "준비",
-          "text": "파비오의 흑마술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "파비오의 흑마술 B · 기마술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17798,7 +17798,7 @@
         {
           "id": "ready-dietrich-esmeralda--readiness-skills",
           "category": "준비",
-          "text": "에스메랄다의 창술 B · 중갑술 D를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "에스메랄다의 창술 B · 비행술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17818,7 +17818,7 @@
         {
           "id": "ready-dietrich-mikaela--readiness-skills",
           "category": "준비",
-          "text": "미카엘라의 도끼술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "미카엘라의 궁술 B를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17838,7 +17838,7 @@
         {
           "id": "ready-dietrich-ultand--readiness-skills",
           "category": "준비",
-          "text": "울턴드의 검술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "울턴드의 비행술 D · 창술 C를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17878,7 +17878,7 @@
         {
           "id": "ready-dietrich-ursula--readiness-skills",
           "category": "준비",
-          "text": "우술라의 궁술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "우술라의 궁술 B · 기마술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17898,7 +17898,7 @@
         {
           "id": "ready-dietrich-dante--readiness-skills",
           "category": "준비",
-          "text": "단테의 흑마술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "단테의 흑마술 B · 기마술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -23710,7 +23710,7 @@
         {
           "id": "ready-cai-tialla--readiness-skills",
           "category": "준비",
-          "text": "티아라의 백마술 B를1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "티아라의 백마술 B · 궁술 B(3부 무희 시험을 미리, 2부까지)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
