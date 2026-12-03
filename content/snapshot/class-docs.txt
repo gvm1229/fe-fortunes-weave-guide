@@ -1,0 +1,3130 @@
+# 병종 문서 서랍(notes/classes/*) 58개
+
+## notes/classes/archer.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (30)
+뒤로
+아처
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+궁술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+활 명중 +5
+활 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+호조
+적을 처치할 때마다 이 전투 맵이 끝날 때까지 명중 +3. 최대 +30.
+### 그림 (6)
+/assets/classes/archer.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/bow-hit-plus-5.webp | 
+/assets/abilities/crescendo.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/armored-knight.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+중갑 보병
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+중장술
+E+
+선택 기능 · 하나
+창술
+C
+또는
+도끼술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+후공 수비 +3
+적이 먼저 공격하면 해당 전투 동안 물리 방어 +3.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+대반격
+적이 먼저 공격하면 해당 전투 동안 공격력 +3.
+### 그림 (8)
+/assets/classes/armored-knight.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/strike-last-def-plus-3.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/great-counter.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/armored-ornius-rider.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+기갑 타조병
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+기마술
+D
+선택 기능 · 하나
+창술
+C
+또는
+도끼술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+위협 감지
+상대가 자신에게 특효를 낼 때 해당 전투 동안 회피 +20.
+### 그림 (7)
+/assets/classes/armored-ornius-rider.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/sense-threat.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/bardinger.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+바딩거
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+기마술
+C
+선택 기능 · 하나
+검술
+B
+또는
+창술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+성스러운 방패
+마법 공격을 받을 때 20% 확률로 받는 피해가 절반이 됩니다.
+### 그림 (8)
+/assets/classes/bardinger.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/aegis.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/battlemaster.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (41)
+뒤로
+배틀 마스터
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+격투술
+A
+또는
+도끼술
+A
+또는
+검술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+도끼 명중 +7
+도끼 장비 시 명중 +7.
+격투 명중 +7
+건틀릿 장비 시 명중 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+전귀의 일격
+· 전투 기술 이 전투 기술로 주는 피해는 1.5배입니다.
+### 그림 (9)
+/assets/classes/battlemaster.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/axe-hit-plus-7.webp | 
+/assets/abilities/brawl-hit-plus-7.webp | 
+/assets/abilities/war-master-s-strike.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/bau-lord.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (37)
+뒤로
+드래곤 마스터
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+비행술
+C
+선택 기능 · 하나
+도끼술
+A
+또는
+창술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+습격 일반 유닛이 들어갈 수 없는 지형에 있으면 공격력 +4.
+### 그림 (7)
+/assets/classes/bau-lord.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/mount-dismount.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/bishop.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (31)
+뒤로
+비숍
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+백마술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+백마술의 탐구
+백마술
+사용 횟수가 2배가 됩니다.
+마법 회복 +10
+마법으로 아군을 회복할 때 회복량 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+결계
+인접한 아군의 마방 +3.
+### 그림 (7)
+/assets/classes/bishop.webp | 
+/assets/skills/white-magic.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/white-magic-seeker.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/magic-heal-plus-10.webp | 
+/assets/abilities/barrier.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/blacksmith.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (36)
+뒤로
+대장장이
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+흑마술
+D
+,
+도끼술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금: 전기 강화를 10회 이상 수행한 뒤 스미르노스 신전 접수처에 말 걸기
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+도끼 명중 +5
+도끼 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+즉석 수리 전투 기술 사용 시 10% 확률로 해당 전투의 무기 내구도 소모가 0이 됩니다.
+### 그림 (7)
+/assets/classes/blacksmith.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/axe-hit-plus-5.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/bow-adept.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, part3 3부
+### 글 (31)
+뒤로
+마스터 아치
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+궁술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+활 명중 +15
+활 장비 시 명중 +15.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+### 그림 (5)
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/bow-hit-plus-15.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/bow-adept.md · cai 1부, cai 2부, 팀 화면
+### 글 (33)
+뒤로
+마스터 아치
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+궁술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+활 명중 +15
+활 장비 시 명중 +15.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+스카이 헌터
+· 전투 기술 적이 비행 병과이면 명중 +50.
+### 그림 (6)
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/bow-hit-plus-15.webp | 
+/assets/abilities/sky-hunter.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/bow-knight.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (38)
+뒤로
+보우 나이트
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+D
+,
+궁술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+활 명중 +10
+활 장비 시 명중 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Hunter's Cross
+명중·필살이 높습니다. 구체 수치는 미확인입니다.
+### 그림 (8)
+/assets/classes/bow-knight.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/bow-hit-plus-10.webp | 
+/assets/abilities/hunter-s-cross.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/brigand.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+브리건드
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+검술
+C
+또는
+도끼술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+도끼 명중 +3
+도끼 장비 시 명중 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+재정비
+적이 내 공격을 피하면 해당 전투 동안 내 회피 +20.
+### 그림 (7)
+/assets/classes/brigand.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/axe-hit-plus-3.webp | 
+/assets/abilities/regroup.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/caladrius.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (41)
+뒤로
+칼라드리오스
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+D
+,
+흑마술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금:
+명성
+Lv.7
+에서 카스톨의 의뢰 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+빠져나가기 적 처치 후 다음 턴이 끝날 때까지 이동력 +1. 최대 +3.
+### 그림 (8)
+/assets/classes/caladrius.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/castle-knight.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (38)
+뒤로
+포트리스
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+중장술
+C
+선택 기능 · 하나
+도끼술
+A
+또는
+창술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+후공 수비 +7
+적이 먼저 공격하면 해당 전투 동안 물리 방어 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+차단
+공격받을 때 받는 피해 -5.
+### 그림 (8)
+/assets/classes/castle-knight.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/strike-last-def-plus-7.webp | 
+/assets/abilities/intercept.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/cataphract.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (42)
+뒤로
+카타프락토스
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+중장술
+E+
+,
+기마술
+D
+선택 기능 · 하나
+도끼술
+B
+또는
+창술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금: 8장까지 모든 전비 증강 달성
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+후공 수비 +3
+적이 먼저 공격하면 해당 전투 동안 물리 방어 +3.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Pavise
+물리 공격을 받을 때 20% 확률로 받는 피해가 절반이 됩니다.
+### 그림 (10)
+/assets/classes/cataphract.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/strike-last-def-plus-3.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/pavise.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/celestial-trooper.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (39)
+뒤로
+성천익병
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+비행술
+C
+선택 기능 · 하나
+창술
+A
+또는
+검술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+비행 회피 +7
+회피 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+신뢰 풍렬 자신이 선공하고 공격 속도가 적보다 10 이상 높으면, 내 추격이 적의 반격보다 먼저 나갑니다.
+### 그림 (8)
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/flying-avo-plus-7.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/charioteer.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+전차병
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+기마술
+D
+,
+궁술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전차의 장갑
+방어력 +5. 공격을 회피할 수 없습니다.
+전차병의 전술
+타기·내리기를 사용합니다. 기병 탑승 중에는 돌진도 사용합니다.
+전차병의 길
+자신의 레벨이 높아질수록 성장률도 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+돌격 태세
+돌진을 쓰면 다음 자신의 페이즈까지 물리 방어 +10.
+### 그림 (8)
+/assets/classes/charioteer.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/chariot-armor.webp | 
+/assets/abilities/charioteer-tactics.webp | 
+/assets/abilities/charioteer-s-path.webp | 
+/assets/abilities/charger.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/dancer.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (34)
+뒤로
+무희
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+궁술
+B
+또는
+검술
+B
+시험 증표
+무희
+의 목걸이
+추가 해금: 9장 진입 시 해금
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+춤추기
+전투 기술 ‘춤추기’를 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+특별한 춤
+춤추기를 받은 아군의 기술·속도 +3. 해당 페이즈 동안 적용됩니다.
+### 그림 (7)
+/assets/classes/dancer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/sword.webp | 
+/assets/classes/dancer.webp | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/dance.webp | 
+/assets/abilities/special-dance.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (0)
+
+## notes/classes/diviner.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (29)
+뒤로
+주술사
+초급직
+초급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv5
+명성
+명성
+1
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+흑마술
+D
+또는
+백마술
+D
+시험 증표
+초급 시험 증표
+Beginner License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+전용 병과 스킬은 없습니다. 아래의 마스터 보상은 따로 배웁니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+마도의 기본
+마력·마방 +1.
+### 그림 (5)
+/assets/classes/diviner.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/magic-basics.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+
+## notes/classes/dragoon.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부
+### 글 (37)
+뒤로
+드래군
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+비행술
+C
+선택 기능 · 하나
+도끼술
+B
+또는
+창술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+농성 무너트리기
+적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.
+### 그림 (8)
+/assets/classes/dragoon.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/besieger.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/dragoon.md · 팀 화면
+### 글 (45)
+뒤로
+드래군
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+비행술
+C
+선택 기능 · 하나
+도끼술
+B
+또는
+창술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금:
+명성
+Lv.8
+에서 아우로라의 의뢰 클리어 이 조건은
+카이
+편 경로다.
+세오도라
+편은 11장까지 군비증강 전부 달성 으로 열리고, 해금은 뒤 루트로 이월된다
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+농성 무너트리기
+적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.
+### 그림 (10)
+/assets/classes/dragoon.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-advanced.png | 
+/assets/portraits/post-timeskip/cai.png | 
+/assets/portraits/post-timeskip/theodora.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/besieger.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/dreadnought.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+헤비 아머
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+중장술
+D
+선택 기능 · 하나
+창술
+B
+또는
+도끼술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+후공 수비 +5
+적이 먼저 공격하면 해당 전투 동안 물리 방어 +5.
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+집중 반격
+적이 먼저 공격하면 해당 전투 동안 명중 +10.
+### 그림 (8)
+/assets/classes/dreadnought.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/strike-last-def-plus-5.webp | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/focused-counter.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/druid.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (34)
+뒤로
+드루이드
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+흑마술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+마법 명중 +7
+마법 장비 시 명중 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+마방의 주박
+인접한 적의 마방 -3.
+### 그림 (7)
+/assets/classes/druid.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/magic-hit-plus-7.webp | 
+/assets/abilities/bind-resistance.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/elephant-rider.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+코끼리병
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+코끼리병
+시험 증표
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+War-Elephant Boots
+공격받는 피해가 절반이 됩니다. 공격을 회피할 수 없습니다.
+Elephant Tactics
+타기·내리기와 Heavy Charge 명령(강한 돌진)을 사용할 수 있습니다.
+Elephant Rider's Path
+자신의 레벨이 높아질수록 성장률도 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Elephant Vanguard
+코끼리병
+일 때 명중 +10.
+### 그림 (8)
+/assets/classes/elephant-rider.webp | 
+/assets/skills/riding.webp | 
+/assets/classes/elephant-rider.webp | 
+/assets/abilities/war-elephant-boots.webp | 
+/assets/abilities/elephant-tactics.webp | 
+/assets/abilities/elephant-rider-s-path.webp | 
+/assets/abilities/elephant-vanguard.webp | 
+/assets/classes/elephant-rider.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (0)
+
+## notes/classes/forest-knight.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+포레스트 나이트
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+기마술
+D
+,
+궁술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+활 명중 +5
+활 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+사냥꾼의 눈
+활 장비 중 추격 공격을 할 때 공격력 +3.
+### 그림 (8)
+/assets/classes/forest-knight.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/bow-hit-plus-5.webp | 
+/assets/abilities/hunter-s-eye.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/gladiator.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (32)
+뒤로
+투사
+초급직
+초급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv5
+명성
+명성
+1
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+검술
+D
+또는
+도끼술
+D
+또는
+격투술
+D
+시험 증표
+초급 시험 증표
+Beginner License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+전용 병과 스킬은 없습니다. 아래의 마스터 보상은 따로 배웁니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+공격의 기본
+힘 +1.
+### 그림 (6)
+/assets/classes/gladiator.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/attack-basics.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+
+## notes/classes/great-knight.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (42)
+뒤로
+그레이트 나이트
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+중장술
+D
+,
+기마술
+D
+선택 기능 · 하나
+도끼술
+A
+또는
+창술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 3구간에서 「크레르 신전」 복원 후 발생하는 서브 퀘스트 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+후공 수비 +5
+후공 전투 시 물리 내성 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Fierce Shield 자신이 먼저 공격하면 50% 확률로 해당 전투에서 받는 피해가 절반이 됩니다.
+### 그림 (9)
+/assets/classes/great-knight.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/strike-last-def-plus-5.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/guardian.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+가디언
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+창술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금:
+명성
+Lv.6
+에서 도전장 「도전자 모집! 비창의 일·이라」 클리어 · 9장까지 모든 전비 증강 달성
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+마법 회복 +10
+마법으로 아군을 회복할 때 회복량 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+가다듬기
+적 처치 후 다음 자신의 페이즈까지 물리 방어 +3.
+### 그림 (6)
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/magic-heal-plus-10.webp | 
+/assets/abilities/brace.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/high-savant.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (42)
+뒤로
+하이 에피타프
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+D
+,
+흑마술
+D
+,
+검술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 3구간에서 「스미르노스 신전」 복원 후 발생하는 서브 퀘스트 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Dark Moon
+공격할 때 10% 확률로 적의 방어력을 절반으로 계산합니다.
+### 그림 (10)
+/assets/classes/high-savant.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/dark-moon.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/hunter.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (29)
+뒤로
+사냥병
+초급직
+초급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv5
+명성
+명성
+1
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+검술
+D
+또는
+궁술
+D
+시험 증표
+초급 시험 증표
+Beginner License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+전용 병과 스킬은 없습니다. 아래의 마스터 보상은 따로 배웁니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+수렵의 기본
+기술·속도 +1.
+### 그림 (5)
+/assets/classes/hunter.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/hunting-basics.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+
+## notes/classes/light-cavalry.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+경기병
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+기마술
+D
+선택 기능 · 하나
+검술
+C
+또는
+창술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+체력의 강화
+최대 HP +3.
+### 그림 (7)
+/assets/classes/light-cavalry.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/bolster-health.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/myrmidon.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (30)
+뒤로
+검사
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+검술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+검 필살 +3
+검 장비 시 필살 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+뛰어난 기술
+필살이 발생하면 피해 +6.
+### 그림 (6)
+/assets/classes/myrmidon.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/sword-crit-plus-3.webp | 
+/assets/abilities/ravaging-arts.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/orichalda.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (38)
+뒤로
+오리할디아
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+B
+선택 기능 · 하나
+창술
+A
+또는
+검술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+기사 열창
+· 전투 기술 전투 중 적의 추격 공격을 받지 않습니다.
+### 그림 (8)
+/assets/classes/orichalda.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/fierce-spear.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/ornius-rider.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+비약 타조병
+초급직
+초급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv5
+명성
+명성
+1
+필수 기능 · 모두
+기마술
+E+
+선택 기능 · 하나
+창술
+D
+또는
+도끼술
+D
+시험 증표
+초급 시험 증표
+Beginner License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+공세의 기본
+힘·마력 +1.
+### 그림 (7)
+/assets/classes/ornius-rider.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/offense-basics.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+
+## notes/classes/ovate.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (31)
+뒤로
+바테스
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+흑마술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+마법 명중 +5
+마법 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+속도의 주박
+인접한 적의 속도 -3.
+### 그림 (7)
+/assets/classes/ovate.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/magic-hit-plus-5.webp | 
+/assets/abilities/bind-speed.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/priest.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (31)
+뒤로
+프리스트
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+백마술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+백마술의 탐구
+백마술
+사용 횟수가 2배가 됩니다.
+마법 회복 +5
+마법으로 아군을 회복할 때 회복량 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+신앙심
+행운 +3.
+### 그림 (7)
+/assets/classes/priest.webp | 
+/assets/skills/white-magic.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/white-magic-seeker.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/magic-heal-plus-5.webp | 
+/assets/abilities/piety.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/pugilist.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (30)
+뒤로
+세스타스
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+격투술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+격투 회피 +3
+건틀릿 장비 시 회피 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+히트&어웨이
+전투 기술을 사용하면 해당 전투 동안 회피 +10.
+### 그림 (6)
+/assets/classes/pugilist.webp | 
+/assets/skills/brawl.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/brawl-avo-plus-3.webp | 
+/assets/abilities/attack-get-back.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/ranger.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (40)
+뒤로
+레인저
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+궁술
+B
+또는
+검술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금:
+명성
+Lv.10
+에서 도전장 「도전자 모집! 필멸의 오우코」 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+자물쇠 열기
+열쇠 없이 보물상자를 열 수 있습니다.
+상급 탐색술
+탐색 결과가 PERFECT가 될 확률이 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+반격 사격
+활 장비 중 50% 확률로 인접한 적에게 반격합니다.
+### 그림 (8)
+/assets/classes/ranger.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/locktouch.webp | 
+/assets/abilities/advanced-search.webp | 
+/assets/abilities/countershot.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/rogue.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+로그
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+검술
+C
+또는
+궁술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +1
+장비 가능한 전투 기술 수 +1.
+자물쇠 열기
+열쇠 없이 보물상자를 열 수 있습니다.
+탐색술
+탐색 결과가 PERFECT가 될 확률이 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+그림자 숨기
+적 처치 후 다음 전투까지 회피 +10.
+### 그림 (8)
+/assets/classes/rogue.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/combat-arts-plus-1.webp | 
+/assets/abilities/locktouch.webp | 
+/assets/abilities/search.webp | 
+/assets/abilities/in-shadow.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/sentinel.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (36)
+뒤로
+홀리 랜서
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+창술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+백마술의 탐구
+백마술
+사용 횟수가 2배가 됩니다.
+마법 회복 +10
+마법으로 아군을 회복할 때 회복량 +10.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+불굴의 자세
+HP가 가득 차 있으면 해당 전투 동안 방어력 +5.
+### 그림 (8)
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/white-magic-seeker.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/magic-heal-plus-10.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/resolute-stance.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/shadow-seeker.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (38)
+뒤로
+섀도 시커
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+궁술
+A
+또는
+검술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+자물쇠 열기
+열쇠 없이 보물상자를 열 수 있습니다.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+최상급 탐색술
+탐색 결과가 PERFECT가 될 확률이 크게 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+낙영의 칼날
+· 전투 기술 적에게 유리한 지형 효과를 무시하는 전투 기술입니다.
+### 그림 (8)
+/assets/classes/shadow-seeker.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/locktouch.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/master-search.webp | 
+/assets/abilities/dropshadow-blade.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/shaman.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (31)
+뒤로
+샤먼
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+흑마술
+C
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+흑마술의 탐구
+흑마술
+사용 횟수가 2배가 됩니다.
+마법 명중 +3
+마법 장비 시 명중 +3.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+기술의 주박
+인접한 적의 기술 -3.
+### 그림 (7)
+/assets/classes/shaman.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/black-magic-seeker.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/magic-hit-plus-3.webp | 
+/assets/abilities/bind-dexterity.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/shido.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (30)
+뒤로
+사도
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+검술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+검 필살 +5
+검 장비 시 필살 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+후비심
+필살 공격으로 적을 처치하면 자신의 HP를 조금 회복합니다.
+### 그림 (6)
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/sword-crit-plus-5.webp | 
+/assets/abilities/ever-vigilant.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/sniper.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (30)
+뒤로
+스나이퍼
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두
+궁술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+활 명중 +10
+활 장비 시 명중 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+사격의 달인
+활 장비 시 명중 +15.
+### 그림 (6)
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/bow-hit-plus-10.webp | 
+/assets/abilities/marksmanship.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/soldier.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (29)
+뒤로
+병사
+초급직
+초급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv5
+명성
+명성
+1
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+창술
+D
+또는
+도끼술
+D
+시험 증표
+초급 시험 증표
+Beginner License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+전용 병과 스킬은 없습니다. 아래의 마스터 보상은 따로 배웁니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+방위의 기본
+수비 +1.
+### 그림 (5)
+/assets/classes/soldier.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/defense-basics.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+
+## notes/classes/swordmaster.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+소드 마스터
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+검술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 3구간에서 「마스 신전」 복원 후 발생하는 서브 퀘스트 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+검 필살 +7
+검 장비 시 필살 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Astra
+피해 50%로 5회 공격합니다.
+### 그림 (6)
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/sword-crit-plus-7.webp | 
+/assets/abilities/astra.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/the-apsara.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (39)
+뒤로
+디 압사라스
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+궁술
+C
+,
+검술
+A
+선택 기능 · 하나 선택 조건 없음
+전용 아이템
+무사의 목걸이
+Muses' Necklace
+↗
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+무사의 목걸이
+Muses' Necklace
+↗
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+춤추기
+전투 기술 ‘춤추기’를 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Dance
+매력 +10.
+### 그림 (6)
+/assets/classes/the-apsara.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/sword.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/dance.webp | 
+/assets/abilities/divine-dance.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (2)
+https://yuphastemple.com/?item=muses-necklace | Muses' Necklace ↗
+https://yuphastemple.com/?item=muses-necklace | Muses' Necklace ↗
+
+## notes/classes/the-avatar.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (40)
+뒤로
+디 아바타르
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+백마술
+S
+또는
+흑마술
+S
+전용 아이템
+전생의 연화
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+전생의 연화
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+마법 명중 +10
+마법 장비 시 명중 +10.
+마법 회복 +20
+마법으로 아군을 회복할 때 회복량 +20.
+All-Magic Zenith
+흑마술
+·
+백마술
+사용 횟수가 3배가 됩니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Law
+마력 +10.
+### 그림 (9)
+/assets/classes/the-avatar.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/abilities/magic-hit-plus-10.webp | 
+/assets/abilities/magic-heal-plus-20.webp | 
+/assets/abilities/all-magic-zenith.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/divine-law.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (0)
+
+## notes/classes/the-blade.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (32)
+뒤로
+더 블레이드
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+검술
+S
+선택 기능 · 하나 선택 조건 없음
+전용 아이템
+요도의 코등이
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+요도의 코등이
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+검 필살 +10
+검 장비 시 필살 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Insight
+속도 +10.
+### 그림 (5)
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/sword-crit-plus-10.webp | 
+/assets/abilities/divine-insight.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (0)
+
+## notes/classes/the-calamity.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (41)
+뒤로
+더 캘러미티
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+궁술
+S
+또는
+검술
+S
+전용 아이템
+어둠의 결정
+Crystal of Darkness
+↗
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+어둠의 결정
+Crystal of Darkness
+↗
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+자물쇠 열기
+열쇠 없이 보물상자를 열 수 있습니다.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+Ultimate Search
+탐색 결과가 PERFECT가 될 확률이 매우 크게 높아집니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Will
+행운 +10.
+### 그림 (7)
+/assets/classes/the-calamity.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/sword.webp | 
+/assets/abilities/locktouch.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/ultimate-search.webp | 
+/assets/abilities/divine-will.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (2)
+https://yuphastemple.com/?item=crystal-of-darkness | Crystal of Darkness ↗
+https://yuphastemple.com/?item=crystal-of-darkness | Crystal of Darkness ↗
+
+## notes/classes/the-cavalier.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (46)
+뒤로
+더 캐벌리어
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+A
+선택 기능 · 하나
+도끼술
+S
+또는
+창술
+S
+또는
+검술
+S
+전용 아이템
+신철의 안장
+Divinium Saddle
+↗
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+신철의 안장
+Divinium Saddle
+↗
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+Golden Ride
+자신에게 적용되는 기병 특효를 무효화합니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Dexterity
+기술 +10.
+### 그림 (9)
+/assets/classes/the-cavalier.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/golden-ride.webp | 
+/assets/abilities/divine-dexterity.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (2)
+https://yuphastemple.com/?item=divinium-saddle | Divinium Saddle ↗
+https://yuphastemple.com/?item=divinium-saddle | Divinium Saddle ↗
+
+## notes/classes/the-eternal.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (44)
+뒤로
+디 이터널
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+격투술
+S
+또는
+도끼술
+S
+또는
+검술
+S
+전용 아이템
+심판의 천칭
+Scales of Judgment
+↗
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+심판의 천칭
+Scales of Judgment
+↗
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+도끼 명중 +10
+도끼 장비 시 명중 +10.
+격투 명중 +10
+건틀릿 장비 시 명중 +10.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Might
+힘 +10.
+### 그림 (8)
+/assets/classes/the-eternal.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/sword.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/axe-hit-plus-10.webp | 
+/assets/abilities/brawl-hit-plus-10.webp | 
+/assets/abilities/divine-might.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (2)
+https://yuphastemple.com/?item=scales-of-judgment | Scales of Judgment ↗
+https://yuphastemple.com/?item=scales-of-judgment | Scales of Judgment ↗
+
+## notes/classes/the-godhand.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (42)
+뒤로
+더 갓 핸드
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+백마술
+C
+,
+격투술
+S
+선택 기능 · 하나 선택 조건 없음
+전용 아이템
+대제의 복대
+Emperor's Sash
+↗
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+대제의 복대
+Emperor's Sash
+↗
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+격투 회피 +10
+건틀릿 장비 시 회피 +10.
+White-Magic Zenith
+백마술
+사용 횟수가 3배가 됩니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Adornment
+마방 +10.
+### 그림 (8)
+/assets/classes/the-godhand.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/brawl.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/brawl-avo-plus-10.webp | 
+/assets/abilities/white-magic-zenith.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/divine-adornment.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (2)
+https://yuphastemple.com/?item=emperors-sash | Emperor's Sash ↗
+https://yuphastemple.com/?item=emperors-sash | Emperor's Sash ↗
+
+## notes/classes/the-trident.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (35)
+뒤로
+더 트라이던트
+신장직
+신장직
+시험·전직 조건
+항목 필요 조건
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+창술
+S
+선택 기능 · 하나 선택 조건 없음
+전용 아이템
+삼차의 창
+추가 해금: 구세편 4구간 시작 시 해금 (천관의 신전에서 「
+삼차의 창
+」 입수 시 전직 가능)
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+신장직은 전용 아이템으로 전직하며, 같은 병종은 동시에 한 명만 사용할 수 있습니다.
+병과 스킬
+스킬 효과
+마법 회복 +10
+마법으로 아군을 회복할 때 회복량 +10.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+White-Magic Zenith
+백마술
+사용 횟수가 3배가 됩니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Divine Wall
+수비 +10.
+### 그림 (7)
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 
+/assets/abilities/magic-heal-plus-10.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/white-magic-zenith.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/divine-wall.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (0)
+
+## notes/classes/troubadour.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (43)
+뒤로
+트루바두르
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+D
+선택 기능 · 하나
+백마술
+B
+또는
+흑마술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+추가 해금:
+명성
+Lv.10
+에서 백발귀의 의뢰 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마법 명중 +3
+마법 장비 시 명중 +3.
+마법 회복 +5
+마법으로 아군을 회복할 때 회복량 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+용기의 노래
+범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.
+### 그림 (9)
+/assets/classes/troubadour.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/magic-hit-plus-3.webp | 
+/assets/abilities/magic-heal-plus-5.webp | 
+/assets/abilities/song-of-courage.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/valkyrium.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (40)
+뒤로
+발키리움
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+기마술
+D
+선택 기능 · 하나
+백마술
+A
+또는
+흑마술
+A
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 3구간에서 「주라 신전」 복원 후 발생하는 서브 퀘스트 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마법 회복 +10
+마법으로 아군을 회복할 때 회복량 +10.
+마법 명중 +5
+마법 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Song of Calm
+범위 안 아군의 마방 +2. 다음 자신의 페이즈까지 적용됩니다.
+### 그림 (9)
+/assets/classes/valkyrium.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/magic-heal-plus-10.webp | 
+/assets/abilities/magic-hit-plus-5.webp | 
+/assets/abilities/song-of-calm.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/war-monk.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (39)
+뒤로
+배틀 몽크
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+백마술
+D
+,
+격투술
+B
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 2구간 잔여 1턴에 발생하는 서브 퀘스트 「아우로라의 의뢰」 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+백마술의 탐구
+백마술
+사용 횟수가 2배가 됩니다.
+전투 기술 장비 +3
+장비 가능한 전투 기술 수 +3.
+격투 회피 +7
+건틀릿 장비 시 회피 +7.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+Strike and Heal
+전투 후 보조 마법을 사용할 수 있습니다.
+### 그림 (9)
+/assets/classes/war-monk.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/brawl.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/white-magic-seeker.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/combat-arts-plus-3.webp | 
+/assets/abilities/brawl-avo-plus-7.webp | 
+/assets/abilities/strike-and-heal.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗
+
+## notes/classes/warrior.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (38)
+뒤로
+워리어
+상급직
+상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv35
+명성
+명성
+8
+필수 기능 · 모두 별도 필수 기능 없음
+선택 기능 · 하나
+검술
+B
+또는
+도끼술
+B
+또는
+격투술
+B
+시험 증표
+상급 시험 증표
+Advanced License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+전투 기술 장비 +2
+장비 가능한 전투 기술 수 +2.
+도끼 명중 +5
+도끼 장비 시 명중 +5.
+격투 명중 +5
+건틀릿 장비 시 명중 +5.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+숙련된 기술
+전투 기술로 공격할 때 명중 +10.
+### 그림 (9)
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/items/license-advanced.png | 
+/assets/abilities/combat-arts-plus-2.webp | 
+/assets/abilities/axe-hit-plus-5.webp | 
+/assets/abilities/brawl-hit-plus-5.webp | 
+/assets/abilities/practiced-art.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+
+## notes/classes/wing-soldier.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (33)
+뒤로
+천익병
+중급직
+중급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv20
+명성
+명성
+4
+필수 기능 · 모두
+비행술
+D
+선택 기능 · 하나
+검술
+C
+또는
+창술
+C
+시험 증표
+중급 시험 증표
+Specialty License
+↗
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+타기 내리기
+타기·내리기 명령을 사용할 수 있습니다.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+천마의 가호
+마방 +3.
+### 그림 (7)
+/assets/classes/wing-soldier.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/items/license-basic.png | 
+/assets/abilities/mount-dismount.webp | 
+/assets/abilities/protecting-wings.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+
+## notes/classes/wiseman.md · theodora 1부, theodora 2부, leda 1부, leda 2부, dietrich 1부, dietrich 2부, cai 1부, cai 2부, part3 3부, 팀 화면
+### 글 (34)
+뒤로
+와이즈맨
+최상급직
+최상급직
+시험·전직 조건
+항목 필요 조건
+권장 레벨 Lv45
+명성
+별도
+명성
+조건 표기 없음. 아래 해금 조건 확인.
+필수 기능 · 모두
+백마술
+A
+선택 기능 · 하나 선택 조건 없음
+시험 증표
+최상급 시험 증표
+Master License
+↗
+추가 해금: 구세편 1구간 클리어
+해금이 이미 공유돼 있으면 같은 해금 의뢰를 반복하지 않습니다.
+권장 레벨은 응시 하한이 아닙니다. 실제 시험창의 조건과 합격률 100%를 확인하고, 이미 합격한 자격은 다시 시험 보지 않습니다.
+병과 스킬
+스킬 효과
+백마술의 탐구
+백마술
+사용 횟수가 2배가 됩니다.
+마법 회복 +15
+마법으로 아군을 회복할 때 회복량 +15.
+마스터 보상
+해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
+보상 효과
+마력 장악
+적이 마법을 장비했을 때 10% 확률로 해당 전투에서 반격을 받지 않습니다.
+### 그림 (7)
+/assets/classes/wiseman.webp | 
+/assets/skills/white-magic.webp | 
+/assets/items/license-master.png | 
+/assets/abilities/white-magic-seeker.webp | 
+/assets/skills/white-magic.webp | 
+/assets/abilities/magic-heal-plus-15.webp | 
+/assets/abilities/dominate-magic.webp | 
+### 단추 (2)
+ [닫기]
+뒤로
+### 링크 (1)
+https://yuphastemple.com/?item=master-license | Master License ↗

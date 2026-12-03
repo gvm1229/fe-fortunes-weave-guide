@@ -7,7 +7,10 @@
 //   - 정적 HTML(cheerio): 첫 화면, 루트×부 9개 화면의 '할 일' 탭(접힌 장 포함 전체), 팀 화면 '최종 25인' 탭.
 //   - 브라우저(Playwright, 정적 서버): 루트×부 9개의 '인물'·'준비'(+ '시험 안내' 문서 서랍)·'재료와 구매' 탭, 인물 탭의 모든 인물 서랍(접기를 연 상태),
 //     팀 화면 '백마술'·'루트 편성' 탭, 팀 '최종 25인'의 인물 창 25개. 이 부분은 클라이언트에서 그려지므로 정적 HTML에 없다.
-//   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 참고 문서 서랍 전체, 편성안 바꾸기 뒤의 팀 격자.
+//   - 1단계 전에 더함(2026-12-04, 계획 4절 1단계): 병종 문서 서랍(notes/classes/* 전부, 루트×부 9개 화면과 팀 화면에서 각각 열어 같은 글은 한 번만 적음 → class-docs.txt),
+//     팀 인물 창에서 여는 문서(최종 병종 단추 → team.sheet-docs.txt), 병종 고르기 창(인물 서랍의 '병종 고르기' 단추, 인물마다 → class-pickers.txt).
+//     루트 화면의 인물 서랍에는 문서를 여는 단추가 없다(PersonSheet에 onDoc이 없음). 병종 문서는 화면의 병종 단추가 부르는 onDoc을 React 내부에서 찾아 경로를 넣어 연다(모든 문서를 빠짐없이 보려고).
+//   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 병종 문서 밖의 참고 문서 서랍, 편성안 바꾸기 뒤의 팀 격자.
 //   BROWSER_BASE_URL을 주면 그 서버를 쓰고, 없으면 out 폴더를 직접 띄운다.
 import { load } from 'cheerio';
 import { chromium } from '@playwright/test';
@@ -64,16 +67,47 @@ async function settle(page) { await page.waitForLoadState('networkidle'); await 
 const sub = lines => lines.map(l => l.startsWith('#') ? '#' + l : l);
 const newPage = async browser => (await browser.newContext({ viewport: { width: 1440, height: 900 }, colorScheme: 'dark', reducedMotion: 'reduce' })).newPage();
 const SHEET_CHUNK = 30;
+const CLASS_DOCS = Object.keys(JSON.parse(readFileSync('content/derived/documents.json', 'utf8'))).filter(p => p.startsWith('notes/classes/')).sort();
+const scopeName = ([r, p]) => r === 'all' ? '팀 화면' : `${r} ${p}부`;
+/** 화면마다 연 같은 서랍을 묶는다. rows: 화면 순서대로 [화면 이름, [[열쇠, 줄]]]. 열쇠마다 글이 같은 화면끼리 한 번만 적는다(순서는 처음 나온 화면·자리 순). */
+function variants(head, rows) {
+  const keys = new Map();
+  for (const [scope, list] of rows) for (const [key, lines] of list) { if (!keys.has(key)) keys.set(key, new Map()); const k = JSON.stringify(lines), m = keys.get(key); if (!m.has(k)) m.set(k, { lines, scopes: [] }); m.get(k).scopes.push(scope); }
+  const out = [`# ${head} ${keys.size}개`];
+  for (const [key, m] of keys) for (const { lines, scopes } of m.values()) out.push('', ...sub([`# ${key} · ${scopes.join(', ')}`, ...lines.slice(1)]));
+  return out;
+}
+/** 화면의 병종 단추가 부르는 문서 열기(onDoc)를 from 요소에서 위로 올라가며 찾아 path 문서를 연다. */
+const openDoc = (page, from, path) => page.evaluate(([sel, p]) => {
+  const el = document.querySelector(sel), k = el && Object.keys(el).find(x => x.startsWith('__reactFiber$'));
+  let f = k ? el[k] : null; while (f && typeof f.memoizedProps?.onDoc !== 'function') f = f.return;
+  if (!f) throw new Error(`${sel}에서 onDoc을 찾지 못했다`); f.memoizedProps.onDoc(p);
+}, [from, path]);
+/** 병종 문서 서랍을 모두 차례로 연다. */
+async function classDocs(browser, url, ready, from) {
+  const page = await newPage(browser), list = [];
+  try {
+    await page.goto(url); await page.locator(ready).first().waitFor(); await settle(page);
+    for (const p of CLASS_DOCS) {
+      await openDoc(page, from, p); const d = page.getByRole('dialog'); await d.waitFor(); await page.waitForTimeout(50);
+      list.push([p, render(p, await grab(d))]);
+      await page.keyboard.press('Escape'); await d.waitFor({ state: 'detached' });
+    }
+  } finally { await page.context().close(); }
+  return list;
+}
 
 /** 루트×부 하나의 인물·준비·재료 탭. 인물 서랍은 SHEET_CHUNK개씩 나눠 따로 연다(addJob). */
-async function scopeTabs(browser, base, [route, part], out, addJob) {
+async function scopeTabs(browser, base, [route, part], out, extra, addJob) {
   const page = await newPage(browser), url = tab => `${base}/${route}/${part}/?tab=${tab}`;
   try {
     await page.goto(url('people')); await page.locator('.people-grid .person-card').first().waitFor(); await settle(page);
     out.people = render(`${route} ${part}부 · 인물 탭`, await grab(page.locator('main').first()));
     const names = await page.locator('.people-grid .person-card').evaluateAll(es => es.map(e => e.dataset.person));
     out.sheets = [[`# ${route} ${part}부 · 인물 서랍 ${names.length}개(접기를 연 상태)`]];
-    for (let from = 0, k = 1; from < names.length; from += SHEET_CHUNK, k++) { const slot = k; addJob(async () => { out.sheets[slot] = await scopeSheets(browser, url('people'), names, from, Math.min(from + SHEET_CHUNK, names.length)); }); }
+    extra.pickers = [];
+    for (let from = 0, k = 1; from < names.length; from += SHEET_CHUNK, k++) { const slot = k; addJob(async () => { const r = await scopeSheets(browser, url('people'), names, from, Math.min(from + SHEET_CHUNK, names.length)); out.sheets[slot] = r.lines; extra.pickers[slot] = r.pickers; }); }
+    addJob(async () => { extra.docs = await classDocs(browser, url('people'), '.people-grid .person-card', '.people-grid'); });
     // 다시 읽지 않고 화면 안 탭 단추로 옮긴다(큰 HTML을 다시 받지 않아 빠르다).
     const view = label => page.getByRole('navigation', { name: '공략 화면' }).getByRole('button', { name: label, exact: true }).click();
     await view('준비'); await page.locator('.prep-panel').first().waitFor(); await settle(page);
@@ -88,7 +122,7 @@ async function scopeTabs(browser, base, [route, part], out, addJob) {
 
 /** 인물 탭 카드 from~to-1번의 서랍을 차례로 열어(접기를 모두 연 뒤) 읽는다. */
 async function scopeSheets(browser, url, names, from, to) {
-  const page = await newPage(browser), lines = [];
+  const page = await newPage(browser), lines = [], pickers = [];
   try {
     await page.goto(url); const cards = page.locator('.people-grid .person-card'); await cards.first().waitFor(); await settle(page);
     for (let i = from; i < to; i++) {
@@ -98,28 +132,47 @@ async function scopeSheets(browser, url, names, from, to) {
       const dialog = page.getByRole('dialog'); await dialog.waitFor(); await page.waitForTimeout(100);
       for (let k = 0; k < 10; k++) { const closed = dialog.locator('.person-more button[aria-expanded="false"]'); if (!(await closed.count())) break; await closed.first().click(); await page.waitForTimeout(50); }
       lines.push('', ...sub(render(`${i + 1}. ${name}`, await grab(dialog))));
+      // 병종 고르기 창: 서랍 글을 읽은 뒤 연다. Esc는 이 창만 닫는다(class-picker.tsx). 칩은 누르지 않는다(기록이 바뀜).
+      const pick = dialog.locator('button.build-class');
+      if (await pick.count()) {
+        await pick.click(); const picker = page.locator('.class-picker'); await picker.waitFor(); await page.waitForTimeout(50);
+        pickers.push([name, render(name, await grab(picker))]);
+        await page.keyboard.press('Escape'); await picker.waitFor({ state: 'detached' });
+      }
       await page.keyboard.press('Escape'); await dialog.waitFor({ state: 'detached' });
     }
   } finally { await page.context().close(); }
-  return lines;
+  return { lines, pickers };
 }
 
 async function teamViews(browser, base) {
   const page = await newPage(browser), out = {};
   try {
     await page.goto(`${base}/team/`); await page.locator('.unit-card').first().waitFor(); await settle(page);
-    const cards = page.locator('.unit-card'), n = await cards.count(), sheets = [`# 팀 · 최종 25인 인물 창 ${n}개`];
+    const cards = page.locator('.unit-card'), n = await cards.count(), sheets = [`# 팀 · 최종 25인 인물 창 ${n}개`], sheetDocs = [], docRenders = new Map();
     for (let i = 0; i < n; i++) {
       const label = await cards.nth(i).getAttribute('aria-label');
       await cards.nth(i).click(); const d = page.getByRole('dialog'); await d.waitFor(); await page.waitForTimeout(100);
       sheets.push('', ...sub(render(`${i + 1}. ${label}`, await grab(d))));
+      // 인물 창에서 여는 문서: 최종 병종 단추(병종 문서). 문서 서랍은 인물 창 위에 겹쳐 열리고 Esc는 위 서랍만 닫는다.
+      const cls = d.locator('.route-unit-class button.text-link');
+      if (await cls.count()) {
+        const title = squash(await cls.first().innerText());
+        // 겹친 창이 열리면 아래 창은 aria-hidden이 되므로 역할 찾기 대신 CSS로 센다.
+        await cls.first().click(); const docs = page.locator('[role=dialog]'); await docs.nth(1).waitFor(); await page.waitForTimeout(50);
+        const doc = docs.nth(1), heading = squash(await doc.locator('h2').first().innerText());
+        sheetDocs.push(`${i + 1}. ${label} → ${title} → ${heading}`); docRenders.set(heading, render(heading, await grab(doc)));
+        await page.keyboard.press('Escape'); await docs.nth(1).waitFor({ state: 'detached' });
+      }
       await page.keyboard.press('Escape'); await d.waitFor({ state: 'detached' });
     }
     out.sheets = sheets;
+    out['sheet-docs'] = [`# 팀 · 인물 창에서 여는 문서(최종 병종 단추) ${sheetDocs.length}개 · 문서 ${docRenders.size}개`, ...sheetDocs, ...[...docRenders.values()].flatMap(l => ['', ...sub(l)])];
     // 고른 탭은 브라우저 저장소에 남으므로 기본 탭(최종 25인)을 먼저 본 뒤 다른 탭으로 간다.
     for (const [tab, label] of [['spells', '백마술'], ['routes', '루트 편성']]) {
       await page.goto(`${base}/team/?tab=${tab}`); await page.locator(`main.team-page[data-tab="${tab}"]`).waitFor(); await settle(page);
       out[tab] = render(`팀 · ${label} 탭`, await grab(page.locator('main').first()));
+      if (tab === 'routes') out.docs = await classDocs(browser, `${base}/team/?tab=routes`, 'main.team-page[data-tab="routes"] .team-routes', '.team-routes');
     }
   } finally { await page.context().close(); }
   return out;
@@ -141,9 +194,9 @@ async function main() {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   try {
     // 화면 묶음을 PAGES개씩 동시에 연다. 결과는 정해진 자리에 넣으므로 순서는 실행 순서와 상관없다.
-    const scopes = SCOPES.map(() => ({})), team = {}, jobs = [];
+    const scopes = SCOPES.map(() => ({})), extras = SCOPES.map(() => ({})), team = {}, jobs = [];
     const addJob = fn => jobs.push(fn);
-    SCOPES.forEach((s, i) => addJob(() => scopeTabs(browser, base, s, scopes[i], addJob)));
+    SCOPES.forEach((s, i) => addJob(() => scopeTabs(browser, base, s, scopes[i], extras[i], addJob)));
     addJob(async () => Object.assign(team, await teamViews(browser, base)));
     let next = 0, running = 0;
     await Promise.all(Array.from({ length: PAGES }, async () => {
@@ -153,7 +206,10 @@ async function main() {
       }
     }));
     SCOPES.forEach(([r, p], i) => { const v = scopes[i]; v.sheets = v.sheets.flat(); for (const [k, lines] of Object.entries(v)) files.set(`${r}-${p}.${k}`, lines); });
+    const teamDocs = team.docs; delete team.docs;
     for (const [k, lines] of Object.entries(team)) files.set(`team.${k}`, lines);
+    files.set('class-docs', variants('병종 문서 서랍(notes/classes/*)', [...SCOPES.map((s, i) => [scopeName(s), extras[i].docs]), [scopeName(['all']), teamDocs]]));
+    files.set('class-pickers', variants('병종 고르기 창(인물 서랍 · 인물마다)', SCOPES.map((s, i) => [scopeName(s), extras[i].pickers.flat()])));
   } finally { await browser.close(); server?.kill(); }
 
   rmSync(DEST, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); mkdirSync(DEST, { recursive: true });
