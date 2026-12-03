@@ -1,7 +1,7 @@
 // 체크 ID 기준 목록 검사(docs/canon-restructure-plan.md 0단계 · 2026-12-04).
 // 체크 기록(MongoDB의 checks)은 할 일·묶음 ID를 열쇠로 쓴다. 체크 계산은 ID·부모 묶음·inheritLegacy를 함께 쓰므로(lib/check-state.ts checked) 셋이 모두 그대로여야 기록이 사라지지 않는다.
 //   node scripts/ids-check.mjs          — 기준 목록(content/canon/ids-baseline.json)의 ID가 모두 지금 자료에 활성 또는 은퇴로 있고 종류·부모·inheritLegacy가 같은지,
-//                                        지금 자료의 ID가 모두 기준 목록에 있는지, 기준 목록이 git HEAD 판에서 더하기만 했는지 본다.
+//                                        지금 자료의 ID가 모두 기준 목록에 있는지, 기준 목록이 마지막 배포(origin/main, 없으면 HEAD) 판에서 더하기만 했는지 본다.
 //   node scripts/ids-check.mjs --add    — 지금 자료에만 있는 새 ID를 기준 목록 끝에 더한다(지우기·바꾸기는 하지 않는다).
 //                                        기준 목록의 retired는 그 ID를 더한 때의 상태 기록이다. 지금은 활성이든 은퇴든 기록이 남으므로 둘 다 통과한다.
 //   node scripts/ids-check.mjs --live   — (관문 밖, 읽기만) 실제 진행 기록 GET /api/progress의 체크 열쇠·육성 기록 열쇠·내 상태 열쇠가 지금 자료에 모두 있는지 본다. API에 쓰지 않는다.
@@ -49,13 +49,16 @@ function check(add) {
     if (!n) errors.push(`사라진 ID: ${id} (기준 ${show(b)}) — 지우지 말고 playbook 은퇴 목록으로 옮긴다`);
     else if (!same(b, n)) errors.push(`바뀐 ID: ${id} 기준 ${show(b)} → 지금 ${show(n)}`);
   }
-  // 2) 기준 목록은 git HEAD 판에서 더하기만 했다(줄 삭제·값 변경 금지).
-  const head = spawnSync('git', ['show', `HEAD:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 });
+  // 2) 기준 목록은 마지막 배포(origin/main) 판에서 더하기만 했다(줄 삭제·값 변경 금지). origin/main에 파일이 없으면 HEAD 판과 비교한다.
+  //    (HEAD만 보면 배포 전 로컬 커밋에서 지운 줄을 놓친다. Fable 검토 지적 2)
+  let headRef = 'origin/main', head = spawnSync('git', ['show', `origin/main:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 });
+  if (head.status !== 0) { headRef = 'HEAD'; head = spawnSync('git', ['show', `HEAD:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 }); }
+  console.log(head.status === 0 ? `기준 목록 더하기만 비교: ${headRef} 판` : '기준 목록 더하기만 비교: origin/main·HEAD 모두 파일 없음(건너뜀)');
   if (head.status === 0) {
     for (const [id, h] of Object.entries(JSON.parse(head.stdout).ids)) {
       const b = base[id];
-      if (!b) errors.push(`기준 목록에서 지운 ID: ${id} (HEAD에 있음)`);
-      else if (!same(h, b) || h.retired !== b.retired) errors.push(`기준 목록에서 바꾼 ID: ${id} HEAD ${show(h)} → 지금 ${show(b)}`);
+      if (!b) errors.push(`기준 목록에서 지운 ID: ${id} (${headRef}에 있음)`);
+      else if (!same(h, b) || h.retired !== b.retired) errors.push(`기준 목록에서 바꾼 ID: ${id} ${headRef} ${show(h)} → 지금 ${show(b)}`);
     }
   }
   // 3) 지금 자료의 새 ID는 기준 목록에 더해야 한다.

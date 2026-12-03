@@ -12,7 +12,7 @@
 
 [docs/user-rules.md](docs/user-rules.md)의 규칙을 모두 지킨다. 화면·자료 규칙은 검사가 막고, 아래 P04~P12는 사람이 지키는 절차다(자동 검사 아님). 배포는 `node scripts/release.mjs check` → Fable 5.2 검토 → 커밋 → `node scripts/release.mjs deploy`로만 한다.
 
-- 수정 중에는 `node scripts/release.mjs fast`(ID 기준 목록·화면 글 스냅숏·자료 검사·tsc, 관문 기록 안 씀), 배포 전 한 번만 `check`. 화면 글이 일부러 바뀌면 `node scripts/render-text.mjs`로 `content/snapshot/`을 새로 쓰고 diff를 함께 커밋한다. 새 체크 ID는 `node scripts/ids-check.mjs --add`(기준 목록 `content/canon/ids-baseline.json`은 더하기만).
+- 수정 중에는 `node scripts/release.mjs fast`(ID 기준 목록·화면 글 스냅숏·자료 검사·tsc, 관문 기록 안 씀), 배포 전 한 번만 `check`. 화면 글이 일부러 바뀌면 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이)으로 `content/snapshot/`을 새로 쓰고 diff를 함께 커밋한다. 새 체크 ID는 `node scripts/ids-check.mjs --add`(기준 목록 `content/canon/ids-baseline.json`은 더하기만).
 
 - [P04] 불분명한 결정은 추천이 보이는 질문(선택지 + 추천 표시)으로 묻는다.
 - [P05] 사용자에게 보여 줄 미리보기는 실시간 개발 서버(`npm run dev`, localhost:3000)로 한다. 정적 빌드는 검사용이다. localhost:3000의 체크 칸은 누르지 않는다(사용자 실제 기록).

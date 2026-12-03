@@ -51,8 +51,8 @@ const BROWSER_JOBS = [['scripts/button-gap-check.mjs'], ['scripts/browser-check.
 if (BROWSER_JOBS.flat().sort().join() !== [...BROWSER].sort().join()) throw new Error('BROWSER_JOBS가 BROWSER와 다르다');
 const CONCURRENCY = 4;
 
-/** 사이트 원본을 미리보기 폴더로 옮겨 정적 빌드한다(check는 .tmp/complete-preview, fast는 .tmp/fast-preview). exec(args, opts)는 node 실행기(실패하면 던짐). */
-async function buildPreview(dir, exec = async (args, opts) => run(process.execPath, args, opts)) {
+/** 사이트 원본을 미리보기 폴더로 옮겨 정적 빌드한다(check는 .tmp/complete-preview, fast는 .tmp/fast-preview). exec(args, opts)는 node 실행기(실패하면 던짐). onPrepared는 복사를 마친 뒤 빌드 전에 부른다. */
+async function buildPreview(dir, exec = async (args, opts) => run(process.execPath, args, opts), onPrepared = () => {}) {
   // 미리보기 폴더의 연결(assets·public·node_modules)이 없으면 만든다. 이미 있는 연결은 그대로 둔다.
   mkdirSync(dir, { recursive: true });
   for (const d of ['assets', 'public', 'node_modules']) if (!existsSync(join(dir, d))) symlinkSync(resolve(d), join(dir, d), 'junction');
@@ -62,6 +62,7 @@ async function buildPreview(dir, exec = async (args, opts) => run(process.execPa
   rmSync(join(dir, 'content/data/checklist.json'), { force: true, ...RETRY });
   cpRetry('assets', 'public/assets', { recursive: true });
   rmSync('public/reference-data', { recursive: true, force: true, ...RETRY }); rmSync('public/reference-files', { recursive: true, force: true, ...RETRY });
+  onPrepared();
   await exec(['node_modules/next/dist/bin/next', 'build', '--webpack'], { cwd: dir });
   await exec(['../../scripts/flatten-prefetch.mjs', 'out'], { cwd: dir });
 }
@@ -107,10 +108,12 @@ async function fast() {
   const started = Date.now(), results = [];
   const ids = await runBuffered(['scripts/ids-check.mjs']); printResult(ids); results.push(ids);
   // 자료 검사와 tsc는 빌드와 상관없으므로 빌드·스냅숏과 동시에 돌리고, 출력은 끝난 뒤 순서대로 낸다.
-  const side = Promise.all([runBuffered(['scripts/verify.mjs']), runBuffered(TSC)]);
+  // 다만 빌드 준비(public/assets 복사 등)가 끝난 뒤에 시작한다: 복사 중인 파일을 verify가 읽지 않게(Fable 검토 지적 3).
+  let side = null; const startSide = () => { side ??= Promise.all([runBuffered(['scripts/verify.mjs']), runBuffered(TSC)]); };
   const t = Date.now(), build = { name: `next build (${FAST_PREVIEW})`, code: 0, output: '' };
-  try { await buildPreview(FAST_PREVIEW, async (args, opts) => { const r = await runBuffered(args, opts); build.output += r.output; if (r.code) throw new Error(`${args.join(' ')} 실패(${r.code})`); }); }
+  try { await buildPreview(FAST_PREVIEW, async (args, opts) => { const r = await runBuffered(args, opts); build.output += r.output; if (r.code) throw new Error(`${args.join(' ')} 실패(${r.code})`); }, startSide); }
   catch (e) { build.code = 1; build.output += String(e.message) + '\n'; }
+  startSide();// 준비 단계에서 실패했어도 자료 검사·tsc는 돌린다
   build.seconds = (Date.now() - t) / 1000; results.push(build);
   if (build.code) printResult(build);
   else { console.log(`\n== next build (${FAST_PREVIEW})  (${build.seconds.toFixed(1)}초)`); const snap = await runBuffered(['scripts/render-text.mjs', '--check', '--out', join(FAST_PREVIEW, 'out')]); printResult(snap); results.push(snap); }

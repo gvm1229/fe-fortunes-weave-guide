@@ -163,7 +163,7 @@ async function main() {
   if (d.status === 0) { console.log(`통과: 화면 글 스냅숏 ${files.size}개가 커밋된 ${SNAP}/과 같다`); return; }
   const text = (d.stdout || '') + (d.stderr || ''), lines = text.split('\n');
   console.error(lines.slice(0, 400).join('\n') + (lines.length > 400 ? `\n… (${lines.length - 400}줄 더. 전체: git diff --no-index ${SNAP} ${DEST})` : ''));
-  console.error(`\n실패: 화면 글이 커밋된 스냅숏과 다르다. 일부러 바꾼 것이면 node scripts/render-text.mjs로 ${SNAP}/을 새로 쓰고 diff를 함께 커밋한다.`);
+  console.error(`\n실패: 화면 글이 커밋된 스냅숏과 다르다. 일부러 바꾼 것이면 node scripts/render-text.mjs --out ${OUT}로 ${SNAP}/을 새로 쓰고 diff를 함께 커밋한다.`);
   process.exit(1);
 }
 await main();
