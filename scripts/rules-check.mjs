@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { weeklyModel } from './weekly-training-model.mjs';
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
 
@@ -306,11 +307,9 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   const OLD = { '에스메랄다': '헤비 아머', '디트리히': '사도', '미카엘라': '워리어', '우술라': '레인저', '파비오': '바테스', '단테': '바테스', '울턴드': '워리어' };
   for (const [n, c] of Object.entries(OLD)) assert.ok(!pg.dietrich[n]['2'].classes.includes(c), `[U85] ${n} 디트리히판 2부가 옛 병종 ${c}`);
   for (const p of ['1', '2']) for (const s of ARMOR) assert.ok(!has('dietrich', '에스메랄다', p, s), `[U85] 에스메랄다 디트리히판 ${s} 목표 ${p}`);
-  // [U86] 저절로 오르는 기능은 훈련 칸을 쓰지 않는다: 비행 병종 알렉산드라, 경기병 카이, 기마술 D를 가진 피아나.
-  for (const c of [8, 9, 10, 11, 12]) assert.ok(!pair(`theodora:${c}`, '기마·비행').includes('알렉산드라'), `[U86] 세오도라 ${c}장 기마·비행에 알렉산드라`);
-  for (const c of [9, 10, 11, 12]) assert.ok(!pair(`cai:${c}`, '기마·비행').includes('카이'), `[U86] 카이 ${c}장 기마·비행에 카이`);
+  // [U86] 시작 기마술 D로 이미 채운 피아나는 기마·비행 칸을 쓰지 않는다(그 밖의 자리 배정은 아래 일반 검사).
   for (const [k, es] of Object.entries(wt)) if (/^(dietrich|leda):/.test(k)) assert.ok(!es.find(e => e.type === '기마·비행').pair.includes('피아나'), `[U86] ${k} 기마·비행에 피아나(시작 기마술 D)`);
-  assert.deepEqual(pair('dietrich:9', '기마·비행'), ['우술라', '울턴드'], '[U86] 디트리히 9장 기마·비행');
+  assert.deepEqual([...pair('dietrich:9', '기마·비행')].sort(), ['우술라', '울턴드'].sort(), '[U86] 디트리히 9장 기마·비행');
   for (let c = 5; c <= 12; c++) assert.ok(pair(`leda:${c}`, '마법병').includes('무우'), `[U86] 레다 ${c}장 마법병 무우(백마술 C)`);
   // [U86] 할 일 화면(content/derived/checklist.json)의 1부 훈련 표 모든 줄이 주간 훈련 자료와 같다(짝·대기 명단).
   { const text = n => typeof n === 'string' ? n : n.children.map(text).join(''), els = n => typeof n === 'string' ? [] : n.children.filter(c => typeof c !== 'string');
@@ -322,21 +321,28 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
           assert.deepEqual(names(divs[0]), e.pair, `[U86] 할 일 표 ${route} ${num}장 ${type} 짝`); assert.deepEqual(names(divs[1]), e.alternates, `[U86] 할 일 표 ${route} ${num}장 ${type} 대기`); seen.add(`${route}:${num}|${type}`); return; } } n.children.forEach(walk); };
         for (const b of ch.blocks) (b.notes || []).forEach(walk); } }
     for (const [k, es] of Object.entries(wt)) for (const e of es) assert.ok(seen.has(`${k}|${e.type}`), `[U86] 할 일 표에 없는 줄 ${k} ${e.type}`); }
-  // [U86] 주간 훈련 짝(종류마다 한 주 최대 2명)은 그 종류 기능에 실제 목표가 있는 사람만 앉는다. 선택·다른 루트 목표, 지금 병종으로 저절로 오르는 목표는 자리를 주지 않는다. 없으면 1명이나 비움.
-  //   예외를 둘 때는 ALLOW에 'route:장|종류|이름'을 적는다(지금은 없음).
-  const ALLOW = new Set();
-  const auto = g => /저절로 (오른다|오름|올라)/.test(`${g.why} ${g.when}`) && !/훈련|오르지 않/.test(`${g.why} ${g.when}`);
-  const real = (route, n, e) => (tp[route]?.[n]?.['1']?.goals || []).filter(g => !['선택', '다른 루트'].includes(g.kind) && e.skills.includes(g.skill) && !auto(g));
-  for (const [k, es] of Object.entries(wt)) { const route = k.split(':')[0];
-    for (const e of es) { assert.ok(e.pair.length <= 2, `[U86] ${k} ${e.type} 짝 수`); for (const n of e.pair) assert.ok(ALLOW.has(`${k}|${e.type}|${n}`) || real(route, n, e).length, `[U86] ${k} ${e.type} 짝 ${n}: 그 종류의 실제 목표 없음(선택·저절로 오름 제외)`); } }
+  // [U86] 주간 훈련 짝(종류마다 한 주 2명): 지금 병종으로 그 기능이 저절로 오르지 않는 미달자를 먼저 앉힌다(scripts/weekly-training-model.mjs).
+  //   남는 자리는 다른 미달자가 없을 때만 스승(teacher, 그 기능이 저절로 오르고 목표 등급이 같거나 높음) 또는 저절로 오르는 미달자(주력 무기 등).
+  //   1명·빈 칸은 앉을 사람이 정말 없을 때만. 대기 명단은 그 종류 목표가 있는 사람만.
+  const model = weeklyModel();
+  for (const [k, es] of Object.entries(wt)) for (const e of es) {
+    const ls = model.learners(k, e), by = Object.fromEntries(ls.map(l => [l.n, l])), [route, c] = k.split(':'), ch = +c;
+    assert.ok(e.pair.length <= 2 && (e.pair.length === 2 || !e.alternates.length), `[U86] ${k} ${e.type} 짝 수(대기 명단이 있으면 2명)`);
+    for (const n of e.alternates) assert.ok(by[n], `[U86] ${k} ${e.type} 대기 ${n}: 그 종류 목표 없음`);
+    for (const n of e.pair) assert.ok(by[n] || n === e.teacher, `[U86] ${k} ${e.type} 짝 ${n}: 그 종류 목표 없음(스승 표시도 없음)`);
+    if (e.teacher) { const l = e.pair.map(n => by[n]).find(x => x && x.tier === 0 && x.n !== e.teacher);
+      assert.ok(e.pair.includes(e.teacher) && l && model.teacherOk(route, ch, e, e.teacher, l), `[U86] ${k} ${e.type} 스승 ${e.teacher}: 저절로 오르고 등급이 같거나 높아야 함`);
+      assert.ok(!e.alternates.some(n => by[n].tier === 0), `[U86] ${k} ${e.type}: 미달자가 대기인데 스승이 앉음`); }
+    if (e.alternates.some(n => by[n].tier === 0)) assert.ok(e.pair.every(n => by[n]?.tier === 0), `[U86] ${k} ${e.type}: 저절로 안 오르는 미달자(${e.alternates.filter(n => by[n].tier === 0).join('·')})가 대기인데 저절로 오르는 사람이 앉음`);
+    const best = ls.filter(l => l.tier === 0).slice(0, 2).map(l => l.n);
+    for (const n of best) assert.ok(e.pair.includes(n), `[U86] ${k} ${e.type}: 마감이 이른 미달자 ${n}이 짝에 없음`); }
   // [U86] 시험 필수 목표는 마감 장까지(육성 준비의 중급 시험 기능이면 그 기한, 아니면 12장) 그 종류 짝에 한 번 이상 앉는다.
-  //   마감 전 장에 대기 명단에만 있을 때 그 장의 짝에 실제 목표 없는 사람이 있으면 안 된다.
-  { const ur = read('content/data/unit-readiness.json').routes, same = s => s === '중장술' ? '중갑술' : s;
-    for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const [n, P] of Object.entries(tp[route] || {})) for (const g of (P['1']?.goals || []).filter(g => g.kind === '시험 필수')) {
-      const u = ur[route]?.[n], inMid = (u?.middleExam || '').split(/[\s·/,]+/).map(same).includes(same(g.skill)), dl = inMid ? +((u.middleBy || '').match(/(\d+)장/)?.[1] || 12) : 12;
-      const rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= dl).flatMap(([k, es]) => es.filter(e => e.skills.includes(g.skill)).map(e => [k, e]));
-      assert.ok(rows.some(([, e]) => e.pair.includes(n)), `[U86] ${route} ${n} ${g.skill} 시험 필수: ${dl}장까지 훈련 짝에 없음`);
-      for (const [k, e] of rows) if (e.alternates.includes(n)) assert.ok(e.pair.every(m => real(route, m, e).length), `[U86] ${k} ${e.type}: ${n}(${g.skill} 시험 필수)이 대기인데 짝에 목표 없는 사람`); } }
+  { for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const [n, P] of Object.entries(tp[route] || {})) for (const g of (P['1']?.goals || []).filter(g => g.kind === '시험 필수')) {
+      const dl = model.deadline(route, n, g.skill), rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= dl).flatMap(([, es]) => es.filter(e => e.skills.includes(g.skill)));
+      assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${g.skill} 시험 필수: ${dl}장까지 훈련 짝에 없음`); } }
+  // 할 일 화면 훈련 표의 머리 글은 규칙과 같다.
+  assert.ok(read('content/data/weekly-training.json').rule.startsWith('이번 주 메뉴에 열린 종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자'), '[U86] 주간 훈련 규칙 글');
+  assert.ok(!JSON.stringify(rc.stages).includes('추천 2명 · 다음 후보'), '[U86] 훈련 표 머리 옛 글');
   // [U87] 3부 최종 병종의 시험 조건은 1·2부에 미리.
   for (const p of ['1', '2']) { assert.ok(has('theodora', '단테', p, '기마술', 'D'), '[U87] 단테 세오도라판 기마술 D ' + p); assert.ok(has('leda', '카타냐', p, '비행술', 'C'), '[U87] 카타냐 레다판 비행술 C ' + p); assert.ok(has('cai', '티아라', p, '궁술', 'B'), '[U87] 티아라 카이판 궁술 B ' + p); assert.ok(has('leda', '무우', p, '백마술', 'C'), '[U87] 무우 레다판 백마술 C ' + p); }
   assert.ok(has('theodora', '세오도라', '1', '기마술', 'D'), '[U87] 세오도라 1부 기마술 D');
@@ -370,6 +376,13 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
         // 역할 글은 편성 이유(roster-selection)와 같다.
         assert.ok(part.includes(`<b>${n}</b></div><p class="unit-role">${sel[n].reasons[p]}</p>`), `[U90] 팀 원본 디트리히 ${p}부 ${n} 역할 글`); assert.ok(JSON.stringify(dp.routeTeams.dietrich.parts[p].tree).includes(JSON.stringify(sel[n].reasons[p])), `[U90] 팀 화면 디트리히 ${p}부 ${n} 역할 글`); } }
     assert.ok(!text({ children: dp.routeTeams.cai.parts['1'].tree }).includes('창 A는 최종 홀리 랜서 전까지 준비'), '[U90] 팀 화면 카이 울턴드 창술은 디트리히판 융합'); }
+  // [U90] 2부 본대(roster-selection 2부 역할 본대)는 모두 그 루트 2부 편성 묶음 인물에 있다. 디트리히 2부: 울턴드 본대, 카타냐 예비(사용자 결정).
+  { const pbk = read('content/data/playbook.json'), rsel = read('content/data/roster-selection.json').routes, GID = { theodora: 'team-war-theodora', leda: 'team-war-leda', dietrich: 'team-war-dietrich', cai: 'team-cai-war' };
+    for (const [route, gid] of Object.entries(GID)) { const g = pbk.groups.find(x => x.id === gid) || assert.fail('[U90] 2부 편성 묶음 ' + gid); for (const [n, v] of Object.entries(rsel[route].people)) if (v.roles['2'] === '본대') assert.ok(g.people.includes(n), `[U90] ${route} 2부 본대 ${n}이 2부 편성 묶음에 없음`); }
+    assert.equal(rsel.dietrich.people['카타냐'].roles['2'], '보완', '[U90] 카타냐 디트리히 2부 예비'); assert.ok(rsel.dietrich.part2Core.includes('울턴드') && !rsel.dietrich.part2Core.includes('카타냐'), '[U90] 디트리히 2부 핵심 명단');
+    // M5: 디트리히 할 일에 '마법 가능 리네'(헤비 아머는 백마법 불가)가 남지 않는다.
+    for (const g of pbk.groups.filter(g => /^dietrich/.test(g.stage))) assert.ok(!JSON.stringify(g).includes('마법 가능 리네'), '[U90] 디트리히 ' + g.id + ' 마법 가능 리네');
+    for (const st of rc.stages.filter(s => /^dietrich/.test(s.id))) for (const b of st.blocks) assert.ok(!/마법 가능 (<a [^>]*><span>)?리네/.test(b.html.replace(/<img [^>]*>/g, '')), '[U90] 디트리히 원본 ' + b.id + ' 마법 가능 리네'); }
   // [U90] 장별 골드의 울턴드 시험비는 기본 항목(이번 장 지출): 10장 천익병 중급, 12장 드래군 상급(옛 물리판·선택 추가 아님).
   { const g = read('content/data/chapter-gold.json').routes.dietrich, has2 = (c, w) => g.find(x => x.chapter === c).items.some(i => i.label.includes('울턴드') && i.label.includes(w)); assert.ok(has2(10, '천익병') && has2(12, '드래군'), '[U90] 울턴드 시험비 기본 항목'); assert.ok(!g.some(c => (c.extras || []).some(x => x.label.includes('울턴드'))), '[U90] 울턴드 시험비가 선택 추가에 남음'); }
   for (const ch of read('content/data/chapter-gold.json').routes.dietrich) for (const x of [...ch.items, ...(ch.extras || [])]) { const t = x.label + ' ' + (x.note || ''); if (t.includes('울턴드')) assert.ok((t.includes('천익병') || t.includes('드래군')) && !/물리판|검B/.test(t) && x.kind === 'due', `[U90] 디트리히 ${ch.chapter}장 골드 울턴드 줄`); } }

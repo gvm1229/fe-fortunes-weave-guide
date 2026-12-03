@@ -89,12 +89,12 @@
     {
       "source": "data/phase-goals.json",
       "target": "content/data/phase-goals.json",
-      "sha256": "f920a0a19a339a99091e6c4a65c1a88a872c1fa4cdbb9f97f4967207f6b5e94a"
+      "sha256": "dc4616b884e40c9e53d467f21aa8a047abe6be92844a4820e28a127efa743169"
     },
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "1bec12beffa0c9373b08d720a8d1d8510d86576bee29435e09a732e5585821e2"
+      "sha256": "83b112339c977fcfae95fe5449fd0b706ebb629eee72dd470fc0820b34e27ed7"
     },
     {
       "source": "data/purchase-plan.json",
@@ -139,12 +139,12 @@
     {
       "source": "data/roster-selection.json",
       "target": "content/data/roster-selection.json",
-      "sha256": "b0d41b27906eb64ef95a8b7d7867873697ac7075b27bf6cc3ca71be46dc6af17"
+      "sha256": "5150346727fa731cb9a068b5f8f7133b71d4bdb4cdf7b0e98b09d8d78037a3a7"
     },
     {
       "source": "data/starter-handoffs.json",
       "target": "content/data/starter-handoffs.json",
-      "sha256": "ecb3d784bd39e864761d08a2d96d8d887ec618f24c679d21f850afebc2811e24"
+      "sha256": "6c82a86ed4c5faf6823a1788a1cb8f17c93cb3a81e13cc8e8db71f9f5d936d44"
     },
     {
       "source": "data/team-korean-name-sources.json",
@@ -199,7 +199,7 @@
     {
       "source": "data/training-priorities.json",
       "target": "content/data/training-priorities.json",
-      "sha256": "4fab81793b82ef178790d6f1c430579beaa5d9c80eb0051a7ddfce3010f3a6aa"
+      "sha256": "1042e5be15548641731948654b4468f6b4e449a5eee09e84a52ffd7f36dce194"
     },
     {
       "source": "data/training-sources.json",
@@ -209,7 +209,7 @@
     {
       "source": "data/unit-readiness.json",
       "target": "content/data/unit-readiness.json",
-      "sha256": "954bbaec5ffec305ac5210299696933a33a0b3c862485f9287b48a3e19294e0e"
+      "sha256": "bbeecdf79e9dc640598102ead7ba902f27d6e2bbd576c1ff12a94cfc5527bca9"
     },
     {
       "source": "data/weapon-buy-sources.json",
@@ -224,12 +224,12 @@
     {
       "source": "data/weekly-training.json",
       "target": "content/data/weekly-training.json",
-      "sha256": "fb761d2188dbfe1932782f06b2f66c075bd4cb4c176760d3a82b6d6e80b17b7e"
+      "sha256": "3a9cbd4831e721f32a1166fb01e28d3e846c7a11ac4a4bb1262eee2b1c46c470"
     },
     {
       "source": "notes/arena-training-review.md",
       "target": "content/notes/arena-training-review.md",
-      "sha256": "87a4311b29438410cdfd159845f2fcb054d13a0b1339c2961c5f205b2ed262a7"
+      "sha256": "69514f6bcbeb85fc28337bf9c8a805202d2369a114beed11926f1700903aced7"
     },
     {
       "source": "notes/army-readiness-review.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "e81e5b300c884a4ebd1a840ca9d2d839367741bd4ca0f6476971dd72255c7cbd"
+      "sha256": "f6011936c2c06bfaa353678d9832114e69663597641f7b323e815436dffd6a6d"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "e81e5b300c884a4ebd1a840ca9d2d839367741bd4ca0f6476971dd72255c7cbd",
+  "generatedSourceSha256": "f6011936c2c06bfaa353678d9832114e69663597641f7b323e815436dffd6a6d",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {
