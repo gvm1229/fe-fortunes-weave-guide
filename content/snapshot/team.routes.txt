@@ -1,0 +1,211 @@
+# 팀 · 루트 편성 탭
+## 글 (144)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 19명
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+세오도라 1부 우선 전력
+6명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+세오도라
+보나파르트
+토비아스
+녹투라
+릴리안
+소피아
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+세오도라
+고유 창으로 정면을 버티며 백마술·군단으로 아군 보조
+병종
+가디언
+상급직
+병종 무기
+창술
+백마술
+핵심 백마술
+엔젤
+C
+리브로
+B
+매직 실드
+A
+목표
+창
+B
+· 권장 Lv35 ·
+명성
+8
+토비아스
+세오도라 전용의 높은 힘·수비 전열 · 초기 약한 동료를 지키고 2부까지 물리 화력 담당
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+검/도끼/
+격투
+B
+중 하나 · 권장 Lv35 ·
+명성
+8
+보나파르트
+세오도라 전용의 고유 공격 마법·
+토치
+Torch
+↗
+·근접 회복 · 초기부터 안정된 마법 전력
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+사일런스
+A
+목표
+흑마술
+B
+· 권장 Lv35 ·
+명성
+8
+릴리안
+초기 활·보병 전력 · 늦은 궁수 합류 전 비행 적과 원거리 마무리 담당
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+백마술 · 병종 변경 시
+리브로
+B
+현재 병종에서는 사용 불가
+보우 나이트·스나이퍼에서는 백마술 사용 불가 · 리브로를 배워도 현 편성의 회복 담당으로 세지 않음 · 궁수 육성에 백마술 B 추가 훈련 강제 없음
+목표
+궁술
+B
+· Lv35·
+명성
+8
+에서 스나이퍼 ·
+궁술
+B
+확보 뒤 여유 훈련으로
+기마술
+D
+준비
+소피아
+개인 회복 보정과 백마술으로 멀리 떨어진 아군의 체력 복구
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+백마술
+B
+· 권장 Lv35 ·
+명성
+8
+녹투라
+도끼·격투의 물리 마무리 · 시작 동료만으로 부족한 전열 보강
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+검/도끼/
+격투
+B
+중 하나 · 권장 Lv35 ·
+명성
+8
+## 그림 (38)
+/assets/portraits/c06.webp | 
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c15.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c14.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c16.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/portraits/c42.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c41.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/brawl.webp | 
+## 단추 (21)
+최종 25인
+백마술
+루트 편성
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+가디언
+엔젤 C
+리브로 B
+매직 실드 A
+워리어
+바테스
+사일런스 A
+스나이퍼
+리브로 B
+비숍
+리브로 B
+워리어
+## 링크 (3)
+/ | 루트 선택
+/theodora/1/ | 이 편성의 공략
+https://yuphastemple.com/?item=torch | Torch ↗

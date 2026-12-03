@@ -1,0 +1,122 @@
+# theodora 1부 · 준비 탭
+## 글 (66)
+준비
+가호와 주간 봉사
+크레르
+1
+칼라
+3
+크레르
+3
+주라
+3
+마스
+3
+스미르노스
+3
+아우로라
+마스
+목표 3
+스미르노스
+목표 3
+주라
+목표 3
+칼라
+목표 3
+크레르
+목표 3
+이번 루트: 크레르1 → 칼라3 → 크레르3
+칼라 20%
+300
+크레르 20%
+300
+칼라3·크레르2를 우선 목표. 크레르3은 남은 주에 계속.
+이번 주 식사
+7장 이후 · 남은 지원 준비
+우술라
+루루디아
+단테·리네·시로코·로레타는 이미 영입했으면 추가 지원 준비 제외 · 우술라/루루디아는 실제 미영입·지원 3 미달일 때만,등장·명성·선행 의뢰는 별도
+후반 보존/확보 준비
+이오
+누조
+이오의 지원 3이 미달이면 준비 · 누조 지원 1이 이미 충분하면 이 자리는 다른 미달 대상 · 실제 영입 요구품/의뢰 확인
+다음 루트 먼저 · 레다
+에스메랄다
+현재 영입 지원이 끝났고 두 사람이 식사 명단에 있을 때만. 레다–에스메랄다 지원 3을 미리 준비.
+시로코는 레다 자동 합류라 선행 작업 불필요.
+시험 단계
+초급
+Lv 5 · 명성 1
+Beginner License
+↗
+중급
+Lv 20 · 명성 4
+Specialty License
+↗
+상급
+Lv 35 · 명성 8
+Advanced License
+↗
+시험 안내
+장을 넘기기 전
+기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.
+지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.
+달력의 관전·행사·생일과 아직 안 본 선택 장면을 확인합니다. 날짜가 정해진 일정은 본문 체크의 귀환·참가 순서대로 챙기고, 원정은 돌아올 시간을 남겨 진행합니다.
+바로가기
+World Map
+↗
+팀 25인
+## 그림 (11)
+/assets/gods/aurora.png | 
+/assets/gods/mars.png | 
+/assets/gods/smyrnos.png | 
+/assets/gods/jurah.png | 
+/assets/gods/kalla.png | 
+/assets/gods/credna.png | 
+/assets/portraits/c26.webp | 
+/assets/portraits/c48.webp | 
+/assets/portraits/c35.webp | 
+/assets/portraits/c57.webp | 
+/assets/portraits/c12.webp | 
+## 단추 (4)
+우술라 [우술라 인물 보기]
+루루디아 [루루디아 인물 보기]
+누조 [누조 인물 보기]
+시험 안내
+## 링크 (5)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/map/theodora/ | World Map ↗
+/team/ | 팀 25인
+
+## 시험 안내 문서 서랍
+### 글 (20)
+뒤로
+시험 안내
+필요한 자격만 바로
+실제 가입 병종·합격한 자격부터 확인.
+목표 시험의 기능·
+명성
+·해금·합격률 확인.
+합격률 100%에서 증서 1장 사용.
+기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용.
+이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다.
+부별 해금
+2부: 상급 성장과 기능 A 준비.
+3부: 최상급 해금, 4구간부터 신장직.
+신장직은 병종마다 동시에 1명입니다.
+최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다.
+알렉산드라 예외
+용도 금액 조건
+천익병중급직 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·
+500G
+. 상급 합격은 전용 탈것 수령 확인까지 보류합니다.
+### 그림 (2)
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+### 단추 (3)
+ [닫기]
+뒤로
+천익병
+### 링크 (0)

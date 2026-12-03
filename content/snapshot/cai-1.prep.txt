@@ -1,0 +1,131 @@
+# cai 1부 · 준비 탭
+## 글 (69)
+준비
+가호와 주간 봉사
+크레르
+1
+칼라
+3
+크레르
+3
+주라
+3
+마스
+3
+스미르노스
+3
+아우로라
+마스
+목표 3
+스미르노스
+목표 3
+주라
+목표 3
+칼라
+목표 3
+크레르
+목표 3
+이번 루트: 미달 목표부터 → 스미르노스3
+스미르노스 20%
+300
+스미르노스 50%
+300
+6신 모두3을3부 준비 목표로 둔다. 모두3이면 추가 봉사를 하지 않는다.
+이번 주 식사
+5장까지
+미카엘라
+로레타
+둘 다 지원 3 · 미카엘라3,000G · 로레타 철의 검3개는 명성 7 전에 확보
+6장 회복 준비
+리네
+세테스
+둘 다 지원 3 · 리네 명성 6·반짝반짝어1,세테스는 의뢰 토벌 · 충족한 대상은 다음 조
+명성6까지
+누조
+세테스 지원 3·누조 지원 2 · 각각 의뢰·철의 활3개 준비
+보존 준비
+알렉산드라
+이오
+지원 2·지원 3 · 요구 지원 도달 뒤 식사 중단 · 추가 전투 육성 없음
+시험 단계
+초급
+Lv 5 · 명성 1
+Beginner License
+↗
+중급
+Lv 20 · 명성 4
+Specialty License
+↗
+상급
+Lv 35 · 명성 8
+Advanced License
+↗
+시험 안내
+장을 넘기기 전
+기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.
+지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.
+달력의 관전·행사·생일과 아직 안 본 선택 장면을 확인합니다. 날짜가 정해진 일정은 본문 체크의 귀환·참가 순서대로 챙기고, 원정은 돌아올 시간을 남겨 진행합니다.
+바로가기
+World Map
+↗
+팀 25인
+## 그림 (13)
+/assets/gods/aurora.png | 
+/assets/gods/mars.png | 
+/assets/gods/smyrnos.png | 
+/assets/gods/jurah.png | 
+/assets/gods/kalla.png | 
+/assets/gods/credna.png | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c57.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c35.webp | 
+## 단추 (8)
+미카엘라 [미카엘라 인물 보기]
+로레타 [로레타 인물 보기]
+리네 [리네 인물 보기]
+세테스 [세테스 인물 보기]
+누조 [누조 인물 보기]
+알렉산드라 [알렉산드라 인물 보기]
+이오 [이오 인물 보기]
+시험 안내
+## 링크 (5)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/map/cai/ | World Map ↗
+/team/ | 팀 25인
+
+## 시험 안내 문서 서랍
+### 글 (20)
+뒤로
+시험 안내
+필요한 자격만 바로
+실제 가입 병종·합격한 자격부터 확인.
+목표 시험의 기능·
+명성
+·해금·합격률 확인.
+합격률 100%에서 증서 1장 사용.
+기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용.
+이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다.
+부별 해금
+2부: 상급 성장과 기능 A 준비.
+3부: 최상급 해금, 4구간부터 신장직.
+신장직은 병종마다 동시에 1명입니다.
+최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다.
+알렉산드라 예외
+용도 금액 조건
+천익병중급직 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·
+500G
+. 상급 합격은 전용 탈것 수령 확인까지 보류합니다.
+### 그림 (2)
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+### 단추 (3)
+ [닫기]
+뒤로
+천익병
+### 링크 (0)

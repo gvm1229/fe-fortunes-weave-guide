@@ -1,0 +1,433 @@
+# cai 2부 · 할 일 탭(정적 HTML, 접힌 장 포함)
+제목: 만자천홍 · 나의 공략
+## 글 (168)
+첫 화면팀 25인
+카이
+1부2부
+할 일할 일인물인물준비준비재료와 구매재료
+카이 2부
+카이 2부
+완료 0 / 360%
+장 선택시작 전1장2장3장4장5장6장 완료 숨기기완료 숨김이동내 상태
+기록 관리
+로그인 내 상태 변경 기록 내보내기 가져오기 기록 지우기
+다음 할 일
+카이 2부 1장 준비 화면으로 들어간다.
+시작 전현재0/15
+2부 · 실전과 보충 육성
+네 루트의 1부 완료 뒤 진행 ·
+1부 주력 유지 ·
+부족한 기능과 레벨은 1~4장 군행동과 이야기 전투로 보충 ·
+1장 첫 보관 스킵 → 재장착 후 직접 진행 → 6장 장착 자료 확인
+이야기 주력 · 실제 합류 뒤
+카이 티아라 피터르 그자람 미카엘라 울턴드 로레타
+추가 칸·역할 교대
+세테스 알렉산드라
+기능과 역할을 준비해 합류
+리네
+루트별 육성·중단 기준첫 완료·군단/탈것 보존
+2부는 1부에서 물품을 준비하고 지급 증서를 쓰는 기본안입니다. 아래 6장 표는 네 루트에 공통 적용합니다.
+카이 2부 시작 · 첫 보관 반입
+0/6
+행동
+카이 2부 1장 준비 화면으로 들어간다.
+행동
+전원의 탈것을 해제한다.
+행동
+마구간에 보관된 탈것을 확인한다.
+첫 반입 직전
+카이 전용 무기·선더 소드Levin Sword↗·회복 도구와 수송대를 확인한다. 이 첫 스킵이 일반 물품 반입 묶음을 정하는 시점이다.
+행동
+카이 2부를 처음 스킵해 보관 물품을 반입한다.
+끝내기 전
+첫 물품 묶음과 나중 탑승 자료는 다른 기록이다.
+이오알렉산드라
+첫 반입 뒤 · 카이 2부를 다시 시작
+0/1
+행동
+다시 2부 1장부터 시작해 원래 기병·천익병중급직·탈것을 장착한다. 다음 카이 2부 실제 주력·준비된 예약자 육성 절차로 이어 간다.
+카이 2부 · 물리 성장과 티아라 춤 준비
+0/4
+준비
+1부 실전 주력이 승리 담당 ·
+준비된 예약자 1~2명씩 안전한 역할로 추가 ·
+빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 ·
+2부 1~4장 실제 미달에 맞춰 군행동·시험
+준비
+티아라는 비숍으로 회복하면서 궁술B를 준비한다. 무희상급직 전환은 3부 자격 이전 뒤이며 현재 리브로Physic↗를 먼저 잃지 않는다.
+준비
+카이판 미카엘라는 한혈마·전차병중급직 성장 자료를 유지한다. 도끼·격투 기능은 옛 디트리히 완료 자료(워리어상급직)에서 합쳐 받고, 디트리히 재진행판은 레인저상급직로 속도·기술·마방을 맡는다.
+육성
+티아라·리네 비숍상급직의 리브로를 원격 회복으로 유지 · 울턴드는 인접 회복·엔젤Seraphim↗ · 리네는 두 번째 힐러 실전용이며 세 번째 스탯 작업은 없음
+카이티아라피터르그자람미카엘라울턴드세테스녹투라알렉산드라로레타리네
+카이 2부 출격 전 · 전차병중급직 성장과 활 명중 분리
+0/4
+육성
+출격 전 로레타의 전차병중급직·친밀도 5 탈것 확인 · 성장판 수치가 세오도라판보다 충분하면 추가 성장 반복 중단
+육성
+궁술B·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼상급직 선택, 전차병중급직 자격을 버리지 않음
+육성
+실제 출격 스나이퍼상급직에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음
+육성
+궁술A 난사 습득 확인 · 적별 전투 예측의 명중·반격 확인 후 사용, 난사라는 이유만으로 안전한 공격으로 취급하지 않음
+로레타
+명중·회피 따라하기
+추가 유료 훈련으로 전원 마스터 강제 금지 · 로레타가 실제 출격할 전투와 필요한 명중 부족분만 보완
+1장0/3
+카이 2부 1장 · 실제 미달에 맞춘 군행동
+0/3
+준비
+레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병중급직 성장판은 친밀도 5 탈것 탑승
+준비
+기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가 35 미만이어도 상급 합격으로 기록하지 않음
+준비
+Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 티아라→리네→울턴드→로레타→세테스→카이→녹투라→피터르→그자람→미카엘라 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음
+2장0/2
+카이 2부 2장 · 실제 미달에 맞춘 군행동
+0/2
+준비
+실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 ·
+그렇지 않고 필요한 가호 미달이면 봉사 ·
+나머지는 전군 기술 훈련 ·
+목표 달성자는 반복 제외 ·
+무작위 기능 강화로 목표 등급 달성 보장 없음
+준비
+Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 티아라→리네→울턴드→로레타→세테스→카이→녹투라→피터르→그자람→미카엘라 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음
+3장0/3
+카이 2부 3장 · 실제 미달에 맞춘 군행동
+0/3
+준비
+실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 ·
+그렇지 않고 필요한 가호 미달이면 봉사 ·
+나머지는 전군 기술 훈련 ·
+목표 달성자는 반복 제외 ·
+무작위 기능 강화로 목표 등급 달성 보장 없음
+준비
+Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 티아라→리네→울턴드→로레타→세테스→카이→녹투라→피터르→그자람→미카엘라 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음
+객원 생존
+아스완·타호니아는 불길 구간에서 본대 뒤에 배치 · 캐주얼이어도 수집 합류 조건의 게스트 생존을 유지 · 지양 인물의 별도 전투 육성을 뜻하지 않음
+4장0/3
+카이 2부 4장 · 실제 미달에 맞춘 군행동
+0/3
+준비
+레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병중급직 성장판은 친밀도 5 탈것 탑승
+준비
+실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 ·
+그렇지 않고 필요한 가호 미달이면 봉사 ·
+나머지는 전군 기술 훈련 ·
+목표 달성자는 반복 제외 ·
+무작위 기능 강화로 목표 등급 달성 보장 없음
+준비
+Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 티아라→리네→울턴드→로레타→세테스→카이→녹투라→피터르→그자람→미카엘라 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음
+5장
+카이 2부 5장 · 준비한 전력으로 전투
+0/0
+5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행
+6장0/10
+카이 2부 6장 · 첫 보관 뒤 장착 자료 확인
+0/3
+확인
+첫 보관 스킵의 일반 물품/특별 탈것 보관 확인을 끝낸 상태인지 확인 · 아직 첫 완료 전이면 직접 완료로 넘어가지 않고 1장 보관 절차부터 확인
+확인
+이번 직접 완료는 장착 자료 등록 · 이오/알렉산드라와 실제 채택할 인물의 의도한 탈것 장착 확인 · 이미 공용 반입한 것을 또 해제해 중복 보관하려고 하지 않음
+확인
+성장 병과/실전 병과·공격 속도·회복·가호를 확인해 6장 직접 완료 · 첫 물품 묶음이 추가 갱신되는 것으로 생각하지 않음
+이오알렉산드라
+카이 2부 6장 · 준비한 전력으로 전투
+0/0
+5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행
+2부 완료 전 · 같은 루트 1·2부 한정 지원 대화
+0/3
+지원 확인
+2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 카이 표의 1·2부·2부 단계가 열려 있는지 확인한다.
+여관 대화
+2부를 끝내기 전에 여관에서 카이 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.
+순서 잠금
+티아라·피터르 B → 피터르·울턴드 B → 티아라·피터르 A → 티아라·울턴드 B 순서로 본다. 티아라·울턴드 B를 이미 먼저 봤다면 티아라·피터르 B → 피터르·울턴드 B로 잇는다. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 본다.
+루트별 지원 대화
+카이 2부 6장 · 직접 완료
+0/1
+직접 완료
+편성·성장 병종·기능 준비를 확인한 카이 2부를 6장까지 직접 완료하고, 각 인물의 완료 자료를 등록한다.
+카이 2부 직접 완료 뒤 · 보상·다음 단계 준비
+0/3
+확인
+해당 루트 2부 6장 직접 완료 직후 요창 벤데타Vendetta↗ 등 실제 완료 보상을 확인하고 보관 ·
+스킵으로 같은 보상을 무조건 받는다고 가정하지 않음 ·
+현재 파편·가호는 실제 결과만 기록
+확인
+3부에 들어가기 전 실제 가호·구매 축복과 잔액을 확인한다.
+다음 단계
+카이 2부 직접 완료와 장착 자료를 확인하고 3부 진입 준비를 점검한다.
+시작 전
+이 장 완료 0/15
+이 장의 인물
+루트별 지원 대화
+골드 목표
+미확인
+이 장의 재료
+0개
+기록을 가져오는 중입니다
+끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
+## 그림 (167)
+/assets/portraits/c04.webp | 
+/yuphas/emblems/ribeira-winds.webp | 
+/assets/portraits/pre-timeskip/large/cai.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 카이
+/assets/portraits/c08.webp | 티아라
+/assets/portraits/c09.webp | 피터르
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c45.webp | 로레타
+/assets/portraits/c44.webp | 세테스
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c04.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c35.webp | 이오 초상화
+/assets/portraits/c39.webp | 알렉산드라 초상화
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c35.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c04.webp | 
+/assets/classes/wing-soldier.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 카이 초상화
+/assets/portraits/c08.webp | 티아라 초상화
+/assets/portraits/c09.webp | 피터르 초상화
+/assets/portraits/c34.webp | 그자람 초상화
+/assets/portraits/c13.webp | 미카엘라 초상화
+/assets/portraits/c10.webp | 울턴드 초상화
+/assets/portraits/c44.webp | 세테스 초상화
+/assets/portraits/c41.webp | 녹투라 초상화
+/assets/portraits/c39.webp | 알렉산드라 초상화
+/assets/portraits/c45.webp | 로레타 초상화
+/assets/portraits/c30.webp | 리네 초상화
+/assets/portraits/c08.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/bow.webp | 
+/assets/classes/dancer.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c13.webp | 
+/assets/classes/charioteer.webp | 
+/assets/portraits/c05.webp | 
+/assets/classes/warrior.webp | 
+/assets/classes/ranger.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c30.webp | 
+/assets/classes/bishop.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c10.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c41.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c04.webp | 
+/assets/classes/charioteer.webp | 
+/assets/portraits/c45.webp | 로레타 초상화
+/assets/portraits/c45.webp | 
+/assets/classes/charioteer.webp | 
+/assets/portraits/c06.webp | 
+/assets/skills/bow.webp | 
+/assets/classes/sniper.webp | 
+/assets/classes/charioteer.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c04.webp | 
+/assets/classes/charioteer.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c41.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c41.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c41.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c61.webp | 
+/assets/portraits/c62.webp | 
+/assets/portraits/c04.webp | 
+/assets/classes/charioteer.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c44.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c41.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c34.webp | 
+/assets/portraits/c13.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c35.webp | 이오 초상화
+/assets/portraits/c39.webp | 알렉산드라 초상화
+/assets/portraits/c35.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c35.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c08.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 
+/yuphas/icons/items/spear.webp | 
+/assets/portraits/c04.webp | 
+/assets/portraits/c04.webp | 카이
+/assets/portraits/c08.webp | 티아라
+/assets/portraits/c09.webp | 피터르
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c44.webp | 세테스
+/assets/portraits/c45.webp | 로레타
+/assets/portraits/c41.webp | 녹투라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c35.webp | 이오
+## 단추 (84)
+할 일할 일 [할 일]
+인물인물 [인물]
+준비준비 [준비]
+재료와 구매재료 [재료와 구매]
+이동 [다음 할 일로 이동]
+내 상태
+로그인
+내 상태
+변경 기록
+내보내기
+가져오기
+기록 지우기
+ [카이 인물 보기]
+ [티아라 인물 보기]
+ [피터르 인물 보기]
+ [그자람 인물 보기]
+ [미카엘라 인물 보기]
+ [울턴드 인물 보기]
+ [로레타 인물 보기]
+ [세테스 인물 보기]
+ [알렉산드라 인물 보기]
+ [리네 인물 보기]
+루트별 육성·중단 기준
+ [이오 인물 보기]
+ [알렉산드라 인물 보기]
+이오
+알렉산드라
+천익병 [천익병 시험 조건, 병과 스킬, 마스터 보상]
+ [카이 인물 보기]
+ [티아라 인물 보기]
+ [피터르 인물 보기]
+ [그자람 인물 보기]
+ [미카엘라 인물 보기]
+ [울턴드 인물 보기]
+ [세테스 인물 보기]
+ [녹투라 인물 보기]
+ [알렉산드라 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+무희 [무희 시험 조건, 병과 스킬, 마스터 보상]
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+워리어 [워리어 시험 조건, 병과 스킬, 마스터 보상]
+레인저 [레인저 시험 조건, 병과 스킬, 마스터 보상]
+비숍 [비숍 시험 조건, 병과 스킬, 마스터 보상]
+카이
+티아라
+피터르
+그자람
+미카엘라
+울턴드
+세테스
+녹투라
+알렉산드라
+로레타
+리네
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+ [로레타 인물 보기]
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+스나이퍼 [스나이퍼 시험 조건, 병과 스킬, 마스터 보상]
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+스나이퍼 [스나이퍼 시험 조건, 병과 스킬, 마스터 보상]
+로레타
+명중·회피 따라하기
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+ [이오 인물 보기]
+ [알렉산드라 인물 보기]
+이오
+알렉산드라
+루트별 지원 대화
+ [카이 인물 보기]
+ [티아라 인물 보기]
+ [피터르 인물 보기]
+ [울턴드 인물 보기]
+ [그자람 인물 보기]
+ [미카엘라 인물 보기]
+ [세테스 인물 보기]
+ [로레타 인물 보기]
+ [녹투라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [이오 인물 보기]
+루트별 지원 대화
+ [맨 위로]
+## 링크 (8)
+/ | 첫 화면
+/team/ | 팀 25인
+/cai/1/ | 1부
+/cai/2/ | 2부
+https://yuphastemple.com/?item=levin-sword | Levin Sword↗
+https://yuphastemple.com/?item=physic | Physic↗
+https://yuphastemple.com/?item=seraphim | Seraphim↗
+https://yuphastemple.com/?item=vendetta | Vendetta↗

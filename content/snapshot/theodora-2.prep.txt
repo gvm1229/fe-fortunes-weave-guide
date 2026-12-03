@@ -1,0 +1,99 @@
+# theodora 2부 · 준비 탭
+## 글 (51)
+준비
+가호와 주간 봉사
+크레르
+1
+칼라
+3
+크레르
+3
+주라
+3
+마스
+3
+스미르노스
+3
+아우로라
+마스
+목표 3
+스미르노스
+목표 3
+주라
+목표 3
+칼라
+목표 3
+크레르
+목표 3
+2부에는 주간 식사 없음
+장 시작 증서·군행동을 먼저 확인.
+레벨업 전에 성장 병종·탈것 설정.
+첫 완료 전 물품 보관, 재완료 전 탑승 등록 확인.
+시험 단계
+초급
+Lv 5 · 명성 1
+Beginner License
+↗
+중급
+Lv 20 · 명성 4
+Specialty License
+↗
+상급
+Lv 35 · 명성 8
+Advanced License
+↗
+시험 안내
+장을 넘기기 전
+기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.
+지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.
+달력의 관전·행사·생일과 아직 안 본 선택 장면을 확인합니다. 날짜가 정해진 일정은 본문 체크의 귀환·참가 순서대로 챙기고, 원정은 돌아올 시간을 남겨 진행합니다.
+바로가기
+World Map
+↗
+팀 25인
+## 그림 (6)
+/assets/gods/aurora.png | 
+/assets/gods/mars.png | 
+/assets/gods/smyrnos.png | 
+/assets/gods/jurah.png | 
+/assets/gods/kalla.png | 
+/assets/gods/credna.png | 
+## 단추 (1)
+시험 안내
+## 링크 (5)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/map/theodora/ | World Map ↗
+/team/ | 팀 25인
+
+## 시험 안내 문서 서랍
+### 글 (20)
+뒤로
+시험 안내
+필요한 자격만 바로
+실제 가입 병종·합격한 자격부터 확인.
+목표 시험의 기능·
+명성
+·해금·합격률 확인.
+합격률 100%에서 증서 1장 사용.
+기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용.
+이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다.
+부별 해금
+2부: 상급 성장과 기능 A 준비.
+3부: 최상급 해금, 4구간부터 신장직.
+신장직은 병종마다 동시에 1명입니다.
+최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다.
+알렉산드라 예외
+용도 금액 조건
+천익병중급직 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·
+500G
+. 상급 합격은 전용 탈것 수령 확인까지 보류합니다.
+### 그림 (2)
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+### 단추 (3)
+ [닫기]
+뒤로
+천익병
+### 링크 (0)

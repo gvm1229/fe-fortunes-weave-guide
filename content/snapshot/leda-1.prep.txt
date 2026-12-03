@@ -1,0 +1,136 @@
+# leda 1부 · 준비 탭
+## 글 (73)
+준비
+가호와 주간 봉사
+크레르
+1
+칼라
+3
+크레르
+3
+주라
+3
+마스
+3
+스미르노스
+3
+아우로라
+마스
+목표 3
+스미르노스
+목표 3
+주라
+목표 3
+칼라
+목표 3
+크레르
+목표 3
+이번 루트: 크레르3 → 주라3 → 마스3
+칼라 50%
+300
+크레르 50%
+300
+크레르3·주라3을 먼저 완성하고 남는 주는 마스3을 향해 계속.
+이번 주 식사
+초기부터
+에스메랄다
+소피아
+둘 다 지원 3 · 각 의뢰와 합류 조건 확인
+회복·기동 준비
+피아나
+하르빈
+둘 다 지원 3 · 실제 출격 기능은 부별 목표만
+탈것 보존
+알렉산드라
+자스민
+둘 다 지원 3 · 전투 육성 대상과 보존·확보 대상 구별
+확보 준비
+사란
+이오
+사란 지원 3·이오 지원 1 · 이미 요구 지원을 채운 자리는 다음 미달 대상에게
+다음 루트 먼저 · 디트리히
+리네
+디트리히–리네의 실제 이월 지원이 부족할 때만. 이미 지원 3이면 다른 부족한 본대 조건으로 넘김.
+시험 단계
+초급
+Lv 5 · 명성 1
+Beginner License
+↗
+중급
+Lv 20 · 명성 4
+Specialty License
+↗
+상급
+Lv 35 · 명성 8
+Advanced License
+↗
+시험 안내
+장을 넘기기 전
+기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.
+지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.
+달력의 관전·행사·생일과 아직 안 본 선택 장면을 확인합니다. 날짜가 정해진 일정은 본문 체크의 귀환·참가 순서대로 챙기고, 원정은 돌아올 시간을 남겨 진행합니다.
+바로가기
+World Map
+↗
+팀 25인
+## 그림 (15)
+/assets/gods/aurora.png | 
+/assets/gods/mars.png | 
+/assets/gods/smyrnos.png | 
+/assets/gods/jurah.png | 
+/assets/gods/kalla.png | 
+/assets/gods/credna.png | 
+/assets/portraits/c12.webp | 
+/assets/portraits/c42.webp | 
+/assets/portraits/c50.webp | 
+/assets/portraits/c51.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c56.webp | 
+/assets/portraits/c32.webp | 
+/assets/portraits/c35.webp | 
+/assets/portraits/c30.webp | 
+## 단추 (7)
+에스메랄다 [에스메랄다 인물 보기]
+소피아 [소피아 인물 보기]
+피아나 [피아나 인물 보기]
+하르빈 [하르빈 인물 보기]
+알렉산드라 [알렉산드라 인물 보기]
+사란 [사란 인물 보기]
+시험 안내
+## 링크 (5)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/map/leda/ | World Map ↗
+/team/ | 팀 25인
+
+## 시험 안내 문서 서랍
+### 글 (20)
+뒤로
+시험 안내
+필요한 자격만 바로
+실제 가입 병종·합격한 자격부터 확인.
+목표 시험의 기능·
+명성
+·해금·합격률 확인.
+합격률 100%에서 증서 1장 사용.
+기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용.
+이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다.
+부별 해금
+2부: 상급 성장과 기능 A 준비.
+3부: 최상급 해금, 4구간부터 신장직.
+신장직은 병종마다 동시에 1명입니다.
+최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다.
+알렉산드라 예외
+용도 금액 조건
+천익병중급직 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·
+500G
+. 상급 합격은 전용 탈것 수령 확인까지 보류합니다.
+### 그림 (2)
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+### 단추 (3)
+ [닫기]
+뒤로
+천익병
+### 링크 (0)

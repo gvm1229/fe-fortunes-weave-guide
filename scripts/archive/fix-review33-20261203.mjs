@@ -7,7 +7,7 @@
 // 실행 뒤: node scripts/derive-checklist.mjs → node scripts/refresh-manifest.mjs → npm run verify
 import { readFileSync, writeFileSync } from 'node:fs';
 import { load as cheerio } from 'cheerio';
-import { weeklyModel } from './weekly-training-model.mjs';
+import { weeklyModel } from '../weekly-training-model.mjs';
 const raw = {}; const load = p => { raw[p] = readFileSync(p, 'utf8'); return JSON.parse(raw[p]); };
 const W = (p, v) => { const r = raw[p]; const nl = r.includes('\r\n') ? '\r\n' : '\n'; const ind = /^[[{]\r?\n/.test(r) ? 2 : 0; writeFileSync(p, JSON.stringify(v, null, ind).replace(/\n/g, nl) + (/\n$/.test(r) ? nl : '')); };
 const fail = m => { throw new Error(m); };

@@ -1,0 +1,146 @@
+# dietrich 1부 · 준비 탭
+## 글 (76)
+준비
+가호와 주간 봉사
+크레르
+1
+칼라
+3
+크레르
+3
+주라
+3
+마스
+3
+스미르노스
+3
+아우로라
+마스
+목표 3
+스미르노스
+목표 3
+주라
+목표 3
+칼라
+목표 3
+크레르
+목표 3
+이번 루트: 남은 마스3 → 스미르노스3
+주라 20%
+300
+마스 20%
+300
+마스3·스미르노스2 이상을 목표. 여유가 있으면 스미르노스3까지.
+이번 주 식사
+초기부터
+우술라
+리네
+둘 다 지원 3 · 조건 충족 뒤 다음 조로
+늦은 원격 회복 미리 준비
+소피아
+피아나
+둘 다 지원 3 · 소피아 명성 9를 기다리기 전부터 식사 · 피아나는 명성 7·3,000G 합류 뒤 회복
+회복·비행 준비
+알렉산드라
+둘 다 지원 3 · 피아나 명성 7·3,000G · 알렉산드라 명성 8
+고유 동료 준비
+게이츠
+이오
+게이츠 지원 3·이오 지원 2 · 게이츠는12장 조건·베르트랑 외전 확인
+영입 대기
+단테
+울턴드
+제스터
+다음 루트 먼저 · 카이
+미카엘라
+카이–미카엘라 지원 3이 부족할 때 유용. 두 사람이 식사 명단에 있으면 미리 준비해 카이 5장 영입·한혈마 육성을 늦추지 않음.
+시험 단계
+초급
+Lv 5 · 명성 1
+Beginner License
+↗
+중급
+Lv 20 · 명성 4
+Specialty License
+↗
+상급
+Lv 35 · 명성 8
+Advanced License
+↗
+시험 안내
+장을 넘기기 전
+기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.
+지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.
+달력의 관전·행사·생일과 아직 안 본 선택 장면을 확인합니다. 날짜가 정해진 일정은 본문 체크의 귀환·참가 순서대로 챙기고, 원정은 돌아올 시간을 남겨 진행합니다.
+바로가기
+World Map
+↗
+팀 25인
+## 그림 (17)
+/assets/gods/aurora.png | 
+/assets/gods/mars.png | 
+/assets/gods/smyrnos.png | 
+/assets/gods/jurah.png | 
+/assets/gods/kalla.png | 
+/assets/gods/credna.png | 
+/assets/portraits/c26.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c42.webp | 
+/assets/portraits/c50.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c23.webp | 
+/assets/portraits/c35.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c10.webp | 
+/assets/portraits/c46.webp | 
+/assets/portraits/c13.webp | 
+## 단추 (12)
+우술라 [우술라 인물 보기]
+리네 [리네 인물 보기]
+소피아 [소피아 인물 보기]
+피아나 [피아나 인물 보기]
+알렉산드라 [알렉산드라 인물 보기]
+게이츠 [게이츠 인물 보기]
+이오 [이오 인물 보기]
+단테 [단테 인물 보기]
+울턴드 [울턴드 인물 보기]
+제스터 [제스터 인물 보기]
+미카엘라 [미카엘라 인물 보기]
+시험 안내
+## 링크 (5)
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/map/dietrich/ | World Map ↗
+/team/ | 팀 25인
+
+## 시험 안내 문서 서랍
+### 글 (20)
+뒤로
+시험 안내
+필요한 자격만 바로
+실제 가입 병종·합격한 자격부터 확인.
+목표 시험의 기능·
+명성
+·해금·합격률 확인.
+합격률 100%에서 증서 1장 사용.
+기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용.
+이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다.
+부별 해금
+2부: 상급 성장과 기능 A 준비.
+3부: 최상급 해금, 4구간부터 신장직.
+신장직은 병종마다 동시에 1명입니다.
+최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다.
+알렉산드라 예외
+용도 금액 조건
+천익병중급직 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·
+500G
+. 상급 합격은 전용 탈것 수령 확인까지 보류합니다.
+### 그림 (2)
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+### 단추 (3)
+ [닫기]
+뒤로
+천익병
+### 링크 (0)

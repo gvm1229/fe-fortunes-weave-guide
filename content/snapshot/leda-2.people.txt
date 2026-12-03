@@ -1,0 +1,657 @@
+# leda 2부 · 인물 탭
+## 글 (288)
+인물
+전체
+본대
+선택
+수집
+21명
+시험 안내
+AI용 복사
+레다
+Leda
+↗
+평민
+▲
+▼
+▲
+▲
+▲
+본대
+최종 25인
+1부: 시작 동료
+무우
+Mu
+↗
+평민
+▲
+▲
+▲
+▲
+본대
+최종 25인
+1부: 시작 동료
+시로코
+Sirocco
+↗
+평민
+▲
+▲
+▲
+▲
+▼
+본대
+최종 25인
+1부: 시작 동료
+올림피아
+Olympia
+↗
+주술사
+▼
+▲
+▲
+본대
+최종 25인
+1부: 자동 합류 3장
+카타냐
+Catania
+↗
+평민
+▲
+▲
+▼
+▲
+본대
+최종 25인
+지원
+1
+명성
+2
+그자람
+Guzran
+↗
+투사
+▲
+▲
+▼
+▼
+▲
+본대
+최종 25인
+지원
+1
+명성
+3
+피아나
+Fianna
+↗
+평민
+▼
+▼
+▲
+▲
+▲
+본대
+최종 25인
+지원
+3
+명성
+5
+에스메랄다
+Esmeralda
+↗
+평민
+▼
+▲
+▲
+▼
+▲
+본대
+최종 25인
+지원
+3
+명성
+6
+소피아
+Sofia
+↗
+평민
+▼
+▲
+▲
+본대
+최종 25인
+지원
+3
+명성
+7
+이니오니
+Inyoni
+↗
+아처
+▲
+▲
+▼
+▼
+본대
+최종 25인
+지원
+1
+명성
+7
+하르빈
+Halvin
+↗
+평민
+▼
+▲
+▲
+본대
+지원
+3
+명성
+7
+버커니어
+Buccar
+↗
+평민
+▲
+▲
+▼
+▼
+▲
+▲
+선택
+1부: 시작 동료
+누조
+Nuzzuo
+↗
+로그
+▲
+▲
+▲
+수집
+선더 소드 지참품용 영입
+지원
+3
+명성
+9
+사란
+Sha Lan
+↗
+평민
+▼
+▲
+▲
+▲
+수집
+지원
+3
+명성
+8
+알렉산드라
+Alexandra
+↗
+천익병
+▲
+▲
+▼
+▼
+▲
+수집
+최종 25인
+지원
+3
+명성
+10
+키로이카
+Kiroc
+↗
+사냥병
+▲
+수집
+지원 대화용 영입
+지원
+1
+명성
+4
+로레타
+Loretta
+↗
+평민
+▲
+▲
+▼
+▲
+수집
+최종 25인
+지원 대화용 영입
+지원
+3
+명성
+5
+제스터
+Jester
+↗
+평민
+▲
+▼
+▲
+▲
+수집
+지원 대화용 영입
+지원
+3
+명성
+10
+골라이어스
+Goliath
+↗
+평민
+▲
+▼
+▼
+▲
+▼
+수집
+지원 대화용 영입
+지원
+3
+명성
+10
+울턴드
+Ultand
+↗
+주술사
+▼
+▲
+▲
+▲
+수집
+최종 25인
+던전 회복용 영입
+지원
+3
+명성
+8
+디에고
+Diego
+↗
+평민
+▲
+▲
+▼
+▲
+수집
+지원 대화용 영입
+지원
+3
+명성
+8
+## 그림 (316)
+/yuphas/portraits/leda.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear_bane.png | 창술 약점
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry_boon.png | 보병술 장점
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/mu.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet_boon.png | 격투술 장점
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/sirocco.webp | 
+/yuphas/classes/male/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_boon.png | 흑마술 장점
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority_boon.png | 지휘술 장점
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor_bane.png | 중갑술 약점
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/olympia.webp | 
+/assets/classes/diviner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear_bane.png | 창술 약점
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/catania.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor_bane.png | 중갑술 약점
+/yuphas/icons/skills/flying_boon.png | 비행술 장점
+/yuphas/portraits/guzran.webp | 
+/assets/classes/gladiator.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet_boon.png | 격투술 장점
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic_bane.png | 백마술 약점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry_boon.png | 보병술 장점
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/fianna.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_bane.png | 검술 약점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet_bane.png | 격투술 약점
+/yuphas/icons/skills/black_magic_boon.png | 흑마술 장점
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding_boon.png | 기마술 장점
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/esmeralda.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_bane.png | 검술 약점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor_boon.png | 중갑술 장점
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/sofia.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_bane.png | 도끼술 약점
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/inyoni.webp | 
+/assets/classes/archer.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic_bane.png | 백마술 약점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/halvin.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_bane.png | 도끼술 약점
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding_boon.png | 기마술 장점
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/buccar.webp | 
+/yuphas/classes/male/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic_bane.png | 백마술 약점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding_boon.png | 기마술 장점
+/yuphas/icons/skills/armor_boon.png | 중갑술 장점
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/nuzzuo.webp | 
+/assets/classes/rogue.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet_boon.png | 격투술 장점
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/sha-lan.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_bane.png | 검술 약점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority_boon.png | 지휘술 장점
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/alexandra.webp | 
+/assets/classes/wing-soldier.webp | 
+/yuphas/icons/skills/flying-flat.png | 비행
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe_bane.png | 도끼술 약점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying_boon.png | 비행술 장점
+/yuphas/portraits/kiroc.webp | 
+/assets/classes/hunter.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/loretta.webp | 
+/yuphas/classes/female/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor_bane.png | 중갑술 약점
+/yuphas/icons/skills/flying_boon.png | 비행술 장점
+/yuphas/portraits/jester.webp | 
+/yuphas/classes/male/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_bane.png | 도끼술 약점
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry_boon.png | 보병술 장점
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+/yuphas/portraits/goliath.webp | 
+/yuphas/classes/male/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword.png | 검술
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe_boon.png | 도끼술 장점
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic_bane.png | 백마술 약점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor_boon.png | 중갑술 장점
+/yuphas/icons/skills/flying_bane.png | 비행술 약점
+/yuphas/portraits/ultand.webp | 
+/assets/classes/diviner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_bane.png | 검술 약점
+/yuphas/icons/skills/spear_boon.png | 창술 장점
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow.png | 궁술
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic.png | 흑마술
+/yuphas/icons/skills/white_magic_boon.png | 백마술 장점
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry.png | 보병술
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying_boon.png | 비행술 장점
+/assets/skills/white-magic.webp | 
+/yuphas/portraits/diego.webp | 
+/yuphas/classes/male/commoner.webp | 
+/yuphas/icons/skills/infantry-flat.png | 보병
+/yuphas/icons/skills/sword_boon.png | 검술 장점
+/yuphas/icons/skills/spear.png | 창술
+/yuphas/icons/skills/axe.png | 도끼술
+/yuphas/icons/skills/bow_boon.png | 궁술 장점
+/yuphas/icons/skills/gauntlet.png | 격투술
+/yuphas/icons/skills/black_magic_bane.png | 흑마술 약점
+/yuphas/icons/skills/white_magic.png | 백마술
+/yuphas/icons/skills/authority.png | 지휘술
+/yuphas/icons/skills/infantry_boon.png | 보병술 장점
+/yuphas/icons/skills/riding.png | 기마술
+/yuphas/icons/skills/armor.png | 중갑술
+/yuphas/icons/skills/flying.png | 비행술
+## 단추 (27)
+전체
+본대
+선택
+수집
+시험 안내
+AI용 복사
+레다
+무우
+시로코
+올림피아
+카타냐
+그자람
+피아나
+에스메랄다
+소피아
+이니오니
+하르빈
+버커니어
+누조
+사란
+알렉산드라
+키로이카
+로레타
+제스터
+골라이어스
+울턴드
+디에고
+## 링크 (21)
+https://yuphastemple.com/leda/ | Leda ↗
+https://yuphastemple.com/mu/ | Mu ↗
+https://yuphastemple.com/sirocco/ | Sirocco ↗
+https://yuphastemple.com/olympia/ | Olympia ↗
+https://yuphastemple.com/catania/ | Catania ↗
+https://yuphastemple.com/guzran/ | Guzran ↗
+https://yuphastemple.com/fianna/ | Fianna ↗
+https://yuphastemple.com/esmeralda/ | Esmeralda ↗
+https://yuphastemple.com/sofia/ | Sofia ↗
+https://yuphastemple.com/inyoni/ | Inyoni ↗
+https://yuphastemple.com/halvin/ | Halvin ↗
+https://yuphastemple.com/buccar/ | Buccar ↗
+https://yuphastemple.com/nuzzuo/ | Nuzzuo ↗
+https://yuphastemple.com/sha-lan/ | Sha Lan ↗
+https://yuphastemple.com/alexandra/ | Alexandra ↗
+https://yuphastemple.com/kiroc/ | Kiroc ↗
+https://yuphastemple.com/loretta/ | Loretta ↗
+https://yuphastemple.com/jester/ | Jester ↗
+https://yuphastemple.com/goliath/ | Goliath ↗
+https://yuphastemple.com/ultand/ | Ultand ↗
+https://yuphastemple.com/diego/ | Diego ↗

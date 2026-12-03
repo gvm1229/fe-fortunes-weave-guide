@@ -1,0 +1,169 @@
+// 화면 글 스냅숏(docs/canon-restructure-plan.md 0단계 · 2026-12-04).
+// 빌드 결과(out/)에서 화면마다 보이는 글(빈칸 차이 없이 줄 단위)·그림 경로·단추·링크 목록을 content/snapshot/*.txt로 낸다.
+// 자료를 고치면 바뀐 화면 문장이 git diff로 모두 보이고, 정본 이전 단계마다 옛 결과와 새 결과가 같은지 대조한다.
+//   node scripts/render-text.mjs [--out <out 폴더>]          — content/snapshot/을 새로 쓴다(사라진 화면 파일은 지운다).
+//   node scripts/render-text.mjs --check [--out <out 폴더>]  — 지금 빌드로 만든 결과를 커밋된 content/snapshot/과 비교한다. 다르면 diff를 보이고 실패한다.
+// 범위:
+//   - 정적 HTML(cheerio): 첫 화면, 루트×부 9개 화면의 '할 일' 탭(접힌 장 포함 전체), 팀 화면 '최종 25인' 탭.
+//   - 브라우저(Playwright, 정적 서버): 루트×부 9개의 '인물'·'준비'(+ '시험 안내' 문서 서랍)·'재료와 구매' 탭, 인물 탭의 모든 인물 서랍(접기를 연 상태),
+//     팀 화면 '백마술'·'루트 편성' 탭, 팀 '최종 25인'의 인물 창 25개. 이 부분은 클라이언트에서 그려지므로 정적 HTML에 없다.
+//   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 참고 문서 서랍 전체, 편성안 바꾸기 뒤의 팀 격자.
+//   BROWSER_BASE_URL을 주면 그 서버를 쓰고, 없으면 out 폴더를 직접 띄운다.
+import { load } from 'cheerio';
+import { chromium } from '@playwright/test';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { spawn, spawnSync } from 'node:child_process';
+
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const OUT = arg('--out', '.tmp/complete-preview/out'), CHECK = process.argv.includes('--check');
+const PAGES = Number(arg('--pages', '6')), SNAP = 'content/snapshot', DEST = CHECK ? '.tmp/snapshot-now' : SNAP, PORT = Number(arg('--port', '18766'));
+const SCOPES = [...['theodora', 'leda', 'dietrich', 'cai'].flatMap(r => ['1', '2'].map(p => [r, p])), ['part3', '3']];
+process.env.TEMP = process.env.TMP = resolve('.tmp');
+
+const squash = s => s.replace(/[\s\u00a0\u200b]+/g, ' ').trim();
+const BLOCK = new Set('address article aside blockquote br caption dd details dialog div dl dt fieldset figcaption figure footer form h1 h2 h3 h4 h5 h6 header hgroup hr li main nav ol p pre section summary table tbody thead tfoot tr td th ul'.split(' '));
+
+/** 정적 HTML 한 장: 보이는 글 줄·그림·단추·링크. script·style·template·hidden은 뺀다. */
+function staticPage(file, select = 'body') {
+  const $ = load(readFileSync(file, 'utf8'));
+  $('script,style,noscript,template,[hidden]').remove();
+  const root = $(select).first(), lines = [];
+  let buf = '';
+  const flush = () => { const t = squash(buf); if (t) lines.push(t); buf = ''; };
+  const walk = node => {
+    for (const n of node.children || []) {
+      if (n.type === 'text') buf += n.data;
+      else if (n.type === 'tag') { const block = BLOCK.has(n.name); if (block) flush(); if (n.name !== 'svg') walk(n); if (block) flush(); }
+    }
+  };
+  walk(root.get(0)); flush();
+  const images = root.find('img').map((_, e) => `${$(e).attr('src') || ''} | ${squash($(e).attr('alt') || '')}`).get();
+  const buttons = root.find('button').map((_, e) => button(squash($(e).text()), $(e).attr('aria-label'))).get();
+  const links = root.find('a').map((_, e) => `${$(e).attr('href') || ''} | ${squash($(e).text())}`).get();
+  return { title: squash($('title').first().text()), lines, images, buttons, links };
+}
+const button = (text, label) => label && squash(label) !== text ? `${text} [${squash(label)}]` : text;
+const section = (name, rows) => [`## ${name} (${rows.length})`, ...rows];
+const render = (head, p) => [`# ${head}`, ...(p.title ? [`제목: ${p.title}`] : []), ...section('글', p.lines), ...section('그림', p.images), ...section('단추', p.buttons), ...section('링크', p.links)];
+
+/** 브라우저에서 한 요소의 보이는 글(innerText)·그림·단추·링크. */
+const grab = loc => loc.evaluate(el => {
+  const sq = s => (s || '').replace(/[\s\u00a0\u200b]+/g, ' ').trim();
+  const btn = e => { const t = sq(e.innerText), l = sq(e.getAttribute('aria-label')); return l && l !== t ? `${t} [${l}]` : t; };
+  return {
+    title: '', lines: (el.innerText || '').split('\n').map(sq).filter(Boolean),
+    images: [...el.querySelectorAll('img')].map(i => `${i.getAttribute('src') || ''} | ${sq(i.getAttribute('alt'))}`),
+    buttons: [...el.querySelectorAll('button,[role=button],[role=tab],[role=radio]')].map(btn),
+    links: [...el.querySelectorAll('a')].map(a => `${a.getAttribute('href') || ''} | ${sq(a.innerText)}`),
+  };
+});
+
+async function settle(page) { await page.waitForLoadState('networkidle'); await page.waitForTimeout(300); }
+
+const sub = lines => lines.map(l => l.startsWith('#') ? '#' + l : l);
+const newPage = async browser => (await browser.newContext({ viewport: { width: 1440, height: 900 }, colorScheme: 'dark', reducedMotion: 'reduce' })).newPage();
+const SHEET_CHUNK = 30;
+
+/** 루트×부 하나의 인물·준비·재료 탭. 인물 서랍은 SHEET_CHUNK개씩 나눠 따로 연다(addJob). */
+async function scopeTabs(browser, base, [route, part], out, addJob) {
+  const page = await newPage(browser), url = tab => `${base}/${route}/${part}/?tab=${tab}`;
+  try {
+    await page.goto(url('people')); await page.locator('.people-grid .person-card').first().waitFor(); await settle(page);
+    out.people = render(`${route} ${part}부 · 인물 탭`, await grab(page.locator('main').first()));
+    const names = await page.locator('.people-grid .person-card').evaluateAll(es => es.map(e => e.dataset.person));
+    out.sheets = [[`# ${route} ${part}부 · 인물 서랍 ${names.length}개(접기를 연 상태)`]];
+    for (let from = 0, k = 1; from < names.length; from += SHEET_CHUNK, k++) { const slot = k; addJob(async () => { out.sheets[slot] = await scopeSheets(browser, url('people'), names, from, Math.min(from + SHEET_CHUNK, names.length)); }); }
+    // 다시 읽지 않고 화면 안 탭 단추로 옮긴다(큰 HTML을 다시 받지 않아 빠르다).
+    const view = label => page.getByRole('navigation', { name: '공략 화면' }).getByRole('button', { name: label, exact: true }).click();
+    await view('준비'); await page.locator('.prep-panel').first().waitFor(); await settle(page);
+    const prep = render(`${route} ${part}부 · 준비 탭`, await grab(page.locator('main').first()));
+    const exam = page.getByRole('button', { name: '시험 안내', exact: true });
+    if (await exam.count()) { await exam.first().click(); const d = page.getByRole('dialog'); await d.waitFor(); await page.waitForTimeout(200); prep.push('', ...sub(render('시험 안내 문서 서랍', await grab(d)))); await page.keyboard.press('Escape'); await d.waitFor({ state: 'detached' }); }
+    out.prep = prep;
+    await view('재료와 구매'); await page.getByRole('heading', { name: '재료와 위치' }).or(page.locator('main h2').first()).first().waitFor(); await settle(page);
+    out.materials = render(`${route} ${part}부 · 재료와 구매 탭`, await grab(page.locator('main').first()));
+  } finally { await page.context().close(); }
+}
+
+/** 인물 탭 카드 from~to-1번의 서랍을 차례로 열어(접기를 모두 연 뒤) 읽는다. */
+async function scopeSheets(browser, url, names, from, to) {
+  const page = await newPage(browser), lines = [];
+  try {
+    await page.goto(url); const cards = page.locator('.people-grid .person-card'); await cards.first().waitFor(); await settle(page);
+    for (let i = from; i < to; i++) {
+      const name = await cards.nth(i).getAttribute('data-person');
+      if (name !== names[i]) throw new Error(`인물 카드 순서가 다르다: ${i}번 ${name} ≠ ${names[i]}`);
+      await cards.nth(i).locator('.person-card-open').click();
+      const dialog = page.getByRole('dialog'); await dialog.waitFor(); await page.waitForTimeout(100);
+      for (let k = 0; k < 10; k++) { const closed = dialog.locator('.person-more button[aria-expanded="false"]'); if (!(await closed.count())) break; await closed.first().click(); await page.waitForTimeout(50); }
+      lines.push('', ...sub(render(`${i + 1}. ${name}`, await grab(dialog))));
+      await page.keyboard.press('Escape'); await dialog.waitFor({ state: 'detached' });
+    }
+  } finally { await page.context().close(); }
+  return lines;
+}
+
+async function teamViews(browser, base) {
+  const page = await newPage(browser), out = {};
+  try {
+    await page.goto(`${base}/team/`); await page.locator('.unit-card').first().waitFor(); await settle(page);
+    const cards = page.locator('.unit-card'), n = await cards.count(), sheets = [`# 팀 · 최종 25인 인물 창 ${n}개`];
+    for (let i = 0; i < n; i++) {
+      const label = await cards.nth(i).getAttribute('aria-label');
+      await cards.nth(i).click(); const d = page.getByRole('dialog'); await d.waitFor(); await page.waitForTimeout(100);
+      sheets.push('', ...sub(render(`${i + 1}. ${label}`, await grab(d))));
+      await page.keyboard.press('Escape'); await d.waitFor({ state: 'detached' });
+    }
+    out.sheets = sheets;
+    // 고른 탭은 브라우저 저장소에 남으므로 기본 탭(최종 25인)을 먼저 본 뒤 다른 탭으로 간다.
+    for (const [tab, label] of [['spells', '백마술'], ['routes', '루트 편성']]) {
+      await page.goto(`${base}/team/?tab=${tab}`); await page.locator(`main.team-page[data-tab="${tab}"]`).waitFor(); await settle(page);
+      out[tab] = render(`팀 · ${label} 탭`, await grab(page.locator('main').first()));
+    }
+  } finally { await page.context().close(); }
+  return out;
+}
+
+async function main() {
+  if (!existsSync(join(OUT, 'index.html'))) throw new Error(`${OUT}/index.html이 없다. 먼저 빌드한다(node scripts/release.mjs fast 또는 check).`);
+  const files = new Map();
+  files.set('home', render('첫 화면 /', staticPage(join(OUT, 'index.html'))));
+  for (const [r, p] of SCOPES) files.set(`${r}-${p}.tasks`, render(`${r} ${p}부 · 할 일 탭(정적 HTML, 접힌 장 포함)`, staticPage(join(OUT, r, p, 'index.html'))));
+  files.set('team.final', render('팀 · 최종 25인 탭(정적 HTML)', staticPage(join(OUT, 'team', 'index.html'))));
+
+  let base = process.env.BROWSER_BASE_URL, server;
+  if (!base) {
+    server = spawn(process.execPath, ['scripts/serve-static.mjs', OUT, String(PORT)], { stdio: ['ignore', 'pipe', 'pipe'] });
+    await new Promise((ok, fail) => { server.stdout.on('data', d => String(d).includes('serving') && ok()); server.on('exit', c => fail(new Error(`스냅숏 서버가 뜨지 않았다(포트 ${PORT} 사용 중?) 종료 ${c}`))); });
+    base = `http://localhost:${PORT}`;
+  }
+  const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+  try {
+    // 화면 묶음을 PAGES개씩 동시에 연다. 결과는 정해진 자리에 넣으므로 순서는 실행 순서와 상관없다.
+    const scopes = SCOPES.map(() => ({})), team = {}, jobs = [];
+    const addJob = fn => jobs.push(fn);
+    SCOPES.forEach((s, i) => addJob(() => scopeTabs(browser, base, s, scopes[i], addJob)));
+    addJob(async () => Object.assign(team, await teamViews(browser, base)));
+    let next = 0, running = 0;
+    await Promise.all(Array.from({ length: PAGES }, async () => {
+      for (;;) {
+        if (next < jobs.length) { running++; const id = next, t = Date.now(); try { await jobs[next++](); } finally { running--; if (process.env.RENDER_TIMING) console.error(`작업 ${id} ${((Date.now() - t) / 1000).toFixed(1)}초`); } }
+        else if (running) await new Promise(r => setTimeout(r, 50)); else break;
+      }
+    }));
+    SCOPES.forEach(([r, p], i) => { const v = scopes[i]; v.sheets = v.sheets.flat(); for (const [k, lines] of Object.entries(v)) files.set(`${r}-${p}.${k}`, lines); });
+    for (const [k, lines] of Object.entries(team)) files.set(`team.${k}`, lines);
+  } finally { await browser.close(); server?.kill(); }
+
+  rmSync(DEST, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); mkdirSync(DEST, { recursive: true });
+  for (const [name, lines] of [...files].sort(([a], [b]) => a.localeCompare(b))) writeFileSync(join(DEST, name + '.txt'), lines.join('\n') + '\n');
+  if (!CHECK) { console.log(`스냅숏 ${files.size}개를 ${SNAP}/에 썼다.`); return; }
+  const d = spawnSync('git', ['-c', 'core.quotepath=false', 'diff', '--no-index', '--no-color', '--stat=160', '-U1', SNAP, DEST], { encoding: 'utf8', maxBuffer: 256 << 20 });
+  if (d.status === 0) { console.log(`통과: 화면 글 스냅숏 ${files.size}개가 커밋된 ${SNAP}/과 같다`); return; }
+  const text = (d.stdout || '') + (d.stderr || ''), lines = text.split('\n');
+  console.error(lines.slice(0, 400).join('\n') + (lines.length > 400 ? `\n… (${lines.length - 400}줄 더. 전체: git diff --no-index ${SNAP} ${DEST})` : ''));
+  console.error(`\n실패: 화면 글이 커밋된 스냅숏과 다르다. 일부러 바꾼 것이면 node scripts/render-text.mjs로 ${SNAP}/을 새로 쓰고 diff를 함께 커밋한다.`);
+  process.exit(1);
+}
+await main();

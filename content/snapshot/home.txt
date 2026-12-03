@@ -1,0 +1,47 @@
+# 첫 화면 /
+제목: 만자천홍 · 나의 공략
+## 글 (23)
+만자천홍 개인화 공략
+최종 25명
+루트 진행 순서: 1부 4th · 2부 4th
+카이
+1부0/336
+2부0/36
+이어하기
+루트 진행 순서: 1부 3rd · 2부 3rd
+디트리히
+1부0/440
+2부0/32
+이어하기
+루트 진행 순서: 1부 1st · 2부 1st
+세오도라
+1부0/443
+2부0/32
+이어하기
+루트 진행 순서: 1부 2nd · 2부 2nd
+레다
+1부0/364
+2부0/43
+이어하기
+3부0/240
+## 그림 (12)
+/yuphas/emblems/ribeira-winds.webp | 
+/assets/portraits/pre-timeskip/large/cai.webp | 카이
+/yuphas/emblems/house-lamine.webp | 
+/assets/portraits/pre-timeskip/large/dietrich.webp | 디트리히
+/yuphas/emblems/megairas-beacon.webp | 
+/assets/portraits/pre-timeskip/large/theodora.webp | 세오도라
+/yuphas/emblems/rose-tempest.webp | 
+/assets/portraits/pre-timeskip/large/leda.webp | 레다
+/assets/portraits/post-timeskip/large/cai.png | 카이
+/assets/portraits/post-timeskip/large/dietrich.png | 디트리히
+/assets/portraits/post-timeskip/large/theodora.png | 세오도라
+/assets/portraits/post-timeskip/large/leda.png | 레다
+## 단추 (0)
+## 링크 (6)
+/team/ | 최종 25명
+/cai/1/ | 루트 진행 순서: 1부 4th · 2부 4th카이1부0/3362부0/36이어하기
+/dietrich/1/ | 루트 진행 순서: 1부 3rd · 2부 3rd디트리히1부0/4402부0/32이어하기
+/theodora/1/ | 루트 진행 순서: 1부 1st · 2부 1st세오도라1부0/4432부0/32이어하기
+/leda/1/ | 루트 진행 순서: 1부 2nd · 2부 2nd레다1부0/3642부0/43이어하기
+/part3/3/ | 3부0/240

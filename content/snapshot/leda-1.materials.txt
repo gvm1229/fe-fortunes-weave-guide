@@ -1,0 +1,840 @@
+# leda 1부 · 재료와 구매 탭
+## 글 (667)
+재료와 구매
+재료와 위치
+반짝반짝어
+1마리
+Paradise Fish
+↗
+Map
+↗
+리네 영입
+시인의 비문 사본
+1개
+Monument Verse
+↗
+Map
+↗
+시로코 영입
+성수
+3개
+Pure Water
+↗
+Map
+↗
+키로이카 영입
+철의 활
+디트리히 2개 · 세오도라/레다/카이 3개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+코샬루 가아
+2마리
+Kothar Gar
+↗
+Map
+↗
+대도 영입
+청동 도끼
+2개
+Bronze Axe
+↗
+Map
+↗
+누디누 영입
+철의 검
+3개
+Iron Sword
+↗
+Map
+↗
+로레타 영입
+철의 창
+5개
+Iron Spear
+↗
+Map
+↗
+라이선더 영입
+모래벌레 고기
+3개
+Sandworm Meat
+↗
+Map
+↗
+나타 영입
+거대 고기
+3개
+Giants' Meat
+↗
+Map
+↗
+골라이어스 영입
+글루마오사
+3개
+Glirmosa
+↗
+Map
+↗
+무우 영입
+대추야자
+10개
+Dates
+↗
+Map
+↗
+하르빈 영입
+재계의 검
+1개 보여주기
+Cleansing Blade
+↗
+Map
+↗
+파비오 영입
+선물 상자
+1개
+Gift Box
+↗
+Map
+↗
+울턴드 영입
+환상의 긴지
+1개
+Phantom Ginji
+↗
+Map
+↗
+피터르 영입
+비작의 물방울
+1개
+Scarlet Firedrops
+↗
+Map
+↗
+올림피아 영입
+아우람 로즈
+1개
+Aurum Rose
+↗
+Map
+↗
+올림피아 영입
+푸른 심장
+1개
+Azure Heart
+↗
+Map
+↗
+올림피아 영입
+철의 도끼
+3개
+Iron Axe
+↗
+Map
+↗
+누디누 영입
+구매 계획
+무기
+미니 보우
+Mini Bow
+↗
+우선순위
+reward
+목표
+1자루
+사용자
+레다
+조건
+2장 보스 근처 상자를 주 전투 종료 전에 회수. 1~2칸 보조 활이며 이미 받으면 추가 구매 없음.
+무기
+선더 소드
+Levin Sword
+↗
+우선순위
+now
+목표
+우선2자루·여유 있으면 총3
+사용자
+시로코
+카타냐
+조건
+검
+C
+의 두 주력에게 각1. 교환은6장부터 확인하고 실제 재고가 열릴 때 확보.
+무기
+재계의 검
+Cleansing Blade
+↗
+우선순위
+reward
+목표
+1자루
+사용자
+카타냐
+시로코
+조건
+8장 예선전 시작 지점 근처 금색 반짝임을 직접 회수. 받았으면 추가 구매 안 함.
+무기
+롱 보우
+Longbow
+↗
+우선순위
+now
+목표
+1자루
+사용자
+이니오니
+조건
+레다
+가 춤·노래를 쓰는 턴의 장거리 궁수용.
+궁술
+C
+·
+미보유일 때.
+무기
+독의 활
+Venin Bow
+↗
+우선순위
+conditional
+목표
+1자루
+사용자
+이니오니
+조건
+상태이상용 활이나 수집용1자루가 필요할 때만. 특정 지양 인물의 고유 능력을 전제로 사지 않음.
+무기
+건곤권
+Qiankun Circles
+↗
+우선순위
+conditional
+목표
+1개
+사용자
+무우
+조건
+검
+D
+·
+격투
+C
+표기.
+시작 소지품을 먼저 확인하고 없을 때만1.
+실제 사용 가능 표시 우선.
+무기
+수렵의 활
+Hunter's Bow
+↗
+우선순위
+conditional
+목표
+1자루
+사용자
+이니오니
+조건
+짐승 특효 활이 없고 해당 적을 맡길 때만.
+구매 판단 기준
+장별 골드
+이미 끝낸 항목의 예산은 빼세요.
+1장 · 목표
+0G
+용도 금액 조건
+지출 뒤 여유 0G
+증서 수량은 준비 슬롯입니다. 이미 합격했거나 가진 증서가 있으면 제외하고, 조건·합격률 100%를 갖춘 인물만 시험을 봅니다.
+이야기를 진행하며 받은 돈은 보관한다.
+이 장에서 별도 돈벌이를 강제하지 않는다.
+4장 자유행동부터 다음 표의 적립을 준비한다.
+실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.
+2장 · 목표
+0G
+용도 금액 조건
+지출 뒤 여유 0G
+3장 · 목표
+0G
+용도 금액 조건
+지출 뒤 여유 0G
+4장 · 목표
+8,900G
+용도 금액 조건
+5장
+초급 시험 증서
+3장
+Beginner License
+↗
+적립
+300G × 3
+900G
+이미 합격했거나 증서를 보유한 분은 제외.
+피아나
+영입용
+3,000G
+회복·수리·훈련·교통 여유금
+2,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+재계의 검
+1자루
+Cleansing Blade
+↗
+를 구매하면
++3,000G
+해당할 때만 추가
+확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외.
+지출 뒤 여유 8,900G
+5장 · 목표
+13,400G
+용도 금액 조건
+피아나
+영입용
+3,000G
+초급 시험 증서
+3장
+Beginner License
+↗
+용
+300G × 3
+900G
+이미 합격했거나 증서를 보유한 분은 제외.
+중급 시험 증서
+9장
+Specialty License
+↗
+용
+500G × 9
+4,500G
+이미 합격했거나 증서를 보유한 분은 제외.
+회복·수리·훈련·교통 여유금
+2,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+재계의 검
+1자루
+Cleansing Blade
+↗
+를 구매하면
++3,000G
+해당할 때만 추가
+확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외.
+지출 뒤 여유 5,000G
+6장 · 목표
+6,000G
+용도 금액 조건
+실전
+선더 소드
+2자루
+Levin Sword
+↗
++1 강화용
+500G × 2
+1,000G
+자루당
+뇌석
+2
+Thunderstone
+↗
+·기본
+500G
+. 이미 +1 이상인 자루는 제외.
+회복·수리·훈련·교통 여유금
+2,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+재계의 검
+1자루
+Cleansing Blade
+↗
+를 구매하면
++3,000G
+해당할 때만 추가
+확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외.
+지출 뒤 여유 5,000G
+7장 · 목표
+5,500G
+용도 금액 조건
+중급 시험 증서
+1장
+Specialty License
+↗
+용
+500G × 1
+500G
+이미 합격했거나 증서를 보유한 분은 제외.
+회복·수리·훈련·교통 여유금
+2,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+재계의 검
+1자루
+Cleansing Blade
+↗
+를 구매하면
++3,000G
+해당할 때만 추가
+확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 5,000G
+8장 · 목표
+12,000G
+용도 금액 조건
+상급 시험 증서
+2장
+Advanced License
+↗
+용
+3,000G × 2
+6,000G
+이미 합격했거나 증서를 보유한 분은 제외.
+회복·수리·훈련·교통 여유금
+3,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 6,000G
+9장 · 목표
+13,500G
+용도 금액 조건
+신상품 납품용
+힝가샤
+1개
+Hingosh
+↗
+1,500G
+바이나 오아시스. 이미 보유·납품한 경우 제외.
+상급 시험 증서
+2장
+Advanced License
+↗
+용
+3,000G × 2
+6,000G
+이미 합격했거나 증서를 보유한 분은 제외.
+회복·수리·훈련·교통 여유금
+3,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+이니오니
+영입 적립
+3,000G
+계획 적립금.
+이미 영입·보유했으면 전액 해제.
+철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 6,000G
+10장 · 목표
+9,000G
+용도 금액 조건
+상급 시험 증서
+2장
+Advanced License
+↗
+용
+3,000G × 2
+6,000G
+이미 합격했거나 증서를 보유한 분은 제외.
+회복·수리·훈련·교통 여유금
+3,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 3,000G
+레다
+의
+무희
+시험은 목걸이를 쓴다. 레다 몫의 일반 상급 증서
+3,000G
+를 따로 더하지 않는다.
+11장 · 목표
+13,500G
+용도 금액 조건
+상급 시험 증서
+2장
+Advanced License
+↗
+용
+3,000G × 2
+6,000G
+이미 합격했거나 증서를 보유한 분은 제외.
+누조
+영입용
+철의 활
+3개
+Iron Bow
+↗
+1,500G × 3
+4,500G
+다그시온 기본
+1,500G
+×3개 예산.
+12장에 사면 장 다시 하기 때마다 다시 사야 하므로 11장에 산다.
+이미 보유하면 제외.
+회복·수리·훈련·교통 여유금
+3,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 3,000G
+12장 · 목표
+5,500G
+용도 금액 조건
+알렉산드라
+비탑승 중급 자격용
+500G × 1
+500G
+중급 증서1장 기준. 이미 가진 자격은 무료 변경.
+회복·수리·훈련·교통 여유금
+5,000G
+회복·수리·훈련·이동을 위한 권장 여유금.
+누조
+영입용
+철의 활
+3개
+Iron Bow
+↗
++4,500G
+해당할 때만 추가
+다그시온 기본
+1,500G
+×3개 예산. 이미 보유하면 제외.
+피아나
+가 아직 미영입이면
++3,000G
+해당할 때만 추가지급 전인 경우만 추가.
+롱 보우
+1자루
+Longbow
+↗
+를 사야 하면
++2,000G
+해당할 때만 추가
+현재
+궁술
+C
+담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외.
+표보다 상급 시험1회가 더 필요하면
++3,000G
+해당할 때만 추가
+이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음.
+지출 뒤 여유 5,000G
+## 그림 (95)
+/yuphas/icons/items/fish_rare-v2.png | 
+/yuphas/icons/items/quest_item.png | 
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/fish_common-v2.png | 
+/yuphas/icons/items/axe.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/meat_rare-v2.png | 
+/yuphas/icons/items/meat_rare-v2.png | 
+/yuphas/icons/items/vegetable_uncommon-v2.png | 
+/yuphas/icons/items/vegetable_common-v2.png | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/quest_item.png | 
+/yuphas/icons/items/quest_item.png | 
+/yuphas/icons/items/quest_item.png | 
+/yuphas/icons/items/quest_item.png | 
+/yuphas/icons/items/axe.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c07.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/c19.webp | 
+/assets/portraits/c36.webp | 
+/assets/skills/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/c36.webp | 
+/assets/portraits/c19.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c58.webp | 
+/assets/portraits/c07.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c58.webp | 
+/yuphas/icons/items/gauntlets.webp | 
+/assets/portraits/c21.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c58.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/items/license-basic.png | 
+/assets/portraits/c50.webp | 
+/assets/portraits/c58.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/c50.webp | 
+/assets/items/license-basic.png | 
+/assets/items/license-basic.png | 
+/assets/portraits/c58.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/ore_uncommon-v2.png | 
+/assets/portraits/c58.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/items/license-basic.png | 
+/assets/portraits/c58.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/items/license-advanced.png | 
+/assets/portraits/c58.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/vegetable_rare-v2.png | 
+/assets/items/license-advanced.png | 
+/assets/portraits/c58.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/items/license-advanced.png | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c07.webp | 
+/assets/classes/dancer.webp | 
+/assets/items/license-advanced.png | 
+/assets/portraits/c57.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c57.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+## 단추 (0)
+## 링크 (73)
+https://yuphastemple.com/?item=paradise-fish | Paradise Fish ↗
+https://yuphastemple.com/map/leda/?q=Paradise%20Fish | Map ↗
+https://yuphastemple.com/?item=monument-verse | Monument Verse ↗
+https://yuphastemple.com/map/leda/?q=Monument%20Verse | Map ↗
+https://yuphastemple.com/?item=pure-water | Pure Water ↗
+https://yuphastemple.com/map/leda/?q=Pure%20Water | Map ↗
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Bow | Map ↗
+https://yuphastemple.com/?item=kothar-gar | Kothar Gar ↗
+https://yuphastemple.com/map/leda/?q=Kothar%20Gar | Map ↗
+https://yuphastemple.com/?item=bronze-axe | Bronze Axe ↗
+https://yuphastemple.com/map/leda/?q=Bronze%20Axe | Map ↗
+https://yuphastemple.com/?item=iron-sword | Iron Sword ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Sword | Map ↗
+https://yuphastemple.com/?item=iron-spear | Iron Spear ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Spear | Map ↗
+https://yuphastemple.com/?item=sandworm-meat | Sandworm Meat ↗
+https://yuphastemple.com/map/leda/?q=Sandworm%20Meat | Map ↗
+https://yuphastemple.com/?item=giants-meat | Giants' Meat ↗
+https://yuphastemple.com/map/leda/?q=Giants'%20Meat | Map ↗
+https://yuphastemple.com/?item=glirmosa | Glirmosa ↗
+https://yuphastemple.com/map/leda/?q=Glirmosa | Map ↗
+https://yuphastemple.com/?item=dates | Dates ↗
+https://yuphastemple.com/map/leda/?q=Dates | Map ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/map/leda/?q=Cleansing%20Blade | Map ↗
+https://yuphastemple.com/?item=gift-box | Gift Box ↗
+https://yuphastemple.com/map/leda/?q=Gift%20Box | Map ↗
+https://yuphastemple.com/?item=phantom-ginji | Phantom Ginji ↗
+https://yuphastemple.com/map/leda/?q=Phantom%20Ginji | Map ↗
+https://yuphastemple.com/?item=scarlet-firedrops | Scarlet Firedrops ↗
+https://yuphastemple.com/map/leda/?q=Scarlet%20Firedrops | Map ↗
+https://yuphastemple.com/?item=aurum-rose | Aurum Rose ↗
+https://yuphastemple.com/map/leda/?q=Aurum%20Rose | Map ↗
+https://yuphastemple.com/?item=azure-heart | Azure Heart ↗
+https://yuphastemple.com/map/leda/?q=Azure%20Heart | Map ↗
+https://yuphastemple.com/?item=iron-axe | Iron Axe ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Axe | Map ↗
+https://yuphastemple.com/?item=mini-bow | Mini Bow ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=venin-bow | Venin Bow ↗
+https://yuphastemple.com/?item=qiankun-circles | Qiankun Circles ↗
+https://yuphastemple.com/?item=hunters-bow | Hunter's Bow ↗
+https://yuphastemple.com/?item=levin-sword | 
+https://yuphastemple.com/?item=levin-sword | 
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/?item=beginner-license | Beginner License ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=thunderstone | Thunderstone ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/?item=specialty-license | Specialty License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=hingosh | Hingosh ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=advanced-license | Advanced License ↗
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/?item=longbow | Longbow ↗

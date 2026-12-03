@@ -1,0 +1,301 @@
+# part3 3부 · 재료와 구매 탭
+## 글 (256)
+재료와 구매
+재료와 위치
+이 부의 입수·귀환·기한은 할 일의 본문 체크를 따르세요. 1부 영입 재료는 1부 화면에서 확인할 수 있습니다.
+구매 계획
+구매 판단 기준
+장별 골드
+이미 끝낸 항목의 예산은 빼세요.
+1장 · 목표
+58,000G
+용도 금액 조건
+최상급 시험6회분 적립
+8,000G × 6
+48,000G
+1회
+8,000G
+. 이미 마친 목표 시험과 보유 증서를 빼고 필요한 만큼만1~2구간에 마련한다.
+초기
+재건자재
+10개
+Building Materials
+↗
+준비용
+500G × 10
+5,000G
+기본
+500G
+×10개분의 시작 예산.
+모든 지역 복구 총액이 아니다.
+가진 자재는 제외.
+회복·수리·훈련·교통 여유금
+5,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 53,000G
+증서 수량은 준비 슬롯입니다. 이미 합격했거나 가진 증서가 있으면 제외하고, 조건·합격률 100%를 갖춘 인물만 시험을 봅니다.
+티아라
+무희
+는 목걸이 이전으로 준비.
+일반 최상급
+8,000G
+증서로 계산하지 않음.
+최종 25명의 미합격 시험은 남은 자격·증서에 맞춰 순차 준비하며6회분을 모든 인원의 총비용으로 보지 않음.
+2장 · 목표
+53,000G
+용도 금액 조건
+최상급 시험6회분 준비용
+8,000G × 6
+48,000G
+1회
+8,000G
+. 이미 마친 목표 시험과 보유 증서를 빼고 필요한 만큼만1~2구간에 마련한다.
+회복·수리·훈련·교통 여유금
+5,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 5,000G
+3장 · 목표
+7,000G
+용도 금액 조건
+추가
+선더 소드
+1자루
+Levin Sword
+↗
++1→+3 강화용
+2,000G
+무료+3와 기존 강화 상태부터 확인. +2에서 올리면
+1,000G
+, 이미+3이면
+0G
+.
+회복·수리·훈련·교통 여유금
+5,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+활 인물
+보우 나이트
+2단계 시험(1명당)
++8,000G
+해당할 때만 추가
+마스터 아치
+뒤
+보우 나이트
+로 바꾸는
+피터르
+·
+로레타
+·
+릴리안
+은 1명당 최상급 증서가 1장 더 든다(1장
+8,000G
+, 3명이면
+24,000G
+).
+1구간의 6회분 적립은 전원 총액이 아니라 우선 확보액이라 이 증서는 따로 센다.
+마스터 아치를 건너뛰면 필요 없다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 5,000G
+4장 · 목표
+5,000G
+용도 금액 조건
+회복·수리·훈련·교통 여유금
+5,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 5,000G
+신장직은 전용 시험 아이템을 사용한다. 일반 최상급 증서
+8,000G
+를 신장직마다 또 더하지 않는다.
+5장 · 목표
+10,000G
+용도 금액 조건
+회복·수리·훈련·교통 여유금
+10,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 10,000G
+6장 · 목표
+10,000G
+용도 금액 조건
+회복·수리·훈련·교통 여유금
+10,000G
+추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
+최상급 시험1회가 더 필요하면
++8,000G
+해당할 때만 추가
+이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
+항구
+선더 소드
+Levin Sword
+↗
++2를 추가 구입·+3 강화하면
++8,000G
+해당할 때만 추가
+기본
+7,000G
+구입+
+1,000G
+강화. 반입 검·무료 상자로 두 자루가 있으면 구매 생략.
+재건자재
+Building Materials
+↗
+가 추가로 필요하면
++500G
+해당할 때만 추가
+기본1개당 가격. 필요한 실제 수량만큼 추가.
+지출 뒤 여유 10,000G
+## 그림 (24)
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/portraits/c09.webp | 
+/assets/portraits/c45.webp | 
+/assets/portraits/c16.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/building_materials.png | 
+## 단추 (0)
+## 링크 (16)
+https://yuphastemple.com/?item=levin-sword | 
+https://yuphastemple.com/?item=levin-sword | 
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=building-materials | Building Materials ↗
