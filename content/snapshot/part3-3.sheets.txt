@@ -20702,7 +20702,7 @@ B
 이미 확보한 자격·기능 같은 시험과 훈련을 반복하지 않습니다
 멈출 때
 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단
-보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류
+보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류
 시험 조건·시기별 계획
 성천익병 시험
 최상급직 · 권장 Lv45 · 필수
@@ -24402,7 +24402,7 @@ B
 이미 확보한 자격·기능 같은 시험과 훈련을 반복하지 않습니다
 멈출 때
 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단
-보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류
+보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류
 시험 조건·시기별 계획
 성천익병 시험
 최상급직 · 권장 Lv45 · 필수
@@ -27104,7 +27104,7 @@ B
 멈출 때
 3부 비교·융합용 자료로 사용
 선택한 최종 인물만 계속 육성,판별 중복 육성 없음
-보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류
+보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류
 시험 조건·시기별 계획
 성천익병 시험
 최상급직 · 권장 Lv45 · 필수
@@ -30676,7 +30676,7 @@ B
 이미 확보한 자격·기능 같은 시험과 훈련을 반복하지 않습니다
 멈출 때
 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단
-보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류
+보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류
 시험 조건·시기별 계획
 성천익병 시험
 최상급직 · 권장 Lv45 · 필수
@@ -44915,7 +44915,7 @@ https://yuphastemple.com/yang-jie/liked-gifts/?item=cheese-coated-crayfish | Che
 https://yuphastemple.com/yang-jie/supports/ | Yang Jie · Supports ↗
 
 ## 61. 키로이카
-### 글 (515)
+### 글 (516)
 키로이카
 키로이카
 Kiroc
@@ -45092,6 +45092,7 @@ Kiroc · Builder
 ↗
 영입 이유 1·2부
 레다
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -47695,7 +47696,7 @@ https://yuphastemple.com/dadao/liked-gifts/?item=coffee-berry-paste | Coffee-Ber
 https://yuphastemple.com/dadao/supports/ | Dadao · Supports ↗
 
 ## 65. 로레타
-### 글 (527)
+### 글 (528)
 로레타
 로레타
 Loretta
@@ -47876,6 +47877,7 @@ Loretta · Builder
 ↗
 영입 이유 1·2부
 레다
+루트
 지원
 대화용 영입 · 3부 능력 융합 후보
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -52387,7 +52389,7 @@ https://yuphastemple.com/lysander/liked-gifts/?item=charred-fish-grill | Charred
 https://yuphastemple.com/lysander/supports/ | Lysander · Supports ↗
 
 ## 73. 녹투라
-### 글 (325)
+### 글 (326)
 녹투라
 녹투라
 Noctula
@@ -52569,6 +52571,7 @@ Noctula · Builder
 ↗
 영입 이유 1·2부
 디트리히
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -57007,7 +57010,7 @@ https://yuphastemple.com/ultand/liked-gifts/?item=coffee-berry-paste | Coffee-Be
 https://yuphastemple.com/ultand/supports/ | Ultand · Supports ↗
 
 ## 80. 무우
-### 글 (803)
+### 글 (804)
 무우
 무우
 Mu
@@ -57188,6 +57191,7 @@ Mu · Builder
 ↗
 영입 이유 1·2부
 디트리히
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -58170,7 +58174,7 @@ https://yuphastemple.com/mu/liked-gifts/?item=charred-fish-grill | Charred Fish 
 https://yuphastemple.com/mu/supports/ | Mu · Supports ↗
 
 ## 81. 무우
-### 글 (803)
+### 글 (804)
 무우
 무우
 Mu
@@ -58351,6 +58355,7 @@ Mu · Builder
 ↗
 영입 이유 1·2부
 카이
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -60578,7 +60583,7 @@ https://yuphastemple.com/seteth/liked-gifts/?item=sweet-and-sour-stick-bugs | Sw
 https://yuphastemple.com/seteth/supports/ | Seteth · Supports ↗
 
 ## 84. 피아나
-### 글 (607)
+### 글 (608)
 피아나
 피아나
 Fianna
@@ -60760,6 +60765,7 @@ Fianna · Builder
 ↗
 영입 이유 1·2부
 세오도라
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -62844,7 +62850,7 @@ https://yuphastemple.com/majide/liked-gifts/?item=cheese-coated-crayfish | Chees
 https://yuphastemple.com/majide/supports/ | Majide · Supports ↗
 
 ## 87. 피터르
-### 글 (628)
+### 글 (629)
 피터르
 피터르
 Peter
@@ -63024,6 +63030,7 @@ Peter · Builder
 ↗
 영입 이유 1·2부
 디트리히
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)
@@ -65878,7 +65885,7 @@ https://yuphastemple.com/halvin/liked-gifts/?item=charred-fish-grill | Charred F
 https://yuphastemple.com/halvin/supports/ | Halvin · Supports ↗
 
 ## 91. 페페
-### 글 (509)
+### 글 (510)
 페페
 페페
 Peppe
@@ -66058,6 +66065,7 @@ Peppe · Builder
 ↗
 영입 이유 1·2부
 카이
+루트
 지원
 대화용 영입
 합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)

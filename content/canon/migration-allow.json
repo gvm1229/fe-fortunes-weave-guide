@@ -105,7 +105,7 @@
       "path": "content/data/training-priorities.json#cai.카이.1.goals[2].when",
       "before": "1부 바딩거 전",
       "after": "더 캐벌리어 시험 전",
-      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+      "reason": "전차병 전 경로의 병종 시험 기한을 최종 병종 시험 전으로 대체(낡은 참조). 화면은 전부터 이 기한을 최종 병종 시험 전으로 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
     },
     {
       "path": "content/data/training-priorities.json#cai.카이.1.goals[3].why",
@@ -177,7 +177,7 @@
       "path": "content/data/training-priorities.json#cai.세테스.1.goals[2].when",
       "before": "1부 바딩거 시험 전",
       "after": "오리할디아 시험 전",
-      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+      "reason": "전차병 전 경로의 병종 시험 기한을 최종 병종 시험 전으로 대체(낡은 참조). 화면은 전부터 이 기한을 최종 병종 시험 전으로 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
     },
     {
       "path": "content/data/training-priorities.json#cai.세테스.1.goals[2].why",
@@ -195,7 +195,7 @@
       "path": "content/data/training-priorities.json#cai.세테스.2.goals[1].when",
       "before": "1부 바딩거 시험 전",
       "after": "오리할디아 시험 전",
-      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+      "reason": "전차병 전 경로의 병종 시험 기한을 최종 병종 시험 전으로 대체(낡은 참조). 화면은 전부터 이 기한을 최종 병종 시험 전으로 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
     },
     {
       "path": "content/data/training-priorities.json#cai.세테스.2.goals[1].why",
@@ -213,7 +213,7 @@
       "path": "content/data/training-priorities.json#cai.세테스.3.goals[1].when",
       "before": "1부 바딩거 시험 전",
       "after": "오리할디아 시험 전",
-      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+      "reason": "전차병 전 경로의 병종 시험 기한을 최종 병종 시험 전으로 대체(낡은 참조). 화면은 전부터 이 기한을 최종 병종 시험 전으로 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
     },
     {
       "path": "content/data/training-priorities.json#cai.세테스.3.goals[1].why",
@@ -786,7 +786,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -833,9 +833,9 @@
     {
       "path": "content/snapshot/cai-1.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -863,7 +863,7 @@
       "before": "### 글 (497)",
       "after": "### 글 (498)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -912,7 +912,7 @@
       "before": "### 글 (509)",
       "after": "### 글 (510)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -933,7 +933,7 @@
       "before": "### 글 (446)",
       "after": "### 글 (447)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -968,7 +968,7 @@
       "before": "### 글 (512)",
       "after": "### 글 (513)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-1.sheets.txt",
@@ -1001,16 +1001,16 @@
     {
       "path": "content/snapshot/cai-2.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
@@ -1059,7 +1059,7 @@
       "before": "### 글 (497)",
       "after": "### 글 (498)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
@@ -1101,7 +1101,7 @@
       "before": "### 글 (509)",
       "after": "### 글 (510)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
@@ -1115,7 +1115,7 @@
       "before": "### 글 (446)",
       "after": "### 글 (447)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
@@ -1150,7 +1150,7 @@
       "before": "### 글 (512)",
       "after": "### 글 (513)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/cai-2.sheets.txt",
@@ -1197,9 +1197,9 @@
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1255,7 +1255,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1290,7 +1290,7 @@
       "before": "### 글 (506)",
       "after": "### 글 (509)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1378,10 +1378,10 @@
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
-      "before": "### 글 (421)",
+      "before": null,
       "after": "### 글 (424)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1400,9 +1400,9 @@
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
       "before": "### 글 (418)",
-      "after": "### 글 (421)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1416,7 +1416,7 @@
       "before": "### 글 (377)",
       "after": "### 글 (378)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1430,7 +1430,7 @@
       "before": "### 글 (326)",
       "after": "### 글 (327)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1444,7 +1444,7 @@
       "before": "### 글 (806)",
       "after": "### 글 (807)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1486,7 +1486,7 @@
       "before": "### 글 (491)",
       "after": "### 글 (492)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1507,7 +1507,7 @@
       "before": "### 글 (538)",
       "after": "### 글 (539)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1521,7 +1521,7 @@
       "before": "### 글 (541)",
       "after": "### 글 (542)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-1.sheets.txt",
@@ -1554,9 +1554,9 @@
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1577,7 +1577,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1612,7 +1612,7 @@
       "before": "### 글 (506)",
       "after": "### 글 (509)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1700,10 +1700,10 @@
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
-      "before": "### 글 (421)",
+      "before": null,
       "after": "### 글 (424)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1715,9 +1715,9 @@
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
       "before": "### 글 (418)",
-      "after": "### 글 (421)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1731,7 +1731,7 @@
       "before": "### 글 (377)",
       "after": "### 글 (378)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1745,7 +1745,7 @@
       "before": "### 글 (326)",
       "after": "### 글 (327)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1759,7 +1759,7 @@
       "before": "### 글 (806)",
       "after": "### 글 (807)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1780,7 +1780,7 @@
       "before": "### 글 (491)",
       "after": "### 글 (492)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1794,7 +1794,7 @@
       "before": "### 글 (538)",
       "after": "### 글 (539)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1808,7 +1808,7 @@
       "before": "### 글 (541)",
       "after": "### 글 (542)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/dietrich-2.sheets.txt",
@@ -1878,7 +1878,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-1.sheets.txt",
@@ -1939,16 +1939,16 @@
     {
       "path": "content/snapshot/leda-1.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/leda-1.sheets.txt",
       "before": "### 글 (514)",
       "after": "### 글 (515)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-1.sheets.txt",
@@ -1997,7 +1997,7 @@
       "before": "### 글 (528)",
       "after": "### 글 (530)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-1.sheets.txt",
@@ -2060,7 +2060,7 @@
       "before": "### 글 (382)",
       "after": "### 글 (384)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-1.sheets.txt",
@@ -2137,7 +2137,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-2.sheets.txt",
@@ -2177,16 +2177,16 @@
     {
       "path": "content/snapshot/leda-2.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/leda-2.sheets.txt",
       "before": "### 글 (514)",
       "after": "### 글 (515)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-2.sheets.txt",
@@ -2228,7 +2228,7 @@
       "before": "### 글 (528)",
       "after": "### 글 (530)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-2.sheets.txt",
@@ -2291,7 +2291,7 @@
       "before": "### 글 (382)",
       "after": "### 글 (384)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/leda-2.sheets.txt",
@@ -2352,9 +2352,9 @@
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 4,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2375,7 +2375,7 @@
       "before": "### 글 (465)",
       "after": "### 글 (466)",
       "count": 4,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2410,7 +2410,7 @@
       "before": "### 글 (505)",
       "after": "### 글 (508)",
       "count": 2,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2456,6 +2456,13 @@
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (515)",
+      "after": "### 글 (516)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
       "before": "영입 이유 1·2부에",
       "after": "영입 이유 1·2부",
       "count": 8,
@@ -2464,9 +2471,9 @@
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "에서",
-      "after": null,
+      "after": "루트",
       "count": 8,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 M1: 영입만 카드 3부 이유 \"1·2부 <루트> 루트 지원 대화용 영입\"(루트 이름이 인물 이름과 같아 \"루트\"를 붙임, 이름은 얼굴 배지로 따로 그려져 \"루트\"가 한 줄)"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2480,14 +2487,14 @@
       "before": "### 글 (498)",
       "after": "### 글 (501)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
-      "before": "### 글 (396)",
+      "before": null,
       "after": "### 글 (399)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2501,7 +2508,7 @@
       "before": "### 글 (540)",
       "after": "### 글 (542)",
       "count": 2,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2526,6 +2533,13 @@
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (527)",
+      "after": "### 글 (528)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
       "before": "대화를 보려고 영입한 동료입니다. 3부 능력 융합 후보이기도 합니다.",
       "after": "대화용 영입 · 3부 능력 융합 후보",
       "count": 1,
@@ -2536,14 +2550,14 @@
       "before": "### 글 (393)",
       "after": "### 글 (395)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (381)",
       "after": "### 글 (383)",
       "count": 2,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2571,14 +2585,14 @@
       "before": "### 글 (359)",
       "after": "### 글 (361)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
-      "before": "### 글 (420)",
+      "before": null,
       "after": "### 글 (423)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2592,7 +2606,7 @@
       "before": "### 글 (445)",
       "after": "### 글 (448)",
       "count": 3,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2604,9 +2618,9 @@
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (417)",
-      "after": "### 글 (420)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2620,14 +2634,21 @@
       "before": "### 글 (382)",
       "after": "### 글 (384)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (325)",
+      "after": "### 글 (326)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (512)",
       "after": "### 글 (516)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2662,14 +2683,14 @@
       "before": "### 글 (539)",
       "after": "### 글 (541)",
       "count": 2,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (620)",
       "after": "### 글 (622)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2687,17 +2708,31 @@
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (803)",
+      "after": "### 글 (804)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (492)",
-      "after": "### 글 (494)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (394)",
-      "after": "### 글 (396)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (607)",
+      "after": "### 글 (608)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2711,7 +2746,7 @@
       "before": "### 글 (470)",
       "after": "### 글 (473)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2722,31 +2757,45 @@
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
-      "before": "### 글 (459)",
-      "after": "### 글 (461)",
+      "before": "### 글 (628)",
+      "after": "### 글 (629)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
-      "before": "### 글 (494)",
+      "before": "### 글 (459)",
+      "after": "### 글 (461)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
       "after": "### 글 (496)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (509)",
+      "after": "### 글 (510)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (374)",
       "after": "### 글 (376)",
       "count": 2,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
       "before": "### 글 (750)",
       "after": "### 글 (752)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/part3-3.sheets.txt",
@@ -2821,9 +2870,9 @@
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -2844,7 +2893,7 @@
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -2886,7 +2935,7 @@
       "before": "### 글 (399)",
       "after": "### 글 (400)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -2933,9 +2982,9 @@
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
       "before": "### 글 (541)",
-      "after": "### 글 (542)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -3002,10 +3051,10 @@
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
-      "before": "### 글 (542)",
+      "before": null,
       "after": "### 글 (543)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -3040,7 +3089,7 @@
       "before": "### 글 (608)",
       "after": "### 글 (609)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -3061,7 +3110,7 @@
       "before": "### 글 (504)",
       "after": "### 글 (505)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -3075,7 +3124,7 @@
       "before": "### 글 (471)",
       "after": "### 글 (474)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -3157,16 +3206,16 @@
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
       "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
-      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 루트에서 보존하는 기준 동료의 상급 시험 합격 보류",
       "count": 1,
-      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+      "reason": "Fable 검토 L1: 알렉산드라 보존 주의의 루트를 고정하지 않고 그 사본의 본 루트(baseRoute, 네 사본 모두 세오도라)에서 만든 \"<루트> 루트에서 보존하는 기준 동료\""
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
       "before": "### 글 (464)",
       "after": "### 글 (465)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3201,7 +3250,7 @@
       "before": "### 글 (399)",
       "after": "### 글 (400)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3241,9 +3290,9 @@
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
       "before": "### 글 (541)",
-      "after": "### 글 (542)",
+      "after": null,
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3296,10 +3345,10 @@
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
-      "before": "### 글 (542)",
+      "before": null,
       "after": "### 글 (543)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3313,7 +3362,7 @@
       "before": "### 글 (608)",
       "after": "### 글 (609)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3327,7 +3376,7 @@
       "before": "### 글 (504)",
       "after": "### 글 (505)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3341,7 +3390,7 @@
       "before": "### 글 (471)",
       "after": "### 글 (474)",
       "count": 1,
-      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 틀 문장 바뀜으로 달라짐"
     },
     {
       "path": "content/snapshot/theodora-2.sheets.txt",
@@ -3392,5 +3441,6 @@
       "count": 1,
       "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
     }
-  ]
+  ],
+  "snapshotBase": "f6c8598"
 }

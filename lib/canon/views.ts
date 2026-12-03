@@ -90,7 +90,8 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
   const characterReason = (name: string, r: string) => copy.routeReasons[`${r}:${name}`] || copy.reasons[name] || '';
   const tags = (rec: unknown) => { const g = (rec && typeof rec === 'object' ? rec : {}) as { sup?: string | number; fame?: string | number }; return { sup: g.sup, fame: g.fame }; };
   const finish = (base: Omit<PersonView, 'summary' | 'detail' | 'data' | 'recruitment'>, d: PersonData, readiness: unknown, goal: unknown, recruitment: unknown, gateList: Gate[], joinPlan?: string): PersonView => {
-    const summary = personSummary({ name: base.name, badge: base.badge, joinLabel: base.joinLabel, joinPlan, readiness, goal, data: d, reason: characterReason(base.name, base.route) }, part);
+    const baseRoute = readiness && typeof readiness === 'object' ? (readiness as { baseRoute?: unknown }).baseRoute : undefined;
+    const summary = personSummary({ name: base.name, baseRouteKo: typeof baseRoute === 'string' ? ROUTE_KO[baseRoute] : undefined, badge: base.badge, joinLabel: base.joinLabel, joinPlan, readiness, goal, data: d, reason: characterReason(base.name, base.route) }, part);
     const detail = personDetail({ data: d, readiness, goal, gates: gateList, recruitment }, part, [summary.reason, summary.join, summary.battle, ...summary.goals, ...summary.stop, ...summary.caution], classes);
     return { ...base, recruitment: tags(recruitment), summary, detail, data: { avoid: d.avoid, finalClasses: d.finalClasses, next: d.next, skills: d.skills } };
   };

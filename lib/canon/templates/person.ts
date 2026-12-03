@@ -13,7 +13,7 @@ export type PersonData = {
 };
 export type ClassInfo = { file: string; tier: string; slug?: string; weapons?: string[]; traits?: string[] };
 type Obj = Record<string, unknown>;
-export type SummaryInput = { name: string; badge?: string; joinLabel?: string; joinPlan?: string; readiness: unknown; goal: unknown; data: PersonData; reason: string };
+export type SummaryInput = { name: string; baseRouteKo?: string; badge?: string; joinLabel?: string; joinPlan?: string; readiness: unknown; goal: unknown; data: PersonData; reason: string };
 export type Summary = { reason: string; join: string; battle: string; goals: string[]; stop: string[]; caution: string[] };
 export type DetailPair = { title: string; lines: string[] };
 
@@ -53,9 +53,10 @@ export const PHRASES = {
   joinUnknown: '실제 영입 조건·합류 여부 게임에서 확인',
   stopRecruitOnly: '출격·훈련·시험 투자 없음',
   stopDefault: '실제 출격 계획이 없으면 추가 육성 중단',
-  cautionAlexandra: '전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류',
   cautionIo: '전용 말 보존 · 첫 반입은 비탑승',
 } as const;
+/** 알렉산드라 보존 주의. 기준 동료는 그 인물 사본의 본 루트(baseRoute)에서 보존한다(Fable 검토 L1: 루트 이름을 고정하지 않는다). baseRouteKo = 본 루트 이름. */
+export const cautionAlexandra = (baseRouteKo?: string) => `전용 탈것 보존 · 첫 반입은 비탑승 · ${baseRouteKo ? `${baseRouteKo} 루트에서 보존하는 ` : ''}기준 동료의 상급 시험 합격 보류`;
 /** 권장 합류 장 안내. */
 export const joinChapter = (chapter: unknown) => `${chapter}장 영입 권장 · 실제 합류는 게임에서 확인`;
 /** 영입만 카드(recruit-only-cards)의 합류 안내. */
@@ -63,7 +64,7 @@ export const joinFromTasks = (chapter: string) => `할 일 목록 ${chapter} 영
 /** 영입만 카드의 영입 이유. 3부 화면은 3부 대화를, 1·2부 화면은 그 루트의 1·2부 대화를 먼저(검토 11 L4). */
 export function recruitOnlyReason(c: { dungeon: boolean; merge: boolean; pairs: string[]; pairs3: string[]; part: string; routeKo: string }): string {
   const later = c.pairs3.length ? `3부 지원 대화용 영입: ${c.pairs3.join(', ')}` : '';
-  const talks = c.part === '3' ? (later || `1·2부 ${c.routeKo} 지원 대화용 영입`) : c.pairs.length ? `이 루트 지원 대화용 영입: ${c.pairs.join(', ')}` : ['이 루트 1·2부 지원 대화 없음', later].filter(Boolean).join(' · ');
+  const talks = c.part === '3' ? (later || `1·2부 ${c.routeKo} 루트 지원 대화용 영입`) : c.pairs.length ? `이 루트 지원 대화용 영입: ${c.pairs.join(', ')}` : ['이 루트 1·2부 지원 대화 없음', later].filter(Boolean).join(' · ');
   return [c.dungeon && '던전 반복 전투의 매 전투 상시 회복용 영입', talks, c.merge && '3부 능력 융합 후보'].filter(Boolean).join(' · ');
 }
 
@@ -87,7 +88,7 @@ export function personSummary(p: SummaryInput, part: string): Summary {
     join: part !== '1' ? PHRASES.joinLater : p.joinLabel ? p.joinLabel : p.joinPlan ? p.joinPlan : chapter ? joinChapter(chapter) : PHRASES.joinUnknown,
     battle, goals,
     stop: blocked ? [PHRASES.stopRecruitOnly] : plainCharacterText(proseDots(stops?.[part]) || PHRASES.stopDefault).split(' · ').filter(Boolean),
-    caution: p.name === '알렉산드라' ? [PHRASES.cautionAlexandra] : p.name === '이오' ? [PHRASES.cautionIo] : [],
+    caution: p.name === '알렉산드라' ? [cautionAlexandra(p.baseRouteKo)] : p.name === '이오' ? [PHRASES.cautionIo] : [],
   };
 }
 
