@@ -217,7 +217,8 @@ try {
       assert.ok(g.length > 5, `[U26] ${r} 인물 카드 수`); const miss = g.filter(x => !x.c).map(x => x.n); assert.deepEqual(miss, [], `[U26] ${r} 싼 선물 없는 인물`);
       // [U42] 누조 서랍은 '영입만·투자 없음'으로 보이고, 전력·실전 주력 같은 말이 없다(접기를 펼쳐도).
       const nz = (await eachPersonSheet(p, async d => { for (let i = 0; i < 6 && await d.locator('.person-more button[aria-expanded=false]').count(); i++) await d.locator('.person-more button[aria-expanded=false]').first().click(); return d.innerText(); }, ['누조']))[0] || null;
-      if (nz) { assert.ok(/투자하지 않습니다/.test(nz), `[U42] ${r} 누조 카드 투자 없음 표시`); assert.ok(!/활 전력|실전 주력/.test(nz), `[U42] ${r} 누조 카드에 전력 문구`); } }
+      if (nz) { // 2026-12-04 [U91]: 멈출 때 문장이 명사형 "출격·훈련·시험 투자 없음"(lib/canon/templates/person.ts PHRASES.stopRecruitOnly).
+        assert.ok(/출격·훈련·시험 투자 없음/.test(nz), `[U42] ${r} 누조 카드 투자 없음 표시`); assert.ok(!/활 전력|실전 주력/.test(nz), `[U42] ${r} 누조 카드에 전력 문구`); } }
     await ctx.close(); }
   // [U10] 장의 마지막 항목을 체크하면 색종이가 터진다(움직임 줄이기가 아닐 때). 새 브라우저 저장소에서만 누른다.
   { const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'no-preference' }), p = await ctx.newPage();

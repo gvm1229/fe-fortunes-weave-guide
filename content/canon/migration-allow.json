@@ -1,0 +1,3396 @@
+{
+  "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). regen = 루트판에서 다시 만든 옛 파일이 지금 파일과 다른 곳(scripts/canon-builds-check.mjs가 정확히 같은지 본다). snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, git HEAD와 비교). 다음 단계를 시작할 때 비운다.",
+  "stage": "2단계 루트판(2026-12-04)",
+  "regen": [
+    {
+      "path": "content/data/phase-goals.json#cai.카이.1.classes",
+      "before": [
+        "병사",
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "병사",
+        "경기병",
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.카이.2.classes",
+      "before": [
+        "바딩거"
+      ],
+      "after": [
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.녹투라.1.classes",
+      "before": [
+        "투사",
+        "브리건드",
+        "워리어"
+      ],
+      "after": [
+        "투사",
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.녹투라.2.classes",
+      "before": [
+        "워리어"
+      ],
+      "after": [
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.세테스.1.classes",
+      "before": [
+        "병사",
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "병사",
+        "경기병",
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.세테스.2.classes",
+      "before": [
+        "바딩거"
+      ],
+      "after": [
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.이오.1.classes",
+      "before": [
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "경기병",
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.이오.2.classes",
+      "before": [
+        "경기병"
+      ],
+      "after": [
+        "전차병"
+      ],
+      "reason": "카이 루트 전차병 경로(옛 cai-charioteer.json, 2026-11-14 사용자 결정)가 옛 경로를 대신한다. 루트판 경로는 한 곳뿐이다. 화면은 전부터 전차병 경로를 썼다(바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.1.goals[1].why",
+      "before": "바딩거 → 오리할디아 → 더 캐벌리어의 주력.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.1.goals[2].when",
+      "before": "1부 바딩거 전",
+      "after": "더 캐벌리어 시험 전",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.1.goals[3].why",
+      "before": "바딩거에서 마법검도 쓸 경우만. 창·기마 시험 조건을 먼저 준비.",
+      "after": "창·기마 시험 조건을 먼저 준비.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.2.goals[0].why",
+      "before": "바딩거 → 오리할디아 → 더 캐벌리어의 주력.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.2.goals[2].why",
+      "before": "바딩거에서 마법검도 쓸 경우만. 창·기마 시험 조건을 먼저 준비.",
+      "after": "창·기마 시험 조건을 먼저 준비.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.카이.3.goals[0].why",
+      "before": "바딩거 → 오리할디아 → 더 캐벌리어의 주력.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.1.goals[2].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.1.goals[3].why",
+      "before": "워리어·배틀 마스터에서 건틀릿을 함께 쓸 때만. B면 워리어 시험의 대체 무기도 됨.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.2.goals[0].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.2.goals[1].why",
+      "before": "워리어·배틀 마스터에서 건틀릿을 함께 쓸 때만. B면 워리어 시험의 대체 무기도 됨.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.3.goals[0].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.녹투라.3.goals[1].why",
+      "before": "워리어·배틀 마스터에서 건틀릿을 함께 쓸 때만. B면 워리어 시험의 대체 무기도 됨.",
+      "after": "",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.1.goals[1].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.1.goals[2].when",
+      "before": "1부 바딩거 시험 전",
+      "after": "오리할디아 시험 전",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.1.goals[2].why",
+      "before": "바딩거 시험. 3부 오리할디아까지 사용하면 B.",
+      "after": "3부 오리할디아까지 사용하면 B.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.2.goals[0].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.2.goals[1].when",
+      "before": "1부 바딩거 시험 전",
+      "after": "오리할디아 시험 전",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.2.goals[1].why",
+      "before": "바딩거 시험. 3부 오리할디아까지 사용하면 B.",
+      "after": "3부 오리할디아까지 사용하면 B.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.3.goals[0].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.3.goals[1].when",
+      "before": "1부 바딩거 시험 전",
+      "after": "오리할디아 시험 전",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.세테스.3.goals[1].why",
+      "before": "바딩거 시험. 3부 오리할디아까지 사용하면 B.",
+      "after": "3부 오리할디아까지 사용하면 B.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.이오.3.goals[0].why",
+      "before": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+      "after": "이미 목표 이상이면 다음 기능으로.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/training-priorities.json#cai.이오.3.goals[1].why",
+      "before": "D는 경기병. 바딩거까지 고를 때 C, 3부 오리할디아는 B.",
+      "after": "D는 경기병.",
+      "reason": "전차병 전 경로에만 있던 병종을 말하는 문장을 지웠다(낡은 참조). 화면은 전부터 이 문장을 지워 보였다(옛 lib/character-data.ts drop, 바뀐 화면 글 없음)"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.카이.growthClass",
+      "before": "기갑 타조병",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.카이.battleClass",
+      "before": "바딩거",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.피터르.middleExam",
+      "before": "기마술 D, 궁술 C",
+      "after": "기마술 D · 궁술 C",
+      "reason": "시험 기능 구분을 \" · \"로 통일(틀 examSkills: 필수 안의 쉼표도 ·). 인물 서랍 \"준비 마감\" 줄이 함께 바뀐다(snapshot 칸)"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.그자람.middleExam",
+      "before": "기마술 D, 궁술 C",
+      "after": "기마술 D · 궁술 C",
+      "reason": "시험 기능 구분을 \" · \"로 통일(틀 examSkills: 필수 안의 쉼표도 ·). 인물 서랍 \"준비 마감\" 줄이 함께 바뀐다(snapshot 칸)"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.미카엘라.middleExam",
+      "before": "기마술 D, 궁술 C",
+      "after": "기마술 D · 궁술 C",
+      "reason": "시험 기능 구분을 \" · \"로 통일(틀 examSkills: 필수 안의 쉼표도 ·). 인물 서랍 \"준비 마감\" 줄이 함께 바뀐다(snapshot 칸)"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.녹투라.floorLabel",
+      "before": "Lv20·브리건드",
+      "after": "Lv20·전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.녹투라.middleClass",
+      "before": "브리건드",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.녹투라.middleExam",
+      "before": "검술 C / 도끼술 C",
+      "after": "기마술 D · 궁술 C",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.녹투라.growthClass",
+      "before": "워리어",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.녹투라.battleClass",
+      "before": "워리어",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.세테스.growthClass",
+      "before": "바딩거",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.세테스.battleClass",
+      "before": "바딩거",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.이오.growthClass",
+      "before": "경기병",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.이오.battleClass",
+      "before": "경기병",
+      "after": "전차병",
+      "reason": "전차병 경로에서 계산한 값(lib/canon/templates/path.ts). 옛 값은 전차병 전 경로 기준의 낡은 사본이고, 전차병 인물은 이 칸을 화면에 보이지 않는다"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.로레타.middleExam",
+      "before": "기마술 D, 궁술 C",
+      "after": "기마술 D · 궁술 C",
+      "reason": "시험 기능 구분을 \" · \"로 통일(틀 examSkills: 필수 안의 쉼표도 ·). 인물 서랍 \"준비 마감\" 줄이 함께 바뀐다(snapshot 칸)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[0].rows[6].path",
+      "before": [
+        "주술사",
+        "프리스트",
+        "비숍"
+      ],
+      "after": [
+        "병사",
+        "프리스트",
+        "비숍"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[0].rows[10].path",
+      "before": [
+        "투사",
+        "브리건드",
+        "워리어"
+      ],
+      "after": [
+        "사냥병",
+        "브리건드",
+        "워리어"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[0].rows[11].path",
+      "before": [
+        "병사",
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "비약 타조병",
+        "경기병"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[0].rows[13].path",
+      "before": [
+        "사냥병",
+        "아처"
+      ],
+      "after": [
+        "사냥병",
+        "아처",
+        "스나이퍼"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[1].rows[6].path",
+      "before": [
+        "투사",
+        "검사",
+        "사도"
+      ],
+      "after": [
+        "병사",
+        "투사",
+        "검사",
+        "사도"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[2].rows[8].path",
+      "before": [
+        "주술사",
+        "샤먼",
+        "바테스"
+      ],
+      "after": [
+        "병사",
+        "주술사",
+        "샤먼",
+        "바테스"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[2].rows[12].path",
+      "before": [
+        "사냥병",
+        "아처"
+      ],
+      "after": [
+        "사냥병",
+        "아처",
+        "스나이퍼"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[2].rows[13].path",
+      "before": [
+        "사냥병",
+        "아처"
+      ],
+      "after": [
+        "투사",
+        "사냥병",
+        "아처",
+        "스나이퍼"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[0].path",
+      "before": [
+        "병사",
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "병사",
+        "경기병",
+        "전차병"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[3].path",
+      "before": [
+        "사냥병",
+        "전차병",
+        "포레스트 나이트"
+      ],
+      "after": [
+        "투사",
+        "사냥병",
+        "전차병",
+        "포레스트 나이트"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[4].path",
+      "before": [
+        "사냥병",
+        "전차병",
+        "포레스트 나이트"
+      ],
+      "after": [
+        "투사",
+        "사냥병",
+        "전차병",
+        "포레스트 나이트"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[6].path",
+      "before": [
+        "투사",
+        "브리건드",
+        "워리어"
+      ],
+      "after": [
+        "투사",
+        "전차병"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[7].path",
+      "before": [
+        "비약 타조병",
+        "경기병",
+        "바딩거"
+      ],
+      "after": [
+        "병사",
+        "경기병",
+        "전차병"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[9].path",
+      "before": [
+        "경기병"
+      ],
+      "after": [
+        "경기병",
+        "전차병"
+      ],
+      "reason": "명단 경로는 루트판 경로 한 곳에서 만든다. 옛 roster-plan 경로는 phase-goals와 다른 낡은 사본이었다(화면에 쓰지 않는 파일)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.카이.1.steps[2]",
+      "before": {
+        "class": "바딩거",
+        "label": "이 부의 목표",
+        "purposes": [
+          "이동",
+          "물리 전투"
+        ],
+        "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+        "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "기마 이동과 검·창·도끼 전투를 유지한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.카이.2.steps[0]",
+      "before": {
+        "class": "바딩거",
+        "label": "현재 목표 유지",
+        "purposes": [
+          "이동",
+          "물리 전투"
+        ],
+        "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+        "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "기마 이동과 검·창·도끼 전투를 유지한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.녹투라.1.steps[1]",
+      "before": {
+        "class": "브리건드",
+        "label": "선택 경유",
+        "purposes": [
+          "성장",
+          "물리 전투"
+        ],
+        "reason": "힘 성장을 보완하면서 검·도끼·격투를 계속 사용한다.",
+        "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "힘 성장을 보완하면서 검·도끼·격투를 계속 사용한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.녹투라.1.steps[2]",
+      "before": {
+        "class": "워리어",
+        "label": "이 부의 목표",
+        "purposes": [
+          "성장",
+          "물리 전투"
+        ],
+        "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+        "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.녹투라.2.steps[0]",
+      "before": {
+        "class": "워리어",
+        "label": "현재 목표 유지",
+        "purposes": [
+          "성장",
+          "물리 전투"
+        ],
+        "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+        "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.세테스.1.steps[2]",
+      "before": {
+        "class": "바딩거",
+        "label": "이 부의 목표",
+        "purposes": [
+          "이동",
+          "물리 전투"
+        ],
+        "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+        "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "기마 이동과 검·창·도끼 전투를 유지한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.세테스.2.steps[0]",
+      "before": {
+        "class": "바딩거",
+        "label": "현재 목표 유지",
+        "purposes": [
+          "이동",
+          "물리 전투"
+        ],
+        "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+        "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "기마 이동과 검·창·도끼 전투를 유지한다",
+          "exceptions": []
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.이오.1.steps[1]",
+      "before": {
+        "class": "바딩거",
+        "label": "선택 · 생략 가능",
+        "purposes": [
+          "이동",
+          "물리 전투"
+        ],
+        "reason": "실제로 기병 전투를 더 맡길 때만 상급 기동을 선택한다. 보존·비용 우선이면 경기병 유지가 가능하다.",
+        "skip": "보존만 할 때 생략. 상급 합격을 택하면 첫 보관용 비탑승 상급 자격 비용도 확인한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "실제로 기병 전투를 더 맡길 때만 상급 기동을 선택한다",
+          "exceptions": [
+            "보존만 하면 생략 · 상급 합격 시 비탑승 상급 자격도 필요"
+          ]
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.이오.2.steps[0]",
+      "before": {
+        "class": "경기병",
+        "label": "합류 자격 · 보존",
+        "purposes": [
+          "이동",
+          "보존"
+        ],
+        "reason": "고정 중급 합류 자격을 사용한다. 첫 보관 완료 뒤에는 기병으로 재장착해 전용 말 자료를 등록한다.",
+        "skip": "같은 중급 시험을 다시 보지 않는다. 수집 목적이면 추가 전투 육성은 생략한다.",
+        "masterPurpose": false,
+        "masterRequired": false,
+        "compact": {
+          "reason": "전용 말 보존·기마 이동",
+          "exceptions": [
+            "첫 보관은 비탑승 · 보관 뒤 전용 말 재장착·재등록"
+          ]
+        }
+      },
+      "after": null,
+      "reason": "전차병 경로에 없는 병종의 경로 이유를 지웠다(그 병종을 화면에 보이지 않아 쓰이지 않던 칸)"
+    }
+  ],
+  "snapshot": [
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 실제 합류한 뒤 이야기 전투에 우선 출격합니다.",
+      "after": "출격 이야기 전투 우선 출격(실제 합류 뒤)",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": ",",
+      "after": "·",
+      "count": 4,
+      "reason": "시험 기능 구분을 \" · \"로 통일(틀 examSkills, regen의 unit-readiness middleExam과 같은 바뀜): 카이 루트 피터르·그자람·미카엘라·로레타 1부 \"준비 마감\" 줄"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 3장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 3장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 5장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 5장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 6장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 6장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 출격 칸이 늘거나 같은 역할의 동료를 교대할 때 투입합니다.",
+      "after": "출격 출격 칸 증가·같은 역할 교대 때 투입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 7장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 7장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 4장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 4장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 초반에 역할이 비었거나 주력이 출격할 수 없을 때 투입합니다.",
+      "after": "출격 초반 역할 공백·주력 출격 불가 때 투입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 필요한 기능을 준비하고 2부 교대를 대비합니다. 지금 주력을 억지로 빼지 않습니다.",
+      "after": "출격 필요 기능 준비 · 2부 교대 대비(지금 주력 유지)",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 12장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 12장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 8장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 8장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 11장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 11장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 합류해도 바로 출격시키지 않습니다. 물품·탈것·대화 확보를 먼저 합니다.",
+      "after": "출격 물품·탈것·대화 확보 우선 · 합류 직후 출격 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "보존 주의 전용 말을 보존합니다. 첫 반입은 비탑승으로 합니다.",
+      "after": "보존 주의 전용 말 보존 · 첫 반입은 비탑승",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (497)",
+      "after": "### 글 (498)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "–양계.",
+      "after": "–양계",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 할 일 목록 6장에서 영입합니다.",
+      "after": "합류 할 일 목록 6장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (509)",
+      "after": "### 글 (510)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "–에스메랄다. 3부 능력 융합 후보이기도 합니다.",
+      "after": "–에스메랄다 · 3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 할 일 목록 9장에서 영입합니다.",
+      "after": "합류 할 일 목록 9장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (446)",
+      "after": "### 글 (447)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "–골라이어스.",
+      "after": "–골라이어스",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 10장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 할 일 목록 10장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (512)",
+      "after": "### 글 (513)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "–페페.",
+      "after": "–페페",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "합류 할 일 목록 11장에서 영입합니다.",
+      "after": "합류 할 일 목록 11장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 17,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "출격 2부 진입 후 현재 병종과 기능을 확인합니다. 실제 출격 칸과 필요한 역할에 맞춰 투입합니다.",
+      "after": "출격 2부 진입 뒤 현재 병종·기능 확인 · 실제 출격 칸·필요 역할에 맞춰 투입",
+      "count": 11,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "출격 보존 상태를 확인합니다. 실제 출격하기로 정한 경우에만 육성을 재개합니다.",
+      "after": "출격 보존 상태 확인 · 실제 출격 결정 때만 육성 재개",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "보존 주의 전용 말을 보존합니다. 첫 반입은 비탑승으로 합니다.",
+      "after": "보존 주의 전용 말 보존 · 첫 반입은 비탑승",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (497)",
+      "after": "### 글 (498)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "–양계.",
+      "after": "–양계",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (509)",
+      "after": "### 글 (510)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "–에스메랄다. 3부 능력 융합 후보이기도 합니다.",
+      "after": "–에스메랄다 · 3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (446)",
+      "after": "### 글 (447)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "–골라이어스.",
+      "after": "–골라이어스",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": ".",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (512)",
+      "after": "### 글 (513)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "–페페.",
+      "after": "–페페",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 실제 합류한 뒤 이야기 전투에 우선 출격합니다.",
+      "after": "출격 이야기 전투 우선 출격(실제 합류 뒤)",
+      "count": 8,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 6장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 6장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 8장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 8장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 9장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 9장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 출격 칸이 늘거나 같은 역할의 동료를 교대할 때 투입합니다.",
+      "after": "출격 출격 칸 증가·같은 역할 교대 때 투입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 11장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 11장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 12장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 12장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 4장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 4장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 초반에 역할이 비었거나 주력이 출격할 수 없을 때 투입합니다.",
+      "after": "출격 초반 역할 공백·주력 출격 불가 때 투입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "보존 주의 전용 말을 보존합니다. 첫 반입은 비탑승으로 합니다.",
+      "after": "보존 주의 전용 말 보존 · 첫 반입은 비탑승",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 필요한 기능을 준비하고 2부 교대를 대비합니다. 지금 주력을 억지로 빼지 않습니다.",
+      "after": "출격 필요 기능 준비 · 2부 교대 대비(지금 주력 유지)",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 합류해도 바로 출격시키지 않습니다. 물품·탈것·대화 확보를 먼저 합니다.",
+      "after": "출격 물품·탈것·대화 확보 우선 · 합류 직후 출격 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (506)",
+      "after": "### 글 (509)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "영입 이유 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 이 루트 1·2부",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": null,
+      "after": "대화 없음 · 3부",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–양계.",
+      "after": "–양계",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 9,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 9장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 9장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (421)",
+      "after": "### 글 (424)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–자코네.",
+      "after": "–자코네",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 9장에서 영입합니다.",
+      "after": "합류 할 일 목록 9장 영입",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (418)",
+      "after": "### 글 (421)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–밴디츠.",
+      "after": "–밴디츠",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (377)",
+      "after": "### 글 (378)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–라이선더.",
+      "after": "–라이선더",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (326)",
+      "after": "### 글 (327)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–녹투라.",
+      "after": "–녹투라",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (806)",
+      "after": "### 글 (807)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–무우.",
+      "after": "–무우",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 10장에서 영입합니다.",
+      "after": "합류 할 일 목록 10장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 피터르–",
+      "after": "대화용 영입: 피터르–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 11장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 11장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (491)",
+      "after": "### 글 (492)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–루루디아.",
+      "after": "–루루디아",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 11장에서 영입합니다.",
+      "after": "합류 할 일 목록 11장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (538)",
+      "after": "### 글 (539)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–하르빈.",
+      "after": "–하르빈",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "### 글 (541)",
+      "after": "### 글 (542)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "–대도.",
+      "after": "–대도",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.sheets.txt",
+      "before": "합류 할 일 목록 12장에서 영입합니다.",
+      "after": "합류 할 일 목록 12장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 25,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "출격 2부 진입 후 현재 병종과 기능을 확인합니다. 실제 출격 칸과 필요한 역할에 맞춰 투입합니다.",
+      "after": "출격 2부 진입 뒤 현재 병종·기능 확인 · 실제 출격 칸·필요 역할에 맞춰 투입",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "보존 주의 전용 말을 보존합니다. 첫 반입은 비탑승으로 합니다.",
+      "after": "보존 주의 전용 말 보존 · 첫 반입은 비탑승",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "출격 보존 상태를 확인합니다. 실제 출격하기로 정한 경우에만 육성을 재개합니다.",
+      "after": "출격 보존 상태 확인 · 실제 출격 결정 때만 육성 재개",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (506)",
+      "after": "### 글 (509)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "영입 이유 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 이 루트 1·2부",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": null,
+      "after": "대화 없음 · 3부",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–양계.",
+      "after": "–양계",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 9,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": ".",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (421)",
+      "after": "### 글 (424)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–자코네.",
+      "after": "–자코네",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (418)",
+      "after": "### 글 (421)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–밴디츠.",
+      "after": "–밴디츠",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (377)",
+      "after": "### 글 (378)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–라이선더.",
+      "after": "–라이선더",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (326)",
+      "after": "### 글 (327)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–녹투라.",
+      "after": "–녹투라",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (806)",
+      "after": "### 글 (807)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–무우.",
+      "after": "–무우",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 피터르–",
+      "after": "대화용 영입: 피터르–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (491)",
+      "after": "### 글 (492)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–루루디아.",
+      "after": "–루루디아",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (538)",
+      "after": "### 글 (539)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–하르빈.",
+      "after": "–하르빈",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "### 글 (541)",
+      "after": "### 글 (542)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.sheets.txt",
+      "before": "–대도.",
+      "after": "–대도",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 실제 합류한 뒤 이야기 전투에 우선 출격합니다.",
+      "after": "출격 이야기 전투 우선 출격(실제 합류 뒤)",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 4장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 4장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 7장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 7장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 9장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 9장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 필요한 기능을 준비하고 2부 교대를 대비합니다. 지금 주력을 억지로 빼지 않습니다.",
+      "after": "출격 필요 기능 준비 · 2부 교대 대비(지금 주력 유지)",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 출격 칸이 늘거나 같은 역할의 동료를 교대할 때 투입합니다.",
+      "after": "출격 출격 칸 증가·같은 역할 교대 때 투입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 초반에 역할이 비었거나 주력이 출격할 수 없을 때 투입합니다.",
+      "after": "출격 초반 역할 공백·주력 출격 불가 때 투입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 6장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 6장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 12장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 12장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 10장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 10장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 합류해도 바로 출격시키지 않습니다. 물품·탈것·대화 확보를 먼저 합니다.",
+      "after": "출격 물품·탈것·대화 확보 우선 · 합류 직후 출격 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 11장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 11장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "### 글 (514)",
+      "after": "### 글 (515)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "–키로이카.",
+      "after": "–키로이카",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 할 일 목록 6장에서 영입합니다.",
+      "after": "합류 할 일 목록 6장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "### 글 (528)",
+      "after": "### 글 (530)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": ". 3부 능력 융합 후보이기도 합니다.",
+      "after": "·",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 할 일 목록 7장에서 영입합니다.",
+      "after": "3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "합류 할 일 목록 7장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": null,
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 제스터–",
+      "after": "대화용 영입: 제스터–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 10장 영입",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 할 일 목록 10장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "### 글 (382)",
+      "after": "### 글 (384)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "영입 이유 던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다. 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 던전 반복 전투의 매 전투 상시 회복용 영입 · 이 루트 1·2부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다: 울턴드–",
+      "after": "대화 없음 · 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": null,
+      "after": "대화용 영입: 울턴드–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "던전 반복 전투의 상시 회복이 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "던전 반복 전투 상시 회복",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 디에고–",
+      "after": "대화용 영입: 디에고–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 12장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-1.sheets.txt",
+      "before": "합류 할 일 목록 12장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 16,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격 2부 진입 후 현재 병종과 기능을 확인합니다. 실제 출격 칸과 필요한 역할에 맞춰 투입합니다.",
+      "after": "출격 2부 진입 뒤 현재 병종·기능 확인 · 실제 출격 칸·필요 역할에 맞춰 투입",
+      "count": 12,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격 보존 상태를 확인합니다. 실제 출격하기로 정한 경우에만 육성을 재개합니다.",
+      "after": "출격 보존 상태 확인 · 실제 출격 결정 때만 육성 재개",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "### 글 (514)",
+      "after": "### 글 (515)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "–키로이카.",
+      "after": "–키로이카",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 5,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "### 글 (528)",
+      "after": "### 글 (530)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": ". 3부 능력 융합 후보이기도 합니다.",
+      "after": "·",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": null,
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 제스터–",
+      "after": "대화용 영입: 제스터–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": ".",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "### 글 (382)",
+      "after": "### 글 (384)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "영입 이유 던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다. 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 던전 반복 전투의 매 전투 상시 회복용 영입 · 이 루트 1·2부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다: 울턴드–",
+      "after": "대화 없음 · 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": null,
+      "after": "대화용 영입: 울턴드–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "던전 반복 전투의 상시 회복이 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "던전 반복 전투 상시 회복",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/leda-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 디에고–",
+      "after": "대화용 영입: 디에고–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 77,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격 3부에 정식 합류하고 필요한 병종이 열린 뒤 투입합니다. 최종 25명 편성을 목표로 합니다.",
+      "after": "출격 최종 25명 편성 목표 · 3부 정식 합류·필요 병종 해금 뒤 투입",
+      "count": 41,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격 3부에서는 예비로 둡니다. 주력의 역할이 비었을 때만 투입합니다.",
+      "after": "출격 3부 예비 · 주력 역할 공백 때만 투입",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "보존 주의 전용 말을 보존합니다. 첫 반입은 비탑승으로 합니다.",
+      "after": "보존 주의 전용 말 보존 · 첫 반입은 비탑승",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (465)",
+      "after": "### 글 (466)",
+      "count": 4,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 22,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 40,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 40,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (505)",
+      "after": "### 글 (508)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입 이유 3부에 볼 대화 상대를 위해 영입합니다:",
+      "after": "영입 이유 3부",
+      "count": 24,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 28,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "대화용 영입:",
+      "count": 24,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–양계.",
+      "after": "–양계",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 34,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 34,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입 이유 1·2부에",
+      "after": "영입 이유 1·2부",
+      "count": 8,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "에서",
+      "after": null,
+      "count": 8,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "대화를 보려고 영입한 동료입니다.",
+      "after": "대화용 영입",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (498)",
+      "after": "### 글 (501)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (396)",
+      "after": "### 글 (399)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–누디누.",
+      "after": "–누디누",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (540)",
+      "after": "### 글 (542)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": ".",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 17,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 17,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 17,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "대화를 보려고 영입한 동료입니다. 3부 능력 융합 후보이기도 합니다.",
+      "after": "대화용 영입 · 3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (393)",
+      "after": "### 글 (395)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (381)",
+      "after": "### 글 (383)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입 이유 던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다. 3부에 볼 대화 상대를 위해 영입합니다: 울턴드–",
+      "after": "영입 이유 던전 반복 전투의 매 전투 상시 회복용 영입 · 3부",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "대화용 영입: 울턴드–",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "던전 반복 전투의 상시 회복이 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "던전 반복 전투 상시 회복",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (359)",
+      "after": "### 글 (361)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (420)",
+      "after": "### 글 (423)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–자코네.",
+      "after": "–자코네",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (445)",
+      "after": "### 글 (448)",
+      "count": 3,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–골라이어스.",
+      "after": "–골라이어스",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (417)",
+      "after": "### 글 (420)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–밴디츠.",
+      "after": "–밴디츠",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (382)",
+      "after": "### 글 (384)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (512)",
+      "after": "### 글 (516)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": ". 3부 능력 융합 후보이기도 합니다.",
+      "after": "·",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "3부 능력 융합 후보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (539)",
+      "after": "### 글 (541)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (620)",
+      "after": "### 글 (622)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입 이유 3부에 볼 대화 상대를 위해 영입합니다: 제스터–",
+      "after": "영입 이유 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "대화용 영입: 제스터–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (492)",
+      "after": "### 글 (494)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (394)",
+      "after": "### 글 (396)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–자스민.",
+      "after": "–자스민",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (470)",
+      "after": "### 글 (473)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "–마지데.",
+      "after": "–마지데",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (459)",
+      "after": "### 글 (461)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (494)",
+      "after": "### 글 (496)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (374)",
+      "after": "### 글 (376)",
+      "count": 2,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "### 글 (750)",
+      "after": "### 글 (752)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "영입 이유 3부에 볼 대화 상대를 위해 영입합니다: 티아라–",
+      "after": "영입 이유 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": null,
+      "after": "대화용 영입: 티아라–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 실제 합류한 뒤 이야기 전투에 우선 출격합니다.",
+      "after": "출격 이야기 전투 우선 출격(실제 합류 뒤)",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 5장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 5장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 6장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 6장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 초반에 역할이 비었거나 주력이 출격할 수 없을 때 투입합니다.",
+      "after": "출격 초반 역할 공백·주력 출격 불가 때 투입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 7장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 7장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 4,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 필요한 기능을 준비하고 2부 교대를 대비합니다. 지금 주력을 억지로 빼지 않습니다.",
+      "after": "출격 필요 기능 준비 · 2부 교대 대비(지금 주력 유지)",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 출격 칸이 늘거나 같은 역할의 동료를 교대할 때 투입합니다.",
+      "after": "출격 출격 칸 증가·같은 역할 교대 때 투입",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 8장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 8장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 9장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 9장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 11장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 11장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 12장 영입을 권장하는 계획입니다. 실제 합류 여부는 게임에서 확인합니다.",
+      "after": "합류 12장 영입 권장 · 실제 합류는 게임에서 확인",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (399)",
+      "after": "### 글 (400)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 8,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–누디누.",
+      "after": "–누디누",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 7장에서 영입합니다.",
+      "after": "합류 할 일 목록 7장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 11,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 11,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (541)",
+      "after": "### 글 (542)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–대도.",
+      "after": "–대도",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 8장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 8장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "영입 이유 던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다. 이 루트에서",
+      "after": "영입 이유 던전 반복 전투의 매 전투 상시 회복용 영입 · 이 루트",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 울턴드–",
+      "after": "대화용 영입: 울턴드–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 9장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 9장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "던전 반복 전투의 상시 회복이 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "던전 반복 전투 상시 회복",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (542)",
+      "after": "### 글 (543)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–하르빈.",
+      "after": "–하르빈",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 10장에서 영입합니다.",
+      "after": "합류 할 일 목록 10장 영입",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 11장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 11장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (608)",
+      "after": "### 글 (609)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–피아나.",
+      "after": "–피아나",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 11장에서 영입합니다.",
+      "after": "합류 할 일 목록 11장 영입",
+      "count": 3,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (504)",
+      "after": "### 글 (505)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–자스민.",
+      "after": "–자스민",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "### 글 (471)",
+      "after": "### 글 (474)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "영입 이유 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 이 루트 1·2부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": null,
+      "after": "대화 없음 · 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "–마지데.",
+      "after": "–마지데",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 디에고–",
+      "after": "대화용 영입: 디에고–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": ".",
+      "after": "합류 할 일 목록 12장 영입",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "합류 할 일 목록 12장에서 영입합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 2,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 티아라–",
+      "after": "대화용 영입: 티아라–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 21,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "출격 2부 진입 후 현재 병종과 기능을 확인합니다. 실제 출격 칸과 필요한 역할에 맞춰 투입합니다.",
+      "after": "출격 2부 진입 뒤 현재 병종·기능 확인 · 실제 출격 칸·필요 역할에 맞춰 투입",
+      "count": 14,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "보존 주의 전용 탈것을 보존합니다. 첫 반입은 비탑승으로 하고, 세오도라에서 보존하는 기준 동료의 상급 시험 합격은 보류합니다.",
+      "after": "보존 주의 전용 탈것 보존 · 첫 반입은 비탑승 · 세오도라 보존 기준 동료의 상급 시험 합격 보류",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (464)",
+      "after": "### 글 (465)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 7,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "지참품 확보가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "지참품 확보",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": null,
+      "after": "전투 육성 목표 없음",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "출격·훈련·시험에 투자하지 않습니다.",
+      "after": "출격·훈련·시험 투자 없음",
+      "count": 13,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (399)",
+      "after": "### 글 (400)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "영입 이유 이 루트에서",
+      "after": "영입 이유 이 루트",
+      "count": 10,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 8,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–누디누.",
+      "after": "–누디누",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "영입과",
+      "after": "영입·",
+      "count": 11,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화가 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "대화",
+      "count": 11,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (541)",
+      "after": "### 글 (542)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–대도.",
+      "after": "–대도",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": ".",
+      "after": "합류 이번 부 실제 합류 확인(앞선 부에서 영입·준비)",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "합류 앞선 부에서 영입·준비한 기록입니다. 이번 부의 실제 합류를 확인합니다.",
+      "after": "출격 영입만 · 전투·훈련·시험 투입 없음",
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "출격 영입만 합니다. 전투·훈련·시험에는 투입하지 않습니다.",
+      "after": null,
+      "count": 6,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "영입 이유 던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다. 이 루트에서",
+      "after": "영입 이유 던전 반복 전투의 매 전투 상시 회복용 영입 · 이 루트",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 울턴드–",
+      "after": "대화용 영입: 울턴드–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "던전 반복 전투의 상시 회복이 목표입니다. 전투 육성 목표는 없습니다.",
+      "after": "던전 반복 전투 상시 회복",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (542)",
+      "after": "### 글 (543)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–하르빈.",
+      "after": "–하르빈",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (608)",
+      "after": "### 글 (609)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–피아나.",
+      "after": "–피아나",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (504)",
+      "after": "### 글 (505)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–자스민.",
+      "after": "–자스민",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "### 글 (471)",
+      "after": "### 글 (474)",
+      "count": 1,
+      "reason": "같은 서랍의 글 조각 수(스냅숏 머리 \"### 글 (N)\")가 위 틀 문장 바뀜으로 달라짐"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "영입 이유 이 루트에서 1·2부에 볼",
+      "after": "영입 이유 이 루트 1·2부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": null,
+      "after": "지원",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": null,
+      "after": "대화 없음 · 3부",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화는 없습니다. 3부에 볼 대화 상대를 위해 영입합니다:",
+      "after": "대화용 영입:",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "–마지데.",
+      "after": "–마지데",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 디에고–",
+      "after": "대화용 영입: 디에고–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.sheets.txt",
+      "before": "대화를 보려고 영입합니다: 티아라–",
+      "after": "대화용 영입: 티아라–",
+      "count": 1,
+      "reason": "[U91] 인물 카드·서랍의 고정 문장(합류·출격·목표·멈출 때·보존 주의, 영입만 카드 영입 이유·합류)을 틀(lib/canon/templates/person.ts)로 옮기며 두괄식 단답형·명사형으로 바꿈. 뜻·숫자·이름은 그대로(사용자 결정 3)"
+    }
+  ]
+}

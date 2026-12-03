@@ -1,7 +1,7 @@
 // 참조 글 문법(docs/canon-restructure-plan.md 2절). 글 속 이름을 맨글자 대신 "이 인물·이 병종" 표시로 적고, 토큰 배열로 풀어 화면과 검사가 함께 쓴다.
-//   이름: {c:id} 인물 · {class:id} 병종 · {skill:id:B} 기능(등급 생략 가능) · {item:id:3} 물품(수량 생략 가능)
+//   이름: {c:id} 인물 · {class:id} 병종({class:id:other} = 그 인물 경로 밖 병종을 일부러 가리킴) · {skill:id:B} 기능(등급 생략 가능) · {item:id:3} 물품(수량 생략 가능)
 //   값: {gold:1000} · {renown:6} · {lv:20} · {support:id:3} 지원(그 인물과의 지원 단계 1~3, 자료가 쓰는 '지원 1·2·3')
-//   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)이 생기기 전이라 지금은 풀면 "아직 없음" 오류를 낸다.
+//   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)에서 푼다. build 칸: first·final(그 부 경로의 첫·마지막 병종)·next(다음 병종). exam: 시험 기능(필수 · 선택).
 //   글자 { } 자체는 {{ }}로 적는다.
 // 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
 import type { Canon } from './schema';
@@ -9,7 +9,7 @@ import type { Canon } from './schema';
 export type RefToken =
   | { t: 'text'; text: string }
   | { t: 'person'; id: string }
-  | { t: 'class'; id: string }
+  | { t: 'class'; id: string; other?: true }
   | { t: 'skill'; id: string; rank?: string }
   | { t: 'item'; id: string; count?: number }
   | { t: 'gold'; n: number }
@@ -27,7 +27,8 @@ function one(body: string, where: string): RefToken {
   const num = (s?: string) => { need(!!s && NUM.test(s)); return Number(s); };
   switch (kind) {
     case 'c': need(args.length === 1 && !!args[0]); return { t: 'person', id: args[0] };
-    case 'class': need(args.length === 1 && !!args[0]); return { t: 'class', id: args[0] };
+    // {class:id:other}: 이 인물 경로에 없는 병종을 일부러 가리킴(낡은 참조 검사 예외, 2단계).
+    case 'class': need(!!args[0] && (args.length === 1 || (args.length === 2 && args[1] === 'other'))); return { t: 'class', id: args[0], ...(args[1] ? { other: true as const } : {}) };
     case 'skill': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || RANK.test(args[1]))); return { t: 'skill', id: args[0], ...(args[1] ? { rank: args[1] } : {}) };
     case 'item': need(args.length >= 1 && args.length <= 2 && !!args[0]); return { t: 'item', id: args[0], ...(args[1] !== undefined ? { count: num(args[1]) } : {}) };
     case 'gold': case 'renown': case 'lv': need(args.length === 1); return { t: kind, n: num(args[0]) };
@@ -67,9 +68,21 @@ export function missingRefs(tokens: RefToken[], canon: Canon): string[] {
   }
   return bad;
 }
-/** 계산 참조 풀이: 루트판(builds/*.json)이 생기는 2단계에서 채운다. */
-export function resolveComputed(token: Extract<RefToken, { t: 'build' | 'exam' }>): never {
-  throw new Error(`아직 없음: 계산 참조 {${token.t}:…}는 2단계(루트판)에서 풀린다`);
+/** 계산 참조 풀이(2단계): {build:루트/인물:부.칸}은 그 루트판 병종 이름, {exam:병종}은 시험 기능 글. */
+export function resolveComputed(token: Extract<RefToken, { t: 'build' | 'exam' }>, canon: Canon): string {
+  const cls = (id: string) => { const c = canon.classes.classes.find((x) => x.id === id); if (!c) throw new Error(`없는 병종 id: ${id}`); return c; };
+  const name = (id: string) => { const c = cls(id); return c.ko || c.en || id; };
+  if (token.t === 'exam') {
+    const e = cls(token.id).local?.exam, blank = (v?: string) => !v || v === '–' || v === '-';
+    if (!e) throw new Error(`시험 조건 없는 병종: ${token.id}`);
+    return [blank(e.required) ? '' : e.required.replace(/, /g, ' · '), blank(e.choice) ? '' : e.choice].filter(Boolean).join(' · ');
+  }
+  const b = (canon.builds as Record<string, { records: { character: string; parts?: Record<string, { path: string[]; next?: string } | undefined> }[] }> | undefined)?.[token.route]?.records.find((r) => r.character === token.character);
+  const p = b?.parts?.[token.part];
+  if (!p) throw new Error(`루트판에 없음: {build:${token.route}/${token.character}:${token.part}.${token.field}}`);
+  const id = token.field === 'final' ? p.path.at(-1) : token.field === 'first' ? p.path[0] : token.field === 'next' ? p.next : undefined;
+  if (!id) throw new Error(`루트판 칸 없음: {build:${token.route}/${token.character}:${token.part}.${token.field}}`);
+  return name(id);
 }
 /** 토큰 → 맨글(한국어). 이름은 정본 값으로 쓰고, 한국어가 없으면(미확인) 영어 이름을 쓴다. 검사·글 비교용. */
 export function plainText(tokens: RefToken[], canon: Canon): string {
@@ -86,7 +99,7 @@ export function plainText(tokens: RefToken[], canon: Canon): string {
       case 'renown': return `명성 ${k.n}`;
       case 'lv': return `Lv${k.n}`;
       case 'support': return `${name(find(canon.characters.characters, k.id))} 지원${k.rank ? ` ${k.rank}` : ''}`;
-      case 'build': case 'exam': return resolveComputed(k);
+      case 'build': case 'exam': return resolveComputed(k, canon);
     }
   }).join('');
 }

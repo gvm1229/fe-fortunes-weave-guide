@@ -8,11 +8,22 @@
 //   (바꾸는 정확한 시점은 자료에 없다). 기한 뒤는 중급 병종이다.
 // 중급 시험 기능을 그 앞 병종이 저절로 올리지 못하면, 기한이 지나도 그 기능으로 "모자란 등급 단계 수"(E→D 1번, E→C 2번 …)만큼
 //   앉을 때까지는 저절로 안 오르는 미달자로 남는다(중급 병종이 되려면 그 기능이 먼저 있어야 하므로).
-// 카이 루트 전차병 인물은 content/cai-charioteer.json의 경로가 우선이다(경로·중급 병종·중급 시험을 그 경로에서 읽는다).
+// 목표·경로·준비도·역할·전차병 경로는 루트판(content/canon/builds, 2026-12-04 2단계)에서 옛 모양으로 만들어 읽는다(lib/canon/legacy-builds.ts). 옛 파일은 읽지 않는다.
+// 카이 루트 전차병 인물은 전차병 경로(옛 content/cai-charioteer.json)가 우선이다(경로·중급 병종·중급 시험을 그 경로에서 읽는다).
 //   경로에서 중급 병종 뒤에 전차병이 오면(병사→경기병→전차병) 전차병 시험 기능도 그 바로 앞 병종 기준으로 세고, 마감은 12장(합류가 늦으면 합류 장)이다.
 // 시험 기능(중급 시험·전차병 시험)이 목표 목록에 없으면 "시험 필수" 목표로 더해 계산한다(카이 전차병 인물은 cai-charioteer skills의 글).
 import { readFileSync } from 'node:fs';
+import { loadCanon } from '../lib/canon/load.ts';
+import { yuphasClassesFile, classDetailsFile } from '../lib/canon/legacy.ts';
+import { phaseGoalsRoutes, trainingPrioritiesRoutes, unitReadinessRoutes, rosterSelectionParts, caiCharioteerFile } from '../lib/canon/legacy-builds.ts';
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
+let built;
+/** 루트판에서 만든 옛 모양(한 번만 만든다). */
+export function fromBuilds() {
+  if (built) return built;
+  const canon = loadCanon(), plain = v => JSON.parse(JSON.stringify(v));
+  return (built = { tp: plain(trainingPrioritiesRoutes(canon)), pg: plain(phaseGoalsRoutes(canon)), ur: plain(unitReadinessRoutes(canon)), rs: plain(rosterSelectionParts(canon).routes), cai: plain(caiCharioteerFile(canon)), yc: yuphasClassesFile(canon).classes, cd: classDetailsFile(canon).classes });
+}
 const W = { sword: '검술', spear: '창술', axe: '도끼술', bow: '궁술', gauntlet: '격투술', black_magic: '흑마술', white_magic: '백마술' }, M = { infantry: '보병술', armor: '중갑술', riding: '기마술', flying: '비행술' };
 const KIND = { '시험 필수': 0, '함께 준비': 1, '실전 추천': 2, '주력': 3, '보조': 4 };
 const RANKS = 'EDCBAS';
@@ -20,9 +31,9 @@ export const rank = t => RANKS.indexOf(String(t).replace(/.*→\s*/, '').trim()[
 const same = s => s === '중장술' ? '중갑술' : s, chOf = t => +((t || '').match(/(\d+)장/)?.[1] || 12);
 const cmp = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
 export function weeklyModel(o = {}) {
-  const tp = o.tp || J('content/data/training-priorities.json').routes, pg = o.pg || J('content/data/phase-goals.json').routes, ur = o.ur || J('content/data/unit-readiness.json').routes, rs = o.rs || J('content/data/roster-selection.json').routes;
+  const B = fromBuilds(), tp = o.tp || B.tp, pg = o.pg || B.pg, ur = o.ur || B.ur, rs = o.rs || B.rs;
   const wt = o.wt || J('content/data/weekly-training.json').chapters;
-  const yc = J('content/data/yuphas-classes.json').classes, cd = J('content/data/class-details.json').classes, cai = J('content/cai-charioteer.json').people, avoid = new Set([...J('content/data/final-roster.json').avoidDefault, '누조']);
+  const yc = B.yc, cd = B.cd, cai = B.cai.people, avoid = new Set([...J('content/data/final-roster.json').avoidDefault, '누조']);
   const byKo = Object.fromEntries(Object.values(yc).map(c => [c.ko, c]));
   const uses = (cls, s) => { const c = byKo[cls]; return !!c && [...c.weapons.map(w => W[w]), ...c.moves.map(m => M[m])].includes(same(s)); };
   const charioteer = (r, n) => r === 'cai' && !!cai[n]?.['1']?.classes;
@@ -41,7 +52,7 @@ export function weeklyModel(o = {}) {
     if (charioteer(r, n) && i > 0 && i > P.indexOf(midClass(r, n))) { const before = P[i - 1], c = cd['전차병'];
       for (const part of [c.required, c.choice].filter(x => x && x !== '–').join(' · ').split(/\s*[·,]\s*/)) { const m = part.match(/^(\S+)\s+([SABCDE])/); if (m && !uses(before, m[1]) && !out.some(x => x.skill === same(m[1]))) out.push({ skill: same(m[1]), rank: m[2], deadline: Math.max(12, ur[r]?.[n]?.joinTargetChapter ?? 1), exam: '전차병' }); } }
     return out; };
-  const caiSkill = s => (J('content/cai-charioteer.json').skills || []).find(k => same(k.skill) === s);
+  const caiSkill = s => (B.cai.skills || []).find(k => same(k.skill) === s);
   // 계산에 쓰는 1부 목표: training-priorities 목표 + 목록에 없는 시험 기능("시험 필수", 카이 전차병 인물은 cai-charioteer skills 글).
   const goalsOf = (r, n) => { const gs = [...(tp[r]?.[n]?.['1']?.goals || [])];
     for (const x of examNeeds(r, n)) if (!gs.some(g => same(g.skill) === x.skill)) { const k = charioteer(r, n) ? caiSkill(x.skill) : null; gs.push({ skill: x.skill, target: x.rank, kind: '시험 필수', when: k?.when || `${x.exam} 시험 전`, why: k?.why || `${x.exam} 시험 조건`, priority: 0 }); }

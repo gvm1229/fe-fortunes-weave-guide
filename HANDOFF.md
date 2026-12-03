@@ -70,6 +70,7 @@
   - 화면 글 스냅숏 `content/snapshot/*.txt`(`scripts/render-text.mjs`): 화면마다 보이는 글·그림 경로·단추·링크. 정적 HTML(할 일 탭·첫 화면·팀 최종 25인)과 브라우저(인물·준비·재료 탭, 인물 서랍, 시험 안내 서랍, 팀 백마술·루트 편성 탭, 팀 인물 창, 1단계부터 병종 문서 서랍 전부·팀 인물 창에서 여는 문서·병종 고르기 창). 일부러 바꾼 화면 글은 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이 `.tmp/complete-preview/out`)으로 새로 쓰고 diff를 함께 커밋한다. 루트 예산 문서·병종 문서 밖의 참고 문서 서랍은 범위 밖.
   - 체크 ID 기준 목록 `content/canon/ids-baseline.json`(`scripts/ids-check.mjs`): 더하기만. 새 ID는 `--add`. `--live`는 관문 밖에서 실제 진행 기록을 읽기만 해 열쇠가 자료에 모두 있는지 본다.
   - `check`는 브라우저 검사 12개를 4개씩 동시에 돌리고 단계별 시간을 `release-gate.json`의 `timings`에 남긴다. 한 번 쓰고 끝난 고치기 스크립트는 `scripts/archive/`(관문 해시 제외).
+  - 루트판(2026-12-04, 2단계): 인물 육성 자료(경로·기능 목표·준비도·편성 역할·전차병)의 정본은 `content/canon/builds/<루트>.json`이다. 옛 phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons(인물 칸)는 7단계까지 남지만 고치지 않는다(루트판을 고친다). 글 속 이름은 참조(`{c:id}`·`{class:id}`, 경로 밖 병종은 `{class:id:other}`)로만 쓴다. 옛 파일과 다른 곳은 `content/canon/migration-allow.json`에 적어야 canon-check가 통과한다. 틀이 만드는 문장은 명사형([U91]).
 - **진행 기록 데이터베이스(2026-11-28, U75):**
   - 체크·내 상태·인물 육성 기록은 MongoDB Atlas(데이터베이스 `fefw`, 문서 `progress/main`)에 있다. 누구나 보고, 고치기는 로그인(아이디 gvm1229) 뒤에만.
   - API: `netlify/functions/api.ts`(`/api/progress`·`/api/session`·`/api/login`·`/api/logout`·`/api/history`). 비밀 값은 Netlify 환경 변수 `MONGODB_URI`·`AUTH_USER`·`AUTH_PASS_HASH`·`SESSION_SECRET`에만 있다. 비밀번호를 바꾸려면 `scripts/hash-password.mjs`로 해시를 만들어 `AUTH_PASS_HASH`를 바꾼다.

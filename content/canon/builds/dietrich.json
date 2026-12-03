@@ -1,0 +1,3574 @@
+{
+  "note": "루트판(docs/canon-restructure-plan.md 2단계): 디트리히 루트의 인물 사본 한 건씩. 계산 칸은 lib/canon/templates/path.ts, 옛 파일 모양은 lib/canon/legacy-builds.ts.",
+  "route": "dietrich",
+  "roster": {
+    "summaries": {
+      "1": "{c:dietrich}·{c:esmeralda}·{c:fabio}·{c:mikaela}·{c:ursula}·{c:ultand}·{c:ninae}·{c:sofia} 우선 · 명단 크기는 출격 수와 별개 · 보통 진영장 외6~7명,최종전 무렵8명 범위와 실제 준비창 우선 · 신규 대상은 실제 출격과 기능을 확인해 교대",
+      "2": "1부 실전 주력이 승리 담당 · 준비된 예약자1~2명씩 안전한 역할로 추가 · 빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · 2부1~4장 실제 미달에 맞춰 군행동·시험",
+      "3": "최종 25명과 예비 인물을 구분한다. {c:tialla}는 두 칸 범위의 춤을 맡고, {c:sofia}·{c:olympia}·{c:ninae}는 {item:리브로}를 맡는다. 같은 인물의 여러 루트판을 서로 다른 인원으로 세지 않는다."
+    },
+    "part1Core": [
+      "dietrich",
+      "esmeralda",
+      "fabio",
+      "mikaela",
+      "ursula",
+      "ultand",
+      "ninae",
+      "alexandra",
+      "gaitz",
+      "sofia"
+    ],
+    "part2Core": [
+      "dietrich",
+      "esmeralda",
+      "fabio",
+      "mikaela",
+      "ursula",
+      "ultand",
+      "ninae",
+      "alexandra",
+      "fianna",
+      "gaitz",
+      "sofia"
+    ],
+    "part2Development": [
+      "io",
+      "catania"
+    ],
+    "capacities": {
+      "1": {
+        "planningSlots": 9,
+        "chapter12Slots": 9,
+        "source": "dietrich.html",
+        "budgetMeaning": "후반 명단/상한 참고 · 초중반 실제 출격 수와 구별",
+        "normalCompanions": [
+          6,
+          7
+        ],
+        "finalCompanions": 8
+      },
+      "2": {
+        "planningSlots": 13,
+        "reservedPart2Recruits": 2,
+        "source": "part2.html"
+      }
+    },
+    "plan": {
+      "name": "{c:dietrich}",
+      "count": "이야기 출격은 진영장 포함 여부·실제 칸 확인 · 성장 명단 전체의 동시 출격을 전제하지 않음",
+      "support": "첫 자유행동부터 요구 지원2 이상을 준비 · 권장 영입 장은 인물별 영입 계획 · 조건 충족 즉시 합류,늦으면 레벨보다 현재 기능·자격부터 확인",
+      "omit": "지양10명은 기본 영입·전투 육성에서 제외. 수집·전용 탈것은 본대와 별개로 준비. {c:olympia}는 {c:leda} 자동 합류판만 사용.",
+      "rows": [
+        "dietrich",
+        "esmeralda",
+        "fabio",
+        "mikaela",
+        "ursula",
+        "ninae",
+        "alexandra",
+        "io",
+        "catania",
+        "dante",
+        "fianna",
+        "gaitz",
+        "nuzzuo",
+        "jester",
+        "ultand",
+        "sofia"
+      ]
+    }
+  },
+  "records": [
+    {
+      "character": "dietrich",
+      "kind": "기준 육성",
+      "final25": true,
+      "base": "dietrich",
+      "merge": "현재 루트 기준판",
+      "fusion": "HP·힘 보완판(재진행) · 옛 판 {class:shido:other}의 속도·기술과 마스터 기술은 그대로 남음",
+      "usage": "보스·위험한 적 담당",
+      "reason": "고유 검과 검 특기로 강적·보스를 빠르게 마무리",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": true,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620168",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620168"
+      },
+      "join": {
+        "chapter": 1,
+        "support": 1,
+        "planning": true,
+        "plan": "1장 첫 자유행동부터 권장 영입 1장 · 실제 1장 주인공 충족 즉시 합류",
+        "steps": [
+          "1장 실제 자동 합류 직후 현재 자격·기능·장비 확인",
+          "육성 시작·종료와 이번 부의 출격 일정에 맞춰 투입"
+        ],
+        "how": "starter"
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "gladiator",
+            "brigand",
+            "warrior"
+          ],
+          "text": "{skill:sword:C}로 {class:brigand} → {skill:sword:B}로 {class:warrior} · 권장 Lv35 · 명성 8",
+          "entry": {
+            "class": "commoner",
+            "tier": 0,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "재진행판: 옛 {c:dietrich} 완료 자료와 성장 보정이 다른 병종으로 키운다. 재완료 능력치는 항목마다 높은 쪽이 파편 없이 쌓인다.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "B",
+              "kind": "주력",
+              "when": "상급 시험 전",
+              "why": "{class:warrior}·{class:the-blade}의 주력. 창·마법은 기본 운용에 추가하지 않음.",
+              "priority": 1
+            },
+            {
+              "skill": "infantry",
+              "target": "A",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병의 지형 이동 비용 -1(최저 1). 자연 성장으로 닿을 때만.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5. 보조 스킬 칸이 남을 때.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "권장1장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장1장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "gladiator": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "물리 전투"
+              ],
+              "reason": "초반 힘·HP를 보완하며 검·도끼·격투를 사용한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "brigand": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "물리 전투"
+              ],
+              "reason": "힘을 보완하며 검을 계속 쓴다. {class:warrior} 시험({skill:sword:B})으로 가는 길이다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "warrior": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "성장",
+                "물리 전투"
+              ],
+              "reason": "옛 판 {class:shido:other}(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 {skill:sword}이 저절로 오르고, {class:shido:other} 마스터 기술은 같은 루트 재완료로 쌓여 남는다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "8장 종료 전"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "warrior"
+          ],
+          "next": "the-blade",
+          "text": "{class:warrior}에서 HP·힘·수비 보완 · {skill:sword:A} 준비(검을 써 저절로 오름)",
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 시험 전",
+              "why": "{class:warrior}·{class:the-blade}의 주력. 창·마법은 기본 운용에 추가하지 않음.",
+              "priority": 1
+            },
+            {
+              "skill": "infantry",
+              "target": "A",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병의 지형 이동 비용 -1(최저 1). 자연 성장으로 닿을 때만.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5. 보조 스킬 칸이 남을 때.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "warrior": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "성장",
+                "물리 전투"
+              ],
+              "reason": "옛 판 {class:shido:other}(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 {skill:sword}이 저절로 오르고, {class:shido:other} 마스터 기술은 같은 루트 재완료로 쌓여 남는다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "the-blade"
+          ],
+          "text": "고유 검과 검 특기로 강적·보스를 빠르게 마무리 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "S",
+              "kind": "주력",
+              "when": "3부 시험 전",
+              "why": "{class:warrior}·{class:the-blade}의 주력. 창·마법은 기본 운용에 추가하지 않음.",
+              "priority": 1
+            },
+            {
+              "skill": "infantry",
+              "target": "A",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병의 지형 이동 비용 -1(최저 1). 자연 성장으로 닿을 때만.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5. 보조 스킬 칸이 남을 때.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "the-blade": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "검 전투",
+                "성장"
+              ],
+              "reason": "검 필살 보정과 속도·기술을 활용하는 최종 선택이다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "고유 검과 검 특기로 강적·보스를 빠르게 마무리 · 최종 {class:the-blade}",
+        "recruitment": "1장 주인공",
+        "preparation": "검 B→S. 약한 적까지 전부 혼자 잡지 않고 희망 유닛에게 막타를 넘김.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "도감 기본 병종은 {class:commoner}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "esmeralda",
+      "kind": "기준 육성",
+      "final25": true,
+      "base": "dietrich",
+      "merge": "3부 기준은 {c:cai}판 · 이 판은 필요할 때만 {c:cai}판에 합침",
+      "fusion": "속도·마방 보완판(재진행) · 옛 판 {class:dreadnought:other}의 수비는 그대로 남음",
+      "usage": "물리 받기 · 마법 적 피하기",
+      "reason": "1·2부 {class:dragoon}: 창 비행 전열(속도·마방 보완) · 3부 {class:castle-knight}",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624005",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624005"
+      },
+      "join": {
+        "chapter": 2,
+        "support": 2,
+        "planning": true,
+        "plan": "2장 첫 자유행동부터 권장 영입 2장 · 실제 초반 자동 충족 즉시 합류",
+        "steps": [
+          "2장 실제 자동 합류 직후 현재 자격·기능·장비 확인",
+          "육성 시작·종료와 이번 부의 출격 일정에 맞춰 투입"
+        ],
+        "how": "automatic"
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "soldier",
+            "wing-soldier",
+            "dragoon"
+          ],
+          "text": "{skill:flying:D}(훈련)·{skill:spear:C}로 {class:wing-soldier} → {skill:spear:B}·{skill:flying:C}로 {class:dragoon} · {class:dragoon} 해금은 {c:theodora} 1부 11장 군비증강 전부 달성(뒤 루트로 이월) · 권장 Lv35",
+          "entry": {
+            "class": "soldier",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "재진행판: 옛 {c:dietrich} 완료 자료와 성장 보정이 다른 병종으로 키운다. 재완료 능력치는 항목마다 높은 쪽이 파편 없이 쌓인다.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "flying",
+              "target": "D → C",
+              "kind": "시험 필수",
+              "when": "{class:wing-soldier} 시험 전 D · 1부 {class:dragoon} 시험 전 C",
+              "why": "D는 {class:wing-soldier} 시험 조건(시작 E라 훈련). C는 {class:dragoon} 시험 조건({class:wing-soldier}이 되면 저절로 오름).",
+              "priority": 1
+            },
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 {class:dragoon} 시험 전",
+              "why": "{class:wing-soldier} 시험의 {skill:spear:C}는 저절로 채운다. {class:dragoon} 시험은 {skill:spear:B}.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "권장2장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장2장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "soldier": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "창 전투"
+              ],
+              "reason": "창을 쓰는 초반 전열. {skill:flying:D}를 훈련해 {class:wing-soldier} 시험을 준비한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "wing-soldier": {
+              "label": "선택 경유",
+              "purposes": [
+                "이동",
+                "검·창 전투"
+              ],
+              "reason": "{class:dreadnought:other}의 속도·마방 깎임을 없앤다(속도 0·마방 +5·HP +10). 날면서 창을 써 {skill:spear}이 저절로 오른다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "dragoon": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "창·도끼 전투"
+              ],
+              "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 {class:dreadnought:other} 판의 약점을 메운다. 해금은 {c:theodora} 1부 11장 군비증강 전부 달성이고 뒤 루트로 이월된다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "8장 종료 전",
+          "skills": "{skill:spear:B} · {skill:flying:C}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "dragoon"
+          ],
+          "next": "castle-knight",
+          "text": "{class:dragoon}에서 속도·마방 보완 · {skill:spear:A}·{skill:flying:C} 준비(날면서 창을 써 저절로 오름)",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:castle-knight} 시험 전",
+              "why": "고유 창 2종을 계속 사용. 날면서 창을 써 저절로 오른다.",
+              "priority": 1
+            },
+            {
+              "skill": "flying",
+              "target": "C",
+              "kind": "함께 준비",
+              "when": "1부 {class:dragoon} 시험에서 채움 · {class:dragoon} 유지 중",
+              "why": "{class:dragoon} 시험 조건이라 1부에 채운다. 2부는 {class:dragoon}으로 날며 저절로 오른다.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "dragoon": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "창·도끼 전투"
+              ],
+              "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 {class:dreadnought:other} 판의 약점을 메운다. 해금은 {c:theodora} 1부 11장 군비증강 전부 달성이고 뒤 루트로 이월된다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "castle-knight"
+          ],
+          "text": "고유 창을 유지하고 중갑 수비로 물리 공격을 받아내는 전열 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 최상급 시험 전",
+              "why": "보유 고유 창 2종의 주력 공격.",
+              "priority": 1
+            },
+            {
+              "skill": "armor",
+              "target": "C",
+              "kind": "함께 준비",
+              "deadline": "exam:castle-knight",
+              "why": "{class:castle-knight} 시험 조건. {c:leda}판({class:soldier}·{class:armored-knight:other} 동안)에서 C를 가져오면 재훈련 생략.",
+              "priority": 2
+            },
+            {
+              "skill": "white_magic",
+              "target": "C",
+              "kind": "선택",
+              "when": "{class:sentinel:other}로 바꾸기로 정했을 때",
+              "why": "{item:레스트}로 상태 회복. {class:sentinel:other}에서 사용하며 {class:castle-knight}에서는 시전 불가.",
+              "priority": 3
+            }
+          ],
+          "note": "{class:the-cavalier:other}는 {c:cai} 우선. {c:esmeralda}는 창 A에서 마무리해도 됨. 창을 못 쓰는 {class:the-eternal:other}은 제외.",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "castle-knight": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "방어",
+                "창 전투"
+              ],
+              "reason": "물리 벽을 맡으며 창을 유지한다. 속도·마법 대응과의 교환을 고려한다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "창 비행 전열(속도·마방 보완) · 최종 {class:castle-knight}",
+        "recruitment": "초반 자동",
+        "preparation": "{skill:flying:D}(훈련)·{skill:spear:C}로 {class:wing-soldier} → {skill:spear:B}·{skill:flying:C}로 {class:dragoon}. 옛 {class:dreadnought:other} 판의 수비는 그대로 남음.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{skill:flying:D}·{skill:spear:C}·Lv20이면 {class:wing-soldier} 직접, {skill:spear:B}·{skill:flying:C}·Lv35와 {class:dragoon} 해금({c:theodora} 1부 11장 군비증강 전부 달성, 이월) 뒤 {class:dragoon}. {class:soldier} 마스터를 조건으로 삼지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "fabio",
+      "kind": "기준 육성",
+      "final25": true,
+      "base": "dietrich",
+      "merge": "현재 루트 기준판",
+      "fusion": "마력·마방·수비판(재진행 {class:troubadour}) · 옛 판 {class:ovate:other} 자료에 파편 없이 쌓임",
+      "usage": "고마력 공격 · 장비 무게 확인",
+      "reason": "흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623964",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623964"
+      },
+      "join": {
+        "chapter": 1,
+        "support": 1,
+        "planning": true,
+        "plan": "1장 첫 자유행동부터 권장 영입 1장 · 실제 초반 자동 충족 즉시 합류",
+        "steps": [
+          "1장 실제 자동 합류 직후 현재 자격·기능·장비 확인",
+          "육성 시작·종료와 이번 부의 출격 일정에 맞춰 투입"
+        ],
+        "how": "starter"
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "diviner",
+            "shaman",
+            "troubadour"
+          ],
+          "text": "{skill:black_magic:C}로 {class:shaman} → {skill:riding:D}(훈련)·{skill:black_magic:B}로 {class:troubadour} · 권장 Lv35",
+          "entry": {
+            "class": "commoner",
+            "tier": 0,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "재진행판: 옛 {c:dietrich} 완료 자료와 성장 보정이 다른 병종으로 키운다. 재완료 능력치는 항목마다 높은 쪽이 파편 없이 쌓인다.",
+            "{class:troubadour} 해금(명성 10 백발귀의 의뢰 + 흥행 「신상품을 만들어 선보이고 싶다 4」, 앞 루트에서 열면 이월) 전이면 {class:shaman}으로 레벨업하고, 해금되면 바로 전직한다. 해금이 끝내 안 되면 {class:ovate:other}.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 상급 시험 전",
+              "why": "B {item:데스} 확보. 무거운 마법·장신구 때문에 공격 속도가 낮아지는지도 확인.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "시험 필수",
+              "deadline": "exam:troubadour",
+              "why": "{class:troubadour} 시험 조건. 시작 E라 훈련으로 올린다.",
+              "priority": 2
+            },
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "실전 추천",
+              "when": "{class:troubadour}·{class:ovate:other} 운용 중",
+              "why": "{item:리커버}를 배워 가까운 동료의 체력을 크게 회복. {class:troubadour}·{class:ovate:other}에서 사용.",
+              "priority": 3
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "{item:선더 소드}를 배정하기 전",
+              "why": "마법검을 실제로 쓸 때만. {class:ovate:other} 등 검 사용 병종에서 사용.",
+              "priority": 3
+            }
+          ],
+          "note": "{skill:infantry}D의 보병 활·마법 명중+5는 여유가 있을 때 장착.",
+          "use": "권장1장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장1장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "diviner": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "마법과 회복을 쓰는 초급 선택. 마력·마방을 보완한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "shaman": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "흑마법 횟수를 늘린다. {class:troubadour} 해금 전에는 {class:shaman}으로 레벨업한다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "troubadour": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "{class:ovate:other}(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 {class:ovate:other}로 간다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "8장 종료 전",
+          "skills": "{skill:black_magic:B} · {skill:riding:D}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "troubadour"
+          ],
+          "next": "druid",
+          "text": "{class:troubadour}에서 마력·마방·수비 보완 · {skill:black_magic:A} 준비 · 해금이 끝내 안 되면 {class:ovate:other}",
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 최상급 시험 전",
+              "why": "A {item:루나} 확보. S 전용 훈련은 기본 계획에서 생략.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "시험 필수",
+              "deadline": "exam:troubadour",
+              "why": "{class:troubadour} 시험 조건. 시작 E라 훈련으로 올린다.",
+              "priority": 2
+            },
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "실전 추천",
+              "when": "{class:troubadour}·{class:ovate:other} 운용 중",
+              "why": "{item:리커버}를 배워 가까운 동료의 체력을 크게 회복. {class:troubadour}·{class:ovate:other}에서 사용.",
+              "priority": 3
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "{item:선더 소드}를 배정하기 전",
+              "why": "마법검을 실제로 쓸 때만. {class:ovate:other} 등 검 사용 병종에서 사용.",
+              "priority": 3
+            }
+          ],
+          "note": "{skill:infantry}D의 보병 활·마법 명중+5는 여유가 있을 때 장착.",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "troubadour": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "{class:ovate:other}(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 {class:ovate:other}로 간다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "druid"
+          ],
+          "text": "흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "최상급 전직 때",
+              "why": "주력 마법과 목표 시험을 먼저 확보.",
+              "priority": 1
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "{class:druid}에서 여분 {item:선더 소드}를 쓸 때만. {skill:black_magic} 등급은 마법검의 사용 조건이 아님.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 활·마법 사용 시 명중 +5.",
+              "priority": 3
+            }
+          ],
+          "note": "{class:druid}는 백마법 불가. 회복도 맡길 전투는 {class:ovate:other}로 변경. 배운 {skill:white_magic}은 사라지지 않음.",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "druid": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "마력 성장과 흑마법 횟수를 우선한다. 백마법은 시전할 수 없다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "exceptions": [
+                "백마법 불가"
+              ]
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략 · 최종 {class:druid}",
+        "recruitment": "초반 자동",
+        "preparation": "{skill:black_magic:B}→A·{skill:riding:D}(훈련). {class:troubadour} 해금 전에는 {class:shaman}으로 레벨업, 해금이 끝내 안 되면 {class:ovate:other}. 무거운 마법·보주 장착 후 공격 속도 확인.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "도감 기본 병종은 {class:commoner}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "mikaela",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "cai",
+      "merge": "기준 {c:cai}판 · 속도·기술·마방(재진행 {class:ranger})",
+      "fusion": "{c:cai} {class:charioteer:other}의 기술·수비 + {c:dietrich} 재진행 {class:ranger}의 속도·기술·마방 · 도끼·격투 기능은 옛 {c:dietrich} 판({class:warrior:other})에서 합쳐 받음.",
+      "usage": "활·물리 공격으로 마무리",
+      "reason": "기준 {c:cai}판 · 속도·기술·마방(재진행 {class:ranger}) · 도끼·격투는 옛 {c:dietrich} 판에서 합쳐 받음",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624008",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624008"
+      },
+      "join": {
+        "chapter": 4,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 권장 영입 4장 · 실제 초반 합류 충족 즉시 합류",
+        "steps": [
+          "4장 실제 자동 합류 직후 현재 자격·기능·장비 확인",
+          "육성 시작·종료와 이번 부의 출격 일정에 맞춰 투입"
+        ],
+        "how": "automatic"
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "hunter",
+            "archer",
+            "ranger"
+          ],
+          "text": "{skill:bow:D}로 {class:hunter} → {skill:bow:C}로 {class:archer} → {skill:bow:B}로 {class:ranger} · 권장 Lv35 · 명성 8 · {class:ranger}가 열려 있으면 그대로, 아니면 명성 10 「도전자 모집! 필멸의 오우코」 클리어와 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어로 연다",
+          "entry": {
+            "class": "gladiator",
+            "tier": 1,
+            "basis": "도감 기준 · 실제 합류 자격 우선"
+          },
+          "pathNotes": [
+            "재진행판: 옛 {c:dietrich} 완료 자료와 성장 보정이 다른 병종으로 키운다. 재완료 능력치는 항목마다 높은 쪽이 파편 없이 쌓인다.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "goals": [
+            {
+              "skill": "bow",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 {class:ranger} 시험 전",
+              "why": "시작 {skill:bow:D}. {class:hunter}·{class:archer}·{class:ranger}에서 활을 써 저절로 오른다.",
+              "priority": 1
+            }
+          ],
+          "note": "도끼·격투 기능은 옛 {c:dietrich} 판({class:warrior:other})에서 같은 루트 재완료로 쌓여 받는다. 이 판은 {class:ranger}의 속도·기술·마방을 맡는다.",
+          "use": "권장4장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장4장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "hunter": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "시작 {skill:bow:D}로 바로 시험을 본다. 활 전투로 {skill:bow}이 저절로 오른다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "archer": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "활 전투로 {skill:bow}을 올리고 기술·속도를 보완한다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "ranger": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "검·활 전투",
+                "성장"
+              ],
+              "reason": "옛 {class:warrior:other} 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다. 도끼·격투는 옛 판에서 같은 루트 재완료로 쌓여 받는다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "reason": "기준 {c:cai}판 · {c:dietrich} 재진행 {class:ranger}로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서",
+          "middleBy": "8장 종료 전"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "ranger"
+          ],
+          "next": "the-eternal",
+          "text": "{class:ranger}에서 속도·기술·마방 보완 · {skill:bow:A} 준비(활을 써 저절로 오름)",
+          "goals": [
+            {
+              "skill": "bow",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 전",
+              "why": "{class:ranger}에서 활을 써 저절로 오른다.",
+              "priority": 1
+            }
+          ],
+          "note": "도끼·격투 기능은 옛 {c:dietrich} 판({class:warrior:other})에서 같은 루트 재완료로 쌓여 받는다. 이 판은 {class:ranger}의 속도·기술·마방을 맡는다.",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "ranger": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "검·활 전투",
+                "성장"
+              ],
+              "reason": "옛 {class:warrior:other} 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다. 도끼·격투는 옛 판에서 같은 루트 재완료로 쌓여 받는다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "reason": "기준 {c:cai}판 · {c:dietrich} 재진행 {class:ranger}로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서"
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "battlemaster",
+            "the-eternal"
+          ],
+          "text": "도끼·격투로 전열 적을 처치하고 블레이즈로 근접 화력 보강 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "axe",
+              "target": "S",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:battlemaster}를 거쳐 {class:the-eternal} 시험 준비"
+            },
+            {
+              "skill": "gauntlet",
+              "target": "A",
+              "kind": "보조",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "도끼와 격투를 쓰는 근접 역할 · 시험 S 조건은 실제 창 확인"
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "steps": {
+            "battlemaster": {
+              "label": "운용 목표",
+              "purposes": [
+                "성장",
+                "근접 전투"
+              ],
+              "reason": "힘·HP를 보완하고 도끼·격투 등 근접 무기를 사용한다. 신장직 전에도 실전에 쓴다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "힘·HP를 보완하고 도끼·격투 등 근접 무기를 사용한다. 신장직 전에도 실전에 쓴다"
+            },
+            "the-eternal": {
+              "label": "최종 목표",
+              "purposes": [
+                "근접 전투",
+                "성장"
+              ],
+              "reason": "힘·HP를 우선하는 추가 신장직 선택. 담당을 정하지 않으면 {class:battlemaster}로 마무리해도 된다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "힘·HP를 우선하는 추가 신장직 선택. 담당을 정하지 않으면 {class:battlemaster}로 마무리해도 된다"
+            }
+          },
+          "reason": "기준 {c:cai}판 · {c:dietrich} 재진행 {class:ranger}로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서"
+        }
+      },
+      "plan": {
+        "aim": "{c:cai}판에 속도·기술·마방 보완. 도끼·격투는 옛 완료 자료에서.",
+        "recruitment": "초반 합류",
+        "preparation": "{skill:bow:D}로 {class:hunter} → {skill:bow:C}로 {class:archer} → {skill:bow:B}로 {class:ranger}(활을 써 저절로 오름). 도끼·격투 훈련은 하지 않음.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{skill:bow:B}·Lv35·명성 8과 {class:ranger} 해금(열려 있으면 그대로, 아니면 명성 10 「도전자 모집! 필멸의 오우코」 클리어와 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어)이면 {class:ranger} 직접. {class:hunter}·{class:archer} 마스터는 필수 아님.",
+        "lowerMasteryRequired": false,
+        "roleReason": "기준 {c:cai}판 · {c:dietrich} 재진행 {class:ranger}로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서"
+      }
+    },
+    {
+      "character": "ursula",
+      "kind": "기준 육성",
+      "final25": true,
+      "base": "dietrich",
+      "merge": "현재 루트 기준판",
+      "fusion": "{c:theodora} {class:warrior:other}(HP·힘·검)와 {c:dietrich} 재진행 {class:charioteer}(기술·수비·활) · 옛 판 {class:ranger:other}의 속도·마방도 남음",
+      "usage": "사거리 밖 막타 · 비병 특효",
+      "reason": "검·활 특기로 싸우며 자물쇠 열기·고급 탐색과 도구 주머니 접근을 맡는 탐색 담당",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624015",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624015"
+      },
+      "join": {
+        "chapter": 8,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 8장 · 실제 명성 7 · 지원 3 · {c:talimun} 외전 · 긍정 답변 3회 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 8장 합류 · 실제 명성7·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "hunter",
+            "charioteer"
+          ],
+          "text": "합류(명성 7) 뒤 {class:hunter}에서 {skill:riding:D}(훈련)·{skill:bow:C}로 {class:charioteer}",
+          "entry": {
+            "class": "hunter",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "재진행판: 옛 {c:dietrich} 완료 자료와 성장 보정이 다른 병종으로 키운다. 재완료 능력치는 항목마다 높은 쪽이 파편 없이 쌓인다.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "시험 필수",
+              "when": "9~12장 기마·비행 훈련 · {class:charioteer} 시험 전(늦어도 12장 주 전투 전)",
+              "why": "{class:charioteer} 시험 조건. 시작 E라 훈련으로 올린다.",
+              "priority": 1
+            },
+            {
+              "skill": "bow",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 종료 전",
+              "why": "활을 써 저절로 오른다. {class:charioteer} 시험은 {skill:bow:C}.",
+              "priority": 2
+            }
+          ],
+          "note": "",
+          "use": "권장8장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장8장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "hunter": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "활 전투로 {skill:bow}을 올린다. {skill:riding:D}를 훈련해 {class:charioteer} 시험을 준비한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "charioteer": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "성장",
+                "탈것"
+              ],
+              "reason": "옛 {class:ranger:other} 판·{c:theodora} {class:warrior:other} 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 {skill:bow}이 저절로 오른다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "{skill:riding:D} 확보 뒤(늦어도 12장 주 전투 전)",
+          "skills": "{skill:riding:D}({class:charioteer} 시험 전, 9~12장 기마·비행 훈련) · {skill:bow:B}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "charioteer"
+          ],
+          "next": "the-calamity",
+          "text": "{class:charioteer}에서 기술·수비 보완 · {skill:bow:A} 준비(활을 써 저절로 오름)",
+          "goals": [
+            {
+              "skill": "bow",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 전",
+              "why": "{class:charioteer}에서 활을 써 저절로 오른다.",
+              "priority": 1
+            }
+          ],
+          "note": "",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "charioteer": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "성장",
+                "탈것"
+              ],
+              "reason": "옛 {class:ranger:other} 판·{c:theodora} {class:warrior:other} 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 {skill:bow}이 저절로 오른다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "shadow-seeker",
+            "the-calamity"
+          ],
+          "text": "검·활 특기로 싸우며 자물쇠 열기·고급 탐색과 도구 주머니 접근을 맡는 탐색 담당 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "bow",
+              "target": "S",
+              "kind": "주력",
+              "when": "3부 {class:the-calamity} 시험 전",
+              "why": "활 주력. {c:dietrich}판 {class:charioteer}이 활을 저절로 올린다.",
+              "priority": 1
+            },
+            {
+              "skill": "sword",
+              "target": "A",
+              "kind": "함께 준비",
+              "when": "3부 전",
+              "why": "검도 믿고 쓸 수 있게. {c:theodora}판 {class:warrior:other}가 검을 저절로 올린다.",
+              "priority": 2
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "steps": {
+            "shadow-seeker": {
+              "label": "탐색 자격",
+              "purposes": [
+                "검·활 전투",
+                "탐색"
+              ],
+              "reason": "신장직 해금 전 상자·탐색 담당 · 이미 보유하면 재시험 생략",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "the-calamity": {
+              "label": "최종 목표",
+              "purposes": [
+                "검·활 전투",
+                "성장"
+              ],
+              "reason": "검·활을 함께 쓰며 속도·기술을 활용한다. 신장직 자리는1명만 배정한다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "검·활을 함께 쓰며 속도·기술을 활용한다. 신장직 자리는1명만 배정한다"
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "검·활과 상자·고급 탐색 · 최종 {class:the-calamity}",
+        "recruitment": "명성 7 · 지원 3 · {c:talimun} 외전 · 긍정 답변 3회",
+        "preparation": "{skill:riding:D}(9~12장 기마·비행 훈련)·{skill:bow:C}로 {class:charioteer} · 3부 {class:shadow-seeker}→{class:the-calamity} · S 조건은 실제 시험창 확인",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{class:hunter}에서 {skill:riding:D}·{skill:bow:C}·Lv20이면 {class:charioteer} 직접. {class:archer:other}·{class:ranger:other}는 거치지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "ninae",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "theodora",
+      "merge": "3부 기준은 {c:cai}판 · 수비 · 중갑 성장",
+      "fusion": "{c:dietrich} 중갑 수비와 {c:theodora} {class:bishop:other} 마력·마방 비교 · {c:cai} 세 번째 성장판 제외",
+      "usage": "물리 공격을 받아내는 전열 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}",
+      "reason": "기준 {c:theodora}판 · 수비 · 중갑 성장 · 해당 성장·기능을 확보할 추가 판",
+      "swap": "전투·성장 같은 병과 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623990",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623990"
+      },
+      "join": {
+        "chapter": 9,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 9장 · 실제 명성 8 · 지원 3 · {item:반짝반짝어} 1 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 9장 합류 · 실제 명성8·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "light-cavalry",
+            "dreadnought"
+          ],
+          "text": "수비 보완판 · 창 B·{skill:armor:D}로 {class:dreadnought}(백마법 불가) · 회복은 {c:sofia}·{c:fianna}·{c:fabio} · {c:theodora} {class:bishop:other}판과 비교",
+          "entry": {
+            "class": "light-cavalry",
+            "tier": 2,
+            "basis": "늦게 합류할 때 병종"
+          },
+          "pathNotes": [
+            "늦게 합류하면 합류 때 병종 확인 · 실제 보유 자격 우선",
+            "{skill:armor:D}·{skill:spear:B}·Lv35·명성8 및 실제 시험창 확인 · 선행 하급 시험·마스터 불필요",
+            "{class:dreadnought}는 백마법 불가 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}가 맡음",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:dreadnought} 창"
+            },
+            {
+              "skill": "armor",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:dreadnought} 시험"
+            }
+          ],
+          "note": "{class:dreadnought}는 백마법 불가 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}가 맡음",
+          "use": "권장9장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장9장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "steps": {
+            "light-cavalry": {
+              "label": "합류 자격 유지",
+              "purposes": [
+                "이동",
+                "성장"
+              ],
+              "reason": "창을 유지하며 전투 위치를 잡기 쉽다. 중갑보다 기동·속도 쪽을 택한다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "창을 유지하며 전투 위치를 잡기 쉽다. 중갑보다 기동·속도 쪽을 택한다"
+            },
+            "dreadnought": {
+              "label": "운용 목표",
+              "purposes": [
+                "성장",
+                "방어"
+              ],
+              "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "10장 종료 전",
+          "skills": "{skill:spear:B} · {skill:armor:D}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "dreadnought"
+          ],
+          "next": "sentinel",
+          "text": "수비 보완판 · 창 B·{skill:armor:D}로 {class:dreadnought}(백마법 불가) · 회복은 {c:sofia}·{c:fianna}·{c:fabio} · {c:theodora} {class:bishop:other}판과 비교",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:sentinel} 시험 전",
+              "why": "{class:sentinel} 시험 조건. {class:dreadnought}가 창을 써 저절로 오른다."
+            },
+            {
+              "skill": "armor",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:dreadnought} 시험"
+            }
+          ],
+          "note": "{class:dreadnought}는 백마법 불가 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}가 맡음",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "steps": {
+            "dreadnought": {
+              "label": "운용 목표",
+              "purposes": [
+                "성장",
+                "방어"
+              ],
+              "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 {c:sofia}·{c:fianna}·{c:fabio}",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "sentinel"
+          ],
+          "text": "수비·마방으로 물리·마법 공격을 받아내는 전열 겸 {item:리브로} 회복 담당 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:sentinel} 시험 전",
+              "why": "{class:sentinel} 시험에 필요. 다른 루트에서 A를 가져왔으면 추가 훈련 생략.",
+              "priority": 1
+            },
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "실전 추천",
+              "when": "{class:sentinel} 출격 전",
+              "why": "{item:리브로}. {c:theodora}판에서 가져오거나 미달이면 여기서 B까지.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병의 필살 회피 +10. 추가 하급직 시험은 불필요.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "sentinel": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "창 전투",
+                "회복"
+              ],
+              "reason": "창과 백마법을 유지하고 회복량·백마법 횟수를 보완한다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "{c:theodora} {class:bishop:other}판에 HP·힘·수비 보완. 회복은 {c:sofia}·{c:fianna}·{c:fabio}.",
+        "recruitment": "명성 8 · 지원 3 · {item:반짝반짝어} 1",
+        "preparation": "수비 보완판 · 창 B·{skill:armor:D}로 {class:dreadnought}(백마법 불가) · 회복은 {c:sofia}·{c:fianna}·{c:fabio} · {c:theodora} {class:bishop:other}판과 비교",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{class:light-cavalry}에서 창 B·{skill:armor:D}·Lv35로 {class:dreadnought} 직접. {class:soldier:other}·{class:armored-knight:other} 시험 생략 가능. {class:dreadnought}는 백마법 불가라 회복은 {c:sofia}·{c:fianna}·{c:fabio}.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "alexandra",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "theodora",
+      "merge": "3부 기준은 {c:cai}판 · 현재 루트 비행 전력·탈것 등록",
+      "fusion": "힘·기술·속도 기준판",
+      "usage": "비행 기동 · 마법검 마무리",
+      "reason": "기준 {c:theodora}판 · 현재 루트 비행 전력·탈것 등록 · 해당 성장·기능을 확보할 추가 판",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623983",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623983"
+      },
+      "join": {
+        "chapter": 9,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 9장 · 실제 7장 이후 · 명성 8 · 지원 3 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 9장 합류 · 실제 명성8·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "wing-soldier"
+          ],
+          "text": "{class:wing-soldier} 유지 · 검 C로 {item:선더 소드}",
+          "entry": {
+            "class": "wing-soldier",
+            "tier": 2,
+            "basis": "고정 중급 합류"
+          },
+          "pathNotes": [
+            "전용 페가수스 보존을 위해 상급 시험 보류",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "주력",
+              "when": "{item:선더 소드} 배정 때",
+              "why": "{item:선더 소드}가 먼저. 3부 {class:celestial-trooper}은 검 A를 시험 조건으로 선택.",
+              "priority": 1
+            },
+            {
+              "skill": "flying",
+              "target": "C",
+              "kind": "실전 추천",
+              "when": "C는 3부 시험 전 · C+는 여유 있을 때",
+              "why": "C는 {class:celestial-trooper} 시험 준비. C+는 장착 시 비행 선공의 공격 속도 +2.",
+              "priority": 2
+            },
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "물리 투창·특효창을 함께 쓸 때만. 마법검 역할만 맡기면 현재 등급 유지.",
+              "priority": 3
+            }
+          ],
+          "note": "기능은 미리 올려도 됨. 전용 페가수스 수령 확인 전에는 상급 시험 합격도 보류.",
+          "use": "추가 칸·역할 교대 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성",
+          "start": "권장9장 실제 합류 뒤 · 현재 자격·기능 확인 · 추가 칸·역할 교대",
+          "stop": "현재 주력은 실제 출격 성장 유지 · 교대 대상은 중급/필수 기능 준비 뒤 반복 중단",
+          "lane": "추가 칸·역할 교대",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "wing-soldier": {
+              "label": "합류 병과 유지",
+              "purposes": [
+                "비행",
+                "보존"
+              ],
+              "reason": "고정 중급 합류 병과를 유지해 전용 페가수스를 보존한다. 첫 반입 전에는 상급 시험 합격도 보류한다.",
+              "skip": "다른 초급·중급을 성장 목적으로 되밟지 않는다. 비탑승 보관 자격은 필요할 때만 별도 준비한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "전용 페가수스 보존·비행 유지",
+              "exceptions": [
+                "첫 반입 전 상급 시험 합격도 보류",
+                "보관용 비탑승 중급이 없을 때만 별도 시험"
+              ]
+            }
+          },
+          "middleBy": "10장 종료 전"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "wing-soldier"
+          ],
+          "next": "celestial-trooper",
+          "text": "{class:wing-soldier}·전용 페가수스 등록",
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "B",
+              "kind": "주력",
+              "when": "{item:선더 소드} 배정 때",
+              "why": "{item:선더 소드}가 먼저. 3부 {class:celestial-trooper}은 검 A를 시험 조건으로 선택.",
+              "priority": 1
+            },
+            {
+              "skill": "flying",
+              "target": "C+",
+              "kind": "실전 추천",
+              "when": "C는 3부 시험 전 · C+는 여유 있을 때",
+              "why": "C는 {class:celestial-trooper} 시험 준비. C+는 장착 시 비행 선공의 공격 속도 +2.",
+              "priority": 2
+            },
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "물리 투창·특효창을 함께 쓸 때만. 마법검 역할만 맡기면 현재 등급 유지.",
+              "priority": 3
+            }
+          ],
+          "note": "기능은 미리 올려도 됨. 전용 페가수스 수령 확인 전에는 상급 시험 합격도 보류.",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "wing-soldier": {
+              "label": "합류 병과 유지",
+              "purposes": [
+                "비행",
+                "보존"
+              ],
+              "reason": "고정 중급 합류 병과를 유지해 전용 페가수스를 보존한다. 첫 반입 전에는 상급 시험 합격도 보류한다.",
+              "skip": "다른 초급·중급을 성장 목적으로 되밟지 않는다. 비탑승 보관 자격은 필요할 때만 별도 준비한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "전용 페가수스 보존·비행 유지",
+              "exceptions": [
+                "첫 반입 전 상급 시험 합격도 보류",
+                "보관용 비탑승 중급이 없을 때만 별도 시험"
+              ]
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "celestial-trooper"
+          ],
+          "text": "전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "sword",
+              "target": "A",
+              "kind": "주력",
+              "when": "탈것 수령 확인 뒤 최상급 시험 전",
+              "why": "{item:선더 소드}가 먼저. 3부 {class:celestial-trooper}은 검 A를 시험 조건으로 선택.",
+              "priority": 1
+            },
+            {
+              "skill": "flying",
+              "target": "C+",
+              "kind": "함께 준비",
+              "when": "C는 3부 시험 전 · C+는 여유 있을 때",
+              "why": "C는 {class:celestial-trooper} 시험 준비. C+는 장착 시 비행 선공의 공격 속도 +2.",
+              "priority": 2
+            },
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "물리 투창·특효창을 함께 쓸 때만. 마법검 역할만 맡기면 현재 등급 유지.",
+              "priority": 3
+            }
+          ],
+          "note": "기능은 미리 올려도 됨. 전용 페가수스 수령 확인 전에는 상급 시험 합격도 보류.",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "celestial-trooper": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "이동",
+                "검·창 전투"
+              ],
+              "reason": "전용 페가수스 보관 반입·3부 마구간 확인을 마친 뒤 비행과 검·창을 유지하는 최상급을 선택한다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "보관 반입·3부 마구간 확인 뒤 비행 전투"
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "희망 비병. {item:선더 소드}와 가벼운 창을 상황에 맞게 사용.",
+        "recruitment": "7장 이후 · 명성 8 · 지원 3",
+        "preparation": "{class:wing-soldier} 유지. 검 C·{item:선더 소드} 준비. 보관용 비탑승 중급 자격이 없을 때만 중급 증서1장. 상급 합격 보류.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{class:wing-soldier}으로 합류. 그대로 사용하며 초급직·다른 중급직의 능력 보완은 기본에서 제외.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "io",
+      "kind": "초중반 전력",
+      "final25": false,
+      "base": "dietrich",
+      "merge": "3부 실전 예비 · 최종25명보다 후순위",
+      "fusion": "힘·기술·속도 기준판",
+      "usage": "초반 이동 전력과 전용 말",
+      "reason": "전용 말 보존 · {c:dietrich} 초반 레버·기동 담당 · 보존판의 반복 육성 불필요",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": false,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623980",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623980"
+      },
+      "join": {
+        "chapter": 4,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원2 준비 · 권장 영입 4장 · 실제 명성 3 · 지원 2 · 800G 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원2 준비 · 충족했으면 반복 식사 생략",
+          "권장 4장 합류 · 실제 명성3·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "보완",
+          "path": [
+            "light-cavalry"
+          ],
+          "text": "5장 레버·초반 기동 담당. {class:light-cavalry}을 유지하고 상급 시험은 생략. 본대가 정원을 채우면 추가 막타·훈련 중단.",
+          "entry": {
+            "class": "light-cavalry",
+            "tier": 2,
+            "basis": "고정 중급 합류"
+          },
+          "pathNotes": [
+            "{c:alexandra}·{c:ninae}·{c:gaitz}의 실제 합류와 출격 칸을 확인해 교대. 전용 말 보존 절차는 유지.",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [],
+          "note": "가입 {class:light-cavalry} 자격·현재 창을 활용한다. 전용 말 보존과5장 이동을 위해 상급 훈련을 추가하지 않는다.",
+          "use": "권장4장 실제 합류 뒤 빈 역할 담당 · 대체 본대가 역할과 출격 칸을 채우면 교대 · 추가 레벨을 맞추려고 던전 파밍하지 않음",
+          "start": "권장4장 실제 합류 뒤 · 현재 자격·기능 확인 · 초반 대체·실전 예비",
+          "stop": "대체 본대가 실제 합류해 역할을 맡고 출격 칸을 채우는 시점부터 막타·유료 훈련·추가 시험 중단",
+          "lane": "초반 대체·실전 예비",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "light-cavalry": {
+              "label": "합류 자격 · 보존",
+              "purposes": [
+                "이동",
+                "보존"
+              ],
+              "reason": "고정 중급 합류 자격을 사용한다. 첫 보관 완료 뒤에는 기병으로 재장착해 전용 말 자료를 등록한다.",
+              "skip": "같은 중급 시험을 다시 보지 않는다. 수집 목적이면 추가 전투 육성은 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "전용 말 보존·기마 이동",
+              "exceptions": [
+                "첫 보관은 비탑승 · 보관 뒤 전용 말 재장착·재등록"
+              ]
+            }
+          },
+          "middleBy": "8장 종료 전",
+          "floor": "현재 부의 실제 출격 목표만 · 일괄Lv20 과제 없음",
+          "skills": "보존에 필요한 기존 자격만"
+        },
+        "2": {
+          "role": "수집",
+          "path": [
+            "light-cavalry"
+          ],
+          "next": "orichalda",
+          "text": "보관 확정 뒤 {class:bardinger:other}는 선택 · 창 A 준비",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 최상급 시험 전",
+              "why": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "B",
+              "kind": "함께 준비",
+              "when": "고를 병종의 시험 전",
+              "why": "D는 {class:light-cavalry}. {class:bardinger:other}까지 고를 때 C, 3부 {class:orichalda}는 B.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5. 추가 공격 무기는 기본 계획에서 생략.",
+              "priority": 3
+            }
+          ],
+          "note": "본대 경험치·훈련을 나누지 않음. 표시한 기능은 실제로 전투에 쓰기로 골랐을 때만 준비.",
+          "use": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음 · 실제 출격을 선택한 경우만 재개 · 필요한 자격/기능은4장까지 · 보존/선택 예비는 실제 출격할 때만 재개",
+          "start": "실제 출격을 선택한 경우만 재개 · 필요한 자격/기능은4장까지",
+          "stop": "보존/선택 예비는 실제 출격할 때만 재개",
+          "lane": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "light-cavalry": {
+              "label": "합류 자격 · 보존",
+              "purposes": [
+                "이동",
+                "보존"
+              ],
+              "reason": "고정 중급 합류 자격을 사용한다. 첫 보관 완료 뒤에는 기병으로 재장착해 전용 말 자료를 등록한다.",
+              "skip": "같은 중급 시험을 다시 보지 않는다. 수집 목적이면 추가 전투 육성은 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "전용 말 보존·기마 이동",
+              "exceptions": [
+                "첫 보관은 비탑승 · 보관 뒤 전용 말 재장착·재등록"
+              ]
+            }
+          }
+        },
+        "3": {
+          "role": "수집",
+          "path": [
+            "orichalda"
+          ],
+          "text": "확보·선택 준비만. 전용 말 확보가 먼저 · 기마 B·검/창 A는 선택",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "최상급 전직 때",
+              "why": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "B",
+              "kind": "함께 준비",
+              "when": "고를 병종의 시험 전",
+              "why": "D는 {class:light-cavalry}. {class:bardinger:other}까지 고를 때 C, 3부 {class:orichalda}는 B.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 필살 -5. 추가 공격 무기는 기본 계획에서 생략.",
+              "priority": 3
+            }
+          ],
+          "note": "최종25명 기본 준비에서 제외. 이미 키운 예비를 실제로 출격시킬 때만 추가 훈련.",
+          "use": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자 · 3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "start": "3부 합류 즉시 예비",
+          "stop": "3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "lane": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "orichalda": {
+              "label": "육성 선택",
+              "purposes": [
+                "이동",
+                "물리 전투"
+              ],
+              "reason": "높은 기마 이동으로 검·창·도끼 전투를 맡는다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "초반 이동 전력과 전용 말. 후반 우선 막타 대상은 아님.",
+        "recruitment": "명성 3 · 지원 2 · 800G",
+        "preparation": "{class:bardinger:other}는 기마 C와 검/창 B. 상급 자격이 있으면 첫 반입용 비탑승 병종도 같은 상급으로 준비.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{class:light-cavalry}으로 합류. 이동·전용 말이 목적이면 그대로 사용. 낮은 병종의 성장 작업을 추가하지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "catania",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "leda",
+      "merge": "기준 {c:leda}판 · 마력·마방",
+      "fusion": "마력·마방 보완판",
+      "usage": "{c:leda} 검 기준판의 마력·마방 보완",
+      "reason": "기준 {c:leda}판 · 마력·마방 · 해당 성장·기능을 확보할 추가 판",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623981",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623981"
+      },
+      "join": {
+        "chapter": 9,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원1 준비 · 권장 영입 9장 · 실제 명성 8 · 지원 1 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원1 준비 · 충족했으면 반복 식사 생략",
+          "권장 9장 합류 · 실제 명성8·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "보완",
+          "path": [
+            "soldier",
+            "diviner",
+            "shaman",
+            "ovate"
+          ],
+          "text": "{skill:black_magic:B} · 권장 Lv35 · 명성 8",
+          "entry": {
+            "class": "soldier",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "상급 시험은2부 지급 증서까지 보류 가능 · 중급은1부Lv20에서 취득 · 보유한 상위 자격의 소급 시험 없음",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "상급 시험 전",
+              "why": "{class:ovate}에서 마력·마방을 보완. 정확한 상위 습득 마법은 Game8 미기입이라 새로 단정하지 않음.",
+              "priority": 1
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "여분 {item:선더 소드}를 쓸 때만. 검 A는 {c:leda}판에서 확보.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 유리한 지형에 있으면 명중 +15.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "기능 준비·2부 교대 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성",
+          "start": "권장9장 실제 합류 뒤 · 현재 자격·기능 확인 · 기능 준비·2부 교대",
+          "stop": "현재 주력은 실제 출격 성장 유지 · 교대 대상은 중급/필수 기능 준비 뒤 반복 중단",
+          "lane": "기능 준비·2부 교대",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "soldier": {
+              "label": "합류 기준 · 경유 선택",
+              "purposes": [
+                "합류 자격"
+              ],
+              "reason": "출발 병과의 기준 기록이다. 아래의 실제 운용 병과로 바꾸면 이 병과를 계속 쓰거나 마스터할 의무는 없다.",
+              "skip": "실제 합류한 병종·보유 자격이 우선. 이미 상위 또는 목표 자격이 있으면 아래 등급을 다시 따지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "출발 기준·실제 보유 자격 우선"
+            },
+            "diviner": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "검판과 합칠 마력·마방 자료를 키운다. 최종 검 병과의 마법검 피해를 보완하는 목적이다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "shaman": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "검판과 합칠 마력·마방 자료를 키운다. 최종 검 병과의 마법검 피해를 보완하는 목적이다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "ovate": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "검판과 합칠 마력·마방 자료를 키운다. 최종 검 병과의 마법검 피해를 보완하는 목적이다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "10장 종료 전"
+        },
+        "2": {
+          "role": "보완",
+          "path": [
+            "ovate"
+          ],
+          "next": "celestial-trooper",
+          "text": "마력·마방 보완판에 레벨업 배분 · {skill:black_magic:A} 준비",
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 전까지",
+              "why": "{class:ovate}에서 마력·마방을 보완. 정확한 상위 습득 마법은 Game8 미기입이라 새로 단정하지 않음.",
+              "priority": 1
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "여분 {item:선더 소드}를 쓸 때만. 검 A는 {c:leda}판에서 확보.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 유리한 지형에 있으면 명중 +15.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "2부 선택 보완 · 현재 전력 안정 뒤 실제 쓰는 경우만",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 선택 보완 · 현재 전력 안정 뒤 실제 쓰는 경우만",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "ovate": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "검판과 합칠 마력·마방 자료를 키운다. 최종 검 병과의 마법검 피해를 보완하는 목적이다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "2부 선택 보완 · 현재 전력 안정 뒤 실제 쓰는 경우만",
+          "gate": "2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "reason": "2부 예비({c:ultand}가 본대) · 기준 {c:leda}판 · 마력·마방 · 빈 칸이 생길 때만 교대",
+          "selectionInvest": "2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음"
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "celestial-trooper"
+          ],
+          "text": "비행으로 약한 적을 노리고 공속 우위의 명중 보정으로 마무리 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:celestial-trooper} 창 전투"
+            },
+            {
+              "skill": "flying",
+              "target": "C",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:celestial-trooper} 시험"
+            },
+            {
+              "skill": "sword",
+              "target": "B",
+              "kind": "선택",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "이미 준비한 마법검을 쓸 전투에서만"
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "steps": {
+            "celestial-trooper": {
+              "label": "최종 목표",
+              "purposes": [
+                "이동",
+                "검·창 전투"
+              ],
+              "reason": "비행과 검·창을 유지하면서 속도·마방을 보완한다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "{c:leda} 검 기준판의 마력·마방 보완.",
+        "recruitment": "명성 8 · 지원 1",
+        "preparation": "{skill:black_magic:B}를 주간 훈련에 미리 넣음. 검 막타를 계속 주면서 늦게 마법으로 돌리지 않음.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "마법 보완은 {skill:black_magic:C}에 {class:shaman}, 이미 B·Lv35면 {class:ovate} 직접. {class:diviner} 기본치가 실제 마력보다 낮으면 초급 시험 생략.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "dante",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "theodora",
+      "merge": "기준 {c:theodora}판 · 현재 루트 마법 교대 · 선택 편성일 때만",
+      "fusion": "마력·마방·수비판(재진행 {class:troubadour}) · 옛 {c:dietrich} 판에 파편 없이 쌓임 · {c:theodora}판과의 융합은 필수가 아니고 3부에 비교",
+      "usage": "원거리 마법 · 근접 회복",
+      "reason": "기준 {c:theodora}판 · 현재 루트 마법 교대 · 선택 편성일 때만 · 해당 성장·기능을 확보할 추가 판",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624018",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624018"
+      },
+      "join": {
+        "chapter": 9,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원2 준비 · 권장 영입 9장 · 실제 명성 8 · 지원 2 · 8,000G 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원2 준비 · 충족했으면 반복 식사 생략",
+          "권장 9장 합류 · 실제 명성8·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "선택",
+          "path": [
+            "diviner",
+            "shaman",
+            "troubadour"
+          ],
+          "text": "{skill:black_magic:C}로 {class:shaman} → {skill:riding:D}(훈련)·{skill:black_magic:B}로 {class:troubadour} · 권장 Lv35",
+          "entry": {
+            "class": "diviner",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "{class:troubadour} 해금(명성 10 백발귀의 의뢰 + 흥행 「신상품을 만들어 선보이고 싶다 4」, 앞 루트에서 열면 이월) 전이면 {class:shaman}으로 레벨업하고, 해금되면 바로 전직한다. 해금이 끝내 안 되면 {class:ovate:other}.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 상급 시험 전",
+              "why": "주력 마법과 목표 시험을 먼저 확보.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "선택",
+              "when": "출격할 때만 준비 · {class:troubadour} 시험 전",
+              "why": "{class:troubadour} 시험 조건. {c:dante} {c:dietrich}판은 선택 출격이라 출격할 때만 훈련한다.",
+              "priority": 2
+            },
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "실전 추천",
+              "when": "{class:troubadour}·{class:ovate:other} 운용 중",
+              "why": "{item:리커버}를 배워 가까운 동료의 체력을 크게 회복. {class:troubadour}·{class:ovate:other}에서 사용.",
+              "priority": 3
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 활·마법 사용 시 명중 +5.",
+              "priority": 3
+            }
+          ],
+          "note": "본대 경험치·훈련을 나누지 않음. 표시한 기능은 실제로 전투에 쓰기로 골랐을 때만 준비.",
+          "use": "권장9장 실제 합류 뒤 빈 역할 담당 · 대체 본대가 역할과 출격 칸을 채우면 교대 · 추가 레벨을 맞추려고 던전 파밍하지 않음",
+          "start": "권장9장 실제 합류 뒤 · 현재 자격·기능 확인 · 초반 대체·실전 예비",
+          "stop": "대체 본대가 실제 합류해 역할을 맡고 출격 칸을 채우는 시점부터 막타·유료 훈련·추가 시험 중단",
+          "lane": "초반 대체·실전 예비",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "diviner": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "마법과 회복을 쓰는 초급 선택. 마력·마방을 보완한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "shaman": {
+              "label": "선택 경유",
+              "purposes": [
+                "성장",
+                "마법 전투"
+              ],
+              "reason": "흑마법 횟수를 늘린다. {class:troubadour} 해금 전에는 {class:shaman}으로 레벨업한다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "troubadour": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "{class:ovate:other}(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 {class:ovate:other}로 간다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "reason": "기준 {c:theodora}판 · {c:dietrich} {class:troubadour}로 마력·마방·수비 보완(해금 안 되면 {class:ovate:other}) · 선택 편성일 때만",
+          "middleBy": "10장 종료 전",
+          "skills": "{skill:black_magic:B} · {skill:riding:D}(출격할 때만)"
+        },
+        "2": {
+          "role": "선택",
+          "path": [
+            "troubadour"
+          ],
+          "next": "valkyrium",
+          "text": "{class:troubadour}에서 마력·마방·수비 보완 · {skill:black_magic:A} 준비 · 해금이 끝내 안 되면 {class:ovate:other}",
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 최상급 시험 전",
+              "why": "A에서 {item:트론}. {item:셰이버}만으로 부족한 사거리·화력을 보완.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "선택",
+              "when": "출격할 때만 준비 · {class:troubadour} 시험 전",
+              "why": "{class:troubadour} 시험 조건. {c:dante} {c:dietrich}판은 선택 출격이라 출격할 때만 훈련한다.",
+              "priority": 2
+            },
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "실전 추천",
+              "when": "{class:troubadour}·{class:ovate:other} 운용 중",
+              "why": "{item:리커버}를 배워 가까운 동료의 체력을 크게 회복. {class:troubadour}·{class:ovate:other}에서 사용.",
+              "priority": 3
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 활·마법 사용 시 명중 +5.",
+              "priority": 3
+            }
+          ],
+          "note": "본대 경험치·훈련을 나누지 않음. 표시한 기능은 실제로 전투에 쓰기로 골랐을 때만 준비.",
+          "use": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음 · 실제 출격을 선택한 경우만 재개 · 필요한 자격/기능은4장까지 · 보존/선택 예비는 실제 출격할 때만 재개",
+          "start": "실제 출격을 선택한 경우만 재개 · 필요한 자격/기능은4장까지",
+          "stop": "보존/선택 예비는 실제 출격할 때만 재개",
+          "lane": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "troubadour": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "{class:ovate:other}(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 {class:ovate:other}로 간다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "reason": "기준 {c:theodora}판 · {c:dietrich} {class:troubadour}로 마력·마방·수비 보완(해금 안 되면 {class:ovate:other}) · 선택 편성일 때만"
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "valkyrium"
+          ],
+          "text": "흑마법으로 공격하고 {item:프리즈}로 위험한 적의 이동 봉쇄 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "black_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:valkyrium} 시험·공격 마법"
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:valkyrium} 시험"
+            },
+            {
+              "skill": "white_magic",
+              "target": "A",
+              "kind": "보조",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{item:프리즈}·회복 · 시험의 마법 A 선택/동시 조건은 실제 창 확인"
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "steps": {
+            "valkyrium": {
+              "label": "최종 목표",
+              "purposes": [
+                "기동 마법",
+                "회복"
+              ],
+              "reason": "흑·백마법을 함께 쓰는 기동 공격·회복 · 마법 회복+10",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "reason": "기준 {c:theodora}판 · {c:dietrich} {class:troubadour}로 마력·마방·수비 보완(해금 안 되면 {class:ovate:other}) · 선택 편성일 때만"
+        }
+      },
+      "plan": {
+        "aim": "즐겨 쓸 희망 인원. 이번 판이 새 능력을 주는지는 별도 비교.",
+        "recruitment": "명성 8 · 지원 2 · 8,000G",
+        "preparation": "{skill:black_magic:B}·{skill:riding:D}(출격할 때만)로 {class:troubadour}(해금 안 되면 {class:ovate:other}). {c:fabio}와 번갈아 마법 막타.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{class:troubadour}가 열려 있으면 {class:troubadour}, 아니면 {class:shaman}으로 레벨업하다 {class:ovate:other}. 같은 기능을 다시 끝까지 키우지 않음.",
+        "lowerMasteryRequired": false,
+        "roleReason": "기준 {c:theodora}판 · {c:dietrich} {class:troubadour}로 마력·마방·수비 보완(해금 안 되면 {class:ovate:other}) · 선택 편성일 때만"
+      }
+    },
+    {
+      "character": "fianna",
+      "kind": "실전 회복",
+      "final25": true,
+      "base": "leda",
+      "merge": "기준 {c:leda}판 · 이 판은 회복 실전, 추가 스탯 작업 없음",
+      "fusion": "HP·수비 보완",
+      "usage": "배운 근접 회복·구조 마법 · {item:리브로} 없음",
+      "reason": "{c:sofia} 합류 전 근접 회복 공백을 메우고2부 회복·구조 인원 보강 · {item:리브로} 대체는 불가",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623995",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623995"
+      },
+      "join": {
+        "chapter": 8,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 8장 · 실제 명성 7 · 지원 3 · 3,000G 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 8장 합류 · 실제 명성7·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "보완",
+          "path": [
+            "diviner",
+            "priest",
+            "troubadour"
+          ],
+          "text": "명성7·지원3·3,000G 영입 뒤 근접 회복 · {class:bishop:other} 자격과 {skill:white_magic}을 준비, 상위 자격 합류 시 지난 시험 생략 · {item:리브로} 미습득",
+          "entry": {
+            "class": "diviner",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "합류 뒤 현재 자격으로 즉시 회복 보조 · 추가 시험은 실제 출격의 필요 자격만",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "1부 상급 시험 전",
+              "why": "C {item:엔젤}·B {item:리커버}. A 구조 마법은 로컬 {item:레스큐}와 Game8 Regenera 표기가 달라 실제 마법창 확인. {item:리브로} 없음.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "시작 등급으로 충족",
+              "why": "{class:troubadour} 시험 조건. 시작 {skill:riding:D}라 훈련 칸이 필요 없다.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 활·마법 사용 시 명중 +5.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "기능 준비·2부 교대 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성",
+          "start": "권장8장 실제 합류 뒤 · 현재 자격·기능 확인 · 기능 준비·2부 교대",
+          "stop": "현재 주력은 실제 출격 성장 유지 · 교대 대상은 중급/필수 기능 준비 뒤 반복 중단",
+          "lane": "기능 준비·2부 교대",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "diviner": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "마법과 회복을 쓰는 초급 선택. 마력·마방을 보완한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "priest": {
+              "label": "선택 경유",
+              "purposes": [
+                "회복",
+                "성장"
+              ],
+              "reason": "백마법 횟수와 회복량을 보완하며 마력·마방을 키운다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "troubadour": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "기마 이동으로 회복·마법 위치를 잡는다. 백마법도 사용할 수 있다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "9장 종료 전",
+          "skills": "{skill:white_magic:B} · {skill:riding:D}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "troubadour"
+          ],
+          "next": "valkyrium",
+          "text": "HP·수비 보완에 레벨업 배분 · {skill:white_magic:A} 준비",
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 최상급 시험 전",
+              "why": "근접 {item:리커버}·{item:리제네라} · {item:레스큐} S는 {c:leda} 기준판 · {item:리브로} 없음",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "시작 등급으로 충족",
+              "why": "{class:troubadour} 시험 조건. 시작 {skill:riding:D}라 훈련 칸이 필요 없다.",
+              "priority": 2
+            },
+            {
+              "skill": "infantry",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 활·마법 사용 시 명중 +5.",
+              "priority": 3
+            }
+          ],
+          "note": "",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "troubadour": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "회복"
+              ],
+              "reason": "기마 이동으로 회복·마법 위치를 잡는다. 백마법도 사용할 수 있다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "valkyrium"
+          ],
+          "text": "기동 {item:레스큐}로 아군을 끌어내고 큰 회복으로 전열 재정비 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "S",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{item:레스큐} 학습 · {item:리브로}는 배우지 않음"
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:valkyrium} 시험"
+            },
+            {
+              "skill": "black_magic",
+              "target": "B",
+              "kind": "선택",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "이미 배운 마법으로 보조 공격 · 시험 마법 A 조건은 실제 창 확인"
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "steps": {
+            "valkyrium": {
+              "label": "최종 목표",
+              "purposes": [
+                "기동 마법",
+                "회복"
+              ],
+              "reason": "흑·백마법을 함께 쓰는 기동 공격·회복 · 마법 회복+10",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "{c:leda} {class:bishop:other}판의 HP·수비 보완. 이동 회복 지원.",
+        "recruitment": "명성 7 · 지원 3 · 3,000G",
+        "preparation": "{skill:white_magic:B}·기마 D, {c:leda}에서 {class:troubadour} 해금. {item:리브로}는 없고 {item:리커버}·{item:레스큐}를 활용.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "{skill:white_magic:B}·기마 D면 {class:troubadour} 직접. {class:diviner}·{class:priest} 마스터는 불필요. 기마 훈련이 부담이면 보유 회복 병종 유지.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "gaitz",
+      "kind": "루트 전력",
+      "final25": false,
+      "base": "dietrich",
+      "merge": "3부 실전 예비 · 최종25명보다 후순위",
+      "fusion": "{c:dietrich} 전용 기준판 · 다른 루트 융합 없음",
+      "usage": "대화·물품 회수",
+      "reason": "{c:dietrich} 전용 창·기마 전력 · 12장 합류부터2부의 넓은 전장 대응",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": true,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624014",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624014"
+      },
+      "join": {
+        "chapter": 12,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 12장 · 실제 12장 · {c:bertrand} 외전 완료 · 명성10 · 지원3 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 12장 합류 · 실제 명성10·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "bardinger"
+          ],
+          "text": "가입 상급 자격 활용. 실제 자격이 다르면 창 B로 {class:guardian:other} 직접 응시 가능.",
+          "entry": {
+            "class": "bardinger",
+            "tier": 3,
+            "basis": "로컬 상세 프로필의 초기 병종. 기본 경로 표 {class:soldier:other}와 상충하므로 실제 가입 화면 우선."
+          },
+          "pathNotes": [
+            "12장 늦은 영입. 하급 시험·마스터를 되밟지 말고2부에서 성장.",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "B",
+              "kind": "주력",
+              "when": "가입 후 실제 기능 확인",
+              "why": "기병의 창 공격. 이미 목표 이상이면 유지.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "C",
+              "kind": "함께 준비",
+              "when": "미보유 기병 자격 시험 전",
+              "why": "{class:bardinger}는 C·{class:orichalda}는 B. 가입 때 이미 가진 자격은 다시 시험 보지 않음.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 명중 -3. 고유 수비+3 지원과 별개 기능.",
+              "priority": 3
+            }
+          ],
+          "note": "하급직 역주행 없이 가입 병종부터 사용. 창·기마 조건이 부족하면 실제 가입 자격을 유지해2부에서 훈련.",
+          "use": "추가 칸·역할 교대 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성",
+          "start": "권장12장 실제 합류 뒤 · 현재 자격·기능 확인 · 추가 칸·역할 교대",
+          "stop": "현재 주력은 실제 출격 성장 유지 · 교대 대상은 중급/필수 기능 준비 뒤 반복 중단",
+          "lane": "추가 칸·역할 교대",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "bardinger": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "이동",
+                "물리 전투"
+              ],
+              "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "12장 주 전투 전",
+          "middleExam": "보유 자격 확인",
+          "floor": "합류 상급 자격 유지 · 소급 시험 없음",
+          "skills": "{skill:spear:B} · {skill:riding:C}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "bardinger"
+          ],
+          "next": "orichalda",
+          "text": "창 A·기마 B 준비. 인접 수비+3 지원과 기동 전열로2부 우선 육성.",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:orichalda} 시험 전",
+              "why": "기병의 창 공격. 이미 목표 이상이면 유지.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "B",
+              "kind": "함께 준비",
+              "when": "미보유 기병 자격 시험 전",
+              "why": "{class:bardinger}는 C·{class:orichalda}는 B. 가입 때 이미 가진 자격은 다시 시험 보지 않음.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 명중 -3. 고유 수비+3 지원과 별개 기능.",
+              "priority": 3
+            }
+          ],
+          "note": "하급직 역주행 없이 가입 병종부터 사용. 창·기마 조건이 부족하면 실제 가입 자격을 유지해2부에서 훈련.",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "bardinger": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "물리 전투"
+              ],
+              "reason": "기마 이동과 검·창·도끼 전투를 유지한다. 이 병과에서는 마법을 쓰지 못한다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "보완",
+          "path": [
+            "orichalda"
+          ],
+          "text": "실전 예비. 창 A·기마 B. {c:dietrich} 전용 기병·인접 수비 지원.",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:orichalda} 시험 전",
+              "why": "기병의 창 공격. 이미 목표 이상이면 유지.",
+              "priority": 1
+            },
+            {
+              "skill": "riding",
+              "target": "B",
+              "kind": "함께 준비",
+              "when": "미보유 기병 자격 시험 전",
+              "why": "{class:bardinger}는 C·{class:orichalda}는 B. 가입 때 이미 가진 자격은 다시 시험 보지 않음.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 명중 -3. 고유 수비+3 지원과 별개 기능.",
+              "priority": 3
+            }
+          ],
+          "note": "최종25명 기본 준비에서 제외. 이미 키운 예비를 실제로 출격시킬 때만 추가 훈련.",
+          "use": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자 · 3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "start": "3부 합류 즉시 예비",
+          "stop": "3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "lane": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "orichalda": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "이동",
+                "물리 전투"
+              ],
+              "reason": "높은 기마 이동으로 검·창·도끼 전투를 맡는다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "{c:dietrich} 전용 기병·인접 아군 수비+3. 늦은 합류는2부에서 육성.",
+        "recruitment": "12장 · {c:bertrand} 외전 완료 · 명성10 · 지원3",
+        "preparation": "9/17 {c:bertrand} 외전 완료.12장에 교섭. 가입한 상급 자격 활용, {class:bardinger}가 없으면 실제 기능으로 {class:guardian:other} 등 직접 응시.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "로컬 상세 프로필은 {class:bardinger}, 기본 경로 표는 {class:soldier:other}라 상충. 실제 가입 화면을 우선. 하급 시험·마스터 강제 없음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "nuzzuo",
+      "kind": "보존·수집",
+      "final25": false,
+      "base": "cai",
+      "merge": "최종 성장 자료 아님 · {item:선더 소드} 지참품",
+      "fusion": "자료 확보 · 추가 능력 투자 생략",
+      "usage": "해당 루트 {item:선더 소드} 부족 때만 지참품 회수 · 경험치·시험 투자 없음",
+      "reason": "{item:선더 소드} 지참품 확보(12장 영입) · 투자 없음",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": false,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623987",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623987"
+      },
+      "join": {
+        "chapter": 12,
+        "support": 4,
+        "planning": true,
+        "plan": "12장 · 명성 9 · 지원 1 · {item:철의 활} 2 · 지참품의 {item:선더 소드} 확인 뒤 영입",
+        "steps": [
+          "12장에 명성 9 · 지원 1 · {item:철의 활} 2을 갖추고 지참품의 {item:선더 소드}를 확인한 뒤 스카우트",
+          "12장 전에 영입하면 {item:선더 소드}가 없다 · 일찍 영입하지 않는다"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "수집",
+          "path": [
+            "hunter",
+            "archer",
+            "sniper"
+          ],
+          "text": "수집만 하면 가입 병종 유지",
+          "entry": {
+            "class": "hunter",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "표시 경로는 전투 육성을 선택할 때만",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [],
+          "note": "영입만 한다. 경험치·훈련·시험에 투자하지 않는다.",
+          "use": "합류 자격·지참품/탈것 보존 · 이야기/던전 추가 경험치 배분 제외 · 보관에 필요한 자격만 별도 확인",
+          "start": "12장 영입 뒤 지참품의 {item:선더 소드} 확인",
+          "stop": "출격·시험·훈련 없음",
+          "lane": "보존·수집",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "hunter": {
+              "label": "육성 선택",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "초반 활 사용과 {skill:bow} 준비를 맡고 속도·기술을 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "archer": {
+              "label": "육성 선택",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "활 전투로 {skill:bow}을 준비하고 기술·속도를 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "sniper": {
+              "label": "육성 선택",
+              "purposes": [
+                "활 전투",
+                "성장"
+              ],
+              "reason": "병과의 활 명중 보정으로 마무리를 안정시키고 기술을 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "권장11장 실제 합류 뒤 · 현재 자격·기능 확인 · 보존·수집 · 보존 상태·자료 확보 뒤 추가 전투 육성/시험 없음",
+          "gate": "투자 없음",
+          "schedule": "영입만 · 출격·시험·훈련 없음",
+          "selectionInvest": "투자 없음",
+          "middleBy": null,
+          "skillsBy": null,
+          "middleClass": null,
+          "growth": null,
+          "floor": "영입만 · 육성 없음",
+          "skills": null
+        },
+        "2": {
+          "role": "수집",
+          "path": [],
+          "next": "bow-adept",
+          "text": "추가 육성 생략 · 탈것·장비 등록",
+          "goals": [],
+          "note": "영입만 한다. 경험치·훈련·시험에 투자하지 않는다.",
+          "use": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음 · 2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음 · 보존/선택 예비는 실제 출격할 때만 재개",
+          "start": "투자 없음",
+          "stop": "출격·시험·훈련 없음",
+          "lane": "보존·수집",
+          "mode": "progression",
+          "emptyReason": "현재 병종 유지. 추가 전투 육성·시험은 기본 계획에서 생략한다.",
+          "steps": {},
+          "invest": "2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음 · 보존/선택 예비는 실제 출격할 때만 재개",
+          "gate": "투자 없음",
+          "schedule": "투자 없음",
+          "selectionInvest": "투자 없음"
+        },
+        "3": {
+          "role": "수집",
+          "path": [
+            "bow-adept"
+          ],
+          "text": "실전 예비. {skill:bow:A} · 수집만 했다면 추가 시험 생략",
+          "goals": [],
+          "note": "영입만 한다. 경험치·훈련·시험에 투자하지 않는다.",
+          "use": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자 · 3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "start": "투자 없음",
+          "stop": "출격·시험·훈련 없음",
+          "lane": "보존·수집",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "bow-adept": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "활 전투",
+                "성장"
+              ],
+              "reason": "높은 활 명중 보정을 활용하고 기술·속도를 보완한다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "3부 합류 즉시 예비 · 3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "gate": "투자 없음",
+          "schedule": "투자 없음",
+          "selectionInvest": "투자 없음"
+        }
+      },
+      "plan": {
+        "aim": "{item:선더 소드} 부족 때만 지참품 회수",
+        "recruitment": "명성 9 · 지원 1 · {item:철의 활} 2",
+        "preparation": "목표2자루·여유3자루가 이미 있으면 영입·{item:철의 활} 구입 생략",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "도감 기본 병종은 {class:hunter}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
+        "lowerMasteryRequired": false,
+        "recruitmentMode": "conditional",
+        "roleReason": "네 루트 모두 투자 없이 12장에 영입해 {item:선더 소드} 지참품만 확보"
+      }
+    },
+    {
+      "character": "jester",
+      "kind": "보존·수집",
+      "final25": false,
+      "base": "dietrich",
+      "merge": "최종 성장 자료 아님 · 탈것·지참품 보존",
+      "fusion": "자료 확보 · 추가 능력 투자 생략",
+      "usage": "대화·물품 회수",
+      "reason": "전용 의뢰·지참 검 확보 · 주력 전투 육성과 구별",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": false,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623991",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623991"
+      },
+      "join": {
+        "chapter": 9,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 9장 · 실제 명성 6 · 지원 3 · 전용 의뢰 3개 · 검 수급은 12장 소지품 확인 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 9장 합류 · 실제 명성6·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "수집",
+          "path": [
+            "gladiator",
+            "hunter",
+            "archer",
+            "sniper"
+          ],
+          "text": "수집만 하면 가입 병종 유지",
+          "entry": {
+            "class": "gladiator",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "표시 경로는 전투 육성을 선택할 때만",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [],
+          "note": "본대 경험치·훈련을 나누지 않음. 표시한 기능은 실제로 전투에 쓰기로 골랐을 때만 준비.",
+          "use": "합류 자격·지참품/탈것 보존 · 이야기/던전 추가 경험치 배분 제외 · 보관에 필요한 자격만 별도 확인",
+          "start": "권장9장 실제 합류 뒤 · 현재 자격·기능 확인 · 보존·수집",
+          "stop": "보존 상태·자료 확보 뒤 추가 전투 육성/시험 없음",
+          "lane": "보존·수집",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "gladiator": {
+              "label": "합류 기준 · 경유 선택",
+              "purposes": [
+                "합류 자격"
+              ],
+              "reason": "출발 병과의 기준 기록이다. 아래의 실제 운용 병과로 바꾸면 이 병과를 계속 쓰거나 마스터할 의무는 없다.",
+              "skip": "실제 합류한 병종·보유 자격이 우선. 이미 상위 또는 목표 자격이 있으면 아래 등급을 다시 따지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "compact": "출발 기준·실제 보유 자격 우선"
+            },
+            "hunter": {
+              "label": "육성 선택",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "초반 활 사용과 {skill:bow} 준비를 맡고 속도·기술을 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "archer": {
+              "label": "육성 선택",
+              "purposes": [
+                "성장",
+                "활 전투"
+              ],
+              "reason": "활 전투로 {skill:bow}을 준비하고 기술·속도를 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "sniper": {
+              "label": "육성 선택",
+              "purposes": [
+                "활 전투",
+                "성장"
+              ],
+              "reason": "병과의 활 명중 보정으로 마무리를 안정시키고 기술을 보완한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "10장 종료 전",
+          "growth": null,
+          "floor": "현재 부의 실제 출격 목표만 · 일괄Lv20 과제 없음",
+          "skills": "보존에 필요한 기존 자격만"
+        },
+        "2": {
+          "role": "수집",
+          "path": [],
+          "next": "shadow-seeker",
+          "text": "추가 육성 생략 · 탈것·장비 등록",
+          "goals": [],
+          "note": "본대 경험치·훈련을 나누지 않음. 표시한 기능은 실제로 전투에 쓰기로 골랐을 때만 준비.",
+          "use": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음 · 2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음 · 보존/선택 예비는 실제 출격할 때만 재개",
+          "start": "2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음",
+          "stop": "보존/선택 예비는 실제 출격할 때만 재개",
+          "lane": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음",
+          "mode": "progression",
+          "emptyReason": "현재 병종 유지. 추가 전투 육성·시험은 기본 계획에서 생략한다.",
+          "steps": {}
+        },
+        "3": {
+          "role": "수집",
+          "path": [
+            "shadow-seeker"
+          ],
+          "text": "확보·선택 준비만. 검/{skill:bow:A} · 수집만이면 현재 병종 유지",
+          "goals": [
+            {
+              "skill": "bow",
+              "target": "A",
+              "kind": "주력",
+              "when": "최상급 전직 때",
+              "why": "현재 병종의 주력 무기. 이미 목표 이상이면 다음 기능으로.",
+              "priority": 1
+            },
+            {
+              "skill": "sword",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "{class:shadow-seeker}에서 근접 검·여분 {item:선더 소드}를 함께 쓸 때만.",
+              "priority": 2
+            },
+            {
+              "skill": "authority",
+              "target": "D",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 인접 적 명중 -3.",
+              "priority": 3
+            }
+          ],
+          "note": "최종25명 기본 준비에서 제외. 이미 키운 예비를 실제로 출격시킬 때만 추가 훈련.",
+          "use": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자 · 3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "start": "3부 합류 즉시 예비",
+          "stop": "3부부터 추가 경험치·유료 훈련·시험 중단 · 본대의 역할 공백이 생길 때만 재개",
+          "lane": "최종25명 밖 예비 · 실제 결원이 생긴 경우만 추가 투자",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "shadow-seeker": {
+              "label": "육성 선택",
+              "purposes": [
+                "검·활 전투",
+                "성장"
+              ],
+              "reason": "검·활과 속도를 활용하고 상자·탐색을 보조한다.",
+              "skip": "수집·대화·물품 보존만 하면 현재 병종 유지. 이 전투 육성 경로는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "동료·대화와 추가 {item:선더 소드}.",
+        "recruitment": "명성 6 · 지원 3 · 전용 의뢰 3개 · 검 수급은 12장 소지품 확인",
+        "preparation": "세 의뢰를 뜰 때부터 순서대로 완료. 12장 교섭 전 영입 조건·소지품 확인.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "도감 기본 병종은 {class:gladiator}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
+        "lowerMasteryRequired": false
+      }
+    },
+    {
+      "character": "ultand",
+      "kind": "능력·기능 보완",
+      "final25": true,
+      "base": "cai",
+      "merge": "기준 {c:cai}판 · {skill:spear:A}·HP·수비·마방({class:dragoon}) · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300) 필수",
+      "fusion": "{skill:spear:A}판 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)이 필수 · {c:cai} {class:bishop:other}판의 마력·마방에 {class:dragoon}의 HP·수비·마방을 더함",
+      "usage": "{class:dragoon} 창 전열 · {skill:spear:A}까지 1·2부 실제 출격 · 최종 {class:sentinel}의 창·{item:엔젤}로 전열 보조",
+      "reason": "기준 {c:cai}판 · {skill:spear:A}·HP·수비·마방({class:dragoon}) · 1·2부 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "dietrich.html",
+        "training": "dietrich.html"
+      },
+      "join": {
+        "chapter": 6,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 6장 · 실제 명성5 · 지원3 · 본인 의뢰 수주→{item:선물 상자}1개 납품·보고 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 6장 합류 · 실제 명성5·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "diviner",
+            "wing-soldier",
+            "dragoon"
+          ],
+          "text": "합류(6장, 명성 5) 뒤 {skill:flying:D}·{skill:spear:C}를 훈련해 {class:wing-soldier} → {skill:spear:B}·{skill:flying:C}로 {class:dragoon} · {class:dragoon} 해금은 {c:theodora} 1부 11장 군비증강 전부 달성(뒤 루트로 이월) · 날면서 창을 쓰면 {skill:spear}이 저절로 오름",
+          "entry": {
+            "class": "diviner",
+            "tier": 1,
+            "basis": "도감 기본값·실제 가입 자격 우선"
+          },
+          "pathNotes": [
+            "합류하면 {skill:flying:D}·{skill:spear:C}를 훈련해 바로 {class:wing-soldier} 시험을 본다. 둘 다 잘 오르는 기능이다.",
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "flying",
+              "target": "D → C",
+              "kind": "시험 필수",
+              "when": "{class:wing-soldier} 시험 전 D · 1부 {class:dragoon} 시험 전 C",
+              "why": "D는 {class:wing-soldier} 시험 조건(합류 병종은 날지 않아 훈련). C는 {class:dragoon} 시험 조건({class:wing-soldier}이 되면 저절로 오름).",
+              "priority": 1
+            },
+            {
+              "skill": "spear",
+              "target": "C → B",
+              "kind": "시험 필수",
+              "when": "{class:wing-soldier} 시험 전 C · 1부 {class:dragoon} 시험 전 B",
+              "why": "C는 {class:wing-soldier} 시험 조건(합류 병종은 창을 쓰지 않아 훈련). B는 {class:dragoon} 시험 조건(날면서 창을 써 저절로 오름).",
+              "priority": 2
+            }
+          ],
+          "note": "{class:wing-soldier}이 되면 창·비행이 전투로 저절로 오른다 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300) 필수 · {c:cai} 백마 기능은 이 판에서 반복하지 않음",
+          "use": "권장6장 실제 합류 뒤 이야기 주력 · {class:wing-soldier} → {class:dragoon}으로 실제 출격 유지 · {skill:spear}은 날면서 창을 써 저절로 오름",
+          "start": "권장6장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · {class:wing-soldier}·{class:dragoon} 시험 기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "diviner": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "합류 병종. 창을 쓰지 않아 {skill:flying:D}·{skill:spear:C}를 훈련해 {class:wing-soldier} 시험을 준비한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "wing-soldier": {
+              "label": "첫 전직 · 시험 필요",
+              "purposes": [
+                "이동",
+                "검·창 전투"
+              ],
+              "reason": "날면서 창을 써 {skill:spear}·{skill:flying}이 저절로 오른다. 시험 전 {skill:flying:D}·{skill:spear:C}는 훈련으로 채운다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "dragoon": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "창·도끼 전투"
+              ],
+              "reason": "HP +15·수비 +10·마방 +10으로 {c:cai} {class:bishop:other}판과 다른 능력을 키운다. {skill:spear}이 저절로 올라 3부 {class:sentinel}의 {skill:spear:A}를 채운다. 해금은 {c:theodora} 1부 11장 군비증강 전부 달성으로 열리고 뒤 루트로 이월된다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "권장6장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력 · 1부12장 실제 전투까지 출격 성장 · {class:wing-soldier} 시험의 {skill:flying:D}·{skill:spear:C} 훈련",
+          "reason": "{skill:spear:A}판 · {class:wing-soldier} → {class:dragoon}으로 1·2부 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)",
+          "middleBy": "10장 종료 전",
+          "skills": "{skill:spear:B} · {skill:flying:C}"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "dragoon"
+          ],
+          "next": "sentinel",
+          "text": "{class:dragoon}으로 실제 출격 유지 · {skill:spear:A}까지(날면서 창을 써 저절로 오름) · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300) 필수",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "3부 {class:sentinel} 시험 전 · {c:cai}판 융합 전",
+              "why": "{class:sentinel} 시험 조건. {class:dragoon}으로 실제 출격해 날면서 창을 써 저절로 오른다. A가 되면 3부 {class:sentinel} 시험 전에 {c:cai}판으로 융합한다.",
+              "priority": 1
+            },
+            {
+              "skill": "flying",
+              "target": "C",
+              "kind": "함께 준비",
+              "when": "1부 {class:dragoon} 시험에서 채움 · {class:dragoon} 유지 중",
+              "why": "{class:dragoon} 시험 조건이라 1부에 채운다. 2부는 {class:dragoon}으로 날며 저절로 오른다.",
+              "priority": 2
+            }
+          ],
+          "note": "{class:wing-soldier}이 되면 창·비행이 전투로 저절로 오른다 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300) 필수 · {c:cai} 백마 기능은 이 판에서 반복하지 않음",
+          "use": "2부 실전 주력 · {class:dragoon}으로 {skill:spear:A}까지 실제 출격 유지 · 필수 기능·시험은4장까지 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · {class:dragoon} 실제 출격 유지",
+          "stop": "{skill:spear:A}가 되면 추가 훈련 중단 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · {skill:spear:A}까지 출격 유지",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "dragoon": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "이동",
+                "창·도끼 전투"
+              ],
+              "reason": "HP +15·수비 +10·마방 +10으로 {c:cai} {class:bishop:other}판과 다른 능력을 키운다. {skill:spear}이 저절로 올라 3부 {class:sentinel}의 {skill:spear:A}를 채운다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "2부1장 준비 · {class:dragoon} 실제 출격 유지 · {skill:spear:A}까지 · 정원 채우기용 반복 육성 없음",
+          "reason": "{skill:spear:A}판 · {class:wing-soldier} → {class:dragoon}으로 1·2부 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)"
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "sentinel"
+          ],
+          "text": "창으로 전열을 보조하고 인접 회복·{item:엔젤}로 아군 유지·명마 적 처리 · 이미 확보한 자격·기능 재시험·반복 훈련 생략",
+          "goals": [
+            {
+              "skill": "spear",
+              "target": "A",
+              "kind": "주력",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "{class:sentinel} 시험·창 전열"
+            },
+            {
+              "skill": "white_magic",
+              "target": "A",
+              "kind": "함께 준비",
+              "when": "실제 출격·목표 병과 사용 전",
+              "why": "배운 백마법 회복·{item:엔젤} · {item:리브로}는 배우지 않음"
+            }
+          ],
+          "note": "3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님",
+          "use": "최종25명 목표 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)해 {skill:spear:A}를 넘김 · 판별 중복 육성 없음",
+          "start": "3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)",
+          "stop": "{c:cai}판 융합 뒤 이 판의 추가 육성 없음",
+          "lane": "최종25명 목표 · {c:cai}판에 융합",
+          "mode": "progression",
+          "steps": {
+            "sentinel": {
+              "label": "최종 목표",
+              "purposes": [
+                "창 전투",
+                "회복"
+              ],
+              "reason": "창과 백마법을 유지하고 회복량·백마법 횟수를 보완한다.",
+              "skip": "보유 자격 재시험 생략 · 앞 병과 합격·마스터는 다음 시험의 선행 조건 아님",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "invest": "3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)",
+          "gate": "3부 정식 합류·자격 해금 뒤 · 3부 비교·융합용 자료로 사용 · 선택한 최종 인물만 계속 육성,판별 중복 육성 없음",
+          "reason": "{skill:spear:A}판 · {class:wing-soldier} → {class:dragoon}으로 1·2부 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)"
+        }
+      },
+      "plan": {
+        "aim": "창 전열 · {skill:spear:A}판 · 최종 {class:sentinel}",
+        "recruitment": "명성5 · 지원3 · 본인 의뢰 수주→{item:선물 상자}1개 납품·보고",
+        "preparation": "{skill:flying:D}·{skill:spear:C} 훈련으로 {class:wing-soldier} → {skill:spear:B}·{skill:flying:C}로 {class:dragoon} · {skill:spear:A}까지 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "합류 병종({class:diviner})에서 {skill:flying:D}·{skill:spear:C}를 훈련해 {class:wing-soldier} 직접 응시. 하급 마스터 불필요. {class:dragoon}은 해금({c:theodora} 1부 11장 군비증강 전부 달성(뒤 루트로 이월)) 뒤 {skill:spear:B}·{skill:flying:C}·Lv35.",
+        "lowerMasteryRequired": false,
+        "roleReason": "{skill:spear:A}판 · {class:wing-soldier} → {class:dragoon}으로 1·2부 실제 출격 · 3부 {class:sentinel} 시험 전 {c:cai}판에 융합(파편 300)"
+      }
+    },
+    {
+      "character": "sofia",
+      "kind": "실전 회복",
+      "final25": true,
+      "base": "theodora",
+      "merge": "기준 {c:theodora}판 · 이 판은 회복 실전, 추가 스탯 작업 없음",
+      "fusion": "마력·마방 기준판",
+      "usage": "{item:리브로} 원격 회복 실전 · 별도 스탯 반복 작업 없음",
+      "reason": "{item:리브로}의 큰 원격 회복·개인 회복+10으로 전열 유지 · {c:ninae}를 중갑 수비 성장에 남길 여유 확보",
+      "swap": "전투·성장 같은 병과 · 추가 교대 불필요",
+      "exclusive": false,
+      "floorRequired": true,
+      "sources": {
+        "readiness": "characters.html",
+        "selection": "characters.html#sofia",
+        "training": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623986"
+      },
+      "join": {
+        "chapter": 11,
+        "support": 4,
+        "planning": true,
+        "plan": "4장 첫 자유행동부터 현재 로드와 지원3 준비 · 권장 영입 11장 · 실제 명성 9 · 지원 3 · 실제 교섭창 확인 충족 즉시 합류",
+        "steps": [
+          "4장부터 현재 로드와 지원3 준비 · 충족했으면 반복 식사 생략",
+          "권장 11장 합류 · 실제 명성9·등장·전용 의뢰 조건을 갖추면 즉시 스카우트",
+          "이보다 늦게 합류하면 현재 레벨·중급 자격부터 확인 · 기능 훈련 마감은1부12장 주 전투 전"
+        ]
+      },
+      "parts": {
+        "1": {
+          "role": "본대",
+          "path": [
+            "diviner",
+            "priest",
+            "bishop"
+          ],
+          "text": "{skill:white_magic:B}·{item:리브로}와 중급 이상 자격 준비 · 현재 루트의 원격 회복 담당 · 세 번째 스탯 반복 작업 없음",
+          "entry": {
+            "class": "diviner",
+            "tier": 1,
+            "basis": "도감 기본 병종"
+          },
+          "pathNotes": [
+            "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+            "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+          ],
+          "qualificationsOnly": [],
+          "optionalClasses": [],
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "{item:리브로} 운용·{class:bishop} 시험 전",
+              "why": "원격 회복 담당의 최소 기능 · A {item:리커버}는 필요할 때만 추가"
+            }
+          ],
+          "note": "회복 역할을 위한 영입 · 최종 {class:wiseman}용 A는 {c:theodora} 기준판에서 준비 · 다른 판의 반복 A 작업 생략",
+          "use": "권장11장 실제 합류 뒤 이야기 주력 · 실제 출격 칸 우선 · 신규 동료 때문에 강제 교체하지 않음",
+          "start": "권장11장 실제 합류 뒤 · 현재 자격·기능 확인 · 이야기 주력",
+          "stop": "1부12장 실제 전투까지 출격 성장 · 필요한 중급/기능 준비 · 빈칸 채우기용 균등 육성·추가 파밍 없음",
+          "lane": "이야기 주력",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "diviner": {
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "마법과 회복을 쓰는 초급 선택. 마력·마방을 보완한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "priest": {
+              "label": "선택 경유",
+              "purposes": [
+                "회복",
+                "성장"
+              ],
+              "reason": "백마법 횟수와 회복량을 보완하며 마력·마방을 키운다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            },
+            "bishop": {
+              "label": "이 부의 목표",
+              "purposes": [
+                "회복",
+                "성장"
+              ],
+              "reason": "백마법 횟수와 회복량을 늘려 회복을 맡기고 마방을 보완한다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          },
+          "middleBy": "12장 주 전투 전"
+        },
+        "2": {
+          "role": "본대",
+          "path": [
+            "bishop"
+          ],
+          "next": "wiseman",
+          "text": "{item:리브로} 원격 회복을 맡길 실전 {class:bishop} · {skill:white_magic:B}가 최소,{item:리커버} A는 필요할 때만 · 마력·마방 별도 반복 작업 없음",
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "B",
+              "kind": "주력",
+              "when": "{item:리브로} 운용·{class:bishop} 시험 전",
+              "why": "원격 회복 담당의 최소 기능 · A {item:리커버}는 필요할 때만 추가"
+            }
+          ],
+          "note": "회복 역할을 위한 영입 · 최종 {class:wiseman}용 A는 {c:theodora} 기준판에서 준비 · 다른 판의 반복 A 작업 생략",
+          "use": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "start": "2부1장 준비 · 전직·성장 설정 후 군행동",
+          "stop": "필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+          "lane": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "bishop": {
+              "label": "현재 목표 유지",
+              "purposes": [
+                "회복",
+                "성장"
+              ],
+              "reason": "백마법 횟수와 회복량을 늘려 회복을 맡기고 마방을 보완한다.",
+              "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
+              "masterPurpose": false,
+              "masterRequired": false
+            }
+          }
+        },
+        "3": {
+          "role": "본대",
+          "path": [
+            "wiseman"
+          ],
+          "text": "최종25명 목표 · 원거리 회복 {skill:white_magic:A} 준비. 흑마법은 {class:wiseman}에서 사용할 수 없음.",
+          "goals": [
+            {
+              "skill": "white_magic",
+              "target": "A",
+              "kind": "주력",
+              "when": "최상급 전직 때",
+              "why": "B {item:리브로}가 먼저. A에서는 {item:리커버}도 배우므로 근접 대회복을 보완.",
+              "priority": 1
+            },
+            {
+              "skill": "infantry",
+              "target": "C",
+              "kind": "선택",
+              "when": "주력·시험 조건을 채운 뒤",
+              "why": "장착 시 보병으로 3칸 이상 떨어진 적 상대 회피 +10.",
+              "priority": 2
+            },
+            {
+              "skill": "riding",
+              "target": "D",
+              "kind": "선택",
+              "when": "{class:valkyrium:other}으로 바꾸기로 정했을 때",
+              "why": "3부 {class:valkyrium:other}으로 이동형 회복을 맡길 때만. {class:wiseman} 유지라면 불필요.",
+              "priority": 3
+            }
+          ],
+          "note": "{class:wiseman}은 흑마법 불가. 공격은 백마법으로 해결하며 {skill:black_magic}을 추가 훈련하지 않음.",
+          "use": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완 · 실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "start": "3부 정식 합류·자격 해금 뒤",
+          "stop": "실제 출격이 없거나 정원이 찼을 때 추가 육성 중단",
+          "lane": "최종25명 목표 · 실제 이득이 있는 부족 능력/기능만 보완",
+          "mode": "progression",
+          "emptyReason": null,
+          "steps": {
+            "wiseman": {
+              "label": "최종 운용 목표",
+              "purposes": [
+                "회복",
+                "성장"
+              ],
+              "reason": "백마법 횟수·회복량과 마방을 우선한다. 흑마법은 시전할 수 없다.",
+              "skip": "실제 편성할 때만 준비. 다른 판과 중복 투자는 생략한다.",
+              "masterPurpose": false,
+              "masterRequired": false,
+              "exceptions": [
+                "흑마법 불가"
+              ]
+            }
+          }
+        }
+      },
+      "plan": {
+        "aim": "추가 {item:리브로}. {c:theodora}판보다 좋은지 3부에서 비교.",
+        "recruitment": "명성 9 · 지원 3 · 실제 교섭창 확인",
+        "preparation": "{skill:white_magic:B}. 두 판이 같은 역할이면 무조건 파편 300을 쓰지 않음.",
+        "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
+        "joinPolicy": "늦은 가입 때 {skill:white_magic:B}·Lv35를 갖췄으면 {class:bishop} 직접. 초급직을 전부 소급하지 않음.",
+        "lowerMasteryRequired": false
+      }
+    }
+  ]
+}

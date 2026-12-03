@@ -204,6 +204,38 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - `checklist-display-names.json`은 정본에 넣지 않았다. 675개 중 yuphas 이름과 겹치는 것이 36개뿐이고 퀘스트·용어("Main Quest" 등)가 섞여 있으며 일회용 `scripts/yuphas/match.mjs`만 읽는다. 5단계(할 일)에서 쓰임을 보고 정한다.
 - 정한 것: 우리 자료의 오리할디아(`orichalda`)와 yuphastemple Orichaldia(`orichaldia`)는 같은 병종인지 미확인이라(P09) 정본에 따로 둔다. 기능은 12개다(계획의 13은 `중장술`을 따로 센 수로 보고 `armor`의 별칭으로 넣었다).
 
+## 2단계 작업 계획 (2026-12-04, 작성 세션 Opus)
+
+- 루트판 `content/canon/builds/{theodora,leda,dietrich,cai}.json`: 인물 사본 하나에 한 건. 3부는 각 건의 `parts.3`에 있다(3부 화면은 네 루트판의 3부를 모아 보인다). 옛 파일 7개의 인물 칸을 빠짐없이 옮기되, 여러 파일에 같은 글이 있으면 한 번만 적고 다른 글일 때만 그 부의 따로 칸에 적는다.
+- 계산 칸(`middleClass`·`middleExam`·`floorLabel`·`growthClass`·`part1Skills`·전투 병종·일정·투자 묶음·역할 이유 등)은 저장하지 않고 틀이 만든다. 계산과 다른 손 글(예: "보유 자격의 실전 예비 · …")만 손 글 칸으로 남긴다. 계산과 다른 병종 이름이 경로에 없는 병종이면(낡은 사본) 남기지 않고 허용 목록에 적는다.
+- 글 속 인물·병종·기능·물품 이름은 참조로 바꾼다. 경로에 없는 병종을 일부러 말하는 곳은 `{class:id:other}`로 표시한다.
+- 화면: 인물 카드·서랍·준비도는 `lib/canon/views.ts`가 서버에서 만든 화면 자료만 받는다. 고정 문장(합류·출격·목표·멈출 때·주의·영입만 카드 이유)은 틀로 옮기고 명사형으로 바꾼다(U91). 손 글은 그대로 둔다.
+- 검사: 루트판 모양·참조·낡은 참조·맨이름·틀 끝맺음(U91)·옛 파일 재생성 비교(다른 곳은 `migration-allow.json`과 정확히 같아야 함).
+- 옛 파일은 그대로 두고(7단계에 지움) 지금 읽는 다른 코드(팀 화면·할 일 표시 자료·검사)는 3단계 이후에 옮긴다.
+
+## 2단계 결과 (2026-12-04)
+
+- 새로 만든 것:
+  - `content/canon/builds/{theodora,leda,dietrich,cai}.json`: 인물 사본 62건(육성 칸이 있는 59건 + 명단에만 있는 3건). 옛 파일 7개(1.36MB) 대신 470KB. 3부는 각 건의 `parts.3`이라 `part3.json`은 만들지 않았다.
+  - `lib/canon/templates/path.ts`(경로에서 계산: 중급 병종·중급 시험·바닥 목표·레벨업/전투 병종·1부 주력 기능·투자 묶음·기한 글), `templates/person.ts`(인물 카드 요약·서랍 쌍·시험 조건 줄·카이 전차병 바꾸기·영입만 카드 이유), `lib/canon/views.ts`(`peopleView`·`personView`·`personData`·`examFor`), `legacy-builds.ts`(루트판 → 옛 파일 모양), `readable.ts`·`names.ts`·`diff.ts`·`hand-text.ts`, `scripts/canon-builds-check.mjs`, `scripts/lib/canon-read.mjs`, `content/canon/migration-allow.json`.
+  - 참조 문법: `{class:id:other}`(경로 밖 병종을 일부러 가리킴), 계산 참조 `{build:루트/인물:부.first|final|next}`·`{exam:병종}`이 이제 풀린다.
+  - 한 번 쓴 이전 스크립트 `scripts/archive/make-builds-20261204.mjs`. 루트판을 손으로 고친 뒤에는 다시 돌리지 않는다(덮어씀).
+- 저장 규칙: 여러 옛 파일에 같은 글이면 한 번만, 다를 때만 그 부의 손 글 칸. 손 글 칸 162개(부별 편성 이유 17·투자 묶음 16·훈련 관문 14·일정 12·편성 투자 13·바닥 목표 15·1부 기능 30·레벨업 병종 11·기능 기한 8·영입 결정 4·명단 역할 4·명단 이유 12·중급 병종 4·중급 시험 1·전투 병종 1). 글 속 이름은 참조 2,147개, 경로 밖 병종 표시 177개.
+- 읽는 곳을 바꾼 것: 인물 카드·인물 서랍·준비도(`lib/content.ts` peopleFor → `views.ts`), `lib/character-data.ts`(시험 조건·전차병 목표만 남김), `lib/team.ts`의 본 루트·전차병 경로, `scripts/weekly-training-model.mjs`(목표·경로·준비도·역할·전차병·병종표), 검사 `rules-check`·`verify-character-data`·`verify`·`verify-character-copy`(`canon-read.mjs`로, assert는 그대로). 브라우저 부품은 서버가 만든 글만 받는다: 인물 화면 HTML이 8~29% 작아졌고(세오도라 1부 5.19MB → 4.76MB, 3부 4.33MB → 3.08MB), 정적 묶음(`out/_next/static`)에 루트판 글이 없음을 확인했다.
+- 허용 목록 regen 69줄(모두 화면에 안 보이던 칸, 쉼표 4줄만 보임): 카이 전차병 경로가 옛 경로를 대신함 8 · 전차병 전 경로를 말하던 문장 삭제(화면은 전부터 지우던 문장) 23 · 전차병 경로에서 다시 계산한 준비도 11 · 시험 기능 구분 " · " 통일 4 · 명단(roster-plan)의 낡은 경로 사본 14 · 전차병 경로에 없는 병종의 경로 이유 9.
+- 스냅숏: 인물 서랍 9개 파일만 바뀜(+1,439 −1,295줄). 허용 목록 snapshot 383쌍(같은 바뀜은 count, 합 1,494): [U91] 고정 문장 명사형 1,406 · 쉼표 통일 4 · 글 조각 수 머리 84. 다른 화면(할 일·팀·준비·재료·병종 문서·고르기 창)은 그대로.
+- [U91] 추가: 틀 글은 두괄식 단답형·명사형. `canon-builds-check`가 틀 파일의 글 조각과 틀 결과 7,941개(모든 갈래를 자리표시 값으로)를 본다.
+- `weekly-training.json`은 루트판에서 만든 계획과 같다(rules-check [U86] 통과, 옛 파일로 만든 계획과도 같음을 따로 확인).
+- 관문: `fast` 124.5초(빌드 22.7 · 스냅숏 100.3 · verify 10.1 · canon-check 1.3). `check` 통과 1,130.9초(브라우저 12개 동시 4개 996.3, 가장 긴 것 button-gap 996.3), 원본 해시 `fc966a4a682af3f5`. 첫 `check`에서 rules-browser-check [U42]가 옛 문장 "투자하지 않습니다"를 찾아 실패해서, 새 틀 문장 "출격·훈련·시험 투자 없음"으로 assert를 바꿨다(같은 뜻, 약하게 하지 않음).
+- 계획 문서와 다른 점(P07): `kind`는 계획의 세 값(기준 육성·영입만·융합용)이 아니라 옛 육성 묶음 값 그대로다. 기한 `deadline`은 "<병종> 시험 전" 10개만 `exam:`으로 바꾸고 나머지는 손 글이다. `invest`는 시작·끝에서 계산한다. tsconfig에 `allowImportingTsExtensions`를 더했다(node 검사와 빌드가 같은 `lib/canon/*.ts`를 `.ts` 확장자로 가져오게).
+- 미룬 것:
+  - 팀 화면 루트 편성 HTML 뜯기, 영입 조건·영입 배정·영입만 카드·지양 명단·인물 설명·인물 목록 순서(`presentation.parity.people`): 3단계(team.json·recruits.json). 부별 편성 이유처럼 사본마다 다른 글을 한 벌로 합치는 것도 팀 화면이 그 글을 읽는 3단계에서 정한다.
+  - `starter-handoffs`의 인계 글·지원 순서·장별 칸(시작 동료·자동 합류만 옮김), 훈련 표: 4단계.
+  - `class-path-reasons`의 병종 공통 칸(성장·이동·마스터 보상·출처·다음 시험)과 `profiles`: 병종 사전으로 옮길 때. 지금은 단계 이유 284개 중 공통 이유와 같은 194개도 사본으로 남아 있다.
+  - 옛 파일 머리(규칙·출처·비교), `roster-plan` collectOnly: 3단계·7단계.
+  - `derive-checklist`가 옛 파일로 만드는 표시 자료의 phase-goals·unit-readiness 칸(이제 화면이 읽지 않음): 7단계에서 지운다.
+  - 손 글과 손 글 낱말 바꾸기(`hand-text.ts`의 "~합니다" 문장), 토큰을 그리는 `RichText` 부품: 5단계 이후. 지금은 틀 결과를 글로 바꿔 `GameText`가 그린다.
+
 ## 확인 못 한 것
 
 - 관문 단계별 실제 시간

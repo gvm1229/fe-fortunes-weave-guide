@@ -1,7 +1,5 @@
 'use client';
 import { usePreference } from './preferences';
-import { characterSummary, plainCharacterText } from '@/lib/character-summary';
-import { displayText } from '@/lib/display';
 import { GameText, GameIcon } from './game-text';
 import { ClipboardCopy, Gift, Search, Sword } from 'lucide-react';
 import { useState } from 'react';
@@ -23,42 +21,9 @@ const routeNames:Record<string,string>={theodora:'세오도라',leda:'레다',di
 const routeEn:Record<string,string>={theodora:'Theodora route',leda:'Leda route',dietrich:'Dietrich route',cai:'Cai route',part3:'Part 3'};
 export function ClassPath({classes,manifest,onDoc}:{classes:string[];manifest:Record<string,ClassInfo>;onDoc?:(url:string)=>void}){return <ol className="class-path">{classes.map(c=><li key={c}><span className="game-badge" data-kind="class">{manifest[c]&&<img src={`/${manifest[c].file}`} alt="" loading="lazy"/>}{onDoc&&manifest[c]?.slug?<button className="text-link" onClick={()=>onDoc(`notes/classes/${manifest[c].slug}.md`)}>{c}</button>:<strong>{c}</strong>}</span><span className="role-chip">{manifest[c]?.tier||'단계 미확인'}</span></li>)}</ol>;}
 function Skill({name,value}:{name:string;value?:string}){return <span className="skill-name game-badge" data-kind="skill">{skillIcons[name]&&<img className="game-skill" src={`/assets/skills/${skillIcons[name]}.webp`} alt="" loading="lazy"/>}{name}{value&&<> <b className="badge-value">{value}</b></>}</span>;}
-function words(value:unknown):string{if(value===null||value===undefined)return '';if(typeof value==='string'||typeof value==='number')return String(value);if(Array.isArray(value))return value.map(words).filter(Boolean).join(' · ');if(typeof value==='object'&&'$prose' in value)return (value as {$prose:string[]}).$prose.join(' ');return '';}
-const norm=(text:string)=>text.replace(/[\s·.,]/g,'');
-/** 제목–설명 쌍. 앞 쌍이나 요약 표와 같은 설명은 버린다. */
-function pairs(person:Person,part:string,summaryText:string[],classes:Record<string,ClassInfo>){
-  const d=person.data,ready=(person.readiness&&typeof person.readiness==='object'?person.readiness:{}) as Record<string,unknown>,goal=(person.goal&&typeof person.goal==='object'?person.goal:{}) as Record<string,unknown>;
-  const list:{title:string;lines:string[];keep?:boolean}[]=[];
-  const add=(title:string,...lines:(string|undefined)[])=>{const kept=lines.map(l=>l?displayText(plainCharacterText(l)).trim():'').filter(Boolean);if(kept.length)list.push({title,lines:kept,keep:title.endsWith(' 시험')});};
-  /** 묶은 쌍 안의 줄 이름표("가입 병종: …"). 중복 비교는 이름표를 뺀 글로 한다. */
-  const lab=(label:string,text:string)=>text.trim()?`${label}: ${text.trim()}`:undefined;
-  if(!d.avoid){
-    // 최종 병종 시험은 3부 카드에만 둔다(검토 L7: 쌍 수 줄이기).
-    for(const c of [...new Set([...d.classes,...(part==='3'?d.finalClasses:[])])]){const e=d.exams[c];if(!e)continue;const weapons=e.weapons.length?e.weapons:classes[c]?.weapons||[],unlock=e.unlock.replace(/^[\s·]+/,'');add(`${c} 시험`,[e.tier,/^\d/.test(e.level)?`권장 Lv${e.level}`:'',/^\d/.test(e.renown)?`명성 ${e.renown}`:'',e.required&&`필수 ${e.required}`,e.choice&&`선택 ${e.choice}`].filter(Boolean).join(' · '),weapons.length?`무기 ${weapons.join(' · ')}`:undefined,unlock?`해금 ${unlock}`:undefined,d.steps[c]);}
-    // 기능 쌍은 설명이 같아도 지우지 않는다(검토 4 M3: 같은 "3부 최종 병종 시험 전"이라 둘째 기능이 사라졌다).
-    for(const s of d.skills){const line=displayText(plainCharacterText([s.when,s.why].filter(Boolean).join('. '))).trim();if(line)list.push({title:`${s.skill} ${s.target} · ${s.kind}`,lines:[line],keep:true});}
-    add('기능 메모',d.skillNote);
-    // 전차병 안내는 쌍 하나로 묶는다(검토 3 M3: 쌍이 너무 많다).
-    if(d.caiAdvice)add('전차병 육성',d.charioteer,part!=='3'?`마스터 기술용으로 잠깐 바꿀 병종: ${d.caiAdvice.dip}`:undefined,`3부 병종 바꾸는 때: ${d.caiAdvice.rule} ${d.caiAdvice.part3}`,`무기 등급: ${d.caiAdvice.weapon}`);
-    else add('전차병으로 키우는 이유',d.charioteer);
-    // 전차병은 목표 줄이 시험 조건을 이미 보여 준다. 옛 중급·상급 준비 마감은 쓰지 않는다.
-    if(part==='1'&&!d.charioteer)add('준비 마감',[ready.middleClass,ready.middleExam,ready.middleBy].map(words).filter(Boolean).join(' · '),[ready.part1Skills,ready.skillsBy].map(words).filter(Boolean).join(' · '));
-    // 카이 루트 전차병은 3부에서도 전차병으로 레벨업한다(전차병 육성 쌍). 옛 성장 병종 안내는 쓰지 않는다.
-    if(!d.charioteer&&!d.caiAdvice)add('레벨업·실전 병종',[words(ready.growthClass)+(ready.battleClass&&ready.battleClass!==ready.growthClass?` / ${words(ready.battleClass)}`:''),words(ready.swapReason)].filter(Boolean).join(' · '));
-    // 육성 시작·육성판은 쌍 하나로(쌍 수 줄이기). 육성판 글은 원문 그대로 둔다.
-    {const start=words((ready.starts as Record<string,unknown>|undefined)?.[part]),board=[ready.kind,ready.merge,goal.fusion].map(words).filter(Boolean).join(' · ');
-     const lines=[start&&lab('시작',plainCharacterText(start)),board&&lab('육성판',board)].filter((l):l is string=>!!l);if(lines.length)list.push({title:'육성',lines});}
-  }
-  // 영입 조건·가입 병종·합류 순서는 쌍 하나로(쌍 수 줄이기).
-  add('영입·합류',...((Array.isArray(person.gates)?person.gates:[]) as Record<string,unknown>[]).map(g=>lab('영입 조건',words(g.localCondition))),lab('가입 병종',words((person.recruitment as Record<string,unknown>|undefined)?.init)),lab('합류 순서',words(ready.joinSteps)));
-  if(part==='1'&&!d.avoid&&!d.charioteer)add('경로 안내',words(goal.pathNotes));
-  const seen=new Set(summaryText.map(norm));
-  return list.map(p=>({...p,lines:p.lines.filter(l=>{const k=norm(l.replace(/^[^:]{1,12}: /,''));if(seen.has(k)&&!p.keep)return false;seen.add(k);return true;})})).filter(p=>p.lines.length);
-}
 export function PersonInfo({person,classes,part="1"}:{person:Person;classes:Record<string,ClassInfo>;part?:string}){
-  const summary=characterSummary(person,part),d=person.data,self=new Set([person.name]);
-  const goals=summary.goals.map(line=>line.replace(/주력 무기 ([SABCDE])/,(m,rank)=>{const main=d.skills.find(s=>s.kind==='주력');return main?`${main.skill} ${rank}`:m;}));
-  const detail=pairs(person,part,[summary.reason,summary.join,summary.battle,...goals,...summary.stop,...summary.caution],classes);
+  // 요약 표와 시험 조건·시기별 계획 쌍은 서버가 틀로 만든 글(lib/canon/templates/person.ts, 2026-12-04 2단계).
+  const summary=person.summary,goals=summary.goals,detail=person.detail,d=person.data,self=new Set([person.name]);
   const [open,setOpen]=usePreference<string[]>(`person-open-${person.route}-${part}`,[]);
   const mine=open.filter(k=>k.startsWith(person.name+':'));
   return <><table className="person-summary"><tbody>

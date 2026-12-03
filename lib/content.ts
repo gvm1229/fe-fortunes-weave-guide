@@ -2,13 +2,11 @@ import 'server-only';
 import fs from 'node:fs';
 import path from 'node:path';
 import overrides from '@/content/display-overrides.json';
-import { scopeTree } from './scope';
 import { displayText } from './display';
 import { personPortrait } from './portraits';
 import type { Chapter } from './checklist';
-import { characterData, type CharacterData } from './character-data';
 import { yuphasProfile, type YuphasProfile } from './yuphas-profile';
-import { loadCanon, indexCanon } from './canon/load';
+import { peopleView, type PersonView } from './canon/views';
 export type Route = 'theodora' | 'leda' | 'dietrich' | 'cai' | 'part3';
 export type Part = '1' | '2' | '3';
 export type Action = { id: string; category: string; text: string; inheritLegacy: boolean };
@@ -32,45 +30,10 @@ export function groupsFor(route: Route, part: Part) {
 export function chaptersForRoute(route:Route,part:Part):Chapter[]{return json<{stages:{id:string;chapters:Chapter[]}[]}>('derived/checklist').stages.find(s=>s.id===stageId(route,part))!.chapters;}
 export function routeParams() { return routes.flatMap(r => (r.id === 'part3' ? ['3'] : ['1','2']).map(part => ({ route: r.id, part }))); }
 export function validScope(route: string, part: string): route is Route { return routeParams().some(p => p.route === route && p.part === part); }
-export type CheapGift = { name:string; cost:number|null; icon?:string; reaction:string; url?:string };
-export type Person = { id:string; name: string; route: Route; role: string; kind:string; order:string; portrait: string; gifts:string[]; cheapGifts:CheapGift[]; classes: string[]; goal: unknown; readiness: unknown; recruitment: unknown; gates: unknown; joinLabel?:string; joinPlan?:string; badge?:string; details?: Tree[]; data: CharacterData; yuphas?: YuphasProfile };
-type Goals = Record<string, Record<string, Record<string, unknown>>>;
+export type { CheapGift } from './canon/views';
+/** 인물 카드 자료(lib/canon/views.ts peopleView) + 부에 맞는 초상화와 yuphastemple 정보. */
+export type Person = Omit<PersonView, 'portraitSrc'> & { portrait: string; yuphas?: YuphasProfile };
+/** 루트·부 화면의 인물 카드. 육성 자료는 루트판(content/canon/builds)에서 화면 자료로 만든다(2026-12-04 2단계). */
 export function peopleFor(route: Route, part: Part): Person[] {
-  const goals = json<{ routes: Goals }>('data/phase-goals').routes;
-  const selections = json<{routes: Record<string,{people:Record<string,{roles:Record<string,string>}>}>}>('data/roster-selection').routes;
-  // 초상화·비싼 선물·싼 선물은 정본 사전(content/canon/characters.json·items.json, 2026-12-04 1단계).
-  const canon = loadCanon(), { characterByKo, items } = indexCanon(canon);
-  // 싸게 살 수 있는 선호 선물(지원 대화를 모두 보려면 지원 1 영입 동료도 선물로 인연을 올린다).
-  // 같은 물품도 인물마다 반응이 다르면 reactions가 정한다(2026-11-15 추가 13명).
-  const cheapGifts = (name:string):CheapGift[] => { const a=characterByKo.get(name)?.affordable; return (a?.cheap||[]).filter(id=>items.get(id)?.gift).map(id=>{const i=items.get(id)!,g=i.gift!;return {name:i.ko||(g.english??i.en as string),cost:g.cost,icon:g.icon,reaction:a!.reactions?.[id]||g.reaction,url:g.url};}); };
-  // 「비싼 선물」에는 500G 이하로 살 수 있는 물품을 빼서 싼 선물과 겹치지 않게 한다(검토 11 M2).
-  const cheapCost=new Map([...canon.items.items.filter(i=>i.gift&&i.ko&&i.gift.cost!=null).map(i=>[i.ko as string,i.gift!.cost as number] as const),...Object.entries(canon.items.affordable.otherCosts).filter(([,v])=>typeof v==='number').map(([k,v])=>[k,v as number] as const)]);
-  const expensive=(name:string)=>(characterByKo.get(name)?.gifts||[]).filter(g=>!((cheapCost.get(g)??Infinity)<=500));
-  const ready = json<{routes: Record<string,Record<string,unknown>>}>('data/unit-readiness').routes;
-  const gates = json<{characters: Record<string,{routes:Record<string,unknown>;gates: {route:string}[]}>}>('data/recruitment-gates').characters;
-  const display = json<{parity:{people: {id:string;name:string;route:Route;kind:string;order:string;tree:Tree[]}[]}}>('derived/presentation').parity.people;
-  const readableGoals=presentation<{routes:Goals}>('phase-goals').routes;
-  const readableReady=presentation<{routes:Record<string,Record<string,unknown>>}>('unit-readiness').routes;
-  const readableGates=presentation<{characters:Record<string,{routes:Record<string,unknown>;gates:{route:string}[]}>}>('recruitment-gates').characters;
-  const assignments=json<{assignments:{name:string;route:string;prerequisite:string;reason?:string;deadline:{chapter:string}}[]}>('data/recruit-all-plan').assignments;
-  const cards = display.filter(p => route === 'part3' || p.route === route).map(p => {
-    const goal = goals[p.route]?.[p.name]?.[part] as {classes?:string[]} | undefined;
-    const assignment=assignments.find(a=>a.name===p.name&&a.route===p.route),automatic=assignment&&(/자동/.test(assignment.prerequisite)||assignment.prerequisite==='진영장');
-    const data=characterData(p.route,p.name,part);
-    const joinLabel=automatic?(assignment.deadline.chapter==='1장'?'시작 동료':`자동 합류 ${assignment.deadline.chapter}`):undefined;
-    return { id:p.id,name:p.name,route:p.route,role:selections[p.route]?.people[p.name]?.roles[part] || '미확인',kind:p.kind,order:p.order,portrait:personPortrait(characterByKo.get(p.name)?.portrait || '',part,p.name),gifts:expensive(p.name),cheapGifts:cheapGifts(p.name),classes:data.classes.length?data.classes:goal?.classes || [],goal:data.goalText?{...(readableGoals[p.route]?.[p.name]?.[part] as object|undefined),text:data.goalText}:readableGoals[p.route]?.[p.name]?.[part] || '미확인',readiness:readableReady[p.route]?.[p.name] || ready[p.route]?.[p.name] || '미확인',recruitment:readableGates[p.name]?.routes[p.route] || gates[p.name]?.routes[p.route] || '미확인',gates:readableGates[p.name]?.gates.filter(g=>g.route===p.route) || [],joinLabel,details:scopeTree(p.tree,p.route,part),data,yuphas:yuphasProfile(p.name) };
-  });
-  // 카드가 없던 지원 대화용 영입 동료(2026-11-15 사용자 지시: 13명 모두 서랍과 선물). 육성 자료 없이 영입·대화·선물만 보인다.
-  // 2026-11-15 Fable 검토 11 M3: 다른 루트에 카드가 있어도 이 루트에서 영입하면 같은 꼴의 카드를 단다(울턴드 던전 회복·융합용 사본 포함).
-  const routeKo:Record<string,string>={theodora:'세오도라',leda:'레다',dietrich:'디트리히',cai:'카이'};
-  const recruitOnly = json<{cards:{route:Exclude<Route,'part3'>;name:string;chapter:string;pairs:string[];pairs3:string[];note?:string}[]}>('data/recruit-only-cards').cards.filter(c => route === 'part3' || c.route === route).map((c):Person => {
-    const assignment=assignments.find(a=>a.name===c.name&&a.route===c.route),automatic=!!assignment&&/자동/.test(assignment.prerequisite);
-    const dungeon=!!c.note&&/던전/.test(c.note),merge=!!c.note&&/능력 융합/.test(c.note);
-    const later=c.pairs3.length?`3부에 볼 대화 상대를 위해 영입합니다: ${c.pairs3.join(', ')}.`:'';
-    // 3부 화면은 3부 대화를, 1·2부 화면은 그 루트의 1·2부 대화를 먼저 보인다(검토 11 L4).
-    const talks=part==='3'?(later||`1·2부에 ${routeKo[c.route]}에서 지원 대화를 보려고 영입한 동료입니다.`):c.pairs.length?`이 루트에서 지원 대화를 보려고 영입합니다: ${c.pairs.join(', ')}.`:`이 루트에서 1·2부에 볼 지원 대화는 없습니다. ${later}`.trim();
-    const reasonText=[dungeon&&'던전 반복 전투에서 매 전투 상시 회복을 하려고 영입합니다.',talks,merge&&'3부 능력 융합 후보이기도 합니다.'].filter(Boolean).join(' ');
-    return { id:`person-${c.route}-recruit-${c.name}`,name:c.name,route:c.route,role:'수집',kind:'보존·수집',order:`9-${parseInt(c.chapter,10)}`,portrait:personPortrait(characterByKo.get(c.name)?.portrait || '',part,c.name),gifts:expensive(c.name),cheapGifts:cheapGifts(c.name),classes:[],goal:{},readiness:{},recruitment:readableGates[c.name]?.routes[c.route] || gates[c.name]?.routes[c.route] || '미확인',gates:readableGates[c.name]?.gates.filter(g=>g.route===c.route) || [],joinLabel:automatic?`자동 합류 ${c.chapter}`:undefined,joinPlan:automatic?undefined:`할 일 목록 ${c.chapter}에서 영입합니다.`,badge:dungeon?'던전 회복용 영입':undefined,details:[],data:{...characterData(c.route,c.name,part),avoid:true,classes:[],finalClasses:[],skills:[],reasonText},yuphas:yuphasProfile(c.name) };
-  });
-  return [...cards, ...recruitOnly];
+  return peopleView(route, part).map(({ portraitSrc, ...p }) => ({ ...p, portrait: personPortrait(portraitSrc, part, p.name), yuphas: yuphasProfile(p.name) }));
 }

@@ -1,5 +1,6 @@
 // 정본 사전 검사가 가장 먼저 돈다(docs/canon-restructure-plan.md 1단계). release.mjs가 먼저 돌렸으면 CANON_CHECK_DONE=1로 건너뛴다.
 import './canon-check.mjs';
+import { canonRead } from './lib/canon-read.mjs';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 // 사용자 규칙(docs/user-rules.md) 중 이 파일이 검사하는 것: [U16] 장 묶음은 그 장 할 일만(장 제목 검사) · [U21] 12장 연회 반복·외전 반복 없음 · [U23] 이오는 탈것 보존 루트만(이오 없음) · [U25] 사이트에 개인 진행 없음 · [U26] 영입만 카드 싼 선물 6개 · [U29] 바닥 날짜 계산 · [U31] 같은 말 되풀이 · [U32] 지원 대화 인물 거르기. 나머지 자료 규칙은 rules-check.mjs.
 import { createHash } from 'node:crypto';
@@ -114,7 +115,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   // 4·5판: 누조는 네 루트 12장(선더 소드), 이오는 디트리히·카이만, 레다 제스터·골라이어스는 10장, 디트리히 7장 합류 육성 묶음은 7장.
   for(const r of ['theodora','leda','dietrich','cai'])assert.ok(pc.routeRoster[r].includes('누조'),r+' 누조');
   for(const r of ['theodora','leda'])assert.ok(!pc.routeRoster[r].includes('이오'),r+' 이오 없음');
-  assert.ok(!Object.hasOwn(read('content/cai-charioteer.json').people,'누조'),'누조는 전차병 아님');
+  assert.ok(!Object.hasOwn(canonRead('content/cai-charioteer.json').people,'누조'),'누조는 전차병 아님');
   for(const [st,id,ch] of [['theodora-plan','theo-recruit-nujo','12장'],['leda-plan','recruit-all-leda-nujo-20261114','12장'],['cai-plan','recruit-all-cai-nujo-20261114','12장'],['leda-plan','recruit-all-leda-jester-20261112','10장'],['leda-plan','recruit-all-leda-goliath-20261112','10장'],['dietrich-plan','ready-dietrich-catania','7장'],['dietrich-plan','di-13','9장']])assert.equal(chapterOf(st,id),ch,`${id} ${ch}`);
   for(const g of playbook.groups)for(const a of g.actions)assert.ok(!shown(g,a).includes('누조는 카이 루트에서만'),a.id+' 누조 카이 전용 문구');
   // 12장 연회 반복(2026-11-14 사용자 지시): 장 안에 있는 외전은 반복 회차마다 다시 하지 않는다. 세오도라 티아라(카이 외전)·디에고(오르헬 외전)는 여관 짝 식사로 지원을 올리고 마지막 회차에서만 외전 → 영입.

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-const read=p=>JSON.parse(readFileSync(p,'utf8'));
+import { canonRead } from './lib/canon-read.mjs';
+// 인물 경로·전차병·준비도는 루트판에서 만든 자료(2026-12-04 2단계, scripts/lib/canon-read.mjs).
+const read=p=>canonRead(p);
 const goals=read('content/data/phase-goals.json').routes;
 const details=read('content/data/class-details.json').classes;
 const manifest=read('assets/classes/manifest.json').classes;

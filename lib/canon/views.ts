@@ -1,0 +1,128 @@
+// 화면 자료(docs/canon-restructure-plan.md 3절·2단계). 루트판(content/canon/builds)과 사전에서 인물 카드·서랍·준비도 자료를 서버에서 만든다.
+// 브라우저 부품은 여기서 만든 결과 글만 받는다(정본 JSON을 브라우저 묶음에 넣지 않는다). 초상화·yuphastemple 정보는 lib/content.ts peopleFor가 붙인다.
+// 아직 옛 자료를 읽는 칸(3단계 이후에 옮김): 인물 목록·카드 순서(content/derived/presentation.json parity.people), 영입 조건(recruitment-gates),
+//   영입 배정(recruit-all-plan), 영입만 카드(recruit-only-cards), 지양 명단(final-roster), 인물 설명(character-copy).
+// node가 바로 읽으므로 @/ 경로 별칭·server-only를 쓰지 않는다.
+import fs from 'node:fs';
+import path from 'node:path';
+import type { Build, Canon } from './schema.ts';
+import { loadCanon, perCanon } from './load.ts';
+import { textOf, phaseGoalsRoutes, unitReadinessRoutes } from './legacy-builds.ts';
+import { classManifestFile } from './legacy.ts';
+import { readable } from './readable.ts';
+import { classKo, goalWhen, skillKo } from './templates/path.ts';
+import { personSummary, personDetail, charioteerSkills, charioteerGoal, charioteerPart2Goal, dipWithExams, joinFromTasks, recruitOnlyReason, type Exam, type PersonData, type Summary, type DetailPair, type SkillGoal } from './templates/person.ts';
+
+export type ViewRoute = 'theodora' | 'leda' | 'dietrich' | 'cai' | 'part3';
+export type CheapGift = { name: string; cost: number | null; icon?: string; reaction: string; url?: string };
+/** 브라우저가 받는 인물 자료. */
+export type PersonView = {
+  id: string; name: string; route: Exclude<ViewRoute, 'part3'>; role: string; kind: string; order: string;
+  /** 정본 초상화 경로(lib/content.ts가 부에 맞는 그림으로 바꾼다). */
+  portraitSrc: string; gifts: string[]; cheapGifts: CheapGift[]; classes: string[];
+  joinLabel?: string; badge?: string;
+  /** 지원·명성 배지. */
+  recruitment: { sup?: string | number; fame?: string | number };
+  summary: Summary; detail: DetailPair[];
+  data: { avoid: boolean; finalClasses: string[]; next?: string; skills: SkillGoal[] };
+};
+
+const json = <T>(root: string, name: string): T => JSON.parse(fs.readFileSync(path.join(root, 'content', name + '.json'), 'utf8')) as T;
+const firstSentence = (s: string) => s.split(/\.\s*/)[0];
+const blank = (v?: string) => !v || v === '–' || v === '-';
+const legacy = perCanon((canon) => ({ pg: JSON.parse(JSON.stringify(phaseGoalsRoutes(canon))), ur: JSON.parse(JSON.stringify(unitReadinessRoutes(canon))) }) as {
+  pg: Record<string, Record<string, Record<string, { classes?: string[]; text?: string }>>>; ur: Record<string, Record<string, Record<string, unknown>>> });
+
+/** 병종 한국어 이름 → 시험 조건(정본 병종 사전). */
+export function examFor(canon: Canon, ko: string): Exam | undefined {
+  const l = canon.classes.classes.find((c) => c.local && c.ko === ko)?.local;
+  if (!l) return undefined;
+  const e = l.exam;
+  return { tier: l.tier, level: e.level, renown: e.renown, required: blank(e.required) ? '' : e.required, choice: blank(e.choice) ? '' : e.choice, unlock: blank(e.unlock) ? '' : e.unlock, weapons: l.weapons };
+}
+/** 루트판에서 인물 사본 한 건(한국어 이름으로). */
+export function buildOf(canon: Canon, route: string, name: string): Build | undefined {
+  const id = canon.characters.characters.find((c) => c.ko === name)?.id;
+  return (canon.builds as Record<string, { records: Build[] }>)[route]?.records.find((b) => b.character === id);
+}
+/** 한 인물 사본의 그 부 육성 자료(옛 lib/character-data.ts characterData). */
+export function personData(canon: Canon, route: string, name: string, part: string, avoidList: string[]): PersonData {
+  const T = (s?: string | null) => (s == null ? undefined : textOf(canon, s));
+  const C = (id: string) => classKo(canon, id);
+  const ex = (ko: string) => examFor(canon, ko);
+  const b = buildOf(canon, route, name), p = b?.parts?.[part as '1' | '2' | '3'];
+  // 누조: 선더 소드 지참품 때문에 영입만 한다(2026-11-14).
+  const avoid = avoidList.includes(name) || name === '누조';
+  const cai = route === 'cai' ? b?.charioteer : undefined, ch = canon.builds.cai.charioteer!;
+  const finalClasses = (b?.parts?.['3']?.path || []).map(C), classes = (p?.path || []).map(C);
+  let skills: SkillGoal[] = [...(p?.goals || [])].sort((a, z) => (a.priority ?? 9) - (z.priority ?? 9)).map((g) => ({ skill: skillKo(canon, g.skill), target: g.target, kind: g.kind, when: T(goalWhen(canon, g)) as string, why: T(g.why) as string }));
+  if (cai && part !== '3') skills = charioteerSkills(skills, part, ch.skills.map((k) => ({ skill: skillKo(canon, k.skill), target: k.target, kind: T(k.kind) as string, when: T(k.when) as string, why: T(k.why) as string })), classes, ex);
+  const exams: Record<string, Exam> = {};
+  for (const c of [...classes, ...finalClasses]) { const e = ex(c); if (e) exams[c] = e; }
+  const steps: Record<string, string> = {};
+  for (const id of p?.path || []) { const s = p?.steps?.[id]; if (!s) continue; const reason = T(s.reason) as string, r = (s.compact !== undefined ? T(s.compact) : firstSentence(reason)) || reason; if (r) steps[C(id)] = r; }
+  return { avoid, finalClasses, classes, next: p?.next ? C(p.next) : undefined, skills, skillNote: T(p?.note), exams, steps,
+    charioteer: cai && part !== '3' ? T(ch.reason) : undefined,
+    // 전차병 시험 목표는 1부만(2부는 이미 전차병, 검토 4 M2).
+    goalText: cai && part === '1' ? charioteerGoal(ex('전차병')!) : cai && part === '2' ? charioteerPart2Goal(T(b?.parts?.['2']?.text)) : undefined,
+    reasonText: cai && part !== '3' ? T(cai.card) : undefined,
+    caiAdvice: cai ? { dip: dipWithExams(T(cai.dip) as string, ex), part3: T(cai.part3) as string, rule: T(ch.part3) as string, weapon: T(ch.weaponNote) as string } : undefined };
+}
+
+type Gate = { route: string; [k: string]: unknown };
+type GateChar = { routes: Record<string, Record<string, unknown>>; gates: Gate[] };
+const ROUTE_KO: Record<string, string> = { theodora: '세오도라', leda: '레다', dietrich: '디트리히', cai: '카이' };
+/** 한 루트·부 화면의 인물 카드 전부(옛 lib/content.ts peopleFor의 자료 부분). */
+export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon = loadCanon(), root: string = process.cwd()): PersonView[] {
+  const { pg, ur } = legacy(canon);
+  const characters = new Map(canon.characters.characters.map((c) => [c.ko, c])), items = new Map(canon.items.items.map((i) => [i.id, i]));
+  const classes = classManifestFile(canon).classes as Record<string, { file: string; tier: string; slug?: string; weapons?: string[] }>;
+  // 싸게 살 수 있는 선호 선물(지원 1 영입 동료도 선물로 인연을 올린다). 같은 물품도 인물마다 반응이 다르면 reactions가 정한다(2026-11-15).
+  const cheapGifts = (name: string): CheapGift[] => { const a = characters.get(name)?.affordable; return (a?.cheap || []).filter((id) => items.get(id)?.gift).map((id) => { const i = items.get(id)!, g = i.gift!; return { name: i.ko || (g.english ?? i.en as string), cost: g.cost, icon: g.icon, reaction: a!.reactions?.[id] || g.reaction, url: g.url }; }); };
+  // 「비싼 선물」에는 500G 이하로 살 수 있는 물품을 빼서 싼 선물과 겹치지 않게 한다(검토 11 M2).
+  const cheapCost = new Map([...canon.items.items.filter((i) => i.gift && i.ko && i.gift.cost != null).map((i) => [i.ko as string, i.gift!.cost as number] as const), ...Object.entries(canon.items.affordable.otherCosts).filter(([, v]) => typeof v === 'number').map(([k, v]) => [k, v as number] as const)]);
+  const expensive = (name: string) => (characters.get(name)?.gifts || []).filter((g) => !((cheapCost.get(g) ?? Infinity) <= 500));
+  const presentation = json<{ parity: { people: { id: string; name: string; route: PersonView['route']; kind: string; order: string }[] }; records: { 'recruitment-gates': { characters: Record<string, GateChar> } } }>(root, 'derived/presentation');
+  const readableGates = presentation.records['recruitment-gates'].characters, gates = json<{ characters: Record<string, GateChar> }>(root, 'data/recruitment-gates').characters;
+  const assignments = json<{ assignments: { name: string; route: string; prerequisite: string; deadline: { chapter: string } }[] }>(root, 'data/recruit-all-plan').assignments;
+  const avoidList = json<{ avoidDefault: string[] }>(root, 'data/final-roster').avoidDefault;
+  const copy = json<{ reasons: Record<string, string>; routeReasons: Record<string, string> }>(root, 'character-copy');
+  const characterReason = (name: string, r: string) => copy.routeReasons[`${r}:${name}`] || copy.reasons[name] || '';
+  const tags = (rec: unknown) => { const g = (rec && typeof rec === 'object' ? rec : {}) as { sup?: string | number; fame?: string | number }; return { sup: g.sup, fame: g.fame }; };
+  const finish = (base: Omit<PersonView, 'summary' | 'detail' | 'data' | 'recruitment'>, d: PersonData, readiness: unknown, goal: unknown, recruitment: unknown, gateList: Gate[], joinPlan?: string): PersonView => {
+    const summary = personSummary({ name: base.name, badge: base.badge, joinLabel: base.joinLabel, joinPlan, readiness, goal, data: d, reason: characterReason(base.name, base.route) }, part);
+    const detail = personDetail({ data: d, readiness, goal, gates: gateList, recruitment }, part, [summary.reason, summary.join, summary.battle, ...summary.goals, ...summary.stop, ...summary.caution], classes);
+    return { ...base, recruitment: tags(recruitment), summary, detail, data: { avoid: d.avoid, finalClasses: d.finalClasses, next: d.next, skills: d.skills } };
+  };
+  const cards = presentation.parity.people.filter((p) => route === 'part3' || p.route === route).map((p) => {
+    const goal = pg[p.route]?.[p.name]?.[part];
+    const assignment = assignments.find((a) => a.name === p.name && a.route === p.route), automatic = assignment && (/자동/.test(assignment.prerequisite) || assignment.prerequisite === '진영장');
+    const d = personData(canon, p.route, p.name, part, avoidList);
+    const joinLabel = automatic ? (assignment.deadline.chapter === '1장' ? '시작 동료' : `자동 합류 ${assignment.deadline.chapter}`) : undefined;
+    const readableGoal = goal ? readable(goal) as Record<string, unknown> : undefined;
+    const goalView = d.goalText ? { ...readableGoal, text: d.goalText } : readableGoal || '미확인';
+    const readiness = ur[p.route]?.[p.name] ? readable(ur[p.route][p.name]) : '미확인';
+    const recruitment = readableGates[p.name]?.routes[p.route] || gates[p.name]?.routes[p.route] || '미확인';
+    return finish({ id: p.id, name: p.name, route: p.route, role: buildOf(canon, p.route, p.name)?.parts?.[part]?.role || '미확인', kind: p.kind, order: p.order, portraitSrc: characters.get(p.name)?.portrait || '',
+      gifts: expensive(p.name), cheapGifts: cheapGifts(p.name), classes: d.classes.length ? d.classes : goal?.classes || [], joinLabel },
+    d, readiness, goalView, recruitment, readableGates[p.name]?.gates.filter((g) => g.route === p.route) || []);
+  });
+  // 카드가 없던 지원 대화용 영입 동료(2026-11-15 사용자 지시: 13명 모두 서랍과 선물). 육성 자료 없이 영입·대화·선물만 보인다.
+  // 2026-11-15 Fable 검토 11 M3: 다른 루트에 카드가 있어도 이 루트에서 영입하면 같은 꼴의 카드를 단다.
+  const recruitOnly = json<{ cards: { route: PersonView['route']; name: string; chapter: string; pairs: string[]; pairs3: string[]; note?: string }[] }>(root, 'data/recruit-only-cards').cards.filter((c) => route === 'part3' || c.route === route).map((c) => {
+    const assignment = assignments.find((a) => a.name === c.name && a.route === c.route), automatic = !!assignment && /자동/.test(assignment.prerequisite);
+    const dungeon = !!c.note && /던전/.test(c.note), merge = !!c.note && /능력 융합/.test(c.note);
+    const reasonText = recruitOnlyReason({ dungeon, merge, pairs: c.pairs, pairs3: c.pairs3, part, routeKo: ROUTE_KO[c.route] });
+    const d: PersonData = { ...personData(canon, c.route, c.name, part, avoidList), avoid: true, classes: [], finalClasses: [], skills: [], reasonText };
+    const recruitment = readableGates[c.name]?.routes[c.route] || gates[c.name]?.routes[c.route] || '미확인';
+    return finish({ id: `person-${c.route}-recruit-${c.name}`, name: c.name, route: c.route, role: '수집', kind: '보존·수집', order: `9-${parseInt(c.chapter, 10)}`, portraitSrc: characters.get(c.name)?.portrait || '',
+      gifts: expensive(c.name), cheapGifts: cheapGifts(c.name), classes: [], joinLabel: automatic ? `자동 합류 ${c.chapter}` : undefined, badge: dungeon ? '던전 회복용 영입' : undefined },
+    d, {}, {}, recruitment, readableGates[c.name]?.gates.filter((g) => g.route === c.route) || [], automatic ? undefined : joinFromTasks(c.chapter));
+  });
+  return [...cards, ...recruitOnly];
+}
+/** 한 인물 사본의 화면 자료(루트·인물 id·부). */
+export function personView(route: Exclude<ViewRoute, 'part3'>, id: string, part: '1' | '2' | '3', canon: Canon = loadCanon()): PersonView | undefined {
+  const ko = canon.characters.characters.find((c) => c.id === id)?.ko;
+  return peopleView(route, part, canon).find((p) => p.name === ko && p.route === route && !p.id.includes('-recruit-'));
+}

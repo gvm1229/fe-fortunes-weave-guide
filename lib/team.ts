@@ -1,6 +1,7 @@
 import { json, type Tree } from './content';
 import { examFor, charioteerGoal, charioteerPart2Goal, type Exam } from './character-data';
-import { perCanon } from './canon/load';
+import { perCanon, loadCanon } from './canon/load';
+import { unitReadinessRoutes, caiCharioteerFile } from './canon/legacy-builds';
 import { classManifestFile } from './canon/legacy';
 import { yuphasProfile, type YuphasProfile } from './yuphas-profile';
 export type Scenario={id:string;title:string;description:string;swaps:Record<string,string>};
@@ -51,8 +52,9 @@ function routeIntro(tree:Tree[]):RouteIntro{
 }
 export function teamData(){
   const source=json<{parity:TeamSource}>('derived/presentation').parity;
-  const origins=Object.values(json<{routes:Record<string,Record<string,{baseRoute?:string}>>}>('data/unit-readiness').routes);
-  const cai=json<{people:Record<string,Record<string,{classes:string[]}>>}>('cai-charioteer').people;
+  // 본 루트·카이 전차병 경로는 루트판(content/canon/builds, 2026-12-04 2단계)에서.
+  const canon=loadCanon(),origins=Object.values(unitReadinessRoutes(canon) as Record<string,Record<string,{baseRoute?:string}>>);
+  const cai=caiCharioteerFile(canon).people as unknown as Record<string,Record<string,{classes:string[]}>>;
   const units=Object.fromEntries(Object.entries(source.team.units).map(([name,unit])=>[name,{...unit,route:origins.map(p=>p[name]?.baseRoute).find(Boolean),exam:examFor(unit.class),yuphas:yuphasProfile(name)}]));
   const routeParts=Object.fromEntries(Object.entries(source.routeTeams).map(([route,t])=>[route,{intro:routeIntro(t.intro.tree),parts:Object.fromEntries((['1','2'] as const).map(p=>[p,routePart(t.parts[p]?.tree||[],route,p,cai)]))}]));
   return {...source.team,units,sections:source.teamSections,white:source.teamWhite,routeTeams:source.routeTeams,routeParts};

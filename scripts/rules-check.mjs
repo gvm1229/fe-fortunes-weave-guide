@@ -4,11 +4,13 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { weeklyModel } from './weekly-training-model.mjs';
-const read = f => JSON.parse(readFileSync(f, 'utf8'));
+import { canonRead, canonText } from './lib/canon-read.mjs';
+// 루트판이 맡은 옛 파일(phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons)은 루트판에서 만든 자료를 읽는다(2026-12-04 2단계, scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
+const read = f => canonRead(f);
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
 
 // [U01] 이름은 Cai(카이)다. 'Kai' 이름과 'kai' 루트 ID를 쓰지 않는다. 예외: 옛 기록을 옮기는 lib/check-state.ts, 'Kai 아님'이라는 설명.
-for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', ['.ts', '.tsx']), ...walk('lib', ['.ts', '.tsx']), ...walk('content/data', ['.json']), 'content/derived/checklist.json', 'content/derived/presentation.json']) {
+for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', ['.ts', '.tsx']), ...walk('lib', ['.ts', '.tsx']), ...walk('content/data', ['.json']), ...walk('content/canon', ['.json']), 'content/derived/checklist.json', 'content/derived/presentation.json']) {
   if (f === 'lib/check-state.ts') continue;
   const t = readFileSync(f, 'utf8').replace(/\(Kai 아님\)/g, '');
   const m = t.match(/.{0,30}(?:\bKai\b|["'/]kai["'/-]|\bkai-(?:plan|part|route)).{0,30}/);
@@ -78,9 +80,9 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   for (const [n, c] of Object.entries(count)) if (c > 1 && !['울턴드', '누조'].includes(n)) assert.ok(dup.has(n) || extra.has(n), `[U41] ${n}: ${c}개 루트 영입인데 이유 없음`); }
 
 // [U42] 최종 25인 밖 지양 10명은 영입만 한다. 훈련·준비·육성 자료에 넣지 않는다.
-{ const av = read('content/data/final-roster.json').avoidDefault; for (const n of ['weekly-training', 'training-priorities', 'unit-readiness']) { const s = readFileSync(`content/data/${n}.json`, 'utf8'); for (const a of av) assert.ok(!s.includes(a), `[U42] ${n}에 지양 인물 ${a}`); }
+{ const av = read('content/data/final-roster.json').avoidDefault; for (const n of ['weekly-training', 'training-priorities', 'unit-readiness']) { const s = canonText(`content/data/${n}.json`); for (const a of av) assert.ok(!s.includes(a), `[U42] ${n}에 지양 인물 ${a}`); }
 // 이야기 주력 8명(최종 25인 밖)은 육성을 유지한다. 누조는 선더 소드만 보고 투자하지 않는다(주간 훈련 후보에 없음).
-  const all = ['weekly-training', 'training-priorities', 'unit-readiness'].map(n => readFileSync(`content/data/${n}.json`, 'utf8')).join(' ');
+  const all = ['weekly-training', 'training-priorities', 'unit-readiness'].map(n => canonText(`content/data/${n}.json`)).join(' ');
   for (const n of ['토비아스', '보나파르트', '라이선더', '녹투라', '루루디아', '세테스', '게이츠', '하르빈']) assert.ok(all.includes(n), `[U42] 이야기 주력 ${n} 육성 자료 없음`);
   assert.ok(!JSON.stringify(read('content/data/weekly-training.json')).includes('누조'), '[U42] 주간 훈련에 누조');
   // 화면에 나가는 자료(파생 표시·문서)에도 카이 누조를 전력으로 적지 않는다. 카드 화면은 rules-browser-check.mjs.
@@ -137,7 +139,7 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   assert.ok(md.includes(`전체 190쌍 중 ${pc.counts.prePart3}쌍은 1·2부에만 열리는 단계가 있다. ${pc.counts.covered}쌍은`), '[U39] 문서 첫머리 수');
   // 자료·할 일 글에 나오는 모든 'A–B' 쌍 이름도('주인공–X·Y의 지원'처럼 가운뎃점으로 이어지는 인물 목록은 뺀다) 190쌍 안에 있다(지운 쌍이 글에 남지 않게). 검토 기록(checkedAgainst)은 뺀다.
   const texts = { 'recruit-all-plan': JSON.stringify({ ...read('content/data/recruit-all-plan.json'), pairCoverage: { ...pc, checkedAgainst: null } }) };
-  for (const n of ['playbook', 'multi-route-audit', 'recruit-only-cards', 'roster-plan', 'recruitment-build-audit']) if (existsSync(`content/data/${n}.json`)) texts[n] = readFileSync(`content/data/${n}.json`, 'utf8');
+  for (const n of ['playbook', 'multi-route-audit', 'recruit-only-cards', 'roster-plan', 'recruitment-build-audit']) if (existsSync(`content/data/${n}.json`)) texts[n] = canonText(`content/data/${n}.json`);
   texts['display-overrides'] = readFileSync('content/display-overrides.json', 'utf8'); texts.checklist = readFileSync('content/derived/checklist.json', 'utf8');
   for (const [n, s] of Object.entries(texts)) { for (const m of s.matchAll(/([가-힣]+)–([가-힣]+)(?!·)/g)) if (ko[m[1]] && ko[m[2]] && m[1] !== m[2]) assert.ok(full.has(key(ko[m[1]], ko[m[2]])), `[U39] ${n}: 없는 지원 쌍 ${m[0]}`);
     // 'A·B C·B'처럼 가운뎃점 쌍 뒤에 바로 단계(C·B·A)가 오는 꼴도 쌍이다(지웠던 '세오도라·피아나 C·B' 꼴).

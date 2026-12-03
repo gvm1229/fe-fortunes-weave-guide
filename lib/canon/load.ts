@@ -6,12 +6,15 @@ import path from 'node:path';
 import type { Canon, Character, Class, Item, Skill } from './schema';
 
 const FILES = ['skills', 'classes', 'items', 'characters'] as const;
+/** 루트판 content/canon/builds/<루트>.json(2단계). schema.ts BUILD_FILES와 같다(canon-check가 비교). */
+export const BUILD_ROUTE_FILES = ['theodora', 'leda', 'dietrich', 'cai'] as const;
 let cache: { root: string; canon: Canon } | undefined;
-/** 정본 네 파일. */
+/** 정본 네 파일과 루트판. */
 export function loadCanon(root: string = process.cwd()): Canon {
   if (process.env.NODE_ENV !== 'development' && cache?.root === root) return cache.canon;
   const read = (name: string) => JSON.parse(fs.readFileSync(path.join(root, 'content', 'canon', name + '.json'), 'utf8'));
   const canon = Object.fromEntries(FILES.map((f) => [f, read(f)])) as Canon;
+  canon.builds = Object.fromEntries(BUILD_ROUTE_FILES.map((r) => [r, read('builds/' + r)])) as Canon['builds'];
   cache = { root, canon };
   return canon;
 }
