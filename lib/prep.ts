@@ -3,7 +3,7 @@ import godPlan from '@/content/data/god-service-plan.json';
 import boonCatalog from '@/content/data/boon-catalog.json';
 import godManifest from '@/assets/gods/manifest.json';
 import weekly from '@/content/data/weekly-support.json';
-import peopleDisplay from '@/content/data/people-display.json';
+import { indexCanon } from './canon/load';
 import { personPortrait } from './portraits';
 import { yuphasItem } from './yuphas';
 import type { Tree } from './content';
@@ -39,7 +39,8 @@ function section(nodes: Tree[], title: (h: string) => boolean): Exclude<Tree, st
   }
 }
 const lis = (s: Exclude<Tree, string>) => [...kids(s, 'ul'), ...kids(s, 'ol')].flatMap((l) => kids(l, 'li')).map((li) => text(li).replace(/\s+/g, ' ').trim()).filter(Boolean);
-const face = (name: string, part: string): PrepFace => ({ name, portrait: '/' + personPortrait((peopleDisplay as Record<string, { portrait?: string }>)[name]?.portrait || '', part, name) });
+/** 얼굴 그림: 정본 인물 사전(content/canon/characters.json, 2026-12-04 1단계). */
+const face = (name: string, part: string): PrepFace => ({ name, portrait: '/' + personPortrait(indexCanon().characterByKo.get(name)?.portrait || '', part, name) });
 export function prepPanels(route: string, part: string, prepTree: Tree[]): PrepPanels {
   const plan = (godPlan.routes as unknown as Record<string, { queue?: string; end?: string; boons?: [string, number][] }>)[route];
   const target = (god: string) => Math.max(0, ...godPlan.priority.filter((p) => p.god === god).map((p) => p.level));

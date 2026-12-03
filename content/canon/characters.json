@@ -1,0 +1,1975 @@
+{
+ "note": "인물 사전. id는 yuphastemple slug(육성 기록 열쇠). gifts = 비싼 선물 이름(people-display), affordable = 싸게 사는 선물(물품 id), gender·unique·noRide = 병종 고르기 규칙. 순서는 people-display.json.",
+ "characters": [
+  {
+   "id": "theodora",
+   "ko": "세오도라",
+   "en": "Theodora",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/theodora/"
+   },
+   "gender": "female",
+   "unique": "noble",
+   "portrait": "assets/portraits/c06.webp",
+   "gifts": [
+    "수염풀",
+    "동양 흑비단",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "오르구스 테프",
+     "다그다 수염풀",
+     "관절 보호용 장갑",
+     "갈기 장식",
+     "바람을 가르는 깃",
+     "말 손질 키트"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "아무 르 직물",
+     "환상의 가룸"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/theodora/"
+   }
+  },
+  {
+   "id": "bonaventure",
+   "ko": "보나파르트",
+   "en": "Bonaventure",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/bonaventure/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c14.webp",
+   "gifts": [
+    "진홍 홍소",
+    "군략서 사본",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "가룸",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [
+     "모험 이야기",
+     "환상의 가룸",
+     "진홍 홍소"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/bonaventure/"
+   }
+  },
+  {
+   "id": "tobias",
+   "ko": "토비아스",
+   "en": "Tobias",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tobias/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c15.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "가룸",
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "가벼운 창소"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "진홍 홍소"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/tobias/"
+   }
+  },
+  {
+   "id": "lysander",
+   "ko": "라이선더",
+   "en": "Lysander",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/lysander/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c17.webp",
+   "gifts": [
+    "수염풀",
+    "동방 최고급 찻잎",
+    "말 손질 키트"
+   ],
+   "affordable": {
+    "cheap": [
+     "남부의 희귀 종자",
+     "여행 노사의 구전록",
+     "예리한 낚싯바늘",
+     "다그다 수염풀",
+     "수호 인형",
+     "골동품 전공 훈장"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "의장용 창",
+     "투박한 명검"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/lysander/"
+   }
+  },
+  {
+   "id": "lilian",
+   "ko": "릴리안",
+   "en": "Lilian",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/lilian/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c16.webp",
+   "gifts": [
+    "동양식 귀걸이",
+    "동방 최고급 찻잎",
+    "위인 시집"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "자극적인 홍소",
+     "화산 홍소",
+     "보드게임 정석집",
+     "페이스트리 요리책",
+     "교직원 사건부"
+    ],
+    "owned": [
+     "모험 이야기",
+     "바다 저편의 고서",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/lilian/"
+   }
+  },
+  {
+   "id": "sofia",
+   "ko": "소피아",
+   "en": "Sofia",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sofia/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c42.webp",
+   "gifts": [
+    "파란 장미 꽃다발",
+    "두 자루 생선칼",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "수정 사탕"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/sofia/"
+   }
+  },
+  {
+   "id": "noctula",
+   "ko": "녹투라",
+   "en": "Noctula",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/noctula/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c41.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "수호 인형",
+     "골동품 전공 훈장",
+     "관절 보호용 장갑",
+     "쿰쿰한 가룸",
+     "모험 이야기"
+    ],
+    "owned": [
+     "의장용 창",
+     "투박한 명검",
+     "환상의 가룸"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/noctula/"
+   }
+  },
+  {
+   "id": "zarcone",
+   "ko": "자코네",
+   "en": "Zarcone",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zarcone/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c52.webp",
+   "gifts": [
+    "동방 최고급 찻잎",
+    "동양식 귀걸이",
+    "요란한 팔찌"
+   ],
+   "affordable": {
+    "cheap": [
+     "기묘한 채소 씨앗",
+     "여행 노사의 구전록",
+     "알뿌리 식초 절임",
+     "채소 병절임",
+     "화분 채소",
+     "수호 인형"
+    ],
+    "owned": [],
+    "reactions": {
+     "기묘한 채소 씨앗": "매우 좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "알뿌리 식초 절임": "좋아함",
+     "채소 병절임": "좋아함",
+     "화분 채소": "좋아함",
+     "수호 인형": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/zarcone/"
+   }
+  },
+  {
+   "id": "sirocco",
+   "ko": "시로코",
+   "en": "Sirocco",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sirocco/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c19.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "가벼운 창소",
+     "숙성 홍소",
+     "소박한 홍소"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "진홍 홍소",
+     "수정 사탕"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/sirocco/"
+   }
+  },
+  {
+   "id": "dadao",
+   "ko": "대도",
+   "en": "Dadao",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dadao/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c49.webp",
+   "gifts": [
+    "위인 시집",
+    "군략서 사본",
+    "모험 이야기"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "자멜의 젖"
+    ],
+    "owned": [],
+    "reactions": {
+     "테프 페이스트리": "좋아함",
+     "향긋한 페이스트리": "좋아함",
+     "꿀 페이스트리": "좋아함",
+     "부드러운 페이스트리": "좋아함",
+     "소박한 구운 과자": "좋아함",
+     "자멜의 젖": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/dadao/"
+   }
+  },
+  {
+   "id": "nydine",
+   "ko": "누디누",
+   "en": "Nydine",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/nydine/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c37.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "동방 연애담"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "살라미스 과자",
+     "예리한 낚싯바늘",
+     "페이스트리 요리책",
+     "수호 인형"
+    ],
+    "owned": [],
+    "reactions": {
+     "여행 노사의 구전록": "매우 좋아함",
+     "새끼 고양이 장식": "좋아함",
+     "살라미스 과자": "좋아함",
+     "예리한 낚싯바늘": "좋아함",
+     "페이스트리 요리책": "좋아함",
+     "수호 인형": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/nydine/"
+   }
+  },
+  {
+   "id": "loretta",
+   "ko": "로레타",
+   "en": "Loretta",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/loretta/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c45.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "꿀 우유"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "여행 노사의 구전록"
+    ],
+    "owned": [
+     "수정 사탕",
+     "의장용 창",
+     "투박한 명검"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/loretta/"
+   }
+  },
+  {
+   "id": "nezha",
+   "ko": "나타",
+   "en": "Nezha",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/nezha/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c33.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "기묘한 채소 씨앗",
+     "여행 노사의 구전록",
+     "알뿌리 식초 절임",
+     "채소 병절임",
+     "화분 채소",
+     "수호 인형"
+    ],
+    "owned": [],
+    "reactions": {
+     "기묘한 채소 씨앗": "매우 좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "알뿌리 식초 절임": "좋아함",
+     "채소 병절임": "좋아함",
+     "화분 채소": "좋아함",
+     "수호 인형": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/nezha/"
+   }
+  },
+  {
+   "id": "dante",
+   "ko": "단테",
+   "en": "Dante",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dante/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c24.webp",
+   "gifts": [
+    "화살촉 보석",
+    "소립 커피",
+    "진홍 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "오르구스 테프",
+     "남방 테프"
+    ],
+    "owned": [
+     "모험 이야기",
+     "유파스의 초상화",
+     "바다 저편의 고서"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/dante/"
+   }
+  },
+  {
+   "id": "ninae",
+   "ko": "리네",
+   "en": "Ninae",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ninae/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c30.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "화살촉 보석"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "진홍 홍소",
+     "파스텔 세트",
+     "거장들의 시집",
+     "모험 이야기",
+     "진귀한 향신료"
+    ],
+    "owned": [
+     "동방의 칠흑 비단",
+     "환상의 가룸",
+     "유파스의 초상화"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/ninae/"
+   }
+  },
+  {
+   "id": "seteth",
+   "ko": "세테스",
+   "en": "Seteth",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/seteth/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c44.webp",
+   "gifts": [
+    "위인 시집",
+    "군략서 사본",
+    "모험 이야기"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "예리한 낚싯바늘"
+    ],
+    "owned": [
+     "모험 이야기",
+     "바다 저편의 고서",
+     "모르피스 연감"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/seteth/"
+   }
+  },
+  {
+   "id": "ultand",
+   "ko": "울턴드",
+   "en": "Ultand",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ultand/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c10.webp",
+   "gifts": [
+    "파란 장미 꽃다발",
+    "진홍 홍소",
+    "동방 연애담"
+   ],
+   "affordable": {
+    "cheap": [
+     "가룸",
+     "여행 노사의 구전록",
+     "부드러운 가룸",
+     "농후한 가룸",
+     "진홍 홍소",
+     "페이스트리 요리책"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "모험 이야기"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/ultand/"
+   }
+  },
+  {
+   "id": "peppe",
+   "ko": "페페",
+   "en": "Peppe",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peppe/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c43.webp",
+   "gifts": [
+    "화살촉 보석",
+    "소립 커피",
+    "진홍 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [],
+    "reactions": {
+     "테프 페이스트리": "좋아함",
+     "기묘한 채소 씨앗": "매우 좋아함",
+     "남부의 희귀 종자": "매우 좋아함",
+     "생선 내장 절임": "좋아함",
+     "보통 테프": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/peppe/"
+   }
+  },
+  {
+   "id": "ludia",
+   "ko": "루루디아",
+   "en": "Ludia",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ludia/"
+   },
+   "gender": "female",
+   "unique": "noble",
+   "portrait": "assets/portraits/c48.webp",
+   "gifts": [
+    "동양 흑비단",
+    "동양식 귀걸이",
+    "동방 연애담"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "예리한 낚싯바늘"
+    ],
+    "owned": [
+     "모험 이야기",
+     "유파스의 초상화",
+     "바다 저편의 고서"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/ludia/"
+   }
+  },
+  {
+   "id": "simon",
+   "ko": "시몬",
+   "en": "Simon",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/simon/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c27.webp",
+   "gifts": [
+    "진홍 홍소",
+    "두 자루 생선칼",
+    "수호 인형"
+   ],
+   "affordable": {
+    "cheap": [
+     "기묘한 채소 씨앗",
+     "여행 노사의 구전록",
+     "알뿌리 식초 절임",
+     "채소 병절임",
+     "예리한 낚싯바늘",
+     "진홍 홍소"
+    ],
+    "owned": [],
+    "reactions": {
+     "기묘한 채소 씨앗": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "알뿌리 식초 절임": "좋아함",
+     "채소 병절임": "좋아함",
+     "예리한 낚싯바늘": "좋아함",
+     "진홍 홍소": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/simon/"
+   }
+  },
+  {
+   "id": "catania",
+   "ko": "카타냐",
+   "en": "Catania",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/catania/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c36.webp",
+   "gifts": [
+    "동양 흑비단",
+    "동양식 귀걸이",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "엄선 테프"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "수정 사탕",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/catania/"
+   }
+  },
+  {
+   "id": "peter",
+   "ko": "피터르",
+   "en": "Peter",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c09.webp",
+   "gifts": [
+    "커피 구운 과자",
+    "수염풀",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "수정 사탕",
+     "화살촉 모양 보석",
+     "여행 노사의 구전록"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/peter/"
+   }
+  },
+  {
+   "id": "halvin",
+   "ko": "하르빈",
+   "en": "Halvin",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c51.webp",
+   "gifts": [
+    "동양 흑비단",
+    "동양식 귀걸이",
+    "가룸"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/halvin/"
+   }
+  },
+  {
+   "id": "diego",
+   "ko": "디에고",
+   "en": "Diego",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/diego/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c29.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "관절 보호 장갑"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "진홍 홍소",
+     "수호 인형",
+     "교직원 사건부",
+     "골동품 전공 훈장",
+     "활 손질 도구"
+    ],
+    "owned": [],
+    "reactions": {
+     "여행 노사의 구전록": "매우 좋아함",
+     "진홍 홍소": "좋아함",
+     "수호 인형": "좋아함",
+     "교직원 사건부": "좋아함",
+     "골동품 전공 훈장": "좋아함",
+     "활 손질 도구": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/diego/"
+   }
+  },
+  {
+   "id": "guzran",
+   "ko": "그자람",
+   "en": "Guzran",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/guzran/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c34.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "가벼운 창소"
+    ],
+    "owned": [
+     "진홍 홍소",
+     "의장용 창",
+     "투박한 명검"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/guzran/"
+   }
+  },
+  {
+   "id": "mikaela",
+   "ko": "미카엘라",
+   "en": "Mikaela",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mikaela/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c13.webp",
+   "gifts": [
+    "모험 이야기",
+    "화산 홍소",
+    "알렉토 가룸"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "가룸",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "진홍 홍소"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/mikaela/"
+   }
+  },
+  {
+   "id": "buccar",
+   "ko": "버커니어",
+   "en": "Buccar",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/buccar/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c18.webp",
+   "gifts": [
+    "진홍 홍소",
+    "두 자루 생선칼",
+    "화살촉 보석"
+   ],
+   "affordable": {
+    "cheap": [
+     "가룸",
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "가벼운 창소",
+     "숙성 홍소"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "진홍 홍소"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/buccar/"
+   }
+  },
+  {
+   "id": "goliath",
+   "ko": "골라이어스",
+   "en": "Goliath",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/goliath/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "noRide": true,
+   "portrait": "assets/portraits/c47.webp",
+   "gifts": [
+    "군략서 사본",
+    "화산 홍소",
+    "향긋한 창소"
+   ],
+   "affordable": {
+    "cheap": [
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "가벼운 창소",
+     "숙성 홍소",
+     "짐승고기와 모래벌레 진미"
+    ],
+    "owned": [],
+    "reactions": {
+     "햇홍소": "좋아함",
+     "생선 내장 절임": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "가벼운 창소": "좋아함",
+     "숙성 홍소": "좋아함",
+     "짐승고기와 모래벌레 진미": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/goliath/"
+   }
+  },
+  {
+   "id": "mu",
+   "ko": "무우",
+   "en": "Mu",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mu/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c21.webp",
+   "gifts": [
+    "화살촉 보석",
+    "결정 사탕",
+    "꿀 구운 과자"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "환상의 가룸",
+     "수정 사탕",
+     "동방의 찻잎"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/mu/"
+   }
+  },
+  {
+   "id": "yang-jie",
+   "ko": "양계",
+   "en": "Yang Jie",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/yang-jie/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c40.webp",
+   "gifts": [
+    "동방 최고급 찻잎",
+    "위인 시집",
+    "군략서 사본"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식"
+    ],
+    "owned": [],
+    "reactions": {
+     "테프 페이스트리": "좋아함",
+     "햇홍소": "좋아함",
+     "생선 내장 절임": "좋아함",
+     "보통 테프": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "새끼 고양이 장식": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/yang-jie/"
+   }
+  },
+  {
+   "id": "esmeralda",
+   "ko": "에스메랄다",
+   "en": "Esmeralda",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/esmeralda/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c12.webp",
+   "gifts": [
+    "동양식 귀걸이",
+    "모험 이야기",
+    "알렉토 가룸"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "수정 사탕"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/esmeralda/"
+   }
+  },
+  {
+   "id": "olympia",
+   "ko": "올림피아",
+   "en": "Olympia",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/olympia/"
+   },
+   "gender": "female",
+   "unique": "noble",
+   "portrait": "assets/portraits/c20.webp",
+   "gifts": [
+    "동양식 귀걸이",
+    "동방 최고급 찻잎",
+    "오거스 커피"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "오르구스 테프"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "수정 사탕",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/olympia/"
+   }
+  },
+  {
+   "id": "ursula",
+   "ko": "우술라",
+   "en": "Ursula",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ursula/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c26.webp",
+   "gifts": [
+    "화살촉 보석",
+    "소립 커피",
+    "진홍 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "엄선 테프",
+     "오르구스 테프"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "환상의 솔로몬 테프",
+     "작고 흰 꽃 그림"
+    ],
+    "categoryNote": "테프류 · 매우 좋아함과 좋아함 구별",
+    "source": "https://yuphastemple.com/ursula/"
+   }
+  },
+  {
+   "id": "jester",
+   "ko": "제스터",
+   "en": "Jester",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/jester/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c46.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "두 자루 생선칼"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "가룸",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "부드러운 가룸"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/jester/"
+   }
+  },
+  {
+   "id": "fianna",
+   "ko": "피아나",
+   "en": "Fianna",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c50.webp",
+   "gifts": [
+    "화살촉 보석",
+    "파란 장미 꽃다발",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "알뿌리 식초 절임",
+     "엄선 테프",
+     "자극적인 홍소"
+    ],
+    "owned": [
+     "화살촉 모양 보석",
+     "모르피스 연감",
+     "동방의 찻잎"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/fianna/"
+   }
+  },
+  {
+   "id": "io",
+   "ko": "이오",
+   "en": "Io",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/io/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c35.webp",
+   "gifts": [
+    "화살촉 보석",
+    "소립 커피",
+    "진홍 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "갈기 장식",
+     "말 손질 키트",
+     "테프 페이스트리",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식"
+    ],
+    "owned": [
+     "의장용 창",
+     "투박한 명검",
+     "환상의 솔로몬 테프"
+    ],
+    "categoryNote": "말 용품·테프·동물 장식",
+    "source": "https://yuphastemple.com/io/"
+   }
+  },
+  {
+   "id": "tialla",
+   "ko": "티아라",
+   "en": "Tialla",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c08.webp",
+   "gifts": [
+    "알렉토 가룸",
+    "동방 연애담",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "가룸",
+     "자멜의 젖",
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "연한 세르비",
+     "야크의 젖"
+    ],
+    "owned": [
+     "여행 노사의 구전록",
+     "모험 이야기",
+     "환상의 가룸"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/tialla/"
+   }
+  },
+  {
+   "id": "majide",
+   "ko": "마지데",
+   "en": "Majide",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/majide/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c53.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "두 자루 생선칼"
+   ],
+   "affordable": {
+    "cheap": [
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "가벼운 창소",
+     "숙성 홍소",
+     "짐승고기와 모래벌레 진미"
+    ],
+    "owned": [],
+    "reactions": {
+     "햇홍소": "좋아함",
+     "생선 내장 절임": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "가벼운 창소": "좋아함",
+     "숙성 홍소": "좋아함",
+     "짐승고기와 모래벌레 진미": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/majide/"
+   }
+  },
+  {
+   "id": "benditz",
+   "ko": "밴디츠",
+   "en": "Benditz",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/benditz/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c38.webp",
+   "gifts": [
+    "동양 흑비단",
+    "동양식 귀걸이",
+    "동방 최고급 찻잎"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "오르구스 테프",
+     "남방 테프"
+    ],
+    "owned": [],
+    "reactions": {
+     "테프 페이스트리": "좋아함",
+     "보통 테프": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함",
+     "엄선 테프": "좋아함",
+     "오르구스 테프": "좋아함",
+     "남방 테프": "좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/benditz/"
+   }
+  },
+  {
+   "id": "kiroc",
+   "ko": "키로이카",
+   "en": "Kiroc",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/kiroc/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c55.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "화산 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "남부의 희귀 종자",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [],
+    "reactions": {
+     "테프 페이스트리": "좋아함",
+     "남부의 희귀 종자": "좋아함",
+     "햇홍소": "좋아함",
+     "생선 내장 절임": "좋아함",
+     "보통 테프": "좋아함",
+     "여행 노사의 구전록": "매우 좋아함"
+    },
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/kiroc/"
+   }
+  },
+  {
+   "id": "jasmine",
+   "ko": "자스민",
+   "en": "Jasmine",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/jasmine/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c56.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "두 자루 생선칼"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "가룸"
+    ],
+    "owned": [
+     "여행 노사의 구전록",
+     "쿰쿰한 가룸",
+     "환상의 가룸"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/jasmine/"
+   }
+  },
+  {
+   "id": "alexandra",
+   "ko": "알렉산드라",
+   "en": "Alexandra",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/alexandra/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c39.webp",
+   "gifts": [
+    "동양식 귀걸이",
+    "군략서 사본",
+    "모험 이야기"
+   ],
+   "affordable": {
+    "cheap": [
+     "가룸",
+     "남부의 희귀 종자",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "부드러운 가룸",
+     "농후한 가룸"
+    ],
+    "owned": [
+     "환상의 가룸",
+     "의장용 창",
+     "투박한 명검"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/alexandra/"
+   }
+  },
+  {
+   "id": "nuzzuo",
+   "ko": "누조",
+   "en": "Nuzzuo",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/nuzzuo/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c57.webp",
+   "gifts": [
+    "화살촉 보석",
+    "두 자루 생선칼",
+    "소립 커피"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "가룸",
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "환상의 가룸",
+     "의장용 창"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/nuzzuo/"
+   }
+  },
+  {
+   "id": "inyoni",
+   "ko": "이니오니",
+   "en": "Inyoni",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/inyoni/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c58.webp",
+   "gifts": [
+    "군략서 사본",
+    "모험 이야기",
+    "동양 흑비단"
+   ],
+   "affordable": {
+    "cheap": [
+     "여행 노사의 구전록",
+     "예리한 낚싯바늘",
+     "수호 인형",
+     "골동품 전공 훈장",
+     "활 손질 도구",
+     "동방의 연애 이야기"
+    ],
+    "owned": [
+     "의장용 창",
+     "투박한 명검",
+     "화살촉 모양 보석"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/inyoni/"
+   }
+  },
+  {
+   "id": "leda",
+   "ko": "레다",
+   "en": "Leda",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/leda/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c07.webp",
+   "gifts": [
+    "동양 흑비단",
+    "동양식 귀걸이",
+    "모험 이야기"
+   ],
+   "affordable": {
+    "cheap": [
+     "햇홍소",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "가벼운 창소",
+     "숙성 홍소"
+    ],
+    "owned": [
+     "모험 이야기",
+     "환상의 가룸",
+     "유파스의 초상화"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/leda/"
+   }
+  },
+  {
+   "id": "fabio",
+   "ko": "파비오",
+   "en": "Fabio",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c11.webp",
+   "gifts": [
+    "모험 이야기",
+    "화산 홍소",
+    "향긋한 창소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "햇홍소",
+     "생선 내장 절임",
+     "보통 테프"
+    ],
+    "owned": [
+     "유파스의 초상화",
+     "진홍 홍소",
+     "환상의 솔로몬 테프"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/fabio/"
+   }
+  },
+  {
+   "id": "sha-lan",
+   "ko": "사란",
+   "en": "Sha Lan",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sha-lan/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c32.webp",
+   "gifts": [
+    "특제 「약」",
+    "소립 커피",
+    "자극적인 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "가룸",
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "보통 테프",
+     "여행 노사의 구전록"
+    ],
+    "owned": [
+     "모험 이야기",
+     "환상의 가룸",
+     "유파스의 초상화"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/sha-lan/"
+   }
+  },
+  {
+   "id": "dietrich",
+   "ko": "디트리히",
+   "en": "Dietrich",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dietrich/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c05.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "긴지 세르비"
+   ],
+   "affordable": {
+    "cheap": [
+     "향긋한 페이스트리",
+     "꿀 페이스트리",
+     "부드러운 페이스트리",
+     "소박한 구운 과자",
+     "여행 노사의 구전록",
+     "벌꿀 젖"
+    ],
+    "owned": [
+     "수정 사탕",
+     "의장용 창",
+     "투박한 명검"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/dietrich/"
+   }
+  },
+  {
+   "id": "gaitz",
+   "ko": "게이츠",
+   "en": "Gaitz",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/gaitz/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c23.webp",
+   "gifts": [
+    "화살촉 보석",
+    "소립 커피",
+    "진홍 홍소"
+   ],
+   "affordable": {
+    "cheap": [
+     "테프 페이스트리",
+     "보통 테프",
+     "여행 노사의 구전록",
+     "엄선 테프",
+     "오르구스 테프",
+     "남방 테프"
+    ],
+    "owned": [
+     "모험 이야기",
+     "유파스의 초상화",
+     "바다 저편의 고서"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/gaitz/"
+   }
+  },
+  {
+   "id": "eshmel",
+   "ko": "이스마르",
+   "en": "Eshmel",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/eshmel/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c01.webp",
+   "gifts": []
+  },
+  {
+   "id": "hong-hua",
+   "ko": "홍화",
+   "en": "Hong Hua",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/hong-hua/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c02.webp",
+   "gifts": []
+  },
+  {
+   "id": "troy",
+   "ko": "트로이아",
+   "en": "Troy",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/troy/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c03.webp",
+   "gifts": []
+  },
+  {
+   "id": "cai",
+   "ko": "카이",
+   "en": "Cai",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/cai/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c04.webp",
+   "gifts": [
+    "화살촉 보석",
+    "진홍 홍소",
+    "낚싯바늘"
+   ],
+   "affordable": {
+    "cheap": [
+     "기묘한 채소 씨앗",
+     "남부의 희귀 종자",
+     "생선 내장 절임",
+     "여행 노사의 구전록",
+     "새끼 고양이 장식",
+     "예리한 낚싯바늘"
+    ],
+    "owned": [
+     "쿰쿰한 가룸",
+     "모험 이야기",
+     "환상의 가룸"
+    ],
+    "categoryNote": "아래는 실제 선호가 확인된 물품 · 영입 요구품과 별개",
+    "source": "https://yuphastemple.com/cai/"
+   }
+  },
+  {
+   "id": "bertrand",
+   "ko": "베르트랑",
+   "en": "Bertrand",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/bertrand/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c22.webp",
+   "gifts": []
+  },
+  {
+   "id": "anatolia",
+   "ko": "아나톨리아",
+   "en": "Anatolia",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/anatolia/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c31.webp",
+   "gifts": []
+  },
+  {
+   "id": "orchel",
+   "ko": "오르헬",
+   "en": "Orchel",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/orchel/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "noRide": true,
+   "portrait": "assets/portraits/c28.webp",
+   "gifts": []
+  },
+  {
+   "id": "talimun",
+   "ko": "타리문",
+   "en": "Talimun",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/talimun/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c25.webp",
+   "gifts": []
+  },
+  {
+   "id": "centurio",
+   "ko": "센트리온",
+   "en": "Centurio",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/centurio/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c54.webp",
+   "gifts": []
+  },
+  {
+   "id": "creek",
+   "ko": "키릭",
+   "en": "Creek",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/creek/"
+   },
+   "gender": "male",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c59.webp",
+   "gifts": []
+  },
+  {
+   "id": "nathan",
+   "ko": "네이선",
+   "en": "Nathan",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/nathan/"
+   },
+   "gender": "male",
+   "unique": "noble",
+   "portrait": "assets/portraits/c60.webp",
+   "gifts": []
+  },
+  {
+   "id": "aswan",
+   "ko": "아스완",
+   "en": "Aswan",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/aswan/"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c61.webp",
+   "gifts": []
+  },
+  {
+   "id": "tahonia",
+   "ko": "타호니아",
+   "en": "Tahonia",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tahonia/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "gender": "female",
+   "unique": "commoner",
+   "portrait": "assets/portraits/c62.webp",
+   "gifts": []
+  }
+ ]
+}

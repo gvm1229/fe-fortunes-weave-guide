@@ -1,0 +1,89 @@
+// 참조 글 문법(docs/canon-restructure-plan.md 2절). 글 속 이름을 맨글자 대신 "이 인물·이 병종" 표시로 적고, 토큰 배열로 풀어 화면과 검사가 함께 쓴다.
+//   이름: {c:id} 인물 · {class:id} 병종 · {skill:id:B} 기능(등급 생략 가능) · {item:id:3} 물품(수량 생략 가능)
+//   값: {gold:1000} · {renown:6} · {lv:20} · {support:id:B} 지원(그 인물과의 지원 등급)
+//   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)이 생기기 전이라 지금은 풀면 "아직 없음" 오류를 낸다.
+//   글자 { } 자체는 {{ }}로 적는다.
+// 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
+import type { Canon } from './schema';
+
+export type RefToken =
+  | { t: 'text'; text: string }
+  | { t: 'person'; id: string }
+  | { t: 'class'; id: string }
+  | { t: 'skill'; id: string; rank?: string }
+  | { t: 'item'; id: string; count?: number }
+  | { t: 'gold'; n: number }
+  | { t: 'renown'; n: number }
+  | { t: 'lv'; n: number }
+  | { t: 'support'; id: string; rank?: string }
+  | { t: 'build'; route: string; character: string; part: string; field: string }
+  | { t: 'exam'; id: string };
+
+const RANK = /^[SABCDE]\+?$/, NUM = /^\d+$/, SUPPORT = /^[SABC]$/;
+/** 참조 하나({ } 안 글)를 토큰으로. 모양이 틀리면 던진다. */
+function one(body: string, where: string): RefToken {
+  const [kind, ...args] = body.split(':');
+  const need = (ok: boolean) => { if (!ok) throw new Error(`참조 모양이 틀렸다: {${body}} (${where})`); };
+  const num = (s?: string) => { need(!!s && NUM.test(s)); return Number(s); };
+  switch (kind) {
+    case 'c': need(args.length === 1 && !!args[0]); return { t: 'person', id: args[0] };
+    case 'class': need(args.length === 1 && !!args[0]); return { t: 'class', id: args[0] };
+    case 'skill': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || RANK.test(args[1]))); return { t: 'skill', id: args[0], ...(args[1] ? { rank: args[1] } : {}) };
+    case 'item': need(args.length >= 1 && args.length <= 2 && !!args[0]); return { t: 'item', id: args[0], ...(args[1] !== undefined ? { count: num(args[1]) } : {}) };
+    case 'gold': case 'renown': case 'lv': need(args.length === 1); return { t: kind, n: num(args[0]) };
+    case 'support': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || SUPPORT.test(args[1]))); return { t: 'support', id: args[0], ...(args[1] ? { rank: args[1] } : {}) };
+    case 'build': { need(args.length === 2); const [route, character] = args[0].split('/'), [part, field] = args[1].split('.'); need(!!route && !!character && /^[123]$/.test(part) && !!field); return { t: 'build', route, character, part, field }; }
+    case 'exam': need(args.length === 1 && !!args[0]); return { t: 'exam', id: args[0] };
+    default: need(false); throw new Error('닿지 않음');
+  }
+}
+/** 참조 글 → 토큰 배열. 이웃한 글 조각은 하나로 합친다. */
+export function parseRefs(text: string, where = ''): RefToken[] {
+  const out: RefToken[] = [];
+  const push = (s: string) => { if (!s) return; const last = out[out.length - 1]; if (last?.t === 'text') last.text += s; else out.push({ t: 'text', text: s }); };
+  let i = 0;
+  while (i < text.length) {
+    if (text.startsWith('{{', i) || text.startsWith('}}', i)) { push(text[i]); i += 2; continue; }
+    if (text[i] === '}') throw new Error(`짝 없는 }: ${where} ${JSON.stringify(text)}`);
+    if (text[i] !== '{') { const next = text.slice(i).search(/[{}]/); const end = next < 0 ? text.length : i + next; push(text.slice(i, end)); i = end; continue; }
+    const close = text.indexOf('}', i);
+    if (close < 0 || text.slice(i + 1, close).includes('{')) throw new Error(`닫히지 않은 참조: ${where} ${JSON.stringify(text)}`);
+    out.push(one(text.slice(i + 1, close), where)); i = close + 1;
+  }
+  return out;
+}
+/** 토큰이 가리키는 id가 정본에 있는지. 없는 것을 모두 돌려준다. 계산 참조는 아직 풀 수 없어 그대로 실패로 센다. */
+export function missingRefs(tokens: RefToken[], canon: Canon): string[] {
+  const has = { person: new Set(canon.characters.characters.map((c) => c.id)), class: new Set(canon.classes.classes.map((c) => c.id)), skill: new Set(canon.skills.skills.map((s) => s.id)), item: new Set(canon.items.items.map((i) => i.id)) };
+  const bad: string[] = [];
+  for (const k of tokens) {
+    if ((k.t === 'person' || k.t === 'support') && !has.person.has(k.id)) bad.push(`${k.t}:${k.id}`);
+    else if ((k.t === 'class' || k.t === 'exam') && !has.class.has(k.id)) bad.push(`${k.t}:${k.id}`);
+    else if (k.t === 'skill' && !has.skill.has(k.id)) bad.push(`skill:${k.id}`);
+    else if (k.t === 'item' && !has.item.has(k.id)) bad.push(`item:${k.id}`);
+  }
+  return bad;
+}
+/** 계산 참조 풀이: 루트판(builds/*.json)이 생기는 2단계에서 채운다. */
+export function resolveComputed(token: Extract<RefToken, { t: 'build' | 'exam' }>): never {
+  throw new Error(`아직 없음: 계산 참조 {${token.t}:…}는 2단계(루트판)에서 풀린다`);
+}
+/** 토큰 → 맨글(한국어). 이름은 정본 값으로 쓰고, 한국어가 없으면(미확인) 영어 이름을 쓴다. 검사·글 비교용. */
+export function plainText(tokens: RefToken[], canon: Canon): string {
+  const find = <T extends { id: string }>(list: T[], id: string) => { const x = list.find((e) => e.id === id); if (!x) throw new Error(`없는 id: ${id}`); return x; };
+  const name = (x: { ko: string | null; en: string | null; id: string }) => x.ko || x.en || x.id;
+  return tokens.map((k) => {
+    switch (k.t) {
+      case 'text': return k.text;
+      case 'person': return name(find(canon.characters.characters, k.id));
+      case 'class': return name(find(canon.classes.classes, k.id));
+      case 'skill': return find(canon.skills.skills, k.id).ko + (k.rank ? ` ${k.rank}` : '');
+      case 'item': return name(find(canon.items.items, k.id)) + (k.count !== undefined ? ` ×${k.count}` : '');
+      case 'gold': return `${k.n.toLocaleString('en-US')}G`;
+      case 'renown': return `명성 ${k.n}`;
+      case 'lv': return `Lv${k.n}`;
+      case 'support': return `${name(find(canon.characters.characters, k.id))} 지원${k.rank ? ` ${k.rank}` : ''}`;
+      case 'build': case 'exam': return resolveComputed(k);
+    }
+  }).join('');
+}

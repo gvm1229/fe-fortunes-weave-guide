@@ -1,3 +1,5 @@
+// 정본 사전 검사가 가장 먼저 돈다(docs/canon-restructure-plan.md 1단계). release.mjs가 먼저 돌렸으면 CANON_CHECK_DONE=1로 건너뛴다.
+import './canon-check.mjs';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 // 사용자 규칙(docs/user-rules.md) 중 이 파일이 검사하는 것: [U16] 장 묶음은 그 장 할 일만(장 제목 검사) · [U21] 12장 연회 반복·외전 반복 없음 · [U23] 이오는 탈것 보존 루트만(이오 없음) · [U25] 사이트에 개인 진행 없음 · [U26] 영입만 카드 싼 선물 6개 · [U29] 바닥 날짜 계산 · [U31] 같은 말 되풀이 · [U32] 지원 대화 인물 거르기. 나머지 자료 규칙은 rules-check.mjs.
 import { createHash } from 'node:crypto';

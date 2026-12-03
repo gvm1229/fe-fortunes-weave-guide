@@ -1,0 +1,31 @@
+// 정본 사전(content/canon/*.json)을 읽는다. 빌드(서버 코드)와 node 검사가 함께 쓴다. 모양 검사는 scripts/canon-check.mjs가 한다(여기서는 읽기만).
+// node가 바로 읽으므로 @/ 경로 별칭·server-only를 쓰지 않는다. 브라우저 코드에서는 부르지 않는다(fs).
+// 개발 서버에서는 읽을 때마다 파일을 다시 읽어 JSON을 고치면 바로 보인다(P05). 그 밖에서는 한 번 읽은 것을 쓴다.
+import fs from 'node:fs';
+import path from 'node:path';
+import type { Canon, Character, Class, Item, Skill } from './schema';
+
+const FILES = ['skills', 'classes', 'items', 'characters'] as const;
+let cache: { root: string; canon: Canon } | undefined;
+/** 정본 네 파일. */
+export function loadCanon(root: string = process.cwd()): Canon {
+  if (process.env.NODE_ENV !== 'development' && cache?.root === root) return cache.canon;
+  const read = (name: string) => JSON.parse(fs.readFileSync(path.join(root, 'content', 'canon', name + '.json'), 'utf8'));
+  const canon = Object.fromEntries(FILES.map((f) => [f, read(f)])) as Canon;
+  cache = { root, canon };
+  return canon;
+}
+/** 정본에서 만든 값을 정본 한 벌마다 한 번만 만든다(같은 정본이면 다시 쓰고, 개발 서버에서 다시 읽으면 새로 만든다). */
+export function perCanon<T>(make: (canon: Canon) => T): (canon?: Canon) => T {
+  const made = new WeakMap<Canon, T>();
+  return (canon = loadCanon()) => { if (!made.has(canon)) made.set(canon, make(canon)); return made.get(canon) as T; };
+}
+/** id로 찾기 표와 한국어 이름으로 찾기 표(지금 글·자료가 한국어 이름을 열쇠로 쓰므로). */
+export const indexCanon = perCanon((canon) => {
+  const by = <T extends { id: string }>(list: T[]) => new Map(list.map((x) => [x.id, x]));
+  const skills: Map<string, Skill> = by(canon.skills.skills), classes: Map<string, Class> = by(canon.classes.classes), items: Map<string, Item> = by(canon.items.items), characters: Map<string, Character> = by(canon.characters.characters);
+  /** 우리 자료 병종(local이 있는 것)만, 한국어 이름 → 병종. class-details.json 열쇠와 같다. */
+  const classByKo = new Map(canon.classes.classes.filter((c) => c.local && c.ko).map((c) => [c.ko as string, c]));
+  const characterByKo = new Map(canon.characters.characters.map((c) => [c.ko, c]));
+  return { skills, classes, items, characters, classByKo, characterByKo };
+});

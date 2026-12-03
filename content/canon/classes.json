@@ -1,0 +1,4819 @@
+{
+ "note": "병종 사전. id는 yuphastemple 병종 slug(육성 기록 classId). pick = yuphastemple 병종 고르기 창 자료, local = 우리 공략 자료(시험 조건·기술·마스터 보상·그림, Game8·로컬 원문). 순서는 병종 고르기 창 순서.",
+ "details": {
+  "reviewed": "2026-11-04",
+  "scope": "로컬 시험 조건·명칭, Game8에서 읽은 병과/마스터 효과. 수치 충돌은 로컬 우선·차이 표시.",
+  "conflicts": []
+ },
+ "capabilitiesReviewed": "2026-11-04",
+ "yuphas": {
+  "note": "scripts/yuphas/classes.mjs가 yuphastemple data.json에서 만든 표. 고치지 말고 다시 만든다.",
+  "reviewed": "2026-11-27",
+  "site": "https://yuphastemple.com"
+ },
+ "licenses": [
+  {
+   "id": "default",
+   "en": "Default",
+   "ko": "기본",
+   "level": null,
+   "renown": null
+  },
+  {
+   "id": "beginner",
+   "en": "Beginner",
+   "ko": "초급",
+   "level": 5,
+   "renown": 1
+  },
+  {
+   "id": "specialty",
+   "en": "Specialty",
+   "ko": "중급",
+   "level": 20,
+   "renown": 4
+  },
+  {
+   "id": "advanced",
+   "en": "Advanced",
+   "ko": "상급",
+   "level": 35,
+   "renown": 8
+  },
+  {
+   "id": "elephant",
+   "en": "Elephant",
+   "ko": "코끼리",
+   "level": 35,
+   "renown": null,
+   "part3": true
+  },
+  {
+   "id": "master",
+   "en": "Master",
+   "ko": "최상급",
+   "level": 45,
+   "renown": null,
+   "part3": true
+  },
+  {
+   "id": "divine",
+   "en": "Divine",
+   "ko": "신장직",
+   "level": 45,
+   "renown": null,
+   "part3": true,
+   "single": true
+  }
+ ],
+ "classes": [
+  {
+   "id": "commoner",
+   "ko": "평민",
+   "en": "Commoner",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-commoner/"
+   },
+   "pick": {
+    "license": "default",
+    "level": null,
+    "renown": null,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe",
+     "bow",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   }
+  },
+  {
+   "id": "noble",
+   "ko": "귀족",
+   "en": "Noble",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-noble/"
+   },
+   "pick": {
+    "license": "default",
+    "level": null,
+    "renown": null,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe",
+     "bow",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   }
+  },
+  {
+   "id": "gladiator",
+   "ko": "투사",
+   "en": "Gladiator",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-gladiator/"
+   },
+   "pick": {
+    "license": "beginner",
+    "level": 5,
+    "renown": 1,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "gladiator",
+    "ja": "闘士",
+    "tier": "초급직",
+    "image": "assets/classes/gladiator.webp",
+    "imageUrl": "https://img.game8.jp/13008841/1dba540f7f729f8a224ccef782a4cb66.webp/show",
+    "exam": {
+     "level": "5",
+     "renown": "1",
+     "required": "–",
+     "choice": "검술 D / 도끼술 D / 격투술 D",
+     "license": "초급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [],
+    "master": [
+     {
+      "name": "공격의 기본",
+      "effect": "힘 +1.",
+      "originalName": "Attack Basics",
+      "originalEffect": "Grants Str +1.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816670",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624054",
+     "local": "classes.html#class-gladiator",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "hunter",
+   "ko": "사냥병",
+   "en": "Hunter",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-hunter/"
+   },
+   "pick": {
+    "license": "beginner",
+    "level": 5,
+    "renown": 1,
+    "part3": false,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "hunter",
+    "ja": "猟兵",
+    "tier": "초급직",
+    "image": "assets/classes/hunter.webp",
+    "imageUrl": "https://img.game8.jp/13008843/6dee3c01da724386c48df4c3b27ac83c.webp/show",
+    "exam": {
+     "level": "5",
+     "renown": "1",
+     "required": "–",
+     "choice": "검술 D / 궁술 D",
+     "license": "초급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [],
+    "master": [
+     {
+      "name": "수렵의 기본",
+      "effect": "기술·속도 +1.",
+      "originalName": "Hunting Basics",
+      "originalEffect": "Grants Dex/Spd +1",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816669",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624053",
+     "local": "classes.html#class-hunter",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "soldier",
+   "ko": "병사",
+   "en": "Soldier",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-soldier/"
+   },
+   "pick": {
+    "license": "beginner",
+    "level": 5,
+    "renown": 1,
+    "part3": false,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry",
+     "armor"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "soldier",
+    "ja": "兵士",
+    "tier": "초급직",
+    "image": "assets/classes/soldier.webp",
+    "imageUrl": "https://img.game8.jp/13008842/659acc645855e92e1ceb86fbbcc94759.webp/show",
+    "exam": {
+     "level": "5",
+     "renown": "1",
+     "required": "–",
+     "choice": "창술 D / 도끼술 D",
+     "license": "초급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "보병술",
+     "중갑술"
+    ],
+    "skills": [],
+    "master": [
+     {
+      "name": "방위의 기본",
+      "effect": "수비 +1.",
+      "originalName": "Defense Basics",
+      "originalEffect": "Grants Def +1.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816668",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624052",
+     "local": "classes.html#class-soldier",
+     "sourceType": "Heavy Armor Infantry"
+    }
+   }
+  },
+  {
+   "id": "ornius-rider",
+   "ko": "비약 타조병",
+   "en": "Ornius Rider",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-ornius-rider/",
+    "wikiKo": "타조병"
+   },
+   "pick": {
+    "license": "beginner",
+    "level": 5,
+    "renown": 1,
+    "part3": false,
+    "column": "riding",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "ornius-rider",
+    "ja": "飛駝兵",
+    "tier": "초급직",
+    "image": "assets/classes/ornius-rider.webp",
+    "imageUrl": "https://img.game8.jp/13008850/aa46460e19d5ef8daa9ba1106ea63168.webp/show",
+    "exam": {
+     "level": "5",
+     "renown": "1",
+     "required": "기마술 E+",
+     "choice": "창술 D / 도끼술 D",
+     "license": "초급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "공세의 기본",
+      "effect": "힘·마력 +1.",
+      "originalName": "Offense Basics",
+      "originalEffect": "Grants Str/Mag +1.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816667",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624051",
+     "local": "classes.html#class-ornius-rider",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "diviner",
+   "ko": "주술사",
+   "en": "Diviner",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-diviner/"
+   },
+   "pick": {
+    "license": "beginner",
+    "level": 5,
+    "renown": 1,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "diviner",
+    "ja": "呪い師",
+    "tier": "초급직",
+    "image": "assets/classes/diviner.webp",
+    "imageUrl": "https://img.game8.jp/13008845/f7390082f21cb05e25ca0d939c34e997.webp/show",
+    "exam": {
+     "level": "5",
+     "renown": "1",
+     "required": "–",
+     "choice": "흑마술 D / 백마술 D",
+     "license": "초급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [],
+    "master": [
+     {
+      "name": "마도의 기본",
+      "effect": "마력·마방 +1.",
+      "originalName": "Magic Basics",
+      "originalEffect": "Grants Mag/Res+1",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816666",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624050",
+     "local": "classes.html#class-diviner",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "myrmidon",
+   "ko": "검사",
+   "en": "Myrmidon",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-myrmidon/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "myrmidon",
+    "ja": "剣士",
+    "tier": "중급직",
+    "image": "assets/classes/myrmidon.webp",
+    "imageUrl": "https://img.game8.jp/13008851/c41b9c4f3c1bfc04e740d788fb66134c.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "검술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "검 필살 +3",
+      "effect": "검 장비 시 필살 +3.",
+      "originalName": "Sword Crit +3",
+      "originalEffect": "When equipped with a sword, grants Crit +3."
+     }
+    ],
+    "master": [
+     {
+      "name": "뛰어난 기술",
+      "effect": "필살이 발생하면 피해 +6.",
+      "originalName": "Ravaging Arts",
+      "originalEffect": "If unit makes a critical, deal +6 damage.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816665",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624044",
+     "local": "classes.html#class-myrmidon",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "brigand",
+   "ko": "브리건드",
+   "en": "Brigand",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-brigand/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "brigand",
+    "ja": "ブリガンド",
+    "tier": "중급직",
+    "image": "assets/classes/brigand.webp",
+    "imageUrl": "https://img.game8.jp/13008853/79c4b19219530ab1b5b706c81bdb217c.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "–",
+     "choice": "검술 C / 도끼술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "도끼 명중 +3",
+      "effect": "도끼 장비 시 명중 +3.",
+      "originalName": "Axe Hit +3",
+      "originalEffect": "When equipped with an axe, grants Hit +3."
+     }
+    ],
+    "master": [
+     {
+      "name": "재정비",
+      "effect": "적이 내 공격을 피하면 해당 전투 동안 내 회피 +20.",
+      "originalName": "Regroup",
+      "originalEffect": "When foe avoids an attack, grants Avo +20 to unit during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816664",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624048",
+     "local": "classes.html#class-brigand",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "pugilist",
+   "ko": "세스타스",
+   "en": "Pugilist",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-pugilist/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "pugilist",
+    "ja": "セスタス",
+    "tier": "중급직",
+    "image": "assets/classes/pugilist.webp",
+    "imageUrl": "https://img.game8.jp/13008861/8685a8bbad83470df44ca3df28999660.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "격투술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "격투 회피 +3",
+      "effect": "건틀릿 장비 시 회피 +3.",
+      "originalName": "Brawl Avo +3",
+      "originalEffect": "When equipped with gauntlets, grants Avo +3."
+     }
+    ],
+    "master": [
+     {
+      "name": "히트&어웨이",
+      "effect": "전투 기술을 사용하면 해당 전투 동안 회피 +10.",
+      "originalName": "Attack, Get Back",
+      "originalEffect": "When using a combat art, grants Avo +10 during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816663",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624029",
+     "local": "classes.html#class-pugilist",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "archer",
+   "ko": "아처",
+   "en": "Archer",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-archer/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "archer",
+    "ja": "アーチャー",
+    "tier": "중급직",
+    "image": "assets/classes/archer.webp",
+    "imageUrl": "https://img.game8.jp/13008866/f7e121eb92b677ee3c75c951d7d42793.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "궁술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "활 명중 +5",
+      "effect": "활 장비 시 명중 +5.",
+      "originalName": "Bow Hit +5",
+      "originalEffect": "When equipped with a bow, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "호조",
+      "effect": "적을 처치할 때마다 이 전투 맵이 끝날 때까지 명중 +3. 최대 +30.",
+      "originalName": "Crescendo",
+      "originalEffect": "After defeating a foe, grants Hit +3 until the end of the map. (Max +30)",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816662",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624046",
+     "local": "classes.html#class-archer",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "rogue",
+   "ko": "로그",
+   "en": "Rogue",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-rogue/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "rogue",
+    "ja": "ローグ",
+    "tier": "중급직",
+    "image": "assets/classes/rogue.webp",
+    "imageUrl": "https://img.game8.jp/13008846/08bb59161b0264e79b3ee961c295af69.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "–",
+     "choice": "검술 C / 궁술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "자물쇠 열기",
+      "effect": "열쇠 없이 보물상자를 열 수 있습니다.",
+      "originalName": "Locktouch",
+      "originalEffect": "Allows the opening of chests even without keys."
+     },
+     {
+      "name": "탐색술",
+      "effect": "탐색 결과가 PERFECT가 될 확률이 높아집니다.",
+      "originalName": "Search",
+      "originalEffect": "Search results are more likely to be perfect."
+     }
+    ],
+    "master": [
+     {
+      "name": "그림자 숨기",
+      "effect": "적 처치 후 다음 전투까지 회피 +10.",
+      "originalName": "In Shadow",
+      "originalEffect": "After defeating a foe, grants Avo +10 through unit's next combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816661",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624043",
+     "local": "classes.html#class-rogue",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "armored-knight",
+   "ko": "중갑 보병",
+   "en": "Armored Knight",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-armored-knight/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry",
+     "armor"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "armored-knight",
+    "ja": "重装歩兵",
+    "tier": "중급직",
+    "image": "assets/classes/armored-knight.webp",
+    "imageUrl": "https://img.game8.jp/13008859/7d9f7393b284a1b3a3b16df3909036c1.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "중장술 E+",
+     "choice": "창술 C / 도끼술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "보병술",
+     "중갑술"
+    ],
+    "skills": [
+     {
+      "name": "후공 수비 +3",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 물리 방어 +3.",
+      "originalName": "Strike-Last Def +3",
+      "originalEffect": "If foe attacks first, grants Prt +3 to unit during combat."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "대반격",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 공격력 +3.",
+      "originalName": "Great Counter",
+      "originalEffect": "If foe attacks first, grants Atk +3 to unit during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816660",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624049",
+     "local": "classes.html#class-armored-knight",
+     "sourceType": "Heavy Armor Infantry"
+    }
+   }
+  },
+  {
+   "id": "light-cavalry",
+   "ko": "경기병",
+   "en": "Light Cavalry",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-light-cavalry/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "light-cavalry",
+    "ja": "軽騎兵",
+    "tier": "중급직",
+    "image": "assets/classes/light-cavalry.webp",
+    "imageUrl": "https://img.game8.jp/13008863/00eb088e598c27b26df1d24034bf1470.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "기마술 D",
+     "choice": "검술 C / 창술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "체력의 강화",
+      "effect": "최대 HP +3.",
+      "originalName": "Bolster Health",
+      "originalEffect": "Grants max HP +3.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816659",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624045",
+     "local": "classes.html#class-light-cavalry",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "charioteer",
+   "ko": "전차병",
+   "en": "Charioteer",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-charioteer/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "charioteer",
+    "ja": "戦車兵",
+    "tier": "중급직",
+    "image": "assets/classes/charioteer.webp",
+    "imageUrl": "https://img.game8.jp/13008862/632cbbc30f8d47614d7bff74e04e6227.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "기마술 D, 궁술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "궁술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "전차의 장갑",
+      "effect": "방어력 +5. 공격을 회피할 수 없습니다.",
+      "originalName": "Chariot Armor",
+      "originalEffect": "Grants Shield +5. Unit cannot avoid attacks."
+     },
+     {
+      "name": "전차병의 전술",
+      "effect": "타기·내리기를 사용합니다. 기병 탑승 중에는 돌진도 사용합니다.",
+      "originalName": "Charioteer Tactics",
+      "originalEffect": "Allows use of the Mount and Dismount commands. (Cavalry) Allows use of the Charge command."
+     },
+     {
+      "name": "전차병의 길",
+      "effect": "자신의 레벨이 높아질수록 성장률도 높아집니다.",
+      "originalName": "Charioteer's Path",
+      "originalEffect": "Unit's growth rate increases with level."
+     }
+    ],
+    "master": [
+     {
+      "name": "돌격 태세",
+      "effect": "돌진을 쓰면 다음 자신의 페이즈까지 물리 방어 +10.",
+      "originalName": "Charger",
+      "originalEffect": "When using Charge, grants Prt +10 until unit's next phase.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816658",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624047",
+     "local": "classes.html#class-charioteer",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "armored-ornius-rider",
+   "ko": "기갑 타조병",
+   "en": "Armored Ornius Rider",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-armored-ornius-rider/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "riding",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "armored-ornius-rider",
+    "ja": "騎甲駝兵",
+    "tier": "중급직",
+    "image": "assets/classes/armored-ornius-rider.webp",
+    "imageUrl": "https://img.game8.jp/13008852/575e77e76dea8ea5a9cad62daf7a5f78.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "기마술 D",
+     "choice": "창술 C / 도끼술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "위협 감지",
+      "effect": "상대가 자신에게 특효를 낼 때 해당 전투 동안 회피 +20.",
+      "originalName": "Sense Threat",
+      "originalEffect": "If foe is effective against unit, grants Avo +20 to unit during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816657",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624041",
+     "local": "classes.html#class-armored-ornius-rider",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "wing-soldier",
+   "ko": "천익병",
+   "en": "Wing Soldier",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-wing-soldier/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "riding",
+    "gender": "female",
+    "mounted": true,
+    "moves": [
+     "flying"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "wing-soldier",
+    "ja": "天翼兵",
+    "tier": "중급직",
+    "image": "assets/classes/wing-soldier.webp",
+    "imageUrl": "https://img.game8.jp/13008860/e3af62405befaaa62699127cddcd849a.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "비행술 D",
+     "choice": "검술 C / 창술 C",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "비행술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "천마의 가호",
+      "effect": "마방 +3.",
+      "originalName": "Protecting Wings",
+      "originalEffect": "Grants Res +3.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816656",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624038",
+     "local": "classes.html#class-wing-soldier",
+     "sourceType": "Flier"
+    }
+   }
+  },
+  {
+   "id": "shaman",
+   "ko": "샤먼",
+   "en": "Shaman",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-shaman/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "shaman",
+    "ja": "シャーマン",
+    "tier": "중급직",
+    "image": "assets/classes/shaman.webp",
+    "imageUrl": "https://img.game8.jp/13008849/01dce648d3181b5a75c4c38a6c773e3e.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "흑마술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     },
+     {
+      "name": "마법 명중 +3",
+      "effect": "마법 장비 시 명중 +3.",
+      "originalName": "Magic Hit +3",
+      "originalEffect": "When equipped with magic, grants Hit +3."
+     }
+    ],
+    "master": [
+     {
+      "name": "기술의 주박",
+      "effect": "인접한 적의 기술 -3.",
+      "originalName": "Bind Dexterity",
+      "originalEffect": "Inflicts Dex-3 on adjacent foes.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816655",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624042",
+     "local": "classes.html#class-shaman",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "priest",
+   "ko": "프리스트",
+   "en": "Priest",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-priest/"
+   },
+   "pick": {
+    "license": "specialty",
+    "level": 20,
+    "renown": 4,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "axe",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "priest",
+    "ja": "プリースト",
+    "tier": "중급직",
+    "image": "assets/classes/priest.webp",
+    "imageUrl": "https://img.game8.jp/13008864/4f640dcaa577dad6f8cc8328b1689b46.webp/show",
+    "exam": {
+     "level": "20",
+     "renown": "4",
+     "required": "백마술 C",
+     "choice": "–",
+     "license": "중급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "도끼술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "백마술의 탐구",
+      "effect": "백마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "White-Magic Seeker",
+      "originalEffect": "Multiplies white magic uses by 2."
+     },
+     {
+      "name": "마법 회복 +5",
+      "effect": "마법으로 아군을 회복할 때 회복량 +5.",
+      "originalName": "Magic Heal +5",
+      "originalEffect": "When healing an ally with magic, restores +5 HP."
+     }
+    ],
+    "master": [
+     {
+      "name": "신앙심",
+      "effect": "행운 +3.",
+      "originalName": "Piety",
+      "originalEffect": "Grants Lck +3.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816654",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624039",
+     "local": "classes.html#class-priest",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "shido",
+   "ko": "사도",
+   "en": "Shido",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-shido/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "shido",
+    "ja": "シドー",
+    "tier": "상급직",
+    "image": "assets/classes/shido.webp",
+    "imageUrl": "https://img.game8.jp/13008854/8e01e6336740da6d442b921143616d33.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "검술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "검 필살 +5",
+      "effect": "검 장비 시 필살 +5.",
+      "originalName": "Sword Crit +5",
+      "originalEffect": "When equipped with a sword, grants Crit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "후비심",
+      "effect": "필살 공격으로 적을 처치하면 자신의 HP를 조금 회복합니다.",
+      "originalName": "Ever Vigilant",
+      "originalEffect": "After defeating a foe with a critical attack, restores a little HP to unit.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816653",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624030",
+     "local": "classes.html#class-shido",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "dancer",
+   "ko": "무희",
+   "en": "Dancer",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-dancer/",
+    "wikiKo": "무용수"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "dancer",
+    "ja": "踊り子",
+    "tier": "상급직",
+    "image": "assets/classes/dancer.webp",
+    "imageUrl": "https://img.game8.jp/13015153/86a4ec6f91f9dbddac186db044c6c648.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "–",
+     "choice": "궁술 B / 검술 B",
+     "license": "무희의 목걸이",
+     "unlock": "· 9장 진입 시 해금",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "춤추기",
+      "effect": "전투 기술 ‘춤추기’를 사용할 수 있습니다.",
+      "originalName": "Dance",
+      "originalEffect": "Allows the use of the Dance combat art."
+     }
+    ],
+    "master": [
+     {
+      "name": "특별한 춤",
+      "effect": "춤추기를 받은 아군의 기술·속도 +3. 해당 페이즈 동안 적용됩니다.",
+      "originalName": "Special Dance",
+      "originalEffect": "When using Dance, grants Dex/Spd +3 to target ally for the current phase.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816861",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624375",
+     "local": "classes.html#class-dancer",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "warrior",
+   "ko": "워리어",
+   "en": "Warrior",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-warrior/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "warrior",
+    "ja": "ウォーリアー",
+    "tier": "상급직",
+    "image": "assets/classes/warrior.webp",
+    "imageUrl": "https://img.game8.jp/13008865/535512d78bd25e7094f9a7c2eaae8a8b.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "–",
+     "choice": "검술 B / 도끼술 B / 격투술 B",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "도끼 명중 +5",
+      "effect": "도끼 장비 시 명중 +5.",
+      "originalName": "Axe Hit +5",
+      "originalEffect": "When equipped with an axe, grants Hit +5."
+     },
+     {
+      "name": "격투 명중 +5",
+      "effect": "건틀릿 장비 시 명중 +5.",
+      "originalName": "Brawl Hit +5",
+      "originalEffect": "When equipped with gauntlets, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "숙련된 기술",
+      "effect": "전투 기술로 공격할 때 명중 +10.",
+      "originalName": "Practiced Art",
+      "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816652",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+     "local": "classes.html#class-warrior",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "blacksmith",
+   "ko": "대장장이",
+   "en": "Blacksmith",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-blacksmith/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "axe",
+     "black_magic"
+    ]
+   },
+   "local": {
+    "slug": "blacksmith",
+    "ja": "鍛冶師",
+    "tier": "상급직",
+    "image": "assets/classes/blacksmith.webp",
+    "imageUrl": "https://img.game8.jp/13019787/35bd52b6966b7774c7ee13f43e5d7eca.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "–",
+     "required": "흑마술 D, 도끼술 C",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "· 전기 강화를 10회 이상 수행한 뒤 스미르노스 신전 접수처에 말 걸기",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "도끼술",
+     "흑마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     },
+     {
+      "name": "도끼 명중 +5",
+      "effect": "도끼 장비 시 명중 +5.",
+      "originalName": "Axe Hit +5",
+      "originalEffect": "When equipped with an axe, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "즉석 수리",
+      "effect": "전투 기술 사용 시 10% 확률로 해당 전투의 무기 내구도 소모가 0이 됩니다.",
+      "originalName": "Makeshift",
+      "originalEffect": "When using a combat art, reduces weapon durability cost to 0 during combat. Trigger % = 10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816973",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624388",
+     "local": "classes.html#class-blacksmith",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "sniper",
+   "ko": "스나이퍼",
+   "en": "Sniper",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-sniper/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "sniper",
+    "ja": "スナイパー",
+    "tier": "상급직",
+    "image": "assets/classes/sniper.webp",
+    "imageUrl": "https://img.game8.jp/13008858/5a0b48681a250f0eaee596a589a9a5f8.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "궁술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "활 명중 +10",
+      "effect": "활 장비 시 명중 +10.",
+      "originalName": "Bow Hit +10",
+      "originalEffect": "When equipped with a bow, grants Hit +10."
+     }
+    ],
+    "master": [
+     {
+      "name": "사격의 달인",
+      "effect": "활 장비 시 명중 +15.",
+      "originalName": "Marksmanship",
+      "originalEffect": "When equipped with a bow, grants Hit +15.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816651",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624036",
+     "local": "classes.html#class-sniper",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "forest-knight",
+   "ko": "포레스트 나이트",
+   "en": "Forest Knight",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-forest-knight/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "ranged",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "forest-knight",
+    "ja": "フォレストナイト",
+    "tier": "상급직",
+    "image": "assets/classes/forest-knight.webp",
+    "imageUrl": "https://img.game8.jp/13008856/25f786d29cd0e531685defac76599511.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "기마술 D, 궁술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "활 명중 +5",
+      "effect": "활 장비 시 명중 +5.",
+      "originalName": "Bow Hit +5",
+      "originalEffect": "When equipped with a bow, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "사냥꾼의 눈",
+      "effect": "활 장비 중 추격 공격을 할 때 공격력 +3.",
+      "originalName": "Hunter's Eye",
+      "originalEffect": "When equipped with a bow, grants Atk +3 when making a follow-up.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816650",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624035",
+     "local": "classes.html#class-forest-knight",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "ranger",
+   "ko": "레인저",
+   "en": "Ranger",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-ranger/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "ranger",
+    "ja": "レンジャー",
+    "tier": "상급직",
+    "image": "assets/classes/ranger.webp",
+    "imageUrl": "https://img.game8.jp/13015155/5d50c63ee9d21d5978d7ee67dff83e1f.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "–",
+     "choice": "궁술 B / 검술 B",
+     "license": "상급 시험 증표",
+     "unlock": "· 명성 Lv.10에서 도전장 「도전자 모집! 필멸의 오우코」 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "자물쇠 열기",
+      "effect": "열쇠 없이 보물상자를 열 수 있습니다.",
+      "originalName": "Locktouch",
+      "originalEffect": "Allows the opening of chests even without keys."
+     },
+     {
+      "name": "상급 탐색술",
+      "effect": "탐색 결과가 PERFECT가 될 확률이 높아집니다.",
+      "originalName": "Advanced Search",
+      "originalEffect": "Search results are more likely to be perfect."
+     }
+    ],
+    "master": [
+     {
+      "name": "반격 사격",
+      "effect": "활 장비 중 50% 확률로 인접한 적에게 반격합니다.",
+      "originalName": "Countershot",
+      "originalEffect": "When equipped with a bow, unit can counter adjacent foes during combat. Trigger % = 50.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816859",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
+     "local": "classes.html#class-ranger",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "guardian",
+   "ko": "가디언",
+   "en": "Guardian",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-guardian/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "spear",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "guardian",
+    "ja": "ガーディアン",
+    "tier": "상급직",
+    "image": "assets/classes/guardian.webp",
+    "imageUrl": "https://img.game8.jp/13015154/f1ccf4e76ba9e5f7f44c4b99a73199ba.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "창술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "· 명성 Lv.6에서 도전장 「도전자 모집! 비창의 일·이라」 클리어 · 9장까지 모든 전비 증강 달성",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "창술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "마법 회복 +10",
+      "effect": "마법으로 아군을 회복할 때 회복량 +10.",
+      "originalName": "Magic Heal +10",
+      "originalEffect": "When healing an ally with magic, restores +10 HP."
+     }
+    ],
+    "master": [
+     {
+      "name": "가다듬기",
+      "effect": "적 처치 후 다음 자신의 페이즈까지 물리 방어 +3.",
+      "originalName": "Brace",
+      "originalEffect": "After defeating a foe, grants Prt +3 until unit's next phase.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816860",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624254",
+     "local": "classes.html#class-guardian",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "dreadnought",
+   "ko": "헤비 아머",
+   "en": "Dreadnought",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-dreadnought/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry",
+     "armor"
+    ],
+    "weapons": [
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "dreadnought",
+    "ja": "ヘヴィアーマー",
+    "tier": "상급직",
+    "image": "assets/classes/dreadnought.webp",
+    "imageUrl": "https://img.game8.jp/13008847/e7d8e9e9660e4cad59b641ec9d33d338.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "중장술 D",
+     "choice": "창술 B / 도끼술 B",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "보병술",
+     "중갑술"
+    ],
+    "skills": [
+     {
+      "name": "후공 수비 +5",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 물리 방어 +5.",
+      "originalName": "Strike-Last Def +5",
+      "originalEffect": "If foe attacks first, grants Prt +5 to unit during combat."
+     },
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "집중 반격",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 명중 +10.",
+      "originalName": "Focused Counter",
+      "originalEffect": "If foe attacks first, grants Hit +10 to unit during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816649",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
+     "local": "classes.html#class-dreadnought",
+     "sourceType": "Heavy Armor Infantry"
+    }
+   }
+  },
+  {
+   "id": "bardinger",
+   "ko": "바딩거",
+   "en": "Bardinger",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-bardinger/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "bardinger",
+    "ja": "バーディンガー",
+    "tier": "상급직",
+    "image": "assets/classes/bardinger.webp",
+    "imageUrl": "https://img.game8.jp/13008844/e68d28b29377ded9816e72e582971791.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "기마술 C",
+     "choice": "검술 B / 창술 B",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "성스러운 방패",
+      "effect": "마법 공격을 받을 때 20% 확률로 받는 피해가 절반이 됩니다.",
+      "originalName": "Aegis",
+      "originalEffect": "Unit takes half damage when attacked with a magical attack. Trigger % = 20.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816648",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624033",
+     "local": "classes.html#class-bardinger",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "cataphract",
+   "ko": "카타프락토스",
+   "en": "Cataphract",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-cataphract/",
+    "wikiKo": "카타프락트"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding",
+     "armor"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "cataphract",
+    "ja": "カタフラクト",
+    "tier": "상급직",
+    "image": "assets/classes/cataphract.webp",
+    "imageUrl": "https://img.game8.jp/13015284/98fc02cc284e92be07db8b0d02b6d31e.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "중장술 E+, 기마술 D",
+     "choice": "도끼술 B / 창술 B",
+     "license": "상급 시험 증표",
+     "unlock": "· 8장까지 모든 전비 증강 달성",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "중갑술",
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "후공 수비 +3",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 물리 방어 +3.",
+      "originalName": "Strike-Last Def +3",
+      "originalEffect": "If foe attacks first, grants Prt +3 to unit during combat."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "Pavise",
+      "effect": "물리 공격을 받을 때 20% 확률로 받는 피해가 절반이 됩니다.",
+      "originalName": "Pavise",
+      "originalEffect": "Unit takes half damage when attacked with a physical attack. Trigger % = 20.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816858",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624275",
+     "local": "classes.html#class-cataphract",
+     "sourceType": "Cavalry Heavy Armor"
+    }
+   }
+  },
+  {
+   "id": "caladrius",
+   "ko": "칼라드리오스",
+   "en": "Caladrius",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-caladrius/",
+    "wikiKo": "칼라드리우스"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "riding",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe",
+     "black_magic"
+    ]
+   },
+   "local": {
+    "slug": "caladrius",
+    "ja": "カラドリオス",
+    "tier": "상급직",
+    "image": "assets/classes/caladrius.webp",
+    "imageUrl": "https://img.game8.jp/13012926/fac1b17a30cebfda9f75725b6f48b639.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "–",
+     "required": "기마술 D, 흑마술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "· 명성 Lv.7에서 카스톨의 의뢰 클리어",
+     "conditionNotes": []
+    },
+    "requiredNote": "  우리 공략  필수 기술이 기마술 D가 아니라  기마술 B  + 흑마술 B일 수 있다. 카이편 명성 7 카스톨 훈련 뒤 시험 화면에서 확인하고, D로 응시가 안 되면 기마술 B까지 올린다",
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술",
+     "흑마술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "빠져나가기",
+      "effect": "적 처치 후 다음 턴이 끝날 때까지 이동력 +1. 최대 +3.",
+      "originalName": "Overtake",
+      "originalEffect": "After defeating a foe, grant Mov +1 through the end of the next turn. (Max +3)",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816717",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624235",
+     "local": "classes.html#class-caladrius",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "elephant-rider",
+   "ko": "코끼리병",
+   "en": "Elephant Rider",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-elephant-rider/"
+   },
+   "pick": {
+    "license": "elephant",
+    "level": 35,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": []
+   },
+   "local": {
+    "slug": "elephant-rider",
+    "ja": "戦象兵",
+    "tier": "상급직",
+    "image": "assets/classes/elephant-rider.webp",
+    "imageUrl": "https://img.game8.jp/13012932/a92e09f34ab995db87ba30e445a605c1.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "–",
+     "required": "기마술 C",
+     "choice": "–",
+     "license": "코끼리병 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "War-Elephant Boots",
+      "effect": "공격받는 피해가 절반이 됩니다. 공격을 회피할 수 없습니다.",
+      "originalName": "War-Elephant Boots",
+      "originalEffect": "Unit takes half damage when attacked. Unit cannot avoid attacks."
+     },
+     {
+      "name": "Elephant Tactics",
+      "effect": "타기·내리기와 Heavy Charge 명령(강한 돌진)을 사용할 수 있습니다.",
+      "originalName": "Elephant Tactics",
+      "originalEffect": "Allows use of the Mount and Dismount commands. Allows use of the Heavy Charge Commands."
+     },
+     {
+      "name": "Elephant Rider's Path",
+      "effect": "자신의 레벨이 높아질수록 성장률도 높아집니다.",
+      "originalName": "Elephant Rider's Path",
+      "originalEffect": "Unit's growth rate increases with level."
+     }
+    ],
+    "master": [
+     {
+      "name": "Elephant Vanguard",
+      "effect": "코끼리병일 때 명중 +10.",
+      "originalName": "Elephant Vanguard",
+      "originalEffect": "If unit is an elephant rider, grants Hit +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816718",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621166",
+     "local": "classes.html#class-elephant-rider",
+     "sourceType": "Cavalry",
+     "capabilitiesNote": "원문에 Weapons 행 없음. 무기 종류를 추정해 추가하지 않음."
+    }
+   }
+  },
+  {
+   "id": "dragoon",
+   "ko": "드래군",
+   "en": "Dragoon",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-dragoon/",
+    "wikiKo": "드라군"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "riding",
+    "mounted": true,
+    "moves": [
+     "flying"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "dragoon",
+    "ja": "ドラグーン",
+    "tier": "상급직",
+    "image": "assets/classes/dragoon.webp",
+    "imageUrl": "https://img.game8.jp/13012935/1962a6bb44f55a2fd52ac85532081739.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "–",
+     "required": "비행술 C",
+     "choice": "도끼술 B / 창술 B",
+     "license": "상급 시험 증표",
+     "unlock": "· 명성 Lv.8에서 아우로라의 의뢰 클리어 이 조건은 카이편 경로다. 세오도라편은 11장까지 군비증강 전부 달성 으로 열리고, 해금은 뒤 루트로 이월된다",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "비행술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "농성 무너트리기",
+      "effect": "적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.",
+      "originalName": "Besieger",
+      "originalEffect": "If foe is on favorable terrain, grants Hit +20 to unit during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816716",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
+     "local": "classes.html#class-dragoon",
+     "sourceType": "Flier"
+    }
+   }
+  },
+  {
+   "id": "ovate",
+   "ko": "바테스",
+   "en": "Ovate",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-ovate/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "ovate",
+    "ja": "ウァテス",
+    "tier": "상급직",
+    "image": "assets/classes/ovate.webp",
+    "imageUrl": "https://img.game8.jp/13008857/b8c87e7c59e42540c5228f8e5168f11c.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "흑마술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     },
+     {
+      "name": "마법 명중 +5",
+      "effect": "마법 장비 시 명중 +5.",
+      "originalName": "Magic Hit +5",
+      "originalEffect": "When equipped with magic, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "속도의 주박",
+      "effect": "인접한 적의 속도 -3.",
+      "originalName": "Bind Speed",
+      "originalEffect": "Inflict Spd -3 on adjacent foes.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816647",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+     "local": "classes.html#class-ovate",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "bishop",
+   "ko": "비숍",
+   "en": "Bishop",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-bishop/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "axe",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "bishop",
+    "ja": "ビショップ",
+    "tier": "상급직",
+    "image": "assets/classes/bishop.webp",
+    "imageUrl": "https://img.game8.jp/13008848/8e8fa2aabcb7651852d040acae1516ac.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "8",
+     "required": "백마술 B",
+     "choice": "–",
+     "license": "상급 시험 증표",
+     "unlock": "–",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "도끼술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "백마술의 탐구",
+      "effect": "백마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "White-Magic Seeker",
+      "originalEffect": "Multiplies white magic uses by 2."
+     },
+     {
+      "name": "마법 회복 +10",
+      "effect": "마법으로 아군을 회복할 때 회복량 +10.",
+      "originalName": "Magic Heal +10",
+      "originalEffect": "When healing an ally with magic, restores +10 HP."
+     }
+    ],
+    "master": [
+     {
+      "name": "결계",
+      "effect": "인접한 아군의 마방 +3.",
+      "originalName": "Barrier",
+      "originalEffect": "Grants Res +3 to adjacent allies.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816645",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624031",
+     "local": "classes.html#class-bishop",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "troubadour",
+   "ko": "트루바두르",
+   "en": "Troubadour",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-troubadour/"
+   },
+   "pick": {
+    "license": "advanced",
+    "level": 35,
+    "renown": 8,
+    "part3": false,
+    "column": "magic",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "troubadour",
+    "ja": "トルバドール",
+    "tier": "상급직",
+    "image": "assets/classes/troubadour.webp",
+    "imageUrl": "https://img.game8.jp/13012933/5ec592c2e98e7f2687144d8bc776e56d.webp/show",
+    "exam": {
+     "level": "35",
+     "renown": "–",
+     "required": "기마술 D",
+     "choice": "백마술 B / 흑마술 B",
+     "license": "상급 시험 증표",
+     "unlock": "· 명성 Lv.10에서 백발귀의 의뢰 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "마법 명중 +3",
+      "effect": "마법 장비 시 명중 +3.",
+      "originalName": "Magic Hit +3",
+      "originalEffect": "When equipped with magic, grants Hit +3."
+     },
+     {
+      "name": "마법 회복 +5",
+      "effect": "마법으로 아군을 회복할 때 회복량 +5.",
+      "originalName": "Magic Heal +5",
+      "originalEffect": "When healing an ally with magic, restores +5 HP."
+     }
+    ],
+    "master": [
+     {
+      "name": "용기의 노래",
+      "effect": "범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.",
+      "originalName": "Song of Courage",
+      "originalEffect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816715",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
+     "local": "classes.html#class-troubadour",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "swordmaster",
+   "ko": "소드 마스터",
+   "en": "Swordmaster",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-swordmaster/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "swordmaster",
+    "ja": "ソードマスター",
+    "tier": "최상급직",
+    "image": "assets/classes/swordmaster.webp",
+    "imageUrl": "https://img.game8.jp/13018531/fdbd6e2b583d5c8316ff564b8ee4408d.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "검술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 3구간에서 「마스 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "검 필살 +7",
+      "effect": "검 장비 시 필살 +7.",
+      "originalName": "Sword Crit +7",
+      "originalEffect": "When equipped with a sword, grants Crit +7."
+     }
+    ],
+    "master": [
+     {
+      "name": "Astra",
+      "effect": "피해 50%로 5회 공격합니다.",
+      "originalName": "Astra",
+      "originalEffect": "Strikes 5 times at 50% damage.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816951",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624426",
+     "local": "classes.html#class-swordmaster",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "high-savant",
+   "ko": "하이 에피타프",
+   "en": "High Savant",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-high-savant/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "black_magic"
+    ]
+   },
+   "local": {
+    "slug": "high-savant",
+    "ja": "ハイエピタフ",
+    "tier": "최상급직",
+    "image": "assets/classes/high-savant.webp",
+    "imageUrl": "https://img.game8.jp/13018529/39ecef56cc92bcfc454346b3aef38272.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "기마술 D, 흑마술 D, 검술 B",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 3구간에서 「스미르노스 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "흑마술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     }
+    ],
+    "master": [
+     {
+      "name": "Dark Moon",
+      "effect": "공격할 때 10% 확률로 적의 방어력을 절반으로 계산합니다.",
+      "originalName": "Dark Moon",
+      "originalEffect": "Halves foe's Shld when attacking. Trigger % = 10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816946",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624445",
+     "local": "classes.html#class-high-savant",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "battlemaster",
+   "ko": "배틀 마스터",
+   "en": "Battlemaster",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-battlemaster/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "battlemaster",
+    "ja": "バトルマスター",
+    "tier": "최상급직",
+    "image": "assets/classes/battlemaster.webp",
+    "imageUrl": "https://img.game8.jp/13012957/8ebec5e28ad2324b93c4023ce5d3e7ec.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "–",
+     "choice": "격투술 A / 도끼술 A / 검술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "도끼 명중 +7",
+      "effect": "도끼 장비 시 명중 +7.",
+      "originalName": "Axe Hit +7",
+      "originalEffect": "When equipped with an axe, grants Hit +7."
+     },
+     {
+      "name": "격투 명중 +7",
+      "effect": "건틀릿 장비 시 명중 +7.",
+      "originalName": "Brawl Hit +7",
+      "originalEffect": "When equipped with gauntlets, grants Hit+7."
+     }
+    ],
+    "master": [
+     {
+      "name": "전귀의 일격",
+      "effect": "이 전투 기술로 주는 피해는 1.5배입니다.",
+      "originalName": "War Master's Strike",
+      "originalEffect": "Multiplies damage dealt by 1.5.",
+      "kind": "전투 기술"
+     }
+    ],
+    "skillNotes": [
+     "전투 기술 장비 수: 로컬은 +2, Game8은 +3. 이 문서는 로컬 수치를 쓰며 실제 병과 화면의 수치를 확인해야 합니다."
+    ],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816714",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624357",
+     "local": "classes.html#class-battlemaster",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "war-monk",
+   "ko": "배틀 몽크",
+   "en": "War Monk",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-war-monk/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "gauntlet",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "war-monk",
+    "ja": "バトルモンク",
+    "tier": "최상급직",
+    "image": "assets/classes/war-monk.webp",
+    "imageUrl": "https://img.game8.jp/13018530/b9588f1802ae2f1050b1e529fa908f9b.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "백마술 D, 격투술 B",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 2구간 잔여 1턴에 발생하는 서브 퀘스트 「아우로라의 의뢰」 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "격투술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "백마술의 탐구",
+      "effect": "백마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "White-Magic Seeker",
+      "originalEffect": "Multiplies white magic uses by 2."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "격투 회피 +7",
+      "effect": "건틀릿 장비 시 회피 +7.",
+      "originalName": "Brawl Avo +7",
+      "originalEffect": "When equipped with gauntlets, grants Avo +7."
+     }
+    ],
+    "master": [
+     {
+      "name": "Strike and Heal",
+      "effect": "전투 후 보조 마법을 사용할 수 있습니다.",
+      "originalName": "Strike and Heal",
+      "originalEffect": "After combat, unit can use assist magic.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816950",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624444",
+     "local": "classes.html#class-war-monk",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "bow-adept",
+   "ko": "마스터 아치",
+   "en": "Bow Adept",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-bow-adept/",
+    "wikiKo": "마스터 아처"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "bow-adept",
+    "ja": "マスターアーチ",
+    "tier": "최상급직",
+    "image": "assets/classes/bow-adept.webp",
+    "imageUrl": "https://img.game8.jp/13012958/4de0be8fd5165ac7c426e49f578d46d3.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "궁술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "활 명중 +15",
+      "effect": "활 장비 시 명중 +15.",
+      "originalName": "Bow Hit +15",
+      "originalEffect": "When equipped with a bow, grants Hit +15."
+     }
+    ],
+    "master": [
+     {
+      "name": "스카이 헌터",
+      "effect": "적이 비행 병과이면 명중 +50.",
+      "originalName": "Sky Hunter",
+      "originalEffect": "If foe is flying, grants Hit +50.",
+      "kind": "전투 기술"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816713",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
+     "local": "classes.html#class-bow-adept",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "bow-knight",
+   "ko": "보우 나이트",
+   "en": "Bow Knight",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-bow-knight/",
+    "wikiKo": "보우나이트"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "ranged",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "bow-knight",
+    "ja": "ボウナイト",
+    "tier": "최상급직",
+    "image": "assets/classes/bow-knight.webp",
+    "imageUrl": "https://img.game8.jp/13018519/6d3a96ec6ed55fa30eb742fab731f419.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "기마술 D, 궁술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 3구간에서 「칼라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "활 명중 +10",
+      "effect": "활 장비 시 명중 +10.",
+      "originalName": "Bow Hit +10",
+      "originalEffect": "When equipped with a bow, grants Hit +10."
+     }
+    ],
+    "master": [
+     {
+      "name": "Hunter's Cross",
+      "effect": "명중·필살이 높습니다. 원문에 구체 수치는 없습니다.",
+      "originalName": "Hunter's Cross",
+      "originalEffect": "High Hit/Crit",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816949",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624449",
+     "local": "classes.html#class-bow-knight",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "shadow-seeker",
+   "ko": "섀도 시커",
+   "en": "Shadow Seeker",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-shadow-seeker/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "shadow-seeker",
+    "ja": "シャドーシーカー",
+    "tier": "최상급직",
+    "image": "assets/classes/shadow-seeker.webp",
+    "imageUrl": "https://img.game8.jp/13012956/b69da221f73e80fe99c1def056b941f5.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "–",
+     "choice": "궁술 A / 검술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "자물쇠 열기",
+      "effect": "열쇠 없이 보물상자를 열 수 있습니다.",
+      "originalName": "Locktouch",
+      "originalEffect": "Allows the opening of chests even without keys."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "최상급 탐색술",
+      "effect": "탐색 결과가 PERFECT가 될 확률이 크게 높아집니다.",
+      "originalName": "Master Search",
+      "originalEffect": "Search results are considerably more likely to be perfect."
+     }
+    ],
+    "master": [
+     {
+      "name": "낙영의 칼날",
+      "effect": "적에게 유리한 지형 효과를 무시하는 전투 기술입니다.",
+      "originalName": "Dropshadow Blade",
+      "originalEffect": "If foe is on favorable terrain, ignores those terrain effects.",
+      "kind": "전투 기술"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816712",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624358",
+     "local": "classes.html#class-shadow-seeker",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "sentinel",
+   "ko": "홀리 랜서",
+   "en": "Sentinel",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-sentinel/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "spear",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "sentinel",
+    "ja": "ホーリーランサー",
+    "tier": "최상급직",
+    "image": "assets/classes/sentinel.webp",
+    "imageUrl": "https://img.game8.jp/13012934/3d7e9242e9cf6cf65ede02d299fc64d9.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "창술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "창술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "백마술의 탐구",
+      "effect": "백마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "White-Magic Seeker",
+      "originalEffect": "Multiplies white magic uses by 2."
+     },
+     {
+      "name": "마법 회복 +10",
+      "effect": "마법으로 아군을 회복할 때 회복량 +10.",
+      "originalName": "Magic Heal +10",
+      "originalEffect": "When healing an ally with magic, restores +10 HP."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "불굴의 자세",
+      "effect": "HP가 가득 차 있으면 해당 전투 동안 방어력 +5.",
+      "originalName": "Resolute Stance",
+      "originalEffect": "If unit's HP = 100%, grants Shld +5 during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816711",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624356",
+     "local": "classes.html#class-sentinel",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "castle-knight",
+   "ko": "포트리스",
+   "en": "Castle Knight",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-castle-knight/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry",
+     "armor"
+    ],
+    "weapons": [
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "castle-knight",
+    "ja": "フォートレス",
+    "tier": "최상급직",
+    "image": "assets/classes/castle-knight.webp",
+    "imageUrl": "https://img.game8.jp/13012930/679324288231566034fe50d15b29d939.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "중장술 C",
+     "choice": "도끼술 A / 창술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "보병술",
+     "중갑술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "후공 수비 +7",
+      "effect": "적이 먼저 공격하면 해당 전투 동안 물리 방어 +7.",
+      "originalName": "Strike-Last Def +7",
+      "originalEffect": "If foe attacks first, grants Prt +7 to unit during combat."
+     }
+    ],
+    "master": [
+     {
+      "name": "차단",
+      "effect": "공격받을 때 받는 피해 -5.",
+      "originalName": "Intercept",
+      "originalEffect": "Reduces damage taken by 5 when attacked.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816710",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624363",
+     "local": "classes.html#class-castle-knight",
+     "sourceType": "Infantry Heavy Armor"
+    }
+   }
+  },
+  {
+   "id": "orichaldia",
+   "ko": null,
+   "en": "Orichaldia",
+   "koStatus": "unverified",
+   "linkVerified": false,
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   }
+  },
+  {
+   "id": "great-knight",
+   "ko": "그레이트 나이트",
+   "en": "Great Knight",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-great-knight/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding",
+     "armor"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "great-knight",
+    "ja": "グレートナイト",
+    "tier": "최상급직",
+    "image": "assets/classes/great-knight.webp",
+    "imageUrl": "https://img.game8.jp/13018526/508acab5bf8be7e154bca4ea714f5db2.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "중장술 D, 기마술 D",
+     "choice": "도끼술 A / 창술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 3구간에서 「크레르 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "중갑술",
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "후공 수비 +5",
+      "effect": "후공 전투 시 물리 내성 +5.",
+      "originalName": "Defense +5 (defending)",
+      "originalEffect": "Grants physical resistance +5 when attacked first."
+     }
+    ],
+    "master": [
+     {
+      "name": "Fierce Shield",
+      "effect": "자신이 먼저 공격하면 50% 확률로 해당 전투에서 받는 피해가 절반이 됩니다.",
+      "originalName": "Fierce Shield",
+      "originalEffect": "If unit attacks first, unit takes half damage during combat. Trigger % = 50.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816948",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624451",
+     "local": "classes.html#class-great-knight",
+     "sourceType": "Cavalry Heavy Armor"
+    }
+   }
+  },
+  {
+   "id": "celestial-trooper",
+   "ko": "성천익병",
+   "en": "Celestial Trooper",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-celestial-trooper/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "riding",
+    "gender": "female",
+    "mounted": true,
+    "moves": [
+     "flying"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "celestial-trooper",
+    "ja": "聖天翼兵",
+    "tier": "최상급직",
+    "image": "assets/classes/celestial-trooper.webp",
+    "imageUrl": "https://img.game8.jp/13013053/8e1605b278f6c0f8f9f8e3ab1a35e395.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "비행술 C",
+     "choice": "창술 A / 검술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "비행술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "전투 기술 장비 +1",
+      "effect": "장비 가능한 전투 기술 수 +1.",
+      "originalName": "Combat Arts +1",
+      "originalEffect": "Unit can equip +1 combat arts."
+     },
+     {
+      "name": "비행 회피 +7",
+      "effect": "회피 +7.",
+      "originalName": "Flying Avo +7",
+      "originalEffect": "Grants Avo +7."
+     }
+    ],
+    "master": [
+     {
+      "name": "신뢰 풍렬",
+      "effect": "자신이 선공하고 공격 속도가 적보다 10 이상 높으면, 내 추격이 적의 반격보다 먼저 나갑니다.",
+      "originalName": "Lightning Reflexes",
+      "originalEffect": "If unit attacks first, and AS ≥ foe's AS +10, unit's follow-up occurs before foe's counter during combat.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816708",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624361",
+     "local": "classes.html#class-celestial-trooper",
+     "sourceType": "Flier"
+    }
+   }
+  },
+  {
+   "id": "bau-lord",
+   "ko": "드래곤 마스터",
+   "en": "Bau Lord",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-bau-lord/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "riding",
+    "mounted": true,
+    "moves": [
+     "flying"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "bau-lord",
+    "ja": "ドラゴンマスター",
+    "tier": "최상급직",
+    "image": "assets/classes/bau-lord.webp",
+    "imageUrl": "https://img.game8.jp/13012929/def68dc406e3d5d4443306d3982d0a19.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "비행술 C",
+     "choice": "도끼술 A / 창술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "비행술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +2",
+      "effect": "장비 가능한 전투 기술 수 +2.",
+      "originalName": "Combat Arts +2",
+      "originalEffect": "Unit can equip +2 combat arts."
+     },
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     }
+    ],
+    "master": [
+     {
+      "name": "습격",
+      "effect": "일반 유닛이 들어갈 수 없는 지형에 있으면 공격력 +4.",
+      "originalName": "Ambush",
+      "originalEffect": "If unit is on inaccessible terrain, grants Atk +4.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [
+     "전투 기술 장비 수: 로컬은 +1, Game8은 +2. 이 문서는 로컬 수치를 쓰며 실제 병과 화면의 수치를 확인해야 합니다."
+    ],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816707",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624364",
+     "local": "classes.html#class-bau-lord",
+     "sourceType": "Flier"
+    }
+   }
+  },
+  {
+   "id": "druid",
+   "ko": "드루이드",
+   "en": "Druid",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-druid/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "gauntlet",
+     "black_magic"
+    ]
+   },
+   "local": {
+    "slug": "druid",
+    "ja": "ドルイド",
+    "tier": "최상급직",
+    "image": "assets/classes/druid.webp",
+    "imageUrl": "https://img.game8.jp/13012927/5c6fd9723b1c3dbc714474f1ea0fd929.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "흑마술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "격투술",
+     "흑마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "흑마술의 탐구",
+      "effect": "흑마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "Black-Magic Seeker",
+      "originalEffect": "Multiplies black magic uses by 2."
+     },
+     {
+      "name": "마법 명중 +7",
+      "effect": "마법 장비 시 명중 +7.",
+      "originalName": "Magic Hit +7",
+      "originalEffect": "When equipped with magic, grants Hit +7."
+     }
+    ],
+    "master": [
+     {
+      "name": "마방의 주박",
+      "effect": "인접한 적의 마방 -3.",
+      "originalName": "Bind Resistance",
+      "originalEffect": "Inflict Res -3 on adjacent foes.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816706",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624360",
+     "local": "classes.html#class-druid",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "wiseman",
+   "ko": "와이즈맨",
+   "en": "Wiseman",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-wiseman/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "axe",
+     "gauntlet",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "wiseman",
+    "ja": "ワイズマン",
+    "tier": "최상급직",
+    "image": "assets/classes/wiseman.webp",
+    "imageUrl": "https://img.game8.jp/13012928/bca724dfb40f76d8d83f6e55450c3783.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "백마술 A",
+     "choice": "–",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "도끼술",
+     "격투술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "백마술의 탐구",
+      "effect": "백마술 사용 횟수가 2배가 됩니다.",
+      "originalName": "White-Magic Seeker",
+      "originalEffect": "Multiplies white magic uses by 2."
+     },
+     {
+      "name": "마법 회복 +15",
+      "effect": "마법으로 아군을 회복할 때 회복량 +15.",
+      "originalName": "Magic Heal +15",
+      "originalEffect": "When healing an ally with magic, restores +15 HP."
+     }
+    ],
+    "master": [
+     {
+      "name": "마력 장악",
+      "effect": "적이 마법을 장비했을 때 10% 확률로 해당 전투에서 반격을 받지 않습니다.",
+      "originalName": "Dominate Magic",
+      "originalEffect": "If foe uses magic, unit cannot be countered during combat. Trigger % = 10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816705",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624355",
+     "local": "classes.html#class-wiseman",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "valkyrium",
+   "ko": "발키리움",
+   "en": "Valkyrium",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-valkyrium/"
+   },
+   "pick": {
+    "license": "master",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "magic",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "valkyrium",
+    "ja": "ヴァルキュリウム",
+    "tier": "최상급직",
+    "image": "assets/classes/valkyrium.webp",
+    "imageUrl": "https://img.game8.jp/13018522/08b4cc1b2db2a501411d30ecafe0519e.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "기마술 D",
+     "choice": "백마술 A / 흑마술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 3구간에서 「주라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "마법 회복 +10",
+      "effect": "마법으로 아군을 회복할 때 회복량 +10.",
+      "originalName": "Magic Heal +10",
+      "originalEffect": "When healing an ally with magic, restores +10 HP."
+     },
+     {
+      "name": "마법 명중 +5",
+      "effect": "마법 장비 시 명중 +5.",
+      "originalName": "Magic Hit +5",
+      "originalEffect": "When using magic, grants Hit +5."
+     }
+    ],
+    "master": [
+     {
+      "name": "Song of Calm",
+      "effect": "범위 안 아군의 마방 +2. 다음 자신의 페이즈까지 적용됩니다.",
+      "originalName": "Song of Calm",
+      "originalEffect": "Grants Res +2 to allies in range until unit's next phase.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816947",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624450",
+     "local": "classes.html#class-valkyrium",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "the-blade",
+   "ko": "더 블레이드",
+   "en": "The Blade",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-blade/"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "spear"
+    ]
+   },
+   "local": {
+    "slug": "the-blade",
+    "ja": "ザ・ブレイド",
+    "tier": "신장직",
+    "image": "assets/classes/the-blade.webp",
+    "imageUrl": "https://img.game8.jp/13018527/2a6a2527a61ca7bc35c4980393e98df3.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "검술 S",
+     "choice": "–",
+     "license": "요도의 코등이",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「요도의 코등이」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "검 필살 +10",
+      "effect": "검 장비 시 필살 +10.",
+      "originalName": "Sword Crit +10",
+      "originalEffect": "When equipped with a sword, grants Crit +10."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Insight",
+      "effect": "속도 +10.",
+      "originalName": "Divine Insight",
+      "originalEffect": "Grants Spd +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816945",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625255",
+     "local": "classes.html#class-the-blade",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-apsara",
+   "ko": "디 압사라스",
+   "en": "The Apsara",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-apsara/",
+    "wikiKo": "디 앱살러스"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "the-apsara",
+    "ja": "ジ・アプサラス",
+    "tier": "신장직",
+    "image": "assets/classes/the-apsara.webp",
+    "imageUrl": "https://img.game8.jp/13018518/f25e2b9aa127242bb3adb488c0deddc4.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "궁술 C, 검술 A",
+     "choice": "–",
+     "license": "무사의 목걸이",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「무사의 목걸이」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "춤추기",
+      "effect": "전투 기술 ‘춤추기’를 사용할 수 있습니다.",
+      "originalName": "Dance",
+      "originalEffect": "Allows the use of the Dance combat art."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Dance",
+      "effect": "매력 +10.",
+      "originalName": "Divine Dance",
+      "originalEffect": "Grants Cha +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816944",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625301",
+     "local": "classes.html#class-the-apsara",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-eternal",
+   "ko": "디 이터널",
+   "en": "The Eternal",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-eternal/"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet"
+    ]
+   },
+   "local": {
+    "slug": "the-eternal",
+    "ja": "ジ・エターナル",
+    "tier": "신장직",
+    "image": "assets/classes/the-eternal.webp",
+    "imageUrl": "https://img.game8.jp/13018524/7be0681e711fdbbe7a30d5f7799f7bb2.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "–",
+     "choice": "격투술 S / 도끼술 S / 검술 S",
+     "license": "심판의 천칭",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「심판의 천칭」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "도끼 명중 +10",
+      "effect": "도끼 장비 시 명중 +10.",
+      "originalName": "Axe Hit +10",
+      "originalEffect": "When equipped with an axe, grants Hit+10."
+     },
+     {
+      "name": "격투 명중 +10",
+      "effect": "건틀릿 장비 시 명중 +10.",
+      "originalName": "Brawl Hit +10",
+      "originalEffect": "When equipped with gauntlets, grants Hit+10."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Might",
+      "effect": "힘 +10.",
+      "originalName": "Divine Might",
+      "originalEffect": "Grants Str +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816943",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625305",
+     "local": "classes.html#class-the-eternal",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-godhand",
+   "ko": "더 갓 핸드",
+   "en": "The Godhand",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-godhand/",
+    "wikiKo": "더 갓핸드"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "infantry",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "gauntlet",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "the-godhand",
+    "ja": "ザ・ゴッドハンド",
+    "tier": "신장직",
+    "image": "assets/classes/the-godhand.webp",
+    "imageUrl": "https://img.game8.jp/13018523/e59f51625a05078bf1c50d476fac33c0.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "백마술 C, 격투술 S",
+     "choice": "–",
+     "license": "대제의 복대",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「대제의 복대」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "격투술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "격투 회피 +10",
+      "effect": "건틀릿 장비 시 회피 +10.",
+      "originalName": "Brawl Avo +10",
+      "originalEffect": "When equipped with gauntlets, grants Avo +10."
+     },
+     {
+      "name": "White-Magic Zenith",
+      "effect": "백마술 사용 횟수가 3배가 됩니다.",
+      "originalName": "White-Magic Zenith",
+      "originalEffect": "Multiplies white magic uses by 3."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Adornment",
+      "effect": "마방 +10.",
+      "originalName": "Divine Adornment",
+      "originalEffect": "Grants Res +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816942",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625306",
+     "local": "classes.html#class-the-godhand",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-calamity",
+   "ko": "더 캘러미티",
+   "en": "The Calamity",
+   "koStatus": "unverified",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-calamity/",
+    "wikiKo": "더 칼래미티"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "ranged",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "bow"
+    ]
+   },
+   "local": {
+    "slug": "the-calamity",
+    "ja": "ザ・カラミティ",
+    "tier": "신장직",
+    "image": "assets/classes/the-calamity.webp",
+    "imageUrl": "https://img.game8.jp/13018525/fb583c3ca80a6d968ee249a1bf34328d.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "–",
+     "choice": "궁술 S / 검술 S",
+     "license": "어둠의 결정",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「어둠의 결정」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "궁술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "자물쇠 열기",
+      "effect": "열쇠 없이 보물상자를 열 수 있습니다.",
+      "originalName": "Locktouch",
+      "originalEffect": "Allows the opening of chests even without keys."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "Ultimate Search",
+      "effect": "탐색 결과가 PERFECT가 될 확률이 매우 크게 높아집니다.",
+      "originalName": "Ultimate Search",
+      "originalEffect": "Search results are exceedingly more likely to be perfect."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Will",
+      "effect": "행운 +10.",
+      "originalName": "Divine Will",
+      "originalEffect": "Grants Lck +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816941",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625308",
+     "local": "classes.html#class-the-calamity",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-trident",
+   "ko": "더 트라이던트",
+   "en": "The Trident",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-trident/"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "spear",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "the-trident",
+    "ja": "ザ・トライデント",
+    "tier": "신장직",
+    "image": "assets/classes/the-trident.webp",
+    "imageUrl": "https://img.game8.jp/13018528/c483e190623632130197aa1e5d234618.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "창술 S",
+     "choice": "–",
+     "license": "삼차의 창",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「삼차의 창」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "창술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "마법 회복 +10",
+      "effect": "마법으로 아군을 회복할 때 회복량 +10.",
+      "originalName": "Magic Heal +10",
+      "originalEffect": "When healing an ally with magic, restores +10 HP."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "White-Magic Zenith",
+      "effect": "백마술 사용 횟수가 3배가 됩니다.",
+      "originalName": "White-Magic Zenith",
+      "originalEffect": "Multiplies white magic uses by 3."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Wall",
+      "effect": "수비 +10.",
+      "originalName": "Divine Wall",
+      "originalEffect": "Grants Def +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816940",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625309",
+     "local": "classes.html#class-the-trident",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "the-cavalier",
+   "ko": "더 캐벌리어",
+   "en": "The Cavalier",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-cavalier/"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "armor",
+    "mounted": true,
+    "moves": [
+     "riding"
+    ],
+    "weapons": [
+     "sword",
+     "spear",
+     "axe"
+    ]
+   },
+   "local": {
+    "slug": "the-cavalier",
+    "ja": "ザ・キャバリアー",
+    "tier": "신장직",
+    "image": "assets/classes/the-cavalier.webp",
+    "imageUrl": "https://img.game8.jp/13018521/3dbc248babf19409b163d1c6db282424.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "기마술 A",
+     "choice": "도끼술 S / 창술 S / 검술 S",
+     "license": "신철의 안장",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「신철의 안장」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     },
+     {
+      "name": "Golden Ride",
+      "effect": "자신에게 적용되는 기병 특효를 무효화합니다.",
+      "originalName": "Golden Ride",
+      "originalEffect": "Neutralizes effective vs. cavalry."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Dexterity",
+      "effect": "기술 +10.",
+      "originalName": "Divine Dexterity",
+      "originalEffect": "Grants Dex +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816939",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625310",
+     "local": "classes.html#class-the-cavalier",
+     "sourceType": "Cavalry"
+    }
+   }
+  },
+  {
+   "id": "the-avatar",
+   "ko": "디 아바타르",
+   "en": "The Avatar",
+   "koStatus": "wiki",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/class-the-avatar/"
+   },
+   "pick": {
+    "license": "divine",
+    "level": 45,
+    "renown": null,
+    "part3": true,
+    "column": "magic",
+    "mounted": false,
+    "moves": [
+     "infantry"
+    ],
+    "weapons": [
+     "sword",
+     "axe",
+     "gauntlet",
+     "black_magic",
+     "white_magic"
+    ]
+   },
+   "local": {
+    "slug": "the-avatar",
+    "ja": "ジ・アヴァタール",
+    "tier": "신장직",
+    "image": "assets/classes/the-avatar.webp",
+    "imageUrl": "https://img.game8.jp/13018520/b394abc027c16b095c10a76d66657159.webp/show",
+    "exam": {
+     "level": "–",
+     "renown": "–",
+     "required": "–",
+     "choice": "백마술 S / 흑마술 S",
+     "license": "전생의 연화",
+     "unlock": "· 구세편 4구간 시작 시 해금 (천관의 신전에서 「전생의 연화」 입수 시 전직 가능)",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "도끼술",
+     "격투술",
+     "흑마술",
+     "백마술"
+    ],
+    "traits": [
+     "보병술"
+    ],
+    "skills": [
+     {
+      "name": "마법 명중 +10",
+      "effect": "마법 장비 시 명중 +10.",
+      "originalName": "Magic Hit +10",
+      "originalEffect": "When equipped with magic, grants Hit +10."
+     },
+     {
+      "name": "마법 회복 +20",
+      "effect": "마법으로 아군을 회복할 때 회복량 +20.",
+      "originalName": "Magic Heal +20",
+      "originalEffect": "When healing an ally with magic, restores +20 HP."
+     },
+     {
+      "name": "All-Magic Zenith",
+      "effect": "흑마술·백마술 사용 횟수가 3배가 됩니다.",
+      "originalName": "All-Magic Zenith",
+      "originalEffect": "Multiplies black magic and white magic uses by 3."
+     }
+    ],
+    "master": [
+     {
+      "name": "Divine Law",
+      "effect": "마력 +10.",
+      "originalName": "Divine Law",
+      "originalEffect": "Grants Mag +10.",
+      "kind": "마스터 보상"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816938",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625311",
+     "local": "classes.html#class-the-avatar",
+     "sourceType": "Infantry"
+    }
+   }
+  },
+  {
+   "id": "orichalda",
+   "ko": "오리할디아",
+   "en": null,
+   "koStatus": "unverified",
+   "linkVerified": false,
+   "source": {
+    "note": "우리 슬러그 orichalda는 yuphastemple에 없음. yuphastemple Orichaldia, 도감 한국어 오리할디어. 같은 병종인지 미확인",
+    "candidate": {
+     "en": "Orichaldia",
+     "slug": "orichaldia",
+     "status": 200
+    }
+   },
+   "local": {
+    "slug": "orichalda",
+    "ja": "オリハルディア",
+    "tier": "최상급직",
+    "image": "assets/classes/orichalda.webp",
+    "imageUrl": "https://img.game8.jp/13012931/ab76d8f818e22321f4abf1642cd0b8a2.webp/show",
+    "exam": {
+     "level": "45",
+     "renown": "–",
+     "required": "기마술 B",
+     "choice": "창술 A / 검술 A",
+     "license": "최상급 시험 증표",
+     "unlock": "· 구세편 1구간 클리어",
+     "conditionNotes": []
+    },
+    "weapons": [
+     "검술",
+     "창술",
+     "도끼술"
+    ],
+    "traits": [
+     "기마술"
+    ],
+    "skills": [
+     {
+      "name": "타기 내리기",
+      "effect": "타기·내리기 명령을 사용할 수 있습니다.",
+      "originalName": "Mount/Dismount",
+      "originalEffect": "Allows use of Mount and Dismount commands."
+     },
+     {
+      "name": "전투 기술 장비 +3",
+      "effect": "장비 가능한 전투 기술 수 +3.",
+      "originalName": "Combat Arts +3",
+      "originalEffect": "Unit can equip +3 combat arts."
+     }
+    ],
+    "master": [
+     {
+      "name": "기사 열창",
+      "effect": "전투 중 적의 추격 공격을 받지 않습니다.",
+      "originalName": "Fierce Spear",
+      "originalEffect": "Unit cannot suffer a follow-up during combat.",
+      "kind": "전투 기술"
+     }
+    ],
+    "skillNotes": [],
+    "sources": {
+     "game8jp": "https://game8.jp/fe-banshisenko/816709",
+     "game8": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624359",
+     "local": "classes.html#class-orichalda",
+     "sourceType": "Cavalry"
+    }
+   }
+  }
+ ]
+}

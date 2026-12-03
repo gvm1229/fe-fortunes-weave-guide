@@ -1,0 +1,79 @@
+// 정본 사전 검사(docs/canon-restructure-plan.md 1절·1단계 · 2026-12-04). 관문에서 가장 먼저 돈다(release.mjs fast·check 첫 단계, verify.mjs 첫 가져오기).
+//   node scripts/canon-check.mjs
+// 보는 것:
+//   1. zod 모양(lib/canon/schema.ts)과 id 겹침
+//   2. 참조 id가 실제로 있는지(인물 고유 병종·싼 선물, 병종 무기·특성·이동, 기능 별칭 겹침)
+//   3. 그림 경로의 파일이 대소문자까지 그대로 있는지([U84] assets/·/yuphas/ 경로)
+//   4. 재생성 자체 검사: 1단계가 대신하는 옛 파일을 정본에서 다시 만들어 지금 파일과 깊이 같은지(옛 파일은 지우기 전까지 정본과 같아야 한다).
+//      전부: class-details.json · people-display.json · assets/classes/manifest.json · yuphas-classes.json · assets/items/manifest.json · affordable-gifts.json
+//      일부(정본이 가진 칸만): yuphas-links.json 물품·인물·병종 · yuphas-names.json 인물·병종·물품·enOnly(usedIn 제외) · weekly-training.json 훈련 종류 · character-copy.json 인물 이름
+//   5. 참조 글 문법(lib/canon/refs.ts) 자체 시험
+// release.mjs가 먼저 돌린 뒤 verify.mjs를 부를 때는 CANON_CHECK_DONE=1을 넘겨 같은 검사를 두 번 돌리지 않는다.
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { SkillsFile, ClassesFile, ItemsFile, CharactersFile } from '../lib/canon/schema.ts';
+import { loadCanon } from '../lib/canon/load.ts';
+import { classDetailsFile, classManifestFile, yuphasClassesFile, peopleDisplayFile, itemManifestFile, affordableGiftsFile, yuphasLinkSections, yuphasNameSections } from '../lib/canon/legacy.ts';
+import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
+
+if (process.env.CANON_CHECK_DONE !== '1') {
+  const read = p => JSON.parse(readFileSync(p, 'utf8'));
+  const canon = loadCanon();
+  // 1. 모양
+  for (const [name, schema] of [['skills', SkillsFile], ['classes', ClassesFile], ['items', ItemsFile], ['characters', CharactersFile]]) {
+    const r = schema.safeParse(canon[name]);
+    assert.ok(r.success, `content/canon/${name}.json 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
+  }
+  const skills = canon.skills.skills, classes = canon.classes.classes, items = canon.items.items, characters = canon.characters.characters;
+  for (const [name, list] of [['skills', skills], ['classes', classes], ['items', items], ['characters', characters]]) {
+    const seen = new Set(); for (const x of list) { assert.ok(!seen.has(x.id), `${name} id 겹침: ${x.id}`); seen.add(x.id); }
+  }
+  // 2. 참조
+  const skillIds = new Set(skills.map(s => s.id)), skillKo = new Set(skills.map(s => s.ko)), classIds = new Set(classes.map(c => c.id)), itemIds = new Set(items.map(i => i.id));
+  const skillWords = new Map();
+  for (const s of skills) for (const w of [s.ko, s.short, ...(s.aliases || [])].filter(Boolean)) { assert.ok(!skillWords.has(w), `기능 이름·줄임말 겹침: ${w}`); skillWords.set(w, s.id); }
+  for (const c of classes) {
+    for (const w of [...(c.local?.weapons || []), ...(c.local?.traits || [])]) assert.ok(skillKo.has(w), `병종 ${c.id}의 무기·특성이 기능 사전에 없음: ${w}`);
+    for (const w of [...(c.pick?.weapons || []), ...(c.pick?.moves || [])]) assert.ok(skillIds.has(w), `병종 ${c.id}의 고르기 무기·이동이 기능 id에 없음: ${w}`);
+    if (c.pick) assert.ok(canon.classes.licenses.some(l => l.id === c.pick.license), `병종 ${c.id}의 증서가 없음: ${c.pick.license}`);
+  }
+  const koNames = new Set();
+  for (const c of characters) {
+    assert.ok(classIds.has(c.unique), `인물 ${c.id}의 고유 병종이 병종 사전에 없음: ${c.unique}`);
+    assert.ok(!koNames.has(c.ko), `인물 한국어 이름 겹침: ${c.ko}`); koNames.add(c.ko);
+    const a = c.affordable; if (a) for (const id of [...a.cheap, ...(a.owned || []), ...Object.keys(a.reactions || {})]) assert.ok(itemIds.has(id) && items.find(i => i.id === id).gift, `인물 ${c.id}의 싼 선물이 물품 사전(선물 가격 있음)에 없음: ${id}`);
+  }
+  // 3. 그림 경로(대소문자까지)
+  const dirs = new Map(), entries = d => { if (!dirs.has(d)) dirs.set(d, new Set(existsSync(d) ? readdirSync(d) : [])); return dirs.get(d); };
+  const exact = p => { let dir = '.'; for (const part of p.split('/')) { if (!entries(dir).has(part)) return false; dir += '/' + part; } return true; };
+  const paths = new Set(), walk = v => { if (typeof v === 'string') { if (/^assets\/.+\.(?:webp|png|jpg|svg)$/.test(v)) paths.add(v); else if (/^\/yuphas\/.+\.(?:webp|png)$/.test(v)) paths.add('public' + v); } else if (v && typeof v === 'object') Object.values(v).forEach(walk); };
+  walk(canon);
+  const missing = [...paths].filter(p => !exact(p));
+  assert.deepEqual(missing, [], `[U84] 정본의 그림 파일이 글자 그대로(대소문자까지) 없음:\n${missing.join('\n')}`);
+  // 4. 재생성 자체 검사
+  const plain = v => JSON.parse(JSON.stringify(v));
+  const same = (file, made, label = file) => assert.deepStrictEqual(plain(made), read(file), `${label}이(가) 정본에서 다시 만든 것과 다르다. 정본(content/canon/)을 고치고 옛 파일도 같이 맞춘다.`);
+  same('content/data/class-details.json', classDetailsFile(canon));
+  same('content/data/people-display.json', peopleDisplayFile(canon));
+  same('assets/classes/manifest.json', classManifestFile(canon));
+  same('content/data/yuphas-classes.json', yuphasClassesFile(canon));
+  same('assets/items/manifest.json', itemManifestFile(canon));
+  same('content/data/affordable-gifts.json', affordableGiftsFile(canon));
+  const links = read('content/data/yuphas-links.json'), madeLinks = yuphasLinkSections(canon);
+  for (const k of ['items', 'people', 'classes']) assert.deepStrictEqual(plain(madeLinks[k]), links[k], `yuphas-links.json ${k}가 정본과 다르다`);
+  const names = read('content/data/yuphas-names.json'), madeNames = yuphasNameSections(canon);
+  const noUsed = o => Object.fromEntries(Object.entries(o).map(([k, { usedIn, ...rest }]) => [k, rest]));
+  for (const k of ['people', 'classes', 'items', 'enOnly']) assert.deepStrictEqual(plain(madeNames[k]), noUsed(names[k]), `yuphas-names.json ${k}가 정본과 다르다`);
+  const types = read('content/data/weekly-training.json').types;
+  for (const [type, list] of Object.entries(types)) assert.deepEqual(new Set(list), new Set(skills.filter(s => s.training.includes(type)).map(s => s.ko)), `주간 훈련 종류 ${type}의 기능이 정본 training과 다르다`);
+  const copy = read('content/character-copy.json');
+  for (const name of [...Object.keys(copy.reasons), ...Object.keys(copy.routeReasons).map(k => k.split(':')[1])]) assert.ok(koNames.has(name), `character-copy.json 인물이 인물 사전에 없음: ${name}`);
+  // 5. 참조 글 문법
+  const sample = parseRefs('{c:esmeralda} {class:sentinel} 시험: {skill:spear:A} · {item:태양 열매:3} · {gold:1000} · {renown:6} · {lv:20} · {support:leda:B} {{그대로}}', '자체 시험');
+  assert.equal(plainText(sample, canon), '에스메랄다 홀리 랜서 시험: 창술 A · 태양 열매 ×3 · 1,000G · 명성 6 · Lv20 · 레다 지원 B {그대로}');
+  assert.deepEqual(missingRefs(parseRefs('{c:nobody} {class:nothing} {skill:sword} {item:없는 물품}'), canon), ['person:nobody', 'class:nothing', 'item:없는 물품']);
+  for (const bad of ['{c:}', '{skill:sword:Z}', '{gold:1,000}', '{x:1}', '{c:leda', 'a } b', '{support:leda:D}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
+  assert.throws(() => plainText(parseRefs('{exam:sentinel}'), canon), /아직 없음/);
+  assert.deepEqual(parseRefs('{build:dietrich/esmeralda:1.final}'), [{ t: 'build', route: 'dietrich', character: 'esmeralda', part: '1', field: 'final' }]);
+  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부와 3개 일부 재생성 같음 (${process.uptime().toFixed(1)}초)`);
+}

@@ -1,21 +1,20 @@
 import 'server-only';
 import { json } from './content';
-import manifest from '@/assets/classes/manifest.json';
+import { indexCanon } from './canon/load';
 
-/** 인물 카드에 쓰는 병종·기능·시험 자료. 원천은 content/data(이전 공략 정본 사본)이며 카이 루트만 사이트 자료로 덮어쓴다. */
+/** 인물 카드에 쓰는 병종·기능·시험 자료. 원천은 content/data(이전 공략 정본 사본)이며 카이 루트만 사이트 자료로 덮어쓴다. 병종 시험 조건·무기는 정본 사전(content/canon/classes.json, 2026-12-04 1단계). */
 export type SkillGoal = { skill: string; target: string; kind: string; when: string; why: string };
 export type Exam = { tier: string; level: string; renown: string; required: string; choice: string; unlock: string; weapons: string[] };
 export type CharacterData = { avoid: boolean; finalClasses: string[]; classes: string[]; next?: string; skills: SkillGoal[]; skillNote?: string; exams: Record<string, Exam>; steps: Record<string, string>; charioteer?: string; goalText?: string; reasonText?: string; caiAdvice?: { dip: string; part3: string; rule: string; weapon: string } };
 
 type Phase = { classes?: string[]; next?: string };
 type CaiPlan = { reason: string; source: string; part3: string; weaponNote: string; excluded: string[]; skills: SkillGoal[]; people: Record<string, Record<string, Phase> & { advice?: { dip: string; part3: string }; reason?: { card: string; team: string } }> };
-const classManifest = manifest.classes as Record<string, { weapons?: string[] }>;
 let cache: ReturnType<typeof load> | undefined;
 function load() {
   return {
     goals: json<{ routes: Record<string, Record<string, Record<string, Phase>>> }>('data/phase-goals').routes,
     priorities: json<{ routes: Record<string, Record<string, Record<string, { goals?: (SkillGoal & { priority?: number })[]; note?: string }>>> }>('data/training-priorities').routes,
-    details: json<{ classes: Record<string, { tier: string; recommendedLevel: string; renown: string; required: string; choice: string; unlock: string }> }>('data/class-details').classes,
+    classes: indexCanon().classByKo,
     reasons: json<{ routes: Record<string, Record<string, Record<string, { steps?: { class: string; reason?: string; compact?: { reason?: string } }[] }>>> }>('data/class-path-reasons').routes,
     avoid: json<{ avoidDefault: string[] }>('data/final-roster').avoidDefault,
     cai: json<CaiPlan>('cai-charioteer'),
@@ -23,15 +22,16 @@ function load() {
 }
 const empty = (v?: string) => !v || v === '–' || v === '-';
 export function examFor(name: string): Exam | undefined {
-  const d = (cache ??= load()).details[name];
-  if (!d) return undefined;
-  return { tier: d.tier, level: d.recommendedLevel, renown: d.renown, required: empty(d.required) ? '' : d.required, choice: empty(d.choice) ? '' : d.choice, unlock: empty(d.unlock) ? '' : d.unlock, weapons: classManifest[name]?.weapons || [] };
+  const l = (cache ??= load()).classes.get(name)?.local;
+  if (!l) return undefined;
+  const e = l.exam;
+  return { tier: l.tier, level: e.level, renown: e.renown, required: empty(e.required) ? '' : e.required, choice: empty(e.choice) ? '' : e.choice, unlock: empty(e.unlock) ? '' : e.unlock, weapons: l.weapons };
 }
 /** 시험 조건 한 줄(마스터 기술용으로 잠깐 바꿀 병종에 붙인다, 검토 4 L3). */
 function examLine(e?: Exam): string { return e ? [e.tier, /^\d/.test(e.level) ? `권장 Lv${e.level}` : '', /^\d/.test(e.renown) ? `명성 ${e.renown}` : '', e.required && `필수 ${e.required}`, e.choice && `선택 ${e.choice}`].filter(Boolean).join(' · ') : ''; }
 /** "아처 · 호조, 포레스트 나이트 · 활 추격 +3"처럼 병종이 여럿이면 병종마다 바로 뒤에 시험 조건을 붙인다(검토 4 재확인). */
 function dipWithExams(dip: string): string { return dip.split(', ').map(p => { const e = examLine(examFor(p.split(' · ')[0])); return e ? `${p} (시험: ${e})` : p; }).join(', '); }
-/** 전차병 시험 조건을 목표 글로 쓴다(원천 class-details). */
+/** 전차병 시험 조건을 목표 글로 쓴다(원천 정본 병종 사전). */
 export function charioteerGoal(): string { const e = examFor('전차병')!; return ['전차병', `권장 Lv${e.level}`, `명성 ${e.renown}`, e.required.replace(', ', ' · ')].join(' · '); }
 /** 2부 전차병 목표: 옛 "힘·기술·속도 기준판에 레벨업 배분"(성장 병종으로 바꾸라는 뜻)을 전차병 레벨업으로 바꾼다. 다른 말은 그대로. */
 export function charioteerPart2Goal(text?: string): string | undefined { return text && /기준판에 레벨업 배분/.test(text) ? text.replace(/^.*?기준판에 레벨업 배분/, '전차병으로 레벨업') : undefined; }

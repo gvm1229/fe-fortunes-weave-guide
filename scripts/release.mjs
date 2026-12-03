@@ -5,7 +5,7 @@
 //                                      docs/fable-review-*.md 중 하나에 '검토 대상 해시: <해시>'와 '남은 지적(낮음 포함): 0'이 있을 때만
 //                                      Netlify에 배포하고 git push 한다.
 // 규칙 문서(docs/user-rules.md·AGENTS.md)도 해시에 들어간다. 규칙을 바꾸면 Fable 검토를 다시 받아야 배포할 수 있다.
-//   node scripts/release.mjs fast    — 고치는 동안 되풀이해 돌리는 빠른 검사(2026-12-04, docs/canon-restructure-plan.md 5절). ID 기준 목록 → 화면 글 스냅숏 비교
+//   node scripts/release.mjs fast    — 고치는 동안 되풀이해 돌리는 빠른 검사(2026-12-04, docs/canon-restructure-plan.md 5절). 정본 사전(canon-check) → ID 기준 목록 → 화면 글 스냅숏 비교
 //                                      (.tmp/fast-preview에 따로 빌드) → 자료 검사(verify.mjs) → tsc. 관문 기록을 쓰지 않으므로 이것만으로는 배포할 수 없다.
 import { createHash } from 'node:crypto';
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync, mkdirSync, symlinkSync } from 'node:fs';
@@ -67,13 +67,16 @@ async function buildPreview(dir, exec = async (args, opts) => run(process.execPa
   await exec(['../../scripts/flatten-prefetch.mjs', 'out'], { cwd: dir });
 }
 const TSC = ['node_modules/typescript/bin/tsc', '--noEmit'];
+// 정본 사전 검사(scripts/canon-check.mjs)는 관문 첫 단계로 따로 돌리므로, verify.mjs가 다시 부를 때는 건너뛰게 한다(2026-12-04 1단계).
+const CANON_DONE = { ...process.env, CANON_CHECK_DONE: '1' };
 
 async function check() {
   rmSync(GATE, { force: true });
   const hash = sourceHash(), timings = [], started = Date.now();
   const step = async (name, fn) => { const t = Date.now(); try { return await fn(); } finally { timings.push({ step: name, seconds: Math.round((Date.now() - t) / 100) / 10 }); } };
+  await step('scripts/canon-check.mjs', () => run(process.execPath, ['scripts/canon-check.mjs']));
   await step('scripts/ids-check.mjs', () => run(process.execPath, ['scripts/ids-check.mjs']));
-  for (const f of DATA) await step(f, () => run(process.execPath, [f]));
+  for (const f of DATA) await step(f, () => run(process.execPath, [f], { env: CANON_DONE }));
   await step('tsc --noEmit', () => run(process.execPath, TSC));
   await step('next build', () => buildPreview(PREVIEW));
   const server = spawn(process.execPath, ['scripts/serve-static.mjs', OUT, String(PORT)], { stdio: ['ignore', 'pipe', 'pipe'] });
@@ -100,16 +103,17 @@ async function check() {
   mkdirSync('.tmp', { recursive: true });
   writeFileSync(GATE, JSON.stringify({ hash, out: hashOf([OUT]), data: DATA, browser: BROWSER, timings, at: new Date().toISOString() }, null, 2));
   console.log('\n단계별 시간(초):\n' + timings.map(t => `  ${String(t.seconds).padStart(7)}  ${t.step}`).join('\n'));
-  console.log(`\n통과: 배포 관문 검사 ${DATA.length + BROWSER.length + 3}개(ID·tsc·스냅숏 포함) · 원본 해시 ${hash}`);
+  console.log(`\n통과: 배포 관문 검사 ${DATA.length + BROWSER.length + 4}개(정본·ID·tsc·스냅숏 포함) · 원본 해시 ${hash}`);
 }
 
 /** 빠른 검사: 관문 기록(.tmp/release-gate.json)과 검사용 빌드(.tmp/complete-preview/out)를 건드리지 않는다. 실패가 있어도 모든 단계를 돌린 뒤 실패를 모아 알린다. */
 async function fast() {
   const started = Date.now(), results = [];
+  const canon = await runBuffered(['scripts/canon-check.mjs']); printResult(canon); results.push(canon);
   const ids = await runBuffered(['scripts/ids-check.mjs']); printResult(ids); results.push(ids);
   // 자료 검사와 tsc는 빌드와 상관없으므로 빌드·스냅숏과 동시에 돌리고, 출력은 끝난 뒤 순서대로 낸다.
   // 다만 빌드 준비(public/assets 복사 등)가 끝난 뒤에 시작한다: 복사 중인 파일을 verify가 읽지 않게(Fable 검토 지적 3).
-  let side = null; const startSide = () => { side ??= Promise.all([runBuffered(['scripts/verify.mjs']), runBuffered(TSC)]); };
+  let side = null; const startSide = () => { side ??= Promise.all([runBuffered(['scripts/verify.mjs'], { env: CANON_DONE }), runBuffered(TSC)]); };
   const t = Date.now(), build = { name: `next build (${FAST_PREVIEW})`, code: 0, output: '' };
   try { await buildPreview(FAST_PREVIEW, async (args, opts) => { const r = await runBuffered(args, opts); build.output += r.output; if (r.code) throw new Error(`${args.join(' ')} 실패(${r.code})`); }, startSide); }
   catch (e) { build.code = 1; build.output += String(e.message) + '\n'; }

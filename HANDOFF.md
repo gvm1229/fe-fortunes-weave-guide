@@ -65,9 +65,9 @@
   - 작성자는 `gvm1229 <hojini1229@gmail.com>`(저장소 로컬 설정)다.
   - **공동 작성자(Co-Authored-By)·세션 링크·도구 이름 금지.**
   - 형식은 `<type>: <간결한 한국어 설명>`이며 끝에 문장부호를 쓰지 않는다. type은 feat, fix, docs, style, refactor, perf, test, build, delete, revert다.
-- **검사 명령(2026-12-04, 정본 재구성 0단계):**
-  - 수정 중에는 `node scripts/release.mjs fast`, 배포 전 한 번만 `check`. fast는 ID 기준 목록 → 화면 글 스냅숏 비교(`.tmp/fast-preview`에 따로 빌드) → 자료 검사(`verify.mjs`) → `tsc --noEmit`이고 관문 기록(`.tmp/release-gate.json`)을 쓰지 않아 배포할 수 없다.
-  - 화면 글 스냅숏 `content/snapshot/*.txt`(`scripts/render-text.mjs`): 화면마다 보이는 글·그림 경로·단추·링크. 정적 HTML(할 일 탭·첫 화면·팀 최종 25인)과 브라우저(인물·준비·재료 탭, 인물 서랍, 시험 안내 서랍, 팀 백마술·루트 편성 탭, 팀 인물 창). 일부러 바꾼 화면 글은 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이 `.tmp/complete-preview/out`)으로 새로 쓰고 diff를 함께 커밋한다. 루트 예산 문서·참고 문서 서랍은 범위 밖.
+- **검사 명령(2026-12-04, 정본 재구성 0·1단계):**
+  - 수정 중에는 `node scripts/release.mjs fast`, 배포 전 한 번만 `check`. fast는 정본 사전(`scripts/canon-check.mjs`) → ID 기준 목록 → 화면 글 스냅숏 비교(`.tmp/fast-preview`에 따로 빌드) → 자료 검사(`verify.mjs`) → `tsc --noEmit`이고 관문 기록(`.tmp/release-gate.json`)을 쓰지 않아 배포할 수 없다.
+  - 화면 글 스냅숏 `content/snapshot/*.txt`(`scripts/render-text.mjs`): 화면마다 보이는 글·그림 경로·단추·링크. 정적 HTML(할 일 탭·첫 화면·팀 최종 25인)과 브라우저(인물·준비·재료 탭, 인물 서랍, 시험 안내 서랍, 팀 백마술·루트 편성 탭, 팀 인물 창, 1단계부터 병종 문서 서랍 전부·팀 인물 창에서 여는 문서·병종 고르기 창). 일부러 바꾼 화면 글은 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이 `.tmp/complete-preview/out`)으로 새로 쓰고 diff를 함께 커밋한다. 루트 예산 문서·병종 문서 밖의 참고 문서 서랍은 범위 밖.
   - 체크 ID 기준 목록 `content/canon/ids-baseline.json`(`scripts/ids-check.mjs`): 더하기만. 새 ID는 `--add`. `--live`는 관문 밖에서 실제 진행 기록을 읽기만 해 열쇠가 자료에 모두 있는지 본다.
   - `check`는 브라우저 검사 12개를 4개씩 동시에 돌리고 단계별 시간을 `release-gate.json`의 `timings`에 남긴다. 한 번 쓰고 끝난 고치기 스크립트는 `scripts/archive/`(관문 해시 제외).
 - **진행 기록 데이터베이스(2026-11-28, U75):**

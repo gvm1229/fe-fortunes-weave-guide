@@ -1,0 +1,6466 @@
+{
+ "note": "물품 사전(재료·물고기·광석·고기·무기·마법·선물·음식 등). id는 지금 자료의 열쇠 그대로(한국어 이름, 한국어가 없으면 yuphastemple 영어 이름). koStatus: game·wiki·wiki-temp·unverified(yuphas-names 규칙). game8 = 게임 그림(assets/items/manifest.json), gift = 싸게 사는 선물 가격·위치(affordable-gifts.json).",
+ "rules": {
+  "keys": "열쇠는 우리 글의 한국어 이름. enOnly는 한국어 이름이 없는 yuphastemple 이름(영어 열쇠)",
+  "koGrade": "game = 사용자가 게임 화면에서 확인(content/notes 기록) · wiki = 한국어 도감 제목이 확정 표기 · wiki-temp = 도감이 \"한국어: 임시 표기\"라고 적음 · unverified = 도감에 같은 제목이 없거나 우리 표기와 다름(P09 미확인)",
+  "slug": "물품·병종: yuphastemple itemSlug(아포스트로피 삭제, + → plus, 악센트 제거, 영숫자 밖은 -) · 인물: createSlug · 장소: 지도 urlSlug(아포스트로피 삭제)",
+  "urls": "물품 https://yuphastemple.com/?item=<slug> · 인물 https://yuphastemple.com/<slug>/<탭>/ · 장소 https://yuphastemple.com/map/<slug>/ (루트·?q= 선택)",
+  "linkVerified": "2026-11-27에 위 주소를 한 번씩 요청해 응답 200을 받은 것만 true",
+  "candidate": "candidate는 같은 것으로 보이지만 확인하지 못한 후보. 링크를 만들지 않는다(docs/reference/name-review.md)"
+ },
+ "game8": {
+  "reviewed": "2026-11-14",
+  "scope": "공략 본문에 나오는 물품 이름의 게임 내 아이콘. 이 게임은 물품마다 고유 그림이 아니라 종류·등급별 공용 아이콘을 쓰므로 같은 파일을 여러 물품이 공유한다. 무기·선물은 기존 assets/weapons·assets/gifts 파일을 재사용.",
+  "sources": [
+   "https://game8.jp/fe-banshisenko/816980",
+   "https://game8.jp/fe-banshisenko/817514",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621281",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624947",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624946",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621538",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621537",
+   "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+  ],
+  "fallbackValues": [
+   "fish",
+   "ore",
+   "meat",
+   "gift",
+   "coin",
+   "sword",
+   "gem",
+   "box"
+  ]
+ },
+ "affordable": {
+  "reviewed": "2026-11-06",
+  "errors": [],
+  "priceRule": "표시 가격은 할인 전 기본값 · 실제 재고·루트·할인 가격 우선 · 이미 선물로 인연을 열었으면 반복 구입 불필요",
+  "sources": [
+   "https://yuphastemple.com/",
+   "https://yuphastemple.com/data/locations.json",
+   "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ursula/",
+   "units.html"
+  ],
+  "otherCosts": {
+   "note": "비싼 선물 줄 정리용 기본 가격(yuphastemple locations.json, 2026-11-15)",
+   "군략서 사본": 500,
+   "위인 시집": 300,
+   "파란 장미 꽃다발": 500,
+   "동방 연애담": 300,
+   "꿀 우유": 100,
+   "커피 구운 과자": 30,
+   "꿀 구운 과자": 30,
+   "관절 보호 장갑": 300,
+   "알렉토 가룸": 300,
+   "향긋한 창소": 500,
+   "오거스 커피": 150,
+   "긴지 세르비": 150,
+   "낚싯바늘": 100,
+   "요란한 팔찌": 500,
+   "수염풀": 200,
+   "동양 흑비단": 3000,
+   "동방 최고급 찻잎": 2000,
+   "동양식 귀걸이": 800,
+   "화살촉 보석": 1500,
+   "두 자루 생선칼": 700,
+   "결정 사탕": 1000,
+   "특제 「약」": 1000
+  }
+ },
+ "items": [
+  {
+   "id": "태양 열매",
+   "ko": "태양 열매",
+   "en": "Thry Fruit",
+   "koStatus": "game",
+   "slug": "thry-fruit",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/thry-fruit/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817056",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "サンノミ",
+    "english": "Thry Fruit",
+    "aliases": []
+   }
+  },
+  {
+   "id": "유나메이",
+   "ko": "유나메이",
+   "en": "Yuna Mei",
+   "koStatus": "wiki",
+   "slug": "yuna-mei",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/video-yunamei/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_rare-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/817018",
+    "image": "https://img.game8.jp/13010018/63a4f31144642a7d0280c6d637e75f97.webp/show",
+    "japanese": "ユナメイ",
+    "english": "Yuna Mei",
+    "aliases": []
+   }
+  },
+  {
+   "id": "멜라라",
+   "ko": "멜라라",
+   "en": "Melara",
+   "koStatus": "game",
+   "slug": "melara",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/melara/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_uncommon-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-rare.webp",
+    "source": "https://game8.jp/fe-banshisenko/817041",
+    "image": "https://img.game8.jp/13010019/5571e49bb58a4a3049910b8f7f01d1c6.webp/show",
+    "japanese": "メララ",
+    "english": "Melara",
+    "aliases": []
+   }
+  },
+  {
+   "id": "리나리아",
+   "ko": "리나리아",
+   "en": "Linaria",
+   "koStatus": "game",
+   "slug": "linaria",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/linaria/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817057",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "リナリア",
+    "english": "Linaria",
+    "aliases": []
+   }
+  },
+  {
+   "id": "리가네트",
+   "ko": "리가네트",
+   "en": "Liganet",
+   "koStatus": "game",
+   "slug": "liganet",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/liganet/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_rare-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/817014",
+    "image": "https://img.game8.jp/13010018/63a4f31144642a7d0280c6d637e75f97.webp/show",
+    "japanese": "リガネット",
+    "english": "Liganet",
+    "aliases": []
+   }
+  },
+  {
+   "id": "마름쇠꽃",
+   "ko": "마름쇠꽃",
+   "en": "Caltrop Flower",
+   "koStatus": "unverified",
+   "slug": "caltrop-flower",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/caltrop-flower/",
+    "wikiKo": "마름꽃"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_uncommon-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-rare.webp",
+    "source": "https://game8.jp/fe-banshisenko/817040",
+    "image": "https://img.game8.jp/13010019/5571e49bb58a4a3049910b8f7f01d1c6.webp/show",
+    "japanese": "ヒシバナ",
+    "english": "Caltrop Flower",
+    "aliases": []
+   }
+  },
+  {
+   "id": "사막기장",
+   "ko": "사막기장",
+   "en": "Desert Millet",
+   "koStatus": "unverified",
+   "slug": "desert-millet",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/desert-millet/",
+    "wikiKo": "사막 수수"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817043",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "サバクキビ",
+    "english": "Desert Millet",
+    "aliases": []
+   }
+  },
+  {
+   "id": "로카",
+   "ko": "로카",
+   "en": "Roca",
+   "koStatus": "wiki",
+   "slug": "roca",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/roca/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817049",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "ロカ",
+    "english": "Roca",
+    "aliases": []
+   }
+  },
+  {
+   "id": "대추야자",
+   "ko": "대추야자",
+   "en": "Dates",
+   "koStatus": "wiki",
+   "slug": "dates",
+   "kind": "material",
+   "linkVerified": true,
+   "aliases": [
+    "데이츠"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dates/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/816871",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "デーツ",
+    "english": "Dates",
+    "aliases": [
+     "데이츠"
+    ]
+   }
+  },
+  {
+   "id": "글루마오사",
+   "ko": "글루마오사",
+   "en": "Glirmosa",
+   "koStatus": "wiki",
+   "slug": "glirmosa",
+   "kind": "material",
+   "linkVerified": true,
+   "aliases": [
+    "구르마오사",
+    "그루마오사"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/glirmosa/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_uncommon-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-rare.webp",
+    "source": "https://game8.jp/fe-banshisenko/817031",
+    "image": "https://img.game8.jp/13010019/5571e49bb58a4a3049910b8f7f01d1c6.webp/show",
+    "japanese": "グルマオサ",
+    "english": "Glirmosa",
+    "aliases": [
+     "구르마오사",
+     "그루마오사"
+    ]
+   }
+  },
+  {
+   "id": "힝가샤",
+   "ko": "힝가샤",
+   "en": "Hingosh",
+   "koStatus": "unverified",
+   "slug": "hingosh",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/observed-binhassa/",
+    "wikiKo": "빈하사"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_rare-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/817015",
+    "image": "https://img.game8.jp/13010018/63a4f31144642a7d0280c6d637e75f97.webp/show",
+    "japanese": "ヒンガシャ",
+    "english": "Hingosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "원더 리프",
+   "ko": "원더 리프",
+   "en": "Wonder Leaves",
+   "koStatus": "wiki",
+   "slug": "wonder-leaves",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/observed-wonder-leaf/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817045",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "ワンダーリーフ",
+    "english": "Wonder Leaves",
+    "aliases": []
+   }
+  },
+  {
+   "id": "스위트 리프",
+   "ko": "스위트 리프",
+   "en": "Sweet Leaves",
+   "koStatus": "wiki",
+   "slug": "sweet-leaves",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sweet-leaves/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817046",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "スウィートリーフ",
+    "english": "Sweet Leaves",
+    "aliases": []
+   }
+  },
+  {
+   "id": "비터 리프",
+   "ko": "비터 리프",
+   "en": "Bitter Leaves",
+   "koStatus": "wiki",
+   "slug": "bitter-leaves",
+   "kind": "material",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/observed-bitter-leaf/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817044",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "ビターリーフ",
+    "english": "Bitter Leaves",
+    "aliases": []
+   }
+  },
+  {
+   "id": "스파이스 리프",
+   "ko": "스파이스 리프",
+   "en": "Pepper Leaves",
+   "koStatus": "unverified",
+   "slug": "pepper-leaves",
+   "kind": "material",
+   "linkVerified": true,
+   "aliases": [
+    "스파이시 리프"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pepper-leaves/",
+    "wikiKo": "스파이시 리프"
+   },
+   "yuphasIcon": "/yuphas/icons/items/vegetable_common-v2.png",
+   "game8": {
+    "file": "assets/items/vegetable-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817047",
+    "image": "https://img.game8.jp/13010017/b8e86753d00cce6bbd81a28ab11b4639.webp/show",
+    "japanese": "スパイスリーフ",
+    "english": "Pepper Leaves",
+    "aliases": [
+     "스파이시 리프"
+    ]
+   }
+  },
+  {
+   "id": "흰송어",
+   "ko": "흰송어",
+   "en": "White Trout",
+   "koStatus": "unverified",
+   "slug": "white-trout",
+   "kind": "fish",
+   "linkVerified": true,
+   "aliases": [
+    "순백의 송어"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/white-trout/",
+    "wikiKo": "순백의 송어"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817076",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "ホワイトトラウト",
+    "english": "White Trout",
+    "aliases": [
+     "순백의 송어"
+    ]
+   }
+  },
+  {
+   "id": "코샬루 가아",
+   "ko": "코샬루 가아",
+   "en": "Kothar Gar",
+   "koStatus": "wiki",
+   "slug": "kothar-gar",
+   "kind": "fish",
+   "linkVerified": true,
+   "aliases": [
+    "코샤루가",
+    "코샤루 가아"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/kothar-gar/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817074",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "コーシャルーガー",
+    "english": "Kothar Gar",
+    "aliases": [
+     "코샤루가",
+     "코샤루 가아"
+    ]
+   }
+  },
+  {
+   "id": "라돈 잉어",
+   "ko": "라돈 잉어",
+   "en": "Ladon Loach",
+   "koStatus": "game",
+   "slug": "ladon-loach",
+   "kind": "fish",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ladon-loach/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817073",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "ラドンローチ",
+    "english": "Ladon Loach",
+    "aliases": []
+   }
+  },
+  {
+   "id": "라돈 꼬치고기",
+   "ko": "라돈 꼬치고기",
+   "en": "Ladon Pike",
+   "koStatus": "game",
+   "slug": "ladon-pike",
+   "kind": "fish",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ladon-pike/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817071",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "ラドンパイク",
+    "english": "Ladon Pike",
+    "aliases": []
+   }
+  },
+  {
+   "id": "카르나가다랑어",
+   "ko": "카르나가다랑어",
+   "en": "Carna Bonito",
+   "koStatus": "unverified",
+   "slug": "carna-bonito",
+   "kind": "fish",
+   "linkVerified": true,
+   "aliases": [
+    "카르네 가다랑어"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/carna-bonito/",
+    "wikiKo": "카르네 가다랑어"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817070",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "カーネボニート",
+    "english": "Carna Bonito",
+    "aliases": [
+     "카르네 가다랑어"
+    ]
+   }
+  },
+  {
+   "id": "릴피시",
+   "ko": "릴피시",
+   "en": "Lir Fish",
+   "koStatus": "unverified",
+   "slug": "lir-fish",
+   "kind": "fish",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/lir-fish/",
+    "wikiKo": "리르 피시"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817068",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "リルフィッシュ",
+    "english": "Lir Fish",
+    "aliases": []
+   }
+  },
+  {
+   "id": "강철어",
+   "ko": "강철어",
+   "en": "Steelfish",
+   "koStatus": "unverified",
+   "slug": "steelfish",
+   "kind": "fish",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/steelfish/",
+    "wikiKo": "하드 피시"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_common-v2.png",
+   "game8": {
+    "file": "assets/items/fish-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817066",
+    "image": "https://img.game8.jp/13010026/5d5de4ef29a0825db729687dea6b09c5.webp/show",
+    "japanese": "ハードフィッシュ",
+    "english": "Steelfish",
+    "aliases": []
+   }
+  },
+  {
+   "id": "반짝반짝어",
+   "ko": "반짝반짝어",
+   "en": "Paradise Fish",
+   "koStatus": "wiki-temp",
+   "slug": "paradise-fish",
+   "kind": "fish",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/paradise-fish/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/fish_rare-v2.png",
+   "game8": {
+    "file": "assets/items/fish-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/816890",
+    "image": "https://img.game8.jp/13010016/c07fb895f7da714ab7b222af71adfa16.webp/show",
+    "japanese": "カガヤキウオ",
+    "english": "Paradise Fish",
+    "aliases": []
+   }
+  },
+  {
+   "id": "옥강",
+   "ko": "옥강",
+   "en": "Black-Sand Steel",
+   "koStatus": "unverified",
+   "slug": "black-sand-steel",
+   "kind": "ore",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/black-sand-steel/",
+    "wikiKo": "옥 강철"
+   },
+   "yuphasIcon": "/yuphas/icons/items/ore_common-v2.png",
+   "game8": {
+    "file": "assets/items/ore-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817000",
+    "image": "https://img.game8.jp/13010023/a37e68c9770247f480a8475c85d496bb.webp/show",
+    "japanese": "玉鋼",
+    "english": "Black-Sand Steel",
+    "aliases": []
+   }
+  },
+  {
+   "id": "독석",
+   "ko": "독석",
+   "en": "Venomstone",
+   "koStatus": "wiki",
+   "slug": "venomstone",
+   "kind": "ore",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/venomstone/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/ore_common-v2.png",
+   "game8": {
+    "file": "assets/items/ore-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/817002",
+    "image": "https://img.game8.jp/13010023/a37e68c9770247f480a8475c85d496bb.webp/show",
+    "japanese": "毒石",
+    "english": "Venomstone",
+    "aliases": []
+   }
+  },
+  {
+   "id": "해성석",
+   "ko": "해성석",
+   "en": "Sea-Star Stone",
+   "koStatus": "wiki",
+   "slug": "sea-star-stone",
+   "kind": "ore",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sea-star-stone/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/ore_common-v2.png",
+   "game8": {
+    "file": "assets/items/ore-common.webp",
+    "source": "https://game8.jp/fe-banshisenko/816999",
+    "image": "https://img.game8.jp/13010023/a37e68c9770247f480a8475c85d496bb.webp/show",
+    "japanese": "海星石",
+    "english": "Sea-Star Stone",
+    "aliases": []
+   }
+  },
+  {
+   "id": "뇌석",
+   "ko": "뇌석",
+   "en": "Thunderstone",
+   "koStatus": "wiki",
+   "slug": "thunderstone",
+   "kind": "ore",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/thunderstone/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/ore_uncommon-v2.png",
+   "game8": {
+    "file": "assets/items/ore-rare.webp",
+    "source": "https://game8.jp/fe-banshisenko/816997",
+    "image": "https://img.game8.jp/13010022/7ab00ddfbaeb20d8ea739dccd145bca6.webp/show",
+    "japanese": "雷石",
+    "english": "Thunderstone",
+    "aliases": []
+   }
+  },
+  {
+   "id": "모래벌레 고기",
+   "ko": "모래벌레 고기",
+   "en": "Sandworm Meat",
+   "koStatus": "unverified",
+   "slug": "sandworm-meat",
+   "kind": "meat",
+   "linkVerified": true,
+   "aliases": [
+    "모래 벌레 고기"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sandworm-meat/",
+    "wikiKo": "모래 벌레 고기"
+   },
+   "yuphasIcon": "/yuphas/icons/items/meat_rare-v2.png",
+   "game8": {
+    "file": "assets/items/meat-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/817080",
+    "image": "https://img.game8.jp/13010020/5aea644513dfa3e3dc78223e32e44518.webp/show",
+    "japanese": "砂虫肉",
+    "english": "Sandworm Meat",
+    "aliases": [
+     "모래 벌레 고기"
+    ]
+   }
+  },
+  {
+   "id": "거대 고기",
+   "ko": "거대 고기",
+   "en": "Giants' Meat",
+   "koStatus": "unverified",
+   "slug": "giants-meat",
+   "kind": "meat",
+   "linkVerified": true,
+   "aliases": [
+    "거대한 고기",
+    "거대고기"
+   ],
+   "yuphasIcon": "/yuphas/icons/items/meat_rare-v2.png",
+   "game8": {
+    "file": "assets/items/meat-epic.webp",
+    "source": "https://game8.jp/fe-banshisenko/817081",
+    "image": "https://img.game8.jp/13010020/5aea644513dfa3e3dc78223e32e44518.webp/show",
+    "japanese": "巨大肉",
+    "english": "Giants' Meat",
+    "aliases": [
+     "거대한 고기",
+     "거대고기"
+    ]
+   }
+  },
+  {
+   "id": "전혼석",
+   "ko": "전혼석",
+   "en": "Warrior's Soulstone",
+   "koStatus": "wiki",
+   "slug": "warriors-soulstone",
+   "kind": "ore",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/warriors-soulstone/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/ore_rare-v2.png",
+   "game8": {
+    "file": "assets/items/ore-rare.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628094",
+    "image": "https://img.game8.jp/13010022/7ab00ddfbaeb20d8ea739dccd145bca6.webp/show",
+    "english": "Warrior's Soulstone",
+    "aliases": [],
+    "note": "game8.jp 소재 목록에 없음. game8.co 광석 목록에서 뇌석(Thunderstone)과 같은 등급 아이콘을 쓰므로 같은 그림 사용"
+   }
+  },
+  {
+   "id": "성수",
+   "ko": "성수",
+   "en": "Pure Water",
+   "koStatus": "wiki-temp",
+   "slug": "pure-water",
+   "kind": "consumable",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pure-water/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/holy-water.webp",
+    "source": "https://game8.jp/fe-banshisenko/816980",
+    "image": "https://img.game8.jp/13032319/ef1d7ab7db7dd097256d677277c2e8fb.webp/show",
+    "japanese": "聖水",
+    "english": "Pure Water",
+    "aliases": []
+   }
+  },
+  {
+   "id": "시인의 비문 사본",
+   "ko": "시인의 비문 사본",
+   "en": "Monument Verse",
+   "koStatus": "wiki-temp",
+   "slug": "monument-verse",
+   "kind": "other",
+   "linkVerified": true,
+   "aliases": [
+    "시인의 비석 사본"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/monument-verse/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/quest_item.png",
+   "game8": {
+    "file": "assets/items/monument-verse.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625206",
+    "image": "https://img.game8.co/4628337/add50ee2b9ca42df495201a253a37f99.png/show",
+    "english": "Monument Verse",
+    "aliases": [
+     "시인의 비석 사본"
+    ]
+   }
+  },
+  {
+   "id": "아우람 로즈",
+   "ko": "아우람 로즈",
+   "en": "Aurum Rose",
+   "koStatus": "unverified",
+   "slug": "aurum-rose",
+   "kind": "other",
+   "linkVerified": true,
+   "aliases": [
+    "아우룸 로즈",
+    "아우람로즈"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/aurum-rose/",
+    "wikiKo": "황금 장미"
+   },
+   "yuphasIcon": "/yuphas/icons/items/quest_item.png",
+   "game8": {
+    "file": "assets/items/key-item.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/626122",
+    "image": "https://img.game8.co/4625195/2f738c2d1598f0ff927d40ea5367ca6a.png/show",
+    "english": "Aurum Rose",
+    "aliases": [
+     "아우룸 로즈",
+     "아우람로즈"
+    ]
+   }
+  },
+  {
+   "id": "푸른 심장",
+   "ko": "푸른 심장",
+   "en": "Azure Heart",
+   "koStatus": "unverified",
+   "slug": "azure-heart",
+   "kind": "other",
+   "linkVerified": true,
+   "aliases": [
+    "벽빛 심장",
+    "푸른빛 심장"
+   ],
+   "yuphasIcon": "/yuphas/icons/items/quest_item.png",
+   "game8": {
+    "file": "assets/items/key-item.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/626123",
+    "image": "https://img.game8.co/4625195/2f738c2d1598f0ff927d40ea5367ca6a.png/show",
+    "english": "Azure Heart",
+    "aliases": [
+     "벽빛 심장",
+     "푸른빛 심장"
+    ]
+   }
+  },
+  {
+   "id": "비작의 물방울",
+   "ko": "비작의 물방울",
+   "en": "Scarlet Firedrops",
+   "koStatus": "unverified",
+   "slug": "scarlet-firedrops",
+   "kind": "other",
+   "linkVerified": true,
+   "yuphasIcon": "/yuphas/icons/items/quest_item.png",
+   "game8": {
+    "file": "assets/items/key-item.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/626117",
+    "image": "https://img.game8.co/4625195/2f738c2d1598f0ff927d40ea5367ca6a.png/show",
+    "english": "Scarlet Firedrops",
+    "aliases": []
+   }
+  },
+  {
+   "id": "선물 상자",
+   "ko": "선물 상자",
+   "en": "Gift Box",
+   "koStatus": "wiki-temp",
+   "slug": "gift-box",
+   "kind": "other",
+   "linkVerified": true,
+   "aliases": [
+    "선물이 든 상자"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/gift-box/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/crate.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624946",
+    "image": "https://img.game8.co/4613673/6b72c7b6cccbfcbbaabc462fc2f80051.png/show",
+    "english": "Gift Box",
+    "aliases": [
+     "선물이 든 상자"
+    ]
+   }
+  },
+  {
+   "id": "재건자재",
+   "ko": "재건자재",
+   "en": "Building Materials",
+   "koStatus": "unverified",
+   "slug": "building-materials",
+   "kind": "consumable",
+   "linkVerified": true,
+   "yuphasIcon": "/yuphas/icons/items/building_materials.png",
+   "game8": {
+    "file": "assets/items/building-materials.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/632261",
+    "image": "https://img.game8.co/4633104/c449838aa1036201c7fd227816177fe5.png/show",
+    "english": "Building Materials",
+    "aliases": []
+   }
+  },
+  {
+   "id": "고기 상자",
+   "ko": "고기 상자",
+   "en": "Meat Crate",
+   "koStatus": "wiki",
+   "slug": "meat-crate",
+   "kind": "other",
+   "linkVerified": true,
+   "aliases": [
+    "일반 고기 상자"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/observed-meat-crate/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/crate.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631468",
+    "image": "https://img.game8.co/4613673/6b72c7b6cccbfcbbaabc462fc2f80051.png/show",
+    "english": "Meat Crate",
+    "aliases": [
+     "일반 고기 상자"
+    ]
+   }
+  },
+  {
+   "id": "고급 고기 상자",
+   "ko": "고급 고기 상자",
+   "en": "Luxury Meat Crate",
+   "koStatus": "wiki",
+   "slug": "luxury-meat-crate",
+   "kind": "other",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/luxury-meat-crate/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/crate.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631472",
+    "image": "https://img.game8.co/4613673/6b72c7b6cccbfcbbaabc462fc2f80051.png/show",
+    "english": "Luxury Meat Crate",
+    "aliases": []
+   }
+  },
+  {
+   "id": "초급 시험 증표",
+   "ko": "초급 시험 증표",
+   "en": "Beginner License",
+   "koStatus": "unverified",
+   "slug": "beginner-license",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "초급 시험 증서"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/beginner-license/",
+    "wikiKo": "초급 자격증"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/license-basic.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631448",
+    "image": "https://img.game8.co/4614940/b40fe8586a1b5cef41dc617f5da2b992.png/show",
+    "english": "Beginner License",
+    "aliases": [
+     "초급 시험 증서"
+    ]
+   }
+  },
+  {
+   "id": "중급 시험 증표",
+   "ko": "중급 시험 증표",
+   "en": "Specialty License",
+   "koStatus": "unverified",
+   "slug": "specialty-license",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "중급 시험 증서"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/specialty-license/",
+    "wikiKo": "특수 자격증"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/license-basic.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631372",
+    "image": "https://img.game8.co/4614940/b40fe8586a1b5cef41dc617f5da2b992.png/show",
+    "english": "Specialty License",
+    "aliases": [
+     "중급 시험 증서"
+    ]
+   }
+  },
+  {
+   "id": "상급 시험 증표",
+   "ko": "상급 시험 증표",
+   "en": "Advanced License",
+   "koStatus": "unverified",
+   "slug": "advanced-license",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "상급 시험 증서"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/advanced-license/",
+    "wikiKo": "상급 시험 증서"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/license-advanced.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631137",
+    "image": "https://img.game8.co/4613538/00c87999cfe73bea282c8943a7d85e6f.png/show",
+    "english": "Advanced License",
+    "aliases": [
+     "상급 시험 증서"
+    ]
+   }
+  },
+  {
+   "id": "최상급 시험 증표",
+   "ko": "최상급 시험 증표",
+   "en": "Master License",
+   "koStatus": "unverified",
+   "slug": "master-license",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "최상급 시험 증서"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/master-license/",
+    "wikiKo": "최상급 시험 증서"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/license-master.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/631362",
+    "image": "https://img.game8.co/4633105/7a21c33f72a7844f10a52ed4abf06e4d.png/show",
+    "english": "Master License",
+    "aliases": [
+     "최상급 시험 증서"
+    ]
+   }
+  },
+  {
+   "id": "무희의 목걸이",
+   "ko": "무희의 목걸이",
+   "en": "Dancer's Necklace",
+   "koStatus": "unverified",
+   "slug": "dancers-necklace",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "무용수의 목걸이"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dancers-necklace/",
+    "wikiKo": "무용수의 목걸이"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/items/dancers-necklace.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624947",
+    "image": "https://img.game8.co/4648452/2a2ce5952becc05dab5444a4bd6179d5.png/show",
+    "english": "Dancer's Necklace",
+    "aliases": [
+     "무용수의 목걸이"
+    ]
+   }
+  },
+  {
+   "id": "코끼리병 시험 증표",
+   "ko": "코끼리병 시험 증표",
+   "en": "Elephant License",
+   "koStatus": "unverified",
+   "slug": "elephant-license",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "코끼리병 시험 증서"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/elephant-license/",
+    "wikiKo": "코끼리병 시험 증서"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Elephant License",
+    "aliases": [
+     "코끼리병 시험 증서"
+    ],
+    "note": "game8.co 시험 증서 목록의 그림이 채소 아이콘과 같아 오기로 보고 사용하지 않음",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "무사의 목걸이",
+   "ko": "무사의 목걸이",
+   "en": "Muses' Necklace",
+   "koStatus": "unverified",
+   "slug": "muses-necklace",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "뮤즈의 목걸이"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/muses-necklace/",
+    "wikiKo": "뮤즈의 목걸이"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Muses' Necklace",
+    "aliases": [
+     "뮤즈의 목걸이"
+    ],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "대제의 복대",
+   "ko": "대제의 복대",
+   "en": "Emperor's Sash",
+   "koStatus": "wiki",
+   "slug": "emperors-sash",
+   "kind": "seal",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/emperor-s-sash/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Emperor's Sash",
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "요도의 코등이",
+   "ko": "요도의 코등이",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "seal",
+   "linkVerified": false,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": null,
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "신철의 안장",
+   "ko": "신철의 안장",
+   "en": "Divinium Saddle",
+   "koStatus": "wiki",
+   "slug": "divinium-saddle",
+   "kind": "seal",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/divinium-saddle/"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Divinium Saddle",
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "어둠의 결정",
+   "ko": "어둠의 결정",
+   "en": "Crystal of Darkness",
+   "koStatus": "unverified",
+   "slug": "crystal-of-darkness",
+   "kind": "seal",
+   "linkVerified": true,
+   "aliases": [
+    "암흑 결정"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/crystal-of-darkness/",
+    "wikiKo": "암흑 결정"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Crystal of Darkness",
+    "aliases": [
+     "암흑 결정"
+    ],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "삼차의 창",
+   "ko": "삼차의 창",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "seal",
+   "linkVerified": false,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": null,
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "전생의 연화",
+   "ko": "전생의 연화",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "seal",
+   "linkVerified": false,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": null,
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "심판의 천칭",
+   "ko": "심판의 천칭",
+   "en": "Scales of Judgment",
+   "koStatus": "wiki",
+   "slug": "scales-of-judgment",
+   "kind": "seal",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/scales-of-judgement/",
+    "enOurs": "Scales of Judgement",
+    "note": "우리·도감 영어는 Scales of Judgement, yuphastemple은 Scales of Judgment(영국·미국 철자 차이만). 한국어 제목은 도감과 같다"
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Scales of Judgement",
+    "aliases": [],
+    "note": "game8 jp/co 목록에서 아이콘 미확인",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "환상의 긴지",
+   "ko": "환상의 긴지",
+   "en": "Phantom Ginji",
+   "koStatus": "wiki-temp",
+   "slug": "phantom-ginji",
+   "kind": "other",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/phantom-ginji/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/quest_item.png",
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Phantom Ginji",
+    "aliases": [],
+    "note": "game8 jp 채소 목록·co 기타 아이템 목록에 없음",
+    "fallback": "gem"
+   }
+  },
+  {
+   "id": "차축 부품",
+   "ko": "차축 부품",
+   "en": "Custom Axle",
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "other",
+   "linkVerified": false,
+   "game8": {
+    "file": null,
+    "source": null,
+    "image": null,
+    "english": "Custom Axle",
+    "aliases": [],
+    "note": "game8 jp/co 아이템 목록에 없음",
+    "fallback": "box"
+   }
+  },
+  {
+   "id": "소렐의 휘창",
+   "ko": "소렐의 휘창",
+   "en": "Shining Spear",
+   "koStatus": "wiki",
+   "slug": "shining-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "크레르 의뢰 강화창"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/shining-spear/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/822164",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "ソレルの輝槍",
+    "english": "Shining Spear",
+    "aliases": [
+     "크레르 의뢰 강화창"
+    ]
+   }
+  },
+  {
+   "id": "아살",
+   "ko": "아살",
+   "en": "Assal",
+   "koStatus": "unverified",
+   "slug": "assal",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/assal/",
+    "wikiKo": "성스러운 창 아살"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819509",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "聖槍アッサル",
+    "english": "Assal",
+    "aliases": []
+   }
+  },
+  {
+   "id": "강화 앤서러",
+   "ko": "강화 앤서러",
+   "en": "Answerer Arisen",
+   "koStatus": "wiki",
+   "slug": "answerer-arisen",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/answerer-arisen/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/822268",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "アンスウェラー改",
+    "english": "Answerer Arisen",
+    "aliases": []
+   }
+  },
+  {
+   "id": "재계의 검",
+   "ko": "재계의 검",
+   "en": "Cleansing Blade",
+   "koStatus": "wiki",
+   "slug": "cleansing-blade",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "정화의 검"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/cleansing-blade/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/819533",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "清めの剣",
+    "english": "Cleansing Blade",
+    "aliases": [
+     "정화의 검"
+    ]
+   }
+  },
+  {
+   "id": "아우로라의 성창",
+   "ko": "아우로라의 성창",
+   "en": "Star Spear",
+   "koStatus": "wiki-temp",
+   "slug": "star-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "카이 9장 지급창"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/star-spear/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819504",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "アウロラの星槍",
+    "english": "Star Spear",
+    "aliases": [
+     "카이 9장 지급창"
+    ]
+   }
+  },
+  {
+   "id": "나이트 킬러",
+   "ko": "나이트 킬러",
+   "en": "Ridersbane",
+   "koStatus": "wiki",
+   "slug": "ridersbane",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ridersbane/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819505",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "ナイトキラー",
+    "english": "Ridersbane",
+    "aliases": []
+   }
+  },
+  {
+   "id": "마하마두의 창",
+   "ko": "마하마두의 창",
+   "en": "Mahadu's Spear",
+   "koStatus": "wiki-temp",
+   "slug": "mahadus-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mahadus-spear/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819513",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "マハマドゥの槍",
+    "english": "Mahadu's Spear",
+    "aliases": []
+   }
+  },
+  {
+   "id": "슬렌드 스피어",
+   "ko": "슬렌드 스피어",
+   "en": "Pilum",
+   "koStatus": "wiki-temp",
+   "slug": "pilum",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pilum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819501",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "スレンドスピア",
+    "english": "Pilum",
+    "aliases": []
+   }
+  },
+  {
+   "id": "칼라의 활",
+   "ko": "칼라의 활",
+   "en": "Kalla's Bow",
+   "koStatus": "wiki-temp",
+   "slug": "kallas-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/kallas-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/822280",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "カーラの弓",
+    "english": "Kalla's Bow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "잘목시스",
+   "ko": "잘목시스",
+   "en": "Zalmoxis",
+   "koStatus": "wiki-temp",
+   "slug": "zalmoxis",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zalmoxis/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.jp/fe-banshisenko/819493",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "japanese": "ザルモクシス",
+    "english": "Zalmoxis",
+    "aliases": []
+   }
+  },
+  {
+   "id": "반격의 건틀릿",
+   "ko": "반격의 건틀릿",
+   "en": "Counter Gauntlets",
+   "koStatus": "wiki",
+   "slug": "counter-gauntlets",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/counter-gauntlets/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.jp/fe-banshisenko/819460",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "japanese": "反撃の籠手",
+    "aliases": []
+   }
+  },
+  {
+   "id": "다 미나의 건틀릿",
+   "ko": "다 미나의 건틀릿",
+   "en": "Da Mina Gauntlets",
+   "koStatus": "wiki-temp",
+   "slug": "da-mina-gauntlets",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/da-mina-gauntlets/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.jp/fe-banshisenko/819463",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "japanese": "ダ・ミナの籠手",
+    "english": "Da Mina Gauntlets",
+    "aliases": []
+   }
+  },
+  {
+   "id": "건곤권",
+   "ko": "건곤권",
+   "en": "Qiankun Circles",
+   "koStatus": "wiki",
+   "slug": "qiankun-circles",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/qiankun-circles/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.jp/fe-banshisenko/819459",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "japanese": "乾坤圏",
+    "english": "Qiankun Circles",
+    "aliases": []
+   }
+  },
+  {
+   "id": "큰 곰의 오른 발톱",
+   "ko": "큰 곰의 오른 발톱",
+   "en": "Ursa's Right Claw",
+   "koStatus": "wiki",
+   "slug": "ursas-right-claw",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ursas-right-claw/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-fffc003ab338.webp",
+    "source": "https://game8.jp/fe-banshisenko/819458",
+    "image": "https://img.game8.jp/13028687/38afa98f0550d42e280a56b1e8cd2f41.webp/show",
+    "japanese": "大熊の右鉤爪",
+    "aliases": []
+   }
+  },
+  {
+   "id": "킬 소드",
+   "ko": "킬 소드",
+   "en": "Killing Edge",
+   "koStatus": "wiki",
+   "slug": "killing-edge",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/killing-edge/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/819523",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "キルソード",
+    "aliases": []
+   }
+  },
+  {
+   "id": "플리사",
+   "ko": "플리사",
+   "en": "Flyssa",
+   "koStatus": "wiki",
+   "slug": "flyssa",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/flyssa/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/819522",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "フリッサ",
+    "english": "Flyssa",
+    "aliases": []
+   }
+  },
+  {
+   "id": "마창 그라시더",
+   "ko": "마창 그라시더",
+   "en": "Grasitha",
+   "koStatus": "wiki-temp",
+   "slug": "grasitha",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/grasitha/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819500",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "魔槍グラシーダ",
+    "english": "Grasitha",
+    "aliases": []
+   }
+  },
+  {
+   "id": "신자의 작살",
+   "ko": "신자의 작살",
+   "en": "Sinza's Trident",
+   "koStatus": "wiki-temp",
+   "slug": "sinzas-trident",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sinzas-trident/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819515",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "シンザのモリ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "선더 소드",
+   "ko": "선더 소드",
+   "en": "Levin Sword",
+   "koStatus": "wiki",
+   "slug": "levin-sword",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/levin-sword/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/819521",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "サンダーソード",
+    "english": "Levin Sword",
+    "aliases": []
+   }
+  },
+  {
+   "id": "언월도",
+   "ko": "언월도",
+   "en": "Guandao",
+   "koStatus": "wiki",
+   "slug": "guandao",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/guanado/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819502",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "偃月刀",
+    "aliases": []
+   }
+  },
+  {
+   "id": "다 미나의 창",
+   "ko": "다 미나의 창",
+   "en": "Da Mina Spear",
+   "koStatus": "wiki-temp",
+   "slug": "da-mina-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/da-mina-spear/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819507",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "ダ・ミナの槍",
+    "aliases": []
+   }
+  },
+  {
+   "id": "쇼트 스피어",
+   "ko": "쇼트 스피어",
+   "en": "Short Spear",
+   "koStatus": "wiki",
+   "slug": "short-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/short-spear/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819506",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "ショートスピア",
+    "aliases": []
+   }
+  },
+  {
+   "id": "수렵의 활",
+   "ko": "수렵의 활",
+   "en": "Hunter's Bow",
+   "koStatus": "wiki",
+   "slug": "hunters-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/hunters-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819477",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "獣狩りの弓",
+    "english": "Hunter's Bow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "롱 보우",
+   "ko": "롱 보우",
+   "en": "Longbow",
+   "koStatus": "wiki",
+   "slug": "longbow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/longbow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819474",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "ロングボウ",
+    "english": "Longbow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "다 미나의 활",
+   "ko": "다 미나의 활",
+   "en": "Da Mina Bow",
+   "koStatus": "wiki-temp",
+   "slug": "da-mina-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/da-mina-bow/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819475",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "ダ・ミナの弓",
+    "aliases": []
+   }
+  },
+  {
+   "id": "배틀 보우",
+   "ko": "배틀 보우",
+   "en": "War Bow",
+   "koStatus": "wiki",
+   "slug": "war-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/war-bow/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819472",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "バトルボウ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "말 킬러의 활",
+   "ko": "말 킬러의 활",
+   "en": "Horsekiller Bow",
+   "koStatus": "wiki",
+   "slug": "horsekiller-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/horsekiller-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819471",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "馬殺しの弓",
+    "english": "Horsekiller Bow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "미니 보우",
+   "ko": "미니 보우",
+   "en": "Mini Bow",
+   "koStatus": "unverified",
+   "slug": "mini-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mini-bow/",
+    "wikiKo": "쇼트 보우"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/822149",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "ショートボウ",
+    "english": "Mini Bow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "독의 활",
+   "ko": "독의 활",
+   "en": "Venin Bow",
+   "koStatus": "wiki",
+   "slug": "venin-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/venin-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819476",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "毒の弓",
+    "english": "Venin Bow",
+    "aliases": []
+   }
+  },
+  {
+   "id": "이데아의 활",
+   "ko": "이데아의 활",
+   "en": "Idah's Bow",
+   "koStatus": "wiki-temp",
+   "slug": "idahs-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "아스완 지참 활"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/idahs-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/822160",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "イデアの弓",
+    "english": "Idah's Bow",
+    "aliases": [
+     "아스완 지참 활"
+    ]
+   }
+  },
+  {
+   "id": "체르베루스",
+   "ko": "체르베루스",
+   "en": "Zerberus",
+   "koStatus": "unverified",
+   "slug": "zerberus",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zerberus/",
+    "wikiKo": "체르베르스"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.jp/fe-banshisenko/819457",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "japanese": "ツェルベルス",
+    "english": "Zerberus",
+    "aliases": []
+   }
+  },
+  {
+   "id": "트론",
+   "ko": "트론",
+   "en": "Thoron",
+   "koStatus": "wiki",
+   "slug": "thoron",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-thoron/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/black_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-08c97b353f3f.webp",
+    "source": "https://game8.jp/fe-banshisenko/818772",
+    "image": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+    "japanese": "トロン",
+    "aliases": []
+   }
+  },
+  {
+   "id": "셰이버",
+   "ko": "셰이버",
+   "en": "Cutting Gale",
+   "koStatus": "wiki",
+   "slug": "cutting-gale",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-cutting-gale/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/black_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-08c97b353f3f.webp",
+    "source": "https://game8.jp/fe-banshisenko/818778",
+    "image": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+    "japanese": "シェイバー",
+    "aliases": []
+   }
+  },
+  {
+   "id": "데스",
+   "ko": "데스",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "spell",
+   "linkVerified": false,
+   "source": {
+    "note": "도감 한국어 제목은 \"데스Γ\"(우리 표기 \"데스\"와 글자 Γ가 다름). 같은 마법인지 미확인",
+    "candidate": {
+     "en": "Death Γ",
+     "slug": "death",
+     "status": 200
+    }
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/weapons/item-08c97b353f3f.webp",
+    "source": "https://game8.jp/fe-banshisenko/818774",
+    "image": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+    "japanese": "デスΓ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "루나",
+   "ko": "루나",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "spell",
+   "linkVerified": false,
+   "source": {
+    "note": "도감 한국어 제목은 \"루나Λ\"(우리 표기 \"루나\"와 글자 Λ가 다름). 같은 마법인지 미확인",
+    "candidate": {
+     "en": "Luna Λ",
+     "slug": "luna",
+     "status": 200
+    }
+   },
+   "yuphasIcon": null,
+   "game8": {
+    "file": "assets/weapons/item-08c97b353f3f.webp",
+    "source": "https://game8.jp/fe-banshisenko/818768",
+    "image": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+    "japanese": "ルナΛ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "엑스칼리버",
+   "ko": "엑스칼리버",
+   "en": "Excalibur",
+   "koStatus": "wiki",
+   "slug": "excalibur",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-excalibur/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/black_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-08c97b353f3f.webp",
+    "source": "https://game8.jp/fe-banshisenko/826987",
+    "image": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+    "japanese": "エクスカリバー",
+    "aliases": []
+   }
+  },
+  {
+   "id": "리브로",
+   "ko": "리브로",
+   "en": "Physic",
+   "koStatus": "wiki",
+   "slug": "physic",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-physic/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://game8.jp/fe-banshisenko/818754",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "リブロー",
+    "aliases": []
+   }
+  },
+  {
+   "id": "리자이어",
+   "ko": "리자이어",
+   "en": "Nosferatu",
+   "koStatus": "wiki",
+   "slug": "nosferatu",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-nosferatu/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://game8.jp/fe-banshisenko/818755",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "リザイア",
+    "aliases": []
+   }
+  },
+  {
+   "id": "엔젤",
+   "ko": "엔젤",
+   "en": "Seraphim",
+   "koStatus": "wiki",
+   "slug": "seraphim",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-seraphim/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://game8.jp/fe-banshisenko/818766",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "エンジェル",
+    "aliases": []
+   }
+  },
+  {
+   "id": "레스큐",
+   "ko": "레스큐",
+   "en": "Rescue",
+   "koStatus": "wiki",
+   "slug": "rescue",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-rescue/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://yuphastemple.com/?item=rescue",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "レスキュー",
+    "aliases": []
+   }
+  },
+  {
+   "id": "워프",
+   "ko": "워프",
+   "en": "Warp",
+   "koStatus": "wiki",
+   "slug": "warp",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-warp/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://game8.jp/fe-banshisenko/818752",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "ワープ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "사일런스",
+   "ko": "사일런스",
+   "en": "Silence",
+   "koStatus": "wiki",
+   "slug": "silence",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-silence/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp",
+   "game8": {
+    "file": "assets/weapons/item-cae5fd8b4ffa.webp",
+    "source": "https://game8.jp/fe-banshisenko/818764",
+    "image": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+    "japanese": "サイレス",
+    "aliases": []
+   }
+  },
+  {
+   "id": "사검 벨로키네",
+   "ko": "사검 벨로키네",
+   "en": "Veroquine",
+   "koStatus": "wiki",
+   "slug": "veroquine",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/veroquine/",
+    "enSource": "한국어 도감 제목으로 찾은 영어 이름"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-ea9379ad0d17.webp",
+    "source": "https://game8.jp/fe-banshisenko/819519",
+    "image": "https://img.game8.jp/13028686/bea60b6f357a0e5a401cf0a557bd03a6.webp/show",
+    "japanese": "邪剣ヴェロキネ",
+    "aliases": []
+   }
+  },
+  {
+   "id": "스미르노스 보상 건틀릿",
+   "ko": "스미르노스 보상 건틀릿",
+   "en": "Smyrnos's Channels",
+   "koStatus": "unverified",
+   "slug": "smyrnoss-channels",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/smyrnoss-channels/",
+    "wikiKo": "스미르노스의 뇌갑"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628047",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "english": "Smyrnos's Channels",
+    "aliases": [],
+    "note": "격투술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "참마도",
+   "ko": "참마도",
+   "en": "Zanbato",
+   "koStatus": "wiki",
+   "slug": "zanbato",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zanbato/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628010",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "english": "Zanbato",
+    "aliases": [],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "극",
+   "ko": "극",
+   "en": "Ji",
+   "koStatus": "wiki",
+   "slug": "ji",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ji/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628078",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "english": "Ji",
+    "aliases": [],
+    "note": "창술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "해머",
+   "ko": "해머",
+   "en": "Hammer",
+   "koStatus": "wiki",
+   "slug": "hammer",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/hammer/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628026",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "english": "Hammer",
+    "aliases": [],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "크레르 시련 보상 도끼",
+   "ko": "크레르 시련 보상 도끼",
+   "en": "Credna's Mallet",
+   "koStatus": "unverified",
+   "slug": "crednas-mallet",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/crednas-mallet/",
+    "wikiKo": "크레르의 큰 망치"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/630070",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "english": "Credna's Mallet",
+    "aliases": [],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "그레이트 소드",
+   "ko": "그레이트 소드",
+   "en": "Greatsword",
+   "koStatus": "wiki",
+   "slug": "greatsword",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/greatsword/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628485",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "english": "Greatsword",
+    "aliases": [],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "핼버드",
+   "ko": "핼버드",
+   "en": "Halberd",
+   "koStatus": "wiki",
+   "slug": "halberd",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halberd/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628076",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "english": "Halberd",
+    "aliases": [],
+    "note": "창술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "메이스",
+   "ko": "메이스",
+   "en": "Mace",
+   "koStatus": "wiki-temp",
+   "slug": "mace",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mace/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629152",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "english": "Mace",
+    "aliases": [],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "바르디슈",
+   "ko": "바르디슈",
+   "en": "Bardiche",
+   "koStatus": "unverified",
+   "slug": "bardiche",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/bardiche/",
+    "wikiKo": "바디시"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628025",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "english": "Bardiche",
+    "aliases": [],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "풍화륜",
+   "ko": "풍화륜",
+   "en": "Windfire Rings",
+   "koStatus": "wiki-temp",
+   "slug": "windfire-rings",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/windfire-rings/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gauntlets.webp",
+   "game8": {
+    "file": "assets/weapons/item-d377c1b7902a.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629916",
+    "image": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+    "english": "Windfire Rings",
+    "aliases": [],
+    "note": "격투술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "앤서러",
+   "ko": "앤서러",
+   "en": "Answerer",
+   "koStatus": "wiki-temp",
+   "slug": "answerer",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/answerer/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/627976",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "english": "Answerer",
+    "aliases": [],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "다 미나의 검",
+   "ko": "다 미나의 검",
+   "en": "Da Mina Sword",
+   "koStatus": "wiki-temp",
+   "slug": "da-mina-sword",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/da-mina-sword/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/627437",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "english": "Da Mina Sword",
+    "aliases": [],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "질풍의 검",
+   "ko": "질풍의 검",
+   "en": "Whirlwind Blade",
+   "koStatus": "wiki",
+   "slug": "whirlwind-blade",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/whirlwind-blade/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628484",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "english": "Whirlwind Blade",
+    "aliases": [],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "요창 벤데타",
+   "ko": "요창 벤데타",
+   "en": "Vendetta",
+   "koStatus": "wiki-temp",
+   "slug": "vendetta",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/vendetta/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/items/cursed-lance.webp",
+    "source": "https://game8.jp/fe-banshisenko/819497",
+    "image": "https://img.game8.jp/13028683/31c0fd33ee9604260d2096c923fd0710.webp/show",
+    "japanese": "妖槍ヴェンデッタ",
+    "english": "Vendetta",
+    "aliases": []
+   }
+  },
+  {
+   "id": "매 발톱 도끼",
+   "ko": "매 발톱 도끼",
+   "en": "You Sou Fu",
+   "koStatus": "wiki",
+   "slug": "you-sou-fu",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/you-sou-fu/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628019",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "english": "You Sou Fu",
+    "aliases": [],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "사창 무엔",
+   "ko": "사창 무엔",
+   "en": "Muen",
+   "koStatus": "wiki",
+   "slug": "muen",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/muen/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/items/cursed-lance.webp",
+    "source": "https://game8.jp/fe-banshisenko/819499",
+    "image": "https://img.game8.jp/13028683/31c0fd33ee9604260d2096c923fd0710.webp/show",
+    "japanese": "邪槍ムーエン",
+    "english": "Muen",
+    "aliases": []
+   }
+  },
+  {
+   "id": "사창 하노어",
+   "ko": "사창 하노어",
+   "en": "Onoa",
+   "koStatus": "wiki-temp",
+   "slug": "onoa",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/onoa/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/items/cursed-lance.webp",
+    "source": "https://game8.jp/fe-banshisenko/819498",
+    "image": "https://img.game8.jp/13028683/31c0fd33ee9604260d2096c923fd0710.webp/show",
+    "japanese": "邪槍ハノーア",
+    "english": "Onoa",
+    "aliases": []
+   }
+  },
+  {
+   "id": "철의 검",
+   "ko": "철의 검",
+   "en": "Iron Sword",
+   "koStatus": "wiki",
+   "slug": "iron-sword",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "철 검"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/iron-sword/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/sword.webp",
+   "game8": {
+    "file": "assets/weapons/item-3e8974379abc.webp",
+    "source": "https://game8.jp/fe-banshisenko/819528",
+    "image": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+    "japanese": "鉄の剣",
+    "english": "Iron Sword",
+    "aliases": [
+     "철 검"
+    ],
+    "note": "검술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "철의 창",
+   "ko": "철의 창",
+   "en": "Iron Spear",
+   "koStatus": "wiki",
+   "slug": "iron-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "철 창"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/iron-spear/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp",
+   "game8": {
+    "file": "assets/weapons/item-1474739a52a9.webp",
+    "source": "https://game8.jp/fe-banshisenko/819512",
+    "image": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+    "japanese": "鉄の槍",
+    "english": "Iron Spear",
+    "aliases": [
+     "철 창"
+    ],
+    "note": "창술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "철의 도끼",
+   "ko": "철의 도끼",
+   "en": "Iron Axe",
+   "koStatus": "wiki",
+   "slug": "iron-axe",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "철 도끼"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/iron-axe/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.jp/fe-banshisenko/819492",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "japanese": "鉄の斧",
+    "english": "Iron Axe",
+    "aliases": [
+     "철 도끼"
+    ],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "철의 활",
+   "ko": "철의 활",
+   "en": "Iron Bow",
+   "koStatus": "wiki",
+   "slug": "iron-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/iron-bow/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp",
+   "game8": {
+    "file": "assets/weapons/item-d36f4cad9901.webp",
+    "source": "https://game8.jp/fe-banshisenko/819478",
+    "image": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+    "japanese": "鉄の弓",
+    "english": "Iron Bow",
+    "aliases": [],
+    "note": "궁술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "청동 도끼",
+   "ko": "청동 도끼",
+   "en": "Bronze Axe",
+   "koStatus": "unverified",
+   "slug": "bronze-axe",
+   "kind": "weapon",
+   "linkVerified": true,
+   "aliases": [
+    "청동의 도끼"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/bronze-axe/",
+    "wikiKo": "청동의 도끼"
+   },
+   "yuphasIcon": "/yuphas/icons/items/axe.webp",
+   "game8": {
+    "file": "assets/weapons/item-10bcdf2e5f08.webp",
+    "source": "https://game8.jp/fe-banshisenko/819495",
+    "image": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+    "japanese": "青銅の斧",
+    "english": "Bronze Axe",
+    "aliases": [
+     "청동의 도끼"
+    ],
+    "note": "도끼술 공용 무기 아이콘(game8.jp 무기 목록 기준)"
+   }
+  },
+  {
+   "id": "테프 페이스트리",
+   "ko": "테프 페이스트리",
+   "en": "Coffee Pastries",
+   "koStatus": "wiki",
+   "slug": "coffee-pastries",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "커피 구운 과자"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/coffee-pastries/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625942",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Coffee Pastries",
+    "aliases": [
+     "커피 구운 과자"
+    ]
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=coffee-pastries",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 30,
+    "icon": "assets/gifts/coffee-pastries.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/coffee-pastries.webp?h=6a13bd3a",
+    "locations": [
+     "Dagsion",
+     "Megaira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "보통 테프",
+   "ko": "보통 테프",
+   "en": "Common Coffee",
+   "koStatus": "wiki",
+   "slug": "common-coffee",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "소립 커피"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/common-coffee/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625950",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Common Coffee",
+    "aliases": [
+     "소립 커피"
+    ]
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=common-coffee",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 100,
+    "icon": "assets/gifts/common-coffee.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/common-coffee.webp?h=9ccd0fd2",
+    "locations": [
+     "Dagsion",
+     "Megaira",
+     "Regia",
+     "Shama Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "여행 노사의 구전록",
+   "ko": "여행 노사의 구전록",
+   "en": "History of a Master",
+   "koStatus": "wiki-temp",
+   "slug": "history-of-a-master",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/history-of-a-master/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "History of a Master",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=history-of-a-master",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 100,
+    "icon": "assets/gifts/history-of-a-master.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/history-of-a-master.webp?h=435d24da",
+    "locations": [
+     "Twalinn"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "엄선 테프",
+   "ko": "엄선 테프",
+   "en": "Select Coffee",
+   "koStatus": "wiki",
+   "slug": "select-coffee",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/select-coffee/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Select Coffee",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=select-coffee",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 100,
+    "icon": "assets/gifts/select-coffee.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/select-coffee.webp?h=469c4343",
+    "locations": [
+     "Dagsion",
+     "Megaira",
+     "Shama Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "오르구스 테프",
+   "ko": "오르구스 테프",
+   "en": "Orgus Coffee",
+   "koStatus": "wiki",
+   "slug": "orgus-coffee",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/orgus-coffee/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Orgus Coffee",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=orgus-coffee",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 150,
+    "icon": "assets/gifts/orgus-coffee.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/orgus-coffee.webp?h=c7e783fa",
+    "locations": [
+     "Dagsion",
+     "Whill"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "남방 테프",
+   "ko": "남방 테프",
+   "en": "Southern Coffee",
+   "koStatus": "wiki",
+   "slug": "southern-coffee",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/southern-coffee/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Southern Coffee",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=southern-coffee",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 150,
+    "icon": "assets/gifts/southern-coffee.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/southern-coffee.webp?h=6a13bd3a",
+    "locations": [
+     "Dagsion",
+     "Megaira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "모험 이야기",
+   "ko": "모험 이야기",
+   "en": "Tales of Adventure",
+   "koStatus": "wiki",
+   "slug": "tales-of-adventure",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tales-of-adventure/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625955",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Tales of Adventure",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=tales-of-adventure",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 300,
+    "icon": "assets/gifts/tales-of-adventure.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/tales-of-adventure.webp?h=94627d7e",
+    "locations": [
+     "Alecto"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "유파스의 초상화",
+   "ko": "유파스의 초상화",
+   "en": "Portrait of Yu Phas",
+   "koStatus": "wiki-temp",
+   "slug": "portrait-of-yu-phas",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/portrait-of-yu-phas/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Portrait of Yu Phas",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=portrait-of-yu-phas",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": null,
+    "icon": "assets/gifts/portrait-of-yu-phas.webp",
+    "imageSource": "https://yuphastemple.com/images/items/gift_rare2.png",
+    "locations": [],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "바다 저편의 고서",
+   "ko": "바다 저편의 고서",
+   "en": "Tome from Away",
+   "koStatus": "wiki",
+   "slug": "tome-from-away",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tome-from-away/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Tome from Away",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=tome-from-away",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 500,
+    "icon": "assets/gifts/tome-from-away.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/tome-from-away.webp?h=72f1eab9",
+    "locations": [
+     "Port of Pandora"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "햇홍소",
+   "ko": "햇홍소",
+   "en": "Young Ghosh",
+   "koStatus": "wiki",
+   "slug": "young-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/young-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Young Ghosh",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=young-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 50,
+    "icon": "assets/gifts/young-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/young-ghosh.webp?h=bc233686",
+    "locations": [
+     "Barsk Post Town",
+     "Dagsion",
+     "Fina",
+     "Mons"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "생선 내장 절임",
+   "ko": "생선 내장 절임",
+   "en": "Brined Fish Guts",
+   "koStatus": "wiki",
+   "slug": "brined-fish-guts",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/brined-fish-guts/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Brined Fish Guts",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=brined-fish-guts",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 100,
+    "icon": "assets/gifts/brined-fish-guts.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/brined-fish-guts.webp?h=c0f3c800",
+    "locations": [
+     "Kira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "가벼운 창소",
+   "ko": "가벼운 창소",
+   "en": "Light Shosh",
+   "koStatus": "wiki",
+   "slug": "light-shosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/light-shosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Light Shosh",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=light-shosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 100,
+    "icon": "assets/gifts/light-shosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/light-shosh.webp?h=43fa4df7",
+    "locations": [
+     "Dagsion",
+     "Mons",
+     "Niiza Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "진홍 홍소",
+   "ko": "진홍 홍소",
+   "en": "Crimson Ghosh",
+   "koStatus": "wiki-temp",
+   "slug": "crimson-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "진홍 고슈"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/crimson-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625992",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Crimson Ghosh",
+    "aliases": [
+     "진홍 고슈"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=crimson-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 200,
+    "icon": "assets/gifts/crimson-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/crimson-ghosh.webp?h=171e7b8d",
+    "locations": [
+     "Barsk Post Town",
+     "Grand Aragon"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "의장용 창",
+   "ko": "의장용 창",
+   "en": "Ceremonial Spear",
+   "koStatus": "wiki",
+   "slug": "ceremonial-spear",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ceremonial-spear/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Ceremonial Spear",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=ceremonial-spear",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tobias/",
+    "cost": 1000,
+    "icon": "assets/gifts/ceremonial-spear.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/ceremonial-spear.webp?h=3be02e6e",
+    "locations": [
+     "Da Mina",
+     "Grand Aragon"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "투박한 명검",
+   "ko": "투박한 명검",
+   "en": "Rugged Blade",
+   "koStatus": "wiki-temp",
+   "slug": "rugged-blade",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/rugged-blade/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Rugged Blade",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=rugged-blade",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tobias/",
+    "cost": 1000,
+    "icon": "assets/gifts/rugged-blade.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/rugged-blade.webp?h=fdce2568",
+    "locations": [
+     "Whill"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "수호 인형",
+   "ko": "수호 인형",
+   "en": "Protection Figurine",
+   "koStatus": "wiki-temp",
+   "slug": "protection-figurine",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/protection-figurine/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Protection Figurine",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=protection-figurine",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 200,
+    "icon": "assets/gifts/protection-figurine.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/protection-figurine.webp?h=0d800c06",
+    "locations": [
+     "Dagsion",
+     "Fina",
+     "Niiza Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "골동품 전공 훈장",
+   "ko": "골동품 전공 훈장",
+   "en": "Antique Medal",
+   "koStatus": "wiki-temp",
+   "slug": "antique-medal",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/antique-medal/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Antique Medal",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=antique-medal",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tobias/",
+    "cost": 300,
+    "icon": "assets/gifts/antique-medal.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/antique-medal.webp?h=fc4aa83e",
+    "locations": [
+     "Zoste"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "관절 보호용 장갑",
+   "ko": "관절 보호용 장갑",
+   "en": "Joint-Relief Gloves",
+   "koStatus": "wiki",
+   "slug": "joint-relief-gloves",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/joint-relief-gloves/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Joint-Relief Gloves",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=joint-relief-gloves",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 300,
+    "icon": "assets/gifts/joint-relief-gloves.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/joint-relief-gloves.webp?h=f42f6a65",
+    "locations": [
+     "Breston",
+     "Dagsion"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "쿰쿰한 가룸",
+   "ko": "쿰쿰한 가룸",
+   "en": "Rancid Garum",
+   "koStatus": "wiki",
+   "slug": "rancid-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/rancid-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Rancid Garum",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=rancid-garum",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/cai/",
+    "cost": 300,
+    "icon": "assets/gifts/rancid-garum.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/rancid-garum.webp?h=92734e43",
+    "locations": [
+     "Benetnasch"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "환상의 가룸",
+   "ko": "환상의 가룸",
+   "en": "Legendary Garum",
+   "koStatus": "wiki",
+   "slug": "legendary-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/legendary-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Legendary Garum",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=legendary-garum",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/catania/",
+    "cost": 2000,
+    "icon": "assets/gifts/legendary-garum.webp",
+    "imageSource": "https://yuphastemple.com/images/items/gift_rare2.png",
+    "locations": [],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "가룸",
+   "ko": "가룸",
+   "en": "Garum",
+   "koStatus": "wiki",
+   "slug": "garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Garum",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=garum",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 50,
+    "icon": "assets/gifts/garum.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/garum.webp?h=c1acd44d",
+    "locations": [
+     "Dagsion"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "기묘한 채소 씨앗",
+   "ko": "기묘한 채소 씨앗",
+   "en": "Odd Vegetable Seeds",
+   "koStatus": "wiki-temp",
+   "slug": "odd-vegetable-seeds",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/odd-vegetable-seeds/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Odd Vegetable Seeds",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=odd-vegetable-seeds",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 50,
+    "icon": "assets/gifts/odd-vegetable-seeds.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/odd-vegetable-seeds.webp?h=fc4aa83e",
+    "locations": [
+     "Zoste"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "남부의 희귀 종자",
+   "ko": "남부의 희귀 종자",
+   "en": "Rare Southern Seeds",
+   "koStatus": "wiki",
+   "slug": "rare-southern-seeds",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/rare-southern-seeds/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Rare Southern Seeds",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=rare-southern-seeds",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 50,
+    "icon": "assets/gifts/rare-southern-seeds.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/rare-southern-seeds.webp?h=c0f3c800",
+    "locations": [
+     "Kira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "향긋한 페이스트리",
+   "ko": "향긋한 페이스트리",
+   "en": "Fragrant Pastries",
+   "koStatus": "wiki-temp",
+   "slug": "fragrant-pastries",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fragrant-pastries/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Fragrant Pastries",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=fragrant-pastries",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 30,
+    "icon": "assets/gifts/fragrant-pastries.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/fragrant-pastries.webp?h=137efdee",
+    "locations": [
+     "Dagsion",
+     "Mons",
+     "Orens"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "꿀 페이스트리",
+   "ko": "꿀 페이스트리",
+   "en": "Honey Pastries",
+   "koStatus": "wiki-temp",
+   "slug": "honey-pastries",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/honey-pastries/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Honey Pastries",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=honey-pastries",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 30,
+    "icon": "assets/gifts/honey-pastries.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/honey-pastries.webp?h=440f09af",
+    "locations": [
+     "Regia"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "부드러운 페이스트리",
+   "ko": "부드러운 페이스트리",
+   "en": "Mellow Pastries",
+   "koStatus": "wiki-temp",
+   "slug": "mellow-pastries",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mellow-pastries/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Mellow Pastries",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=mellow-pastries",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 30,
+    "icon": "assets/gifts/mellow-pastries.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/mellow-pastries.webp?h=be063d95",
+    "locations": [
+     "Dagsion",
+     "Orens"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "소박한 구운 과자",
+   "ko": "소박한 구운 과자",
+   "en": "Simple Pastries",
+   "koStatus": "wiki",
+   "slug": "simple-pastries",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/simple-pastries/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Simple Pastries",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=simple-pastries",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 30,
+    "icon": "assets/gifts/simple-pastries.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/simple-pastries.webp?h=7873126e",
+    "locations": [
+     "Benetnasch",
+     "Dagsion",
+     "Orens"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "벌꿀 젖",
+   "ko": "벌꿀 젖",
+   "en": "Honey Milk",
+   "koStatus": "wiki",
+   "slug": "honey-milk",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/honey-milk/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Honey Milk",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=honey-milk",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 100,
+    "icon": "assets/gifts/honey-milk.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/honey-milk.webp?h=b639d31d",
+    "locations": [
+     "Dagsion",
+     "Regia"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "수정 사탕",
+   "ko": "수정 사탕",
+   "en": "Candy Crystals",
+   "koStatus": "wiki-temp",
+   "slug": "candy-crystals",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "결정 사탕"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/candy-crystals/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625969",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Candy Crystals",
+    "aliases": [
+     "결정 사탕"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=candy-crystals",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 1000,
+    "icon": "assets/gifts/candy-crystals.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/candy-crystals.webp?h=d375aaae",
+    "locations": [
+     "Dagsion"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "예리한 낚싯바늘",
+   "ko": "예리한 낚싯바늘",
+   "en": "Sharp Fishhook",
+   "koStatus": "wiki",
+   "slug": "sharp-fishhook",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sharp-fishhook/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Sharp Fishhook",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=sharp-fishhook",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 100,
+    "icon": "assets/gifts/sharp-fishhook.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/sharp-fishhook.webp?h=2e7d9062",
+    "locations": [
+     "Alecto",
+     "Fina",
+     "Niiza Port",
+     "Raivo Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "다그다 수염풀",
+   "ko": "다그다 수염풀",
+   "en": "Dagda Beard Grass",
+   "koStatus": "wiki",
+   "slug": "dagda-beard-grass",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "수염풀"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dagda-beard-grass/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625964",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Dagda Beard Grass",
+    "aliases": [
+     "수염풀"
+    ]
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=dagda-beard-grass",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 200,
+    "icon": "assets/gifts/dagda-beard-grass.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/dagda-beard-grass.webp?h=be063d95",
+    "locations": [
+     "Dagsion",
+     "Orens"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "새끼 고양이 장식",
+   "ko": "새끼 고양이 장식",
+   "en": "Kitten Figurine",
+   "koStatus": "wiki",
+   "slug": "kitten-figurine",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/kitten-figurine/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Kitten Figurine",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=kitten-figurine",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 100,
+    "icon": "assets/gifts/kitten-figurine.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/kitten-figurine.webp?h=3106890f",
+    "locations": [
+     "Dagsion",
+     "Orens",
+     "Osiris"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "숙성 홍소",
+   "ko": "숙성 홍소",
+   "en": "Mature Ghosh",
+   "koStatus": "wiki",
+   "slug": "mature-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mature-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Mature Ghosh",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=mature-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 100,
+    "icon": "assets/gifts/mature-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/mature-ghosh.webp?h=1cd3e1ae",
+    "locations": [
+     "Barsk Post Town",
+     "Dagsion",
+     "Fina",
+     "Mahon Castle Town"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "파스텔 세트",
+   "ko": "파스텔 세트",
+   "en": "Pack of Pastels",
+   "koStatus": "wiki-temp",
+   "slug": "pack-of-pastels",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pack-of-pastels/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Pack of Pastels",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=pack-of-pastels",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 300,
+    "icon": "assets/gifts/pack-of-pastels.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/pack-of-pastels.webp?h=b639d31d",
+    "locations": [
+     "Dagsion",
+     "Regia"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "거장들의 시집",
+   "ko": "거장들의 시집",
+   "en": "Poems of the Greats",
+   "koStatus": "wiki-temp",
+   "slug": "poems-of-the-greats",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "위인 시집"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/poems-of-the-greats/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625991",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Poems of the Greats",
+    "aliases": [
+     "위인 시집"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=poems-of-the-greats",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 300,
+    "icon": "assets/gifts/poems-of-the-greats.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/poems-of-the-greats.webp?h=6f0018a4",
+    "locations": [
+     "Raivo Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "진귀한 향신료",
+   "ko": "진귀한 향신료",
+   "en": "Rare Spices",
+   "koStatus": "wiki",
+   "slug": "rare-spices",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/rare-spices/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Rare Spices",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=rare-spices",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 500,
+    "icon": "assets/gifts/rare-spices.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/rare-spices.webp?h=1992182c",
+    "locations": [
+     "Callianeira Port",
+     "Dagsion",
+     "Shama Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "동방의 칠흑 비단",
+   "ko": "동방의 칠흑 비단",
+   "en": "Eastern Black Silk",
+   "koStatus": "wiki",
+   "slug": "eastern-black-silk",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "동양 흑비단"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/eastern-black-silk/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625919",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Eastern Black Silk",
+    "aliases": [
+     "동양 흑비단"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=eastern-black-silk",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 3000,
+    "icon": "assets/gifts/eastern-black-silk.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/eastern-black-silk.webp?h=94364f73",
+    "locations": [
+     "Callianeira Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "자극적인 홍소",
+   "ko": "자극적인 홍소",
+   "en": "Energizing Ghosh",
+   "koStatus": "wiki",
+   "slug": "energizing-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/energizing-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Energizing Ghosh",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=energizing-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 150,
+    "icon": "assets/gifts/energizing-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/energizing-ghosh.webp?h=44f34f97",
+    "locations": [
+     "Benetnasch",
+     "Dagsion",
+     "Megaira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "화산 홍소",
+   "ko": "화산 홍소",
+   "en": "Volcano Ghosh",
+   "koStatus": "wiki",
+   "slug": "volcano-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "화산 고슈"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/volcano-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625391",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Volcano Ghosh",
+    "aliases": [
+     "화산 고슈"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=volcano-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 150,
+    "icon": "assets/gifts/volcano-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/volcano-ghosh.webp?h=9ac949bf",
+    "locations": [
+     "Barsk Post Town",
+     "Da Mina",
+     "Dagsion",
+     "Mahon Castle Town"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "보드게임 정석집",
+   "ko": "보드게임 정석집",
+   "en": "Board-Game Tactics",
+   "koStatus": "wiki-temp",
+   "slug": "board-game-tactics",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/board-game-tactics/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Board-Game Tactics",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=board-game-tactics",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 200,
+    "icon": "assets/gifts/board-game-tactics.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/board-game-tactics.webp?h=692122c2",
+    "locations": [
+     "Breston"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "페이스트리 요리책",
+   "ko": "페이스트리 요리책",
+   "en": "Pastry Cookbook",
+   "koStatus": "wiki",
+   "slug": "pastry-cookbook",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pastry-cookbook/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Pastry Cookbook",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=pastry-cookbook",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 200,
+    "icon": "assets/gifts/pastry-cookbook.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/pastry-cookbook.webp?h=b639d31d",
+    "locations": [
+     "Dagsion",
+     "Regia"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "교직원 사건부",
+   "ko": "교직원 사건부",
+   "en": "School Scandal",
+   "koStatus": "wiki-temp",
+   "slug": "school-scandal",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/school-scandal/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "School Scandal",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=school-scandal",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 200,
+    "icon": "assets/gifts/school-scandal.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/school-scandal.webp?h=7178e81f",
+    "locations": [
+     "Cougar Woodlands",
+     "Mons"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "화살촉 모양 보석",
+   "ko": "화살촉 모양 보석",
+   "en": "Arrowhead Gem",
+   "koStatus": "wiki-temp",
+   "slug": "arrowhead-gem",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "화살촉 보석"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/arrowhead-gem/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625999",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Arrowhead Gem",
+    "aliases": [
+     "화살촉 보석"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=arrowhead-gem",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 1500,
+    "icon": "assets/gifts/arrowhead-gem.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/arrowhead-gem.webp?h=5e1d19a0",
+    "locations": [
+     "Breston"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "동방의 찻잎",
+   "ko": "동방의 찻잎",
+   "en": "Eastern Tea Leaves",
+   "koStatus": "wiki-temp",
+   "slug": "eastern-tea-leaves",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "동방 최고급 찻잎"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/eastern-tea-leaves/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625988",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Eastern Tea Leaves",
+    "aliases": [
+     "동방 최고급 찻잎"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=eastern-tea-leaves",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 2000,
+    "icon": "assets/gifts/eastern-tea-leaves.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/eastern-tea-leaves.webp?h=60795bd8",
+    "locations": [
+     "Callianeira Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "갈기 장식",
+   "ko": "갈기 장식",
+   "en": "Mane Ornament",
+   "koStatus": "wiki",
+   "slug": "mane-ornament",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mane-ornament/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Mane Ornament",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=mane-ornament",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/catania/",
+    "cost": 300,
+    "icon": "assets/gifts/mane-ornament.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/mane-ornament.webp?h=d2d35dbc",
+    "locations": [
+     "Dagsion",
+     "Grand Aragon"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "바람을 가르는 깃",
+   "ko": "바람을 가르는 깃",
+   "en": "Wing Fletching",
+   "koStatus": "wiki",
+   "slug": "wing-fletching",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/wing-fletching/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Wing Fletching",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=wing-fletching",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 300,
+    "icon": "assets/gifts/wing-fletching.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/wing-fletching.webp?h=86021651",
+    "locations": [
+     "Ribeira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "말 손질 키트",
+   "ko": "말 손질 키트",
+   "en": "Horse-Grooming Kit",
+   "koStatus": "wiki",
+   "slug": "horse-grooming-kit",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/horse-grooming-kit/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Horse-Grooming Kit",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=horse-grooming-kit",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tobias/",
+    "cost": 400,
+    "icon": "assets/gifts/horse-grooming-kit.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/horse-grooming-kit.webp?h=8f8fe14c",
+    "locations": [
+     "Aguiño",
+     "Dagsion",
+     "Grand Aragon"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "아무 르 직물",
+   "ko": "아무 르 직물",
+   "en": "Ahm Lu Cloth",
+   "koStatus": "wiki-temp",
+   "slug": "ahm-lu-cloth",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ahm-lu-cloth/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Ahm Lu Cloth",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=ahm-lu-cloth",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": null,
+    "icon": "assets/gifts/ahm-lu-cloth.webp",
+    "imageSource": "https://yuphastemple.com/images/items/gift_uncommon.png",
+    "locations": [],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "모르피스 연감",
+   "ko": "모르피스 연감",
+   "en": "Morfis Almanac",
+   "koStatus": "wiki-temp",
+   "slug": "morfis-almanac",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/morfis-almanac/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Morfis Almanac",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=morfis-almanac",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 1500,
+    "icon": "assets/gifts/morfis-almanac.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/morfis-almanac.webp?h=8de42171",
+    "locations": [
+     "Dagsion",
+     "Port of Pandora"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "소박한 홍소",
+   "ko": "소박한 홍소",
+   "en": "Rustic Ghosh",
+   "koStatus": "wiki",
+   "slug": "rustic-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/rustic-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Rustic Ghosh",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=rustic-ghosh",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fabio/",
+    "cost": 100,
+    "icon": "assets/gifts/rustic-ghosh.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/rustic-ghosh.webp?h=bcb84efc",
+    "locations": [
+     "Daimon",
+     "Ribeira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "부드러운 가룸",
+   "ko": "부드러운 가룸",
+   "en": "Smooth Garum",
+   "koStatus": "wiki-temp",
+   "slug": "smooth-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/smooth-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Smooth Garum",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=smooth-garum",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 100,
+    "icon": "assets/gifts/smooth-garum.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/smooth-garum.webp?h=6f0018a4",
+    "locations": [
+     "Raivo Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "농후한 가룸",
+   "ko": "농후한 가룸",
+   "en": "Concentrated Garum",
+   "koStatus": "wiki",
+   "slug": "concentrated-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/concentrated-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Concentrated Garum",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=concentrated-garum",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 150,
+    "icon": "assets/gifts/concentrated-garum.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/concentrated-garum.webp?h=f4795f9c",
+    "locations": [
+     "Port of Pandora"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "환상의 솔로몬 테프",
+   "ko": "환상의 솔로몬 테프",
+   "en": "Solomon Coffee",
+   "koStatus": "wiki",
+   "slug": "solomon-coffee",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/solomon-coffee/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Solomon Coffee",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=solomon-coffee",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 2000,
+    "icon": "assets/gifts/solomon-coffee.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/solomon-coffee.webp?h=549c2e24",
+    "locations": [
+     "Dagsion",
+     "Shama Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "작고 흰 꽃 그림",
+   "ko": "작고 흰 꽃 그림",
+   "en": "Flower Painting",
+   "koStatus": "wiki",
+   "slug": "flower-painting",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/flower-painting/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Flower Painting",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=flower-painting",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": null,
+    "icon": "assets/gifts/flower-painting.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/flower-painting.webp?h=dd7d4e1f",
+    "locations": [
+     "Stoppered Shrine"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "활 손질 도구",
+   "ko": "활 손질 도구",
+   "en": "Bow Repair Kit",
+   "koStatus": "wiki-temp",
+   "slug": "bow-repair-kit",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/bow-repair-kit/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Bow Repair Kit",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=bow-repair-kit",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/inyoni/",
+    "cost": 300,
+    "icon": "assets/gifts/bow-repair-kit.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/bow-repair-kit.webp?h=fc4aa83e",
+    "locations": [
+     "Zoste"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "동방의 연애 이야기",
+   "ko": "동방의 연애 이야기",
+   "en": "Eastern Love Story",
+   "koStatus": "wiki-temp",
+   "slug": "eastern-love-story",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "동방 연애담"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/eastern-love-story/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625925",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Eastern Love Story",
+    "aliases": [
+     "동방 연애담"
+    ]
+   },
+   "gift": {
+    "reaction": "매우 좋아함",
+    "url": "https://yuphastemple.com/?item=eastern-love-story",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fianna/",
+    "cost": 300,
+    "icon": "assets/gifts/eastern-love-story.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/eastern-love-story.webp?h=c1acd44d",
+    "locations": [
+     "Dagsion"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "자멜의 젖",
+   "ko": "자멜의 젖",
+   "en": "Jamel Milk",
+   "koStatus": "wiki",
+   "slug": "jamel-milk",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/jamel-milk/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Jamel Milk",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=jamel-milk",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 50,
+    "icon": "assets/gifts/jamel-milk.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/jamel-milk.webp?h=b70b0b4d",
+    "locations": [
+     "Dagsion",
+     "Daimon",
+     "Osiris",
+     "Twalinn"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "연한 세르비",
+   "ko": "연한 세르비",
+   "en": "Weak Cervi",
+   "koStatus": "wiki",
+   "slug": "weak-cervi",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/weak-cervi/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Weak Cervi",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=weak-cervi",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 50,
+    "icon": "assets/gifts/weak-cervi.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/weak-cervi.webp?h=f421f676",
+    "locations": [
+     "Dagsion",
+     "Kassite",
+     "Orens",
+     "Raivo Port"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "야크의 젖",
+   "ko": "야크의 젖",
+   "en": "Yarc Milk",
+   "koStatus": "wiki",
+   "slug": "yarc-milk",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/yarc-milk/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Yarc Milk",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=yarc-milk",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/peter/",
+    "cost": 50,
+    "icon": "assets/gifts/yarc-milk.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/yarc-milk.webp?h=2c1f2117",
+    "locations": [
+     "Dagsion",
+     "Ribeira"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "알뿌리 식초 절임",
+   "ko": "알뿌리 식초 절임",
+   "en": "Pickled Bulbs",
+   "koStatus": "wiki",
+   "slug": "pickled-bulbs",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pickled-bulbs/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Pickled Bulbs",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=pickled-bulbs",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tialla/",
+    "cost": 100,
+    "icon": "assets/gifts/pickled-bulbs.webp",
+    "imageSource": "https://yuphastemple.com/images/map-items/pickled-bulbs.webp?h=73e5eb41",
+    "locations": [
+     "Aguiño"
+    ],
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "예쁜 장식용 화살",
+   "ko": "예쁜 장식용 화살",
+   "en": "Decorative Arrows",
+   "koStatus": "wiki",
+   "slug": "decorative-arrows",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/decorative-arrows/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Decorative Arrows",
+    "aliases": []
+   }
+  },
+  {
+   "id": "흑단제 보드게임",
+   "ko": "흑단제 보드게임",
+   "en": "Ebony Game Board",
+   "koStatus": "wiki",
+   "slug": "ebony-game-board",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ebony-game-board/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Ebony Game Board",
+    "aliases": []
+   }
+  },
+  {
+   "id": "방패들의 초상화",
+   "ko": "방패들의 초상화",
+   "en": "Shield Portrait",
+   "koStatus": "wiki",
+   "slug": "shield-portrait",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/shield-portrait/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Shield Portrait",
+    "aliases": []
+   }
+  },
+  {
+   "id": "페가수스 풍경화",
+   "ko": "페가수스 풍경화",
+   "en": "Pegasus Panorama",
+   "koStatus": "wiki-temp",
+   "slug": "pegasus-panorama",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pegasus-panorama/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Pegasus Panorama",
+    "aliases": []
+   }
+  },
+  {
+   "id": "약초 요리 대백과",
+   "ko": "약초 요리 대백과",
+   "en": "Herbal Recipe Guide",
+   "koStatus": "wiki",
+   "slug": "herbal-recipe-guide",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/herbal-recipe-guide/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Herbal Recipe Guide",
+    "aliases": []
+   }
+  },
+  {
+   "id": "가정 요리책",
+   "ko": "가정 요리책",
+   "en": "Home-Recipe Book",
+   "koStatus": "wiki-temp",
+   "slug": "home-recipe-book",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/home-recipe-book/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Home-Recipe Book",
+    "aliases": []
+   }
+  },
+  {
+   "id": "단테 작품집",
+   "ko": "단테 작품집",
+   "en": "The Works of Dante",
+   "koStatus": "wiki-temp",
+   "slug": "the-works-of-dante",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/the-works-of-dante/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "The Works of Dante",
+    "aliases": []
+   }
+  },
+  {
+   "id": "튼튼한 배낭",
+   "ko": "튼튼한 배낭",
+   "en": "Sturdy Rucksack",
+   "koStatus": "wiki",
+   "slug": "sturdy-rucksack",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sturdy-rucksack/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Sturdy Rucksack",
+    "aliases": []
+   }
+  },
+  {
+   "id": "단련용 돌기둥",
+   "ko": "단련용 돌기둥",
+   "en": "Training Pillar",
+   "koStatus": "wiki-temp",
+   "slug": "training-pillar",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/training-pillar/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Training Pillar",
+    "aliases": []
+   }
+  },
+  {
+   "id": "정령 보드게임",
+   "ko": "정령 보드게임",
+   "en": "Spirit Board Game",
+   "koStatus": "wiki-temp",
+   "slug": "spirit-board-game",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spirit-board-game/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Spirit Board Game",
+    "aliases": []
+   }
+  },
+  {
+   "id": "날카로운 조각도",
+   "ko": "날카로운 조각도",
+   "en": "Crafting Knives",
+   "koStatus": "wiki",
+   "slug": "crafting-knives",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/crafting-knives/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Crafting Knives",
+    "aliases": []
+   }
+  },
+  {
+   "id": "날카로운 소형 단검",
+   "ko": "날카로운 소형 단검",
+   "en": "Sharp Dagger",
+   "koStatus": "wiki-temp",
+   "slug": "sharp-dagger",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sharp-dagger/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Sharp Dagger",
+    "aliases": []
+   }
+  },
+  {
+   "id": "이국의 두꺼운 책",
+   "ko": "이국의 두꺼운 책",
+   "en": "Thick Foreign Tome",
+   "koStatus": "wiki-temp",
+   "slug": "thick-foreign-tome",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/thick-foreign-tome/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Thick Foreign Tome",
+    "aliases": []
+   }
+  },
+  {
+   "id": "무술 훈련용 추",
+   "ko": "무술 훈련용 추",
+   "en": "Training Weights",
+   "koStatus": "wiki-temp",
+   "slug": "training-weights",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/training-weights/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Training Weights",
+    "aliases": []
+   }
+  },
+  {
+   "id": "진홍색 황소 조각상",
+   "ko": "진홍색 황소 조각상",
+   "en": "Crimson Bull Figure",
+   "koStatus": "wiki-temp",
+   "slug": "crimson-bull-figure",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/crimson-bull-figure/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Crimson Bull Figure",
+    "aliases": []
+   }
+  },
+  {
+   "id": "비취색 표범 조각상",
+   "ko": "비취색 표범 조각상",
+   "en": "Jade Panther Figure",
+   "koStatus": "wiki-temp",
+   "slug": "jade-panther-figure",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/jade-panther-figure/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Jade Panther Figure",
+    "aliases": []
+   }
+  },
+  {
+   "id": "포드라 홍차",
+   "ko": "포드라 홍차",
+   "en": "Fódlan Tea",
+   "koStatus": "wiki",
+   "slug": "fodlan-tea",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/fodlan-tea/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Fodlan Tea",
+    "aliases": []
+   }
+  },
+  {
+   "id": "모르피스 홍차",
+   "ko": "모르피스 홍차",
+   "en": "Morfis Tea",
+   "koStatus": "wiki-temp",
+   "slug": "morfis-tea",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/morfis-tea/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Morfis Tea",
+    "aliases": []
+   }
+  },
+  {
+   "id": "전략 원고",
+   "ko": "전략 원고",
+   "en": "Strategy Manuscript",
+   "koStatus": "wiki-temp",
+   "slug": "strategy-manuscript",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "군략서 사본"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/strategy-manuscript/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625904",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Strategy Manuscript",
+    "aliases": [
+     "군략서 사본"
+    ]
+   }
+  },
+  {
+   "id": "백약의 물방울",
+   "ko": "백약의 물방울",
+   "en": "Special “Medicine”",
+   "koStatus": "wiki",
+   "slug": "special-medicine",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "특제 「약」"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/special-medicine/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625998",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Special “Medicine”",
+    "aliases": [
+     "특제 「약」"
+    ]
+   }
+  },
+  {
+   "id": "비취 홍소",
+   "ko": "비취 홍소",
+   "en": "Jade Ghosh",
+   "koStatus": "wiki",
+   "slug": "jade-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/jade-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Jade Ghosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "남방 홍소",
+   "ko": "남방 홍소",
+   "en": "Southern Ghosh",
+   "koStatus": "wiki",
+   "slug": "southern-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/southern-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Southern Ghosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "생선 눈알",
+   "ko": "생선 눈알",
+   "en": "Huge Fish Eyeball",
+   "koStatus": "wiki",
+   "slug": "huge-fish-eyeball",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/huge-fish-eyeball/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Huge Fish Eyeball",
+    "aliases": []
+   }
+  },
+  {
+   "id": "향긋한 창소",
+   "ko": "향긋한 창소",
+   "en": "Aromatic Shosh",
+   "koStatus": "wiki",
+   "slug": "aromatic-shosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/aromatic-shosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Aromatic Shosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "비밀의 홍소",
+   "ko": "비밀의 홍소",
+   "en": "Secret Ghosh",
+   "koStatus": "wiki",
+   "slug": "secret-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/secret-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Secret Ghosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "창공의 창소",
+   "ko": "창공의 창소",
+   "en": "Blue Shosh",
+   "koStatus": "wiki",
+   "slug": "blue-shosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/blue-shosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Blue Shosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "태양의 홍소",
+   "ko": "태양의 홍소",
+   "en": "Sun Ghosh",
+   "koStatus": "wiki",
+   "slug": "sun-ghosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sun-ghosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Sun Ghosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "농후 조미료",
+   "ko": "농후 조미료",
+   "en": "Strong Seasonings",
+   "koStatus": "wiki",
+   "slug": "strong-seasonings",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/strong-seasonings/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Strong Seasonings",
+    "aliases": []
+   }
+  },
+  {
+   "id": "파란 장미 꽃다발",
+   "ko": "파란 장미 꽃다발",
+   "en": "Blue-Rose Bouquet",
+   "koStatus": "wiki",
+   "slug": "blue-rose-bouquet",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/blue-rose-bouquet/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625982",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Blue-Rose Bouquet",
+    "aliases": []
+   }
+  },
+  {
+   "id": "햇창소",
+   "ko": "햇창소",
+   "en": "Young Shosh",
+   "koStatus": "wiki",
+   "slug": "young-shosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/young-shosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Young Shosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "숙성 창소",
+   "ko": "숙성 창소",
+   "en": "Mature Shosh",
+   "koStatus": "wiki",
+   "slug": "mature-shosh",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mature-shosh/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Mature Shosh",
+    "aliases": []
+   }
+  },
+  {
+   "id": "훈련 팔찌",
+   "ko": "훈련 팔찌",
+   "en": "Training Bracelet",
+   "koStatus": "wiki-temp",
+   "slug": "training-bracelet",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/training-bracelet/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Training Bracelet",
+    "aliases": []
+   }
+  },
+  {
+   "id": "한 쌍의 회칼",
+   "ko": "한 쌍의 회칼",
+   "en": "Dual Fish Knives",
+   "koStatus": "wiki",
+   "slug": "dual-fish-knives",
+   "kind": "gift",
+   "linkVerified": true,
+   "aliases": [
+    "두 자루 생선칼"
+   ],
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/dual-fish-knives/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625389",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Dual Fish Knives",
+    "aliases": [
+     "두 자루 생선칼"
+    ]
+   }
+  },
+  {
+   "id": "채소 병절임",
+   "ko": "채소 병절임",
+   "en": "Pickled Vegetables",
+   "koStatus": "wiki-temp",
+   "slug": "pickled-vegetables",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pickled-vegetables/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Pickled Vegetables",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=pickled-vegetables",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/sofia/",
+    "cost": 100,
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "화분 채소",
+   "ko": "화분 채소",
+   "en": "Potted Vegetables",
+   "koStatus": "wiki-temp",
+   "slug": "potted-vegetables",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/potted-vegetables/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Potted Vegetables",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=potted-vegetables",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 200,
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "알렉토 가룸",
+   "ko": "알렉토 가룸",
+   "en": "Alecto Garum",
+   "koStatus": "wiki-temp",
+   "slug": "alecto-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/alecto-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625945",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Alecto Garum",
+    "aliases": []
+   }
+  },
+  {
+   "id": "니자산 가룸",
+   "ko": "니자산 가룸",
+   "en": "Niiza Garum",
+   "koStatus": "wiki",
+   "slug": "niiza-garum",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/niiza-garum/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Niiza Garum",
+    "aliases": []
+   }
+  },
+  {
+   "id": "야외용 조리 도구",
+   "ko": "야외용 조리 도구",
+   "en": "Outdoor Cooking Set",
+   "koStatus": "wiki",
+   "slug": "outdoor-cooking-set",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/outdoor-cooking-set/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Outdoor Cooking Set",
+    "aliases": []
+   }
+  },
+  {
+   "id": "투기장 이야기 사본",
+   "ko": "투기장 이야기 사본",
+   "en": "Tales of the Arena",
+   "koStatus": "wiki-temp",
+   "slug": "tales-of-the-arena",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tales-of-the-arena/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Tales of the Arena",
+    "aliases": []
+   }
+  },
+  {
+   "id": "간단한 마술 도구",
+   "ko": "간단한 마술 도구",
+   "en": "Magic-Trick Set",
+   "koStatus": "wiki",
+   "slug": "magic-trick-set",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/magic-trick-set/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Magic-Trick Set",
+    "aliases": []
+   }
+  },
+  {
+   "id": "서민 요모조모",
+   "ko": "서민 요모조모",
+   "en": "Everyday Scenes",
+   "koStatus": "wiki",
+   "slug": "everyday-scenes",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/everyday-scenes/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Everyday Scenes",
+    "aliases": []
+   }
+  },
+  {
+   "id": "살라미스 과자",
+   "ko": "살라미스 과자",
+   "en": "Saraminian Sweets",
+   "koStatus": "wiki",
+   "slug": "saraminian-sweets",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/saraminian-sweets/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Saraminian Sweets",
+    "aliases": []
+   },
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=saraminian-sweets",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/halvin/",
+    "cost": 100,
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "긴지 세르비",
+   "ko": "긴지 세르비",
+   "en": "Ginji Cervi",
+   "koStatus": "wiki-temp",
+   "slug": "ginji-cervi",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/ginji-cervi/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Ginji Cervi",
+    "aliases": []
+   }
+  },
+  {
+   "id": "순백의 세르비",
+   "ko": "순백의 세르비",
+   "en": "Pure-White Cervi",
+   "koStatus": "wiki-temp",
+   "slug": "pure-white-cervi",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/pure-white-cervi/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Pure-White Cervi",
+    "aliases": []
+   }
+  },
+  {
+   "id": "모조 무공 훈장",
+   "ko": "모조 무공 훈장",
+   "en": "Imitation Medal",
+   "koStatus": "wiki-temp",
+   "slug": "imitation-medal",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/imitation-medal/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Imitation Medal",
+    "aliases": []
+   }
+  },
+  {
+   "id": "동양식 귀걸이",
+   "ko": "동양식 귀걸이",
+   "en": "Eastern Earrings",
+   "koStatus": "wiki",
+   "slug": "eastern-earrings",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/eastern-earrings/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625989",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Eastern Earrings",
+    "aliases": []
+   }
+  },
+  {
+   "id": "화려한 팔찌",
+   "ko": "화려한 팔찌",
+   "en": "Gaudy Bangle",
+   "koStatus": "wiki-temp",
+   "slug": "gaudy-bangle",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/gaudy-bangle/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Gaudy Bangle",
+    "aliases": []
+   }
+  },
+  {
+   "id": "피부 연고",
+   "ko": "피부 연고",
+   "en": "Skin Balm",
+   "koStatus": "wiki-temp",
+   "slug": "skin-balm",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/skin-balm/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Skin Balm",
+    "aliases": []
+   }
+  },
+  {
+   "id": "화려한 보석 반지",
+   "ko": "화려한 보석 반지",
+   "en": "Exquisite Ring",
+   "koStatus": "wiki",
+   "slug": "exquisite-ring",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/exquisite-ring/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Exquisite Ring",
+    "aliases": []
+   }
+  },
+  {
+   "id": "실용적인 재봉 도구",
+   "ko": "실용적인 재봉 도구",
+   "en": "Full Sewing Kit",
+   "koStatus": "wiki",
+   "slug": "full-sewing-kit",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/full-sewing-kit/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Full Sewing Kit",
+    "aliases": []
+   }
+  },
+  {
+   "id": "주홍빛 머리장식",
+   "ko": "주홍빛 머리장식",
+   "en": "Red Hair Clip",
+   "koStatus": "wiki-temp",
+   "slug": "red-hair-clip",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/red-hair-clip/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-2.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613654/b7fabb107c3e56c7ec58c54eeb905dca.png/show",
+    "english": "Red Hair Clip",
+    "aliases": []
+   }
+  },
+  {
+   "id": "시골 요리 모음집",
+   "ko": "시골 요리 모음집",
+   "en": "Village Recipes",
+   "koStatus": "wiki",
+   "slug": "village-recipes",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/village-recipes/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Village Recipes",
+    "aliases": []
+   }
+  },
+  {
+   "id": "진홍빛 장미 꽃다발",
+   "ko": "진홍빛 장미 꽃다발",
+   "en": "Red-Rose Bouquet",
+   "koStatus": "wiki-temp",
+   "slug": "red-rose-bouquet",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/red-rose-bouquet/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Red-Rose Bouquet",
+    "aliases": []
+   }
+  },
+  {
+   "id": "진한 세르비",
+   "ko": "진한 세르비",
+   "en": "Strong Cervi",
+   "koStatus": "wiki",
+   "slug": "strong-cervi",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/strong-cervi/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Strong Cervi",
+    "aliases": []
+   }
+  },
+  {
+   "id": "숙성 건조 세르비",
+   "ko": "숙성 건조 세르비",
+   "en": "Mature Dried Cervi",
+   "koStatus": "wiki-temp",
+   "slug": "mature-dried-cervi",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mature-dried-cervi/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Mature Dried Cervi",
+    "aliases": []
+   }
+  },
+  {
+   "id": "유연한 낚싯대",
+   "ko": "유연한 낚싯대",
+   "en": "Flexible Fishing Rod",
+   "koStatus": "wiki",
+   "slug": "flexible-fishing-rod",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/flexible-fishing-rod/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png",
+   "game8": {
+    "file": "assets/gifts/gift-1.png",
+    "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535",
+    "image": "https://img.game8.co/4613653/8eab8b1c6a62bf530f0e298327237b6c.png/show",
+    "english": "Flexible Fishing Rod",
+    "aliases": []
+   }
+  },
+  {
+   "id": "짐승고기와 모래벌레 진미",
+   "ko": "짐승고기와 모래벌레 진미",
+   "en": "Meaty Delicacy",
+   "koStatus": "wiki-temp",
+   "slug": "meaty-delicacy",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/meaty-delicacy/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_uncommon-v2.png",
+   "gift": {
+    "reaction": "좋아함",
+    "url": "https://yuphastemple.com/?item=meaty-delicacy",
+    "koreanSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/goliath/",
+    "cost": 100,
+    "priceSource": "https://yuphastemple.com/data/locations.json"
+   }
+  },
+  {
+   "id": "요란한 팔찌",
+   "ko": "요란한 팔찌",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "꿀 우유",
+   "ko": "꿀 우유",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "관절 보호 장갑",
+   "ko": "관절 보호 장갑",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "꿀 구운 과자",
+   "ko": "꿀 구운 과자",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "오거스 커피",
+   "ko": "오거스 커피",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "낚싯바늘",
+   "ko": "낚싯바늘",
+   "en": null,
+   "koStatus": "unverified",
+   "slug": null,
+   "kind": "gift",
+   "linkVerified": false
+  },
+  {
+   "id": "리저브",
+   "ko": "리저브",
+   "en": "Fortify",
+   "koStatus": "wiki",
+   "slug": "fortify",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-fortify/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "레스트",
+   "ko": "레스트",
+   "en": "Restore",
+   "koStatus": "wiki",
+   "slug": "restore",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-restore/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "리커버",
+   "ko": "리커버",
+   "en": "Recover",
+   "koStatus": "wiki",
+   "slug": "recover",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-recover/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "라이브",
+   "ko": "라이브",
+   "en": "Heal",
+   "koStatus": "wiki",
+   "slug": "heal",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-heal/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "라이아",
+   "ko": "라이아",
+   "en": "Laia",
+   "koStatus": "wiki",
+   "slug": "laia",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-laia/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "리제네라",
+   "ko": "리제네라",
+   "en": "Regenera",
+   "koStatus": "wiki",
+   "slug": "regenera",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-regenera/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "레스키아",
+   "ko": "레스키아",
+   "en": "Resquia",
+   "koStatus": "wiki",
+   "slug": "resquia",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-resquia/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "프리즈",
+   "ko": "프리즈",
+   "en": "Freeze",
+   "koStatus": "wiki",
+   "slug": "freeze",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-freeze/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "버서크",
+   "ko": "버서크",
+   "en": "Berserk",
+   "koStatus": "wiki",
+   "slug": "berserk",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-berserk/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "이머지스",
+   "ko": "이머지스",
+   "en": "Emergis",
+   "koStatus": "wiki",
+   "slug": "emergis",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-emergis/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "매직 실드",
+   "ko": "매직 실드",
+   "en": "Ward",
+   "koStatus": "wiki",
+   "slug": "ward",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-ward/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "배리어",
+   "ko": "배리어",
+   "en": "Barrier",
+   "koStatus": "wiki",
+   "slug": "barrier",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-barrier/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "토치",
+   "ko": "토치",
+   "en": "Torch",
+   "koStatus": "wiki",
+   "slug": "torch",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-torch/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "스타라이트",
+   "ko": "스타라이트",
+   "en": "Starlight",
+   "koStatus": "wiki",
+   "slug": "starlight",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-starlight/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "오라",
+   "ko": "오라",
+   "en": "Aura",
+   "koStatus": "wiki",
+   "slug": "aura",
+   "kind": "spell",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/spell-aura/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/white_magic.webp"
+  },
+  {
+   "id": "크레르 의뢰 강화창",
+   "ko": "크레르 의뢰 강화창",
+   "en": "Shining Spear",
+   "koStatus": "unverified",
+   "slug": "shining-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/shining-spear/",
+    "wikiKo": "소렐의 휘창"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp"
+  },
+  {
+   "id": "카이 9장 지급창",
+   "ko": "카이 9장 지급창",
+   "en": "Star Spear",
+   "koStatus": "unverified",
+   "slug": "star-spear",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/star-spear/",
+    "wikiKo": "아우로라의 성창"
+   },
+   "yuphasIcon": "/yuphas/icons/items/spear.webp"
+  },
+  {
+   "id": "아스완 지참 활",
+   "ko": "아스완 지참 활",
+   "en": "Idah's Bow",
+   "koStatus": "unverified",
+   "slug": "idahs-bow",
+   "kind": "weapon",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/idahs-bow/",
+    "wikiKo": "이데아의 활"
+   },
+   "yuphasIcon": "/yuphas/icons/items/bow.webp"
+  },
+  {
+   "id": "무료 식사권",
+   "ko": "무료 식사권",
+   "en": "Meal Voucher",
+   "koStatus": "wiki",
+   "slug": "meal-voucher",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/meal-voucher/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png"
+  },
+  {
+   "id": "여기사와 구혼자",
+   "ko": "여기사와 구혼자",
+   "en": "The Knight's Suitors",
+   "koStatus": "wiki-temp",
+   "slug": "the-knights-suitors",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/the-knight-s-suitors/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png"
+  },
+  {
+   "id": "상인 안내서",
+   "ko": "상인 안내서",
+   "en": "Trader's Handbook",
+   "koStatus": "wiki-temp",
+   "slug": "traders-handbook",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/trader-s-handbook/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png"
+  },
+  {
+   "id": "검은 꼬리 깃털",
+   "ko": "검은 꼬리 깃털",
+   "en": "Black Tail Feathers",
+   "koStatus": "wiki-temp",
+   "slug": "black-tail-feathers",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/black-tail-feathers/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png"
+  },
+  {
+   "id": "간식 상자",
+   "ko": "간식 상자",
+   "en": "Box of Treats",
+   "koStatus": "wiki-temp",
+   "slug": "box-of-treats",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/box-of-treats/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png"
+  },
+  {
+   "id": "고급 팔괘 점술 도구",
+   "ko": "고급 팔괘 점술 도구",
+   "en": "Divination Bagua",
+   "koStatus": "wiki-temp",
+   "slug": "divination-bagua",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/divination-bagua/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png"
+  },
+  {
+   "id": "비우엘라 관리 도구",
+   "ko": "비우엘라 관리 도구",
+   "en": "Vihuela-Care Tools",
+   "koStatus": "wiki-temp",
+   "slug": "vihuela-care-tools",
+   "kind": "gift",
+   "linkVerified": true,
+   "source": {
+    "koSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/vihuela-care-tools/"
+   },
+   "yuphasIcon": "/yuphas/icons/items/gift_rare-v2.png"
+  },
+  {
+   "id": "Salt-Crusted Ham",
+   "ko": null,
+   "en": "Salt-Crusted Ham",
+   "koStatus": "unverified",
+   "slug": "salt-crusted-ham",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Fish-Sauce Soup",
+   "ko": null,
+   "en": "Fish-Sauce Soup",
+   "koStatus": "unverified",
+   "slug": "fish-sauce-soup",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Goat Roast",
+   "ko": null,
+   "en": "Goat Roast",
+   "koStatus": "unverified",
+   "slug": "goat-roast",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Garlic-Seared Scallops",
+   "ko": null,
+   "en": "Garlic-Seared Scallops",
+   "koStatus": "unverified",
+   "slug": "garlic-seared-scallops",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Sand Boar and Beans",
+   "ko": null,
+   "en": "Sand Boar and Beans",
+   "koStatus": "unverified",
+   "slug": "sand-boar-and-beans",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Cheese-Coated Crayfish",
+   "ko": null,
+   "en": "Cheese-Coated Crayfish",
+   "koStatus": "unverified",
+   "slug": "cheese-coated-crayfish",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Charred Fish Grill",
+   "ko": null,
+   "en": "Charred Fish Grill",
+   "koStatus": "unverified",
+   "slug": "charred-fish-grill",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Eastern Board Game",
+   "ko": null,
+   "en": "Eastern Board Game",
+   "koStatus": "unverified",
+   "slug": "eastern-board-game",
+   "kind": "gift",
+   "linkVerified": true,
+   "yuphasIcon": "/yuphas/icons/items/gift_common-v2.png"
+  },
+  {
+   "id": "Honey-Poached Pear",
+   "ko": null,
+   "en": "Honey-Poached Pear",
+   "koStatus": "unverified",
+   "slug": "honey-poached-pear",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Pumpkin Soup",
+   "ko": null,
+   "en": "Pumpkin Soup",
+   "koStatus": "unverified",
+   "slug": "pumpkin-soup",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Sweet-and-Sour Stick Bugs",
+   "ko": null,
+   "en": "Sweet-and-Sour Stick Bugs",
+   "koStatus": "unverified",
+   "slug": "sweet-and-sour-stick-bugs",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Coffee-Berry Paste",
+   "ko": null,
+   "en": "Coffee-Berry Paste",
+   "koStatus": "unverified",
+   "slug": "coffee-berry-paste",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  },
+  {
+   "id": "Madazins",
+   "ko": null,
+   "en": "Madazins",
+   "koStatus": "unverified",
+   "slug": "madazins",
+   "kind": "meal",
+   "linkVerified": true,
+   "yuphasIcon": null
+  }
+ ]
+}

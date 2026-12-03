@@ -1,0 +1,267 @@
+{
+ "note": "기능(숙련) 사전. id는 yuphastemple 숙련 id(육성 기록 skills의 열쇠). 순서는 병종 그림 순서. koStatus local = 우리 공략에서 쓰는 이름(등급 기록 없음).",
+ "skills": [
+  {
+   "id": "sword",
+   "ko": "검술",
+   "en": "Sword",
+   "koStatus": "local",
+   "short": "검",
+   "icon": "assets/skills/sword.webp",
+   "game8": {
+    "slug": "sword",
+    "ja": "剣術",
+    "url": "https://img.game8.jp/13007558/bf55166f377706442f37e7f6eb9884de.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/sword.png",
+    "boon": "/yuphas/icons/skills/sword_boon.png",
+    "bane": "/yuphas/icons/skills/sword_bane.png"
+   },
+   "training": [
+    "보병",
+    "전투병"
+   ]
+  },
+  {
+   "id": "spear",
+   "ko": "창술",
+   "en": "Spear",
+   "koStatus": "local",
+   "short": "창",
+   "icon": "assets/skills/lance.webp",
+   "game8": {
+    "slug": "lance",
+    "ja": "槍術",
+    "url": "https://img.game8.jp/13007571/330e102868c6f2fd15a546b53fc83f61.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/spear.png",
+    "boon": "/yuphas/icons/skills/spear_boon.png",
+    "bane": "/yuphas/icons/skills/spear_bane.png"
+   },
+   "training": [
+    "중갑병",
+    "기마·비행"
+   ]
+  },
+  {
+   "id": "axe",
+   "ko": "도끼술",
+   "en": "Axe",
+   "koStatus": "local",
+   "short": "도끼",
+   "icon": "assets/skills/axe.webp",
+   "game8": {
+    "slug": "axe",
+    "ja": "斧術",
+    "url": "https://img.game8.jp/13007559/0c13519e0ccd3e7d2ffc02a9765d3e30.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/axe.png",
+    "boon": "/yuphas/icons/skills/axe_boon.png",
+    "bane": "/yuphas/icons/skills/axe_bane.png"
+   },
+   "training": [
+    "전투병",
+    "중갑병"
+   ]
+  },
+  {
+   "id": "bow",
+   "ko": "궁술",
+   "en": "Bow",
+   "koStatus": "local",
+   "short": "활",
+   "icon": "assets/skills/bow.webp",
+   "game8": {
+    "slug": "bow",
+    "ja": "弓術",
+    "url": "https://img.game8.jp/13007573/61bf6411c768e5f4cd880a8ae86f4c03.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/bow.png",
+    "boon": "/yuphas/icons/skills/bow_boon.png",
+    "bane": "/yuphas/icons/skills/bow_bane.png"
+   },
+   "training": [
+    "보병"
+   ]
+  },
+  {
+   "id": "gauntlet",
+   "ko": "격투술",
+   "en": "Gauntlet",
+   "koStatus": "local",
+   "short": "격투",
+   "icon": "assets/skills/brawl.webp",
+   "game8": {
+    "slug": "brawl",
+    "ja": "格闘術",
+    "url": "https://img.game8.jp/13007564/9ad582168654a05a01d6057ec16b7f44.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/gauntlet.png",
+    "boon": "/yuphas/icons/skills/gauntlet_boon.png",
+    "bane": "/yuphas/icons/skills/gauntlet_bane.png"
+   },
+   "training": [
+    "전투병"
+   ]
+  },
+  {
+   "id": "black_magic",
+   "ko": "흑마술",
+   "en": "Black Magic",
+   "koStatus": "local",
+   "icon": "assets/skills/black-magic.webp",
+   "game8": {
+    "slug": "black-magic",
+    "ja": "黒魔術",
+    "url": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/black_magic.png",
+    "boon": "/yuphas/icons/skills/black_magic_boon.png",
+    "bane": "/yuphas/icons/skills/black_magic_bane.png"
+   },
+   "training": [
+    "마법병"
+   ]
+  },
+  {
+   "id": "white_magic",
+   "ko": "백마술",
+   "en": "White Magic",
+   "koStatus": "local",
+   "icon": "assets/skills/white-magic.webp",
+   "game8": {
+    "slug": "white-magic",
+    "ja": "白魔術",
+    "url": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/white_magic.png",
+    "boon": "/yuphas/icons/skills/white_magic_boon.png",
+    "bane": "/yuphas/icons/skills/white_magic_bane.png"
+   },
+   "training": [
+    "마법병"
+   ]
+  },
+  {
+   "id": "authority",
+   "ko": "지휘술",
+   "en": "Authority",
+   "koStatus": "local",
+   "short": "지휘",
+   "icon": "assets/skills/authority.webp",
+   "game8": {
+    "slug": "authority",
+    "ja": "指揮術",
+    "url": "https://img.game8.jp/13007560/da4adc34b66a81196af5ef709ca57a76.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/authority.png",
+    "boon": "/yuphas/icons/skills/authority_boon.png",
+    "bane": "/yuphas/icons/skills/authority_bane.png"
+   },
+   "training": [
+    "중갑병",
+    "마법병",
+    "기마·비행"
+   ]
+  },
+  {
+   "id": "infantry",
+   "ko": "보병술",
+   "en": "Infantry",
+   "koStatus": "local",
+   "short": "보병",
+   "icon": "assets/skills/infantry.webp",
+   "game8": {
+    "slug": "infantry",
+    "ja": "歩兵術",
+    "url": "https://img.game8.jp/13007561/fe2292e7767093bcbfff785aaf19c91a.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/infantry.png",
+    "boon": "/yuphas/icons/skills/infantry_boon.png",
+    "bane": "/yuphas/icons/skills/infantry_bane.png",
+    "flat": "/yuphas/icons/skills/infantry-flat.png"
+   },
+   "training": [
+    "보병"
+   ]
+  },
+  {
+   "id": "armor",
+   "ko": "중갑술",
+   "en": "Armor",
+   "koStatus": "local",
+   "short": "중갑",
+   "aliases": [
+    "중장술"
+   ],
+   "icon": "assets/skills/armor.webp",
+   "game8": {
+    "slug": "armor",
+    "ja": "重装術",
+    "url": "https://img.game8.jp/13007565/34d7fdb8ab2274401fca9b636b45024e.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/armor.png",
+    "boon": "/yuphas/icons/skills/armor_boon.png",
+    "bane": "/yuphas/icons/skills/armor_bane.png",
+    "flat": "/yuphas/icons/skills/armor-flat.png"
+   },
+   "training": [
+    "중갑병"
+   ]
+  },
+  {
+   "id": "riding",
+   "ko": "기마술",
+   "en": "Riding",
+   "koStatus": "local",
+   "short": "기마",
+   "icon": "assets/skills/riding.webp",
+   "game8": {
+    "slug": "riding",
+    "ja": "馬術",
+    "url": "https://img.game8.jp/13007576/e53dde7df56033473d51ce206de8573d.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/riding.png",
+    "boon": "/yuphas/icons/skills/riding_boon.png",
+    "bane": "/yuphas/icons/skills/riding_bane.png",
+    "flat": "/yuphas/icons/skills/riding-flat.png"
+   },
+   "training": [
+    "기마·비행"
+   ]
+  },
+  {
+   "id": "flying",
+   "ko": "비행술",
+   "en": "Flying",
+   "koStatus": "local",
+   "short": "비행",
+   "icon": "assets/skills/flying.webp",
+   "game8": {
+    "slug": "flying",
+    "ja": "飛行術",
+    "url": "https://img.game8.jp/13007570/d891aa626349b8420803f977112d9806.webp/show"
+   },
+   "yuphasIcons": {
+    "plain": "/yuphas/icons/skills/flying.png",
+    "boon": "/yuphas/icons/skills/flying_boon.png",
+    "bane": "/yuphas/icons/skills/flying_bane.png",
+    "flat": "/yuphas/icons/skills/flying-flat.png"
+   },
+   "training": [
+    "기마·비행"
+   ]
+  }
+ ]
+}

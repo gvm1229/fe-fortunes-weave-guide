@@ -1,6 +1,7 @@
 import { json, type Tree } from './content';
 import { examFor, charioteerGoal, charioteerPart2Goal, type Exam } from './character-data';
-import manifest from '@/assets/classes/manifest.json';
+import { perCanon } from './canon/load';
+import { classManifestFile } from './canon/legacy';
 import { yuphasProfile, type YuphasProfile } from './yuphas-profile';
 export type Scenario={id:string;title:string;description:string;swaps:Record<string,string>};
 export type TeamUnit={name:string;role:string;class:string;classSlug:string;classTier:string;portrait:string;female:boolean;favorite?:boolean;reviewUrl:string;classReason:string;overviewReason:string;growthGoal:{via:string;skill:string;rank:string;unlock:string}|null;displayGroupRank:number;displayPriority:number;loss?:string;weapons:{label:string;icon:string}[];usableWeapons?:{label:string;icon:string}[];specialtyIcons:{skill:string;icon:string}[];signatureWeapons:{name:string;icon:string;rank:string;note:string}[];route?:string;exam?:Exam;yuphas?:YuphasProfile};
@@ -10,7 +11,8 @@ export type RouteSpell={id:string;name:string;rank:string;title:string};
 export type RouteUnit={name:string;portrait:string;reason:string;className:string;classTier:string;classSlug?:string;weapons:{skill:string;icon:string}[];white?:{allowed:boolean;title:string;spells:RouteSpell[];notes:string[]};goal:string[]};
 export type RoutePart={title:string;count:string;note:string;units:RouteUnit[]};
 export type RouteIntro={title:string;priority:string[];notes:string[]};
-const classes=manifest.classes as Record<string,{file:string;tier:string;slug?:string;weapons?:string[]}>;
+// 병종 그림·등급·무기: 정본 사전(content/canon/classes.json)에서 옛 그림 목록 모양으로(2026-12-04 1단계).
+const classMap=perCanon(c=>classManifestFile(c).classes as Record<string,{file:string;tier:string;slug?:string;weapons?:string[]}>);
 const skillIcon:Record<string,string>={'검술':'sword','창술':'lance','도끼술':'axe','궁술':'bow','격투술':'brawl','흑마술':'black-magic','백마술':'white-magic'};
 function text(n:Tree):string{return typeof n==='string'?n:n.children.map(text).join('');}
 function els(n:Tree):Exclude<Tree,string>[]{return typeof n==='string'?[]:n.children.filter((c):c is Exclude<Tree,string>=>typeof c!=='string');}
@@ -25,7 +27,7 @@ function routeUnit(li:Exclude<Tree,string>,route:string,part:string,cai:Record<s
   const classButton=find(body,e=>e.tag==='button'&&!!e.attrs['data-class-name']);
   let className=classButton?.attrs['data-class-name']||'',classTier=clean(text(find(body,e=>e.tag==='small')||'')),classSlug=classButton?.attrs['data-class-slug'];
   let weapons=findAll(find(body,e=>e.attrs['aria-label']==='병과 사용 가능 무기')||'',e=>e.tag==='span'&&els(e).some(i=>i.tag==='img')).map(s=>({skill:clean(text(s)).replace('백마법','백마술'),icon:els(s).find(i=>i.tag==='img')!.attrs.src}));
-  const override=route==='cai'?cai[name]?.[part]?.classes.at(-1):undefined;
+  const classes=classMap(),override=route==='cai'?cai[name]?.[part]?.classes.at(-1):undefined;
   if(override&&classes[override]){className=override;classTier=classes[override].tier;classSlug=classes[override].slug;weapons=(classes[override].weapons||[]).map(skill=>({skill,icon:`assets/skills/${skillIcon[skill]||'sword'}.webp`}));}
   const whiteNode=find(body,e=>!!e.attrs['data-white-person']);
   const white=whiteNode?{allowed:whiteNode.attrs['data-white-allowed']==='true',title:clean(text(find(whiteNode,e=>e.tag==='strong')||'')).replace('백마법','백마술'),spells:findAll(whiteNode,e=>e.tag==='button'&&!!e.attrs['data-spell-jump']).map(b=>({id:b.attrs['data-spell-jump'],name:clean(b.children.filter(c=>typeof c==='string').join('')),rank:clean(text(els(b).find(e=>e.tag==='b')||'')),title:b.attrs.title||''})),notes:findAll(whiteNode,e=>e.tag==='p'||e.tag==='small'||e.tag==='li').map(e=>clean(text(e)).replace('백마법','백마술')).filter(Boolean)}:undefined;

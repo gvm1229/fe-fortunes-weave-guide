@@ -188,6 +188,22 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
    - 생성 문장은 **두괄식 단답형, 명사형 종결**로 쓴다. 예: "울턴드 창술 A 확인", "기마술 D 준비(8장 종료 전)".
    - "~한다"(평서형)와 "~함"(음슴체)은 쓰지 않는다.
 
+## 1단계 결과 (2026-12-04)
+
+- 스냅숏을 먼저 넓혔다(1단계 바꾸기 전 코드로 만든 기준): `class-docs.txt`(병종 문서 58개를 루트×부 9개 화면과 팀 화면에서 열고 같은 글은 한 번만), `team.sheet-docs.txt`(팀 인물 창의 최종 병종 단추로 여는 문서), `class-pickers.txt`(인물 서랍의 병종 고르기 창, 인물 50명). 루트 화면 인물 서랍에는 문서를 여는 단추가 없다.
+- 새로 만든 것:
+  - `content/canon/skills.json`(12개, id = yuphastemple 숙련 id), `classes.json`(61개, id = yuphastemple `classId`), `characters.json`(62명, id = yuphas slug), `items.json`(281개, id = 지금 열쇠 그대로: 한국어 이름, 한국어가 없으면 영어 이름).
+  - `lib/canon/schema.ts`(zod), `refs.ts`(참조 문법, 계산 참조는 2단계 전까지 "아직 없음" 오류), `load.ts`(읽기), `legacy.ts`(정본 → 옛 파일 모양).
+  - `scripts/canon-check.mjs`: 관문 첫 단계. 모양·참조 id·그림 경로 대소문자(U84)·참조 문법 시험, 그리고 옛 파일 재생성 비교.
+- 재생성 비교(깊이 같음): 전부 = `class-details.json`, `people-display.json`, `assets/classes/manifest.json`, `yuphas-classes.json`, `assets/items/manifest.json`, `affordable-gifts.json`. 일부 = `yuphas-links.json`(물품·인물·병종), `yuphas-names.json`(인물·병종·물품·enOnly, usedIn 제외), `weekly-training.json`(훈련 종류), `character-copy.json`(인물 이름).
+- 정본을 읽게 바꾼 곳(서버 코드, 화면 글 스냅숏 같음): `lib/character-data.ts`(시험 조건·무기), `lib/content.ts`(초상화·비싼 선물·싼 선물), `lib/team.ts`·`lib/yuphas-profile.ts`(병종 그림), `lib/prep.ts`(얼굴), 두 화면 `page.tsx`(병종 표), `scripts/ids-check.mjs --live`(육성 기록 열쇠, 기능 열쇠 검사 더함).
+- 아직 옛 파일을 읽는 곳(옛 파일은 정본과 같게 유지):
+  - 브라우저 코드: `game-text.tsx`·`documents.tsx`·`source-markup.tsx`(그림 목록·인물 표), `class-picker.tsx`·`yuphas.tsx`·`build-editor.tsx`(`lib/yuphas-classes.ts`), `lib/portraits.ts`, `lib/yuphas.ts`(`yuphas-links.json`). 정본 파일을 통째로 가져오면 브라우저가 받는 양이 늘어서, 화면 자료를 만드는 `views.ts`가 생기는 2단계 뒤로 미룬다.
+  - 기능 표: `people.tsx`·`game-text.tsx`(브라우저), `lib/team.ts`의 무기 그림 표(없는 기능을 검 그림으로 대신하는 동작이 있어 그대로 바꾸면 같은 결과가 아님).
+  - 검사·생성 스크립트: `rules-check`·`verify-character-data`·`yuphas-links-check`·`builds-check`·`weekly-training-model`·`scripts/yuphas/*`.
+  - `checklist-display-names.json`은 정본에 넣지 않았다. 675개 중 yuphas 이름과 겹치는 것이 36개뿐이고 퀘스트·용어("Main Quest" 등)가 섞여 있으며 일회용 `scripts/yuphas/match.mjs`만 읽는다. 5단계(할 일)에서 쓰임을 보고 정한다.
+- 정한 것: 우리 자료의 오리할디아(`orichalda`)와 yuphastemple Orichaldia(`orichaldia`)는 같은 병종인지 미확인이라(P09) 정본에 따로 둔다. 기능은 12개다(계획의 13은 `중장술`을 따로 센 수로 보고 `armor`의 별칭으로 넣었다).
+
 ## 확인 못 한 것
 
 - 관문 단계별 실제 시간

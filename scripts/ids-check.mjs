@@ -78,7 +78,8 @@ async function live() {
   body.revision = raw.revision;
   const keys = Object.keys(body.checks || {}), on = keys.filter(k => body.checks[k] === true);
   for (const k of keys) if (!now.has(k)) problems.push(`체크 열쇠가 자료에 없음: ${k}=${body.checks[k]}`);
-  const yc = read('content/data/yuphas-classes.json'), slugs = new Set(Object.keys(yc.characters)), classes = new Set(yc.classes.map(c => c.slug));
+  // 육성 기록 열쇠는 정본 사전과 맞춘다(2026-12-04 1단계): 인물 id(yuphas slug)·병종 고르기 창 병종 id(classId)·기능 id(skills 열쇠).
+  const slugs = new Set(read('content/canon/characters.json').characters.map(c => c.id)), classes = new Set(read('content/canon/classes.json').classes.filter(c => c.pick).map(c => c.id)), skills = new Set(read('content/canon/skills.json').skills.map(s => s.id));
   let builds = 0;
   for (const [route, rows] of Object.entries(body.builds || {})) {
     if (!['theodora', 'leda', 'dietrich', 'cai', 'part3'].includes(route)) problems.push(`육성 기록 루트가 없음: ${route}`);
@@ -86,6 +87,7 @@ async function live() {
       builds++;
       if (!slugs.has(slug)) problems.push(`육성 기록 인물 slug가 자료에 없음: ${route}/${slug}`);
       if (b && b.classId !== undefined && !classes.has(b.classId)) problems.push(`육성 기록 병종이 자료에 없음: ${route}/${slug} classId=${b.classId}`);
+      for (const k of Object.keys(b?.skills || {})) if (!skills.has(k)) problems.push(`육성 기록 기능 열쇠가 자료에 없음: ${route}/${slug} skills.${k}`);
     }
   }
   const cat = read('content/data/boon-catalog.json'), boons = new Set(cat.boons.map(b => b.id)), gods = new Set(cat.gods.map(g => g.name));
