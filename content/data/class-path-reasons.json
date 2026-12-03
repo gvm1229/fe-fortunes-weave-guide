@@ -8932,7 +8932,7 @@
                 "성장",
                 "물리 전투"
               ],
-              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 융합으로 남는다.",
+              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 같은 루트 재완료로 쌓여 남는다.",
               "growthPoints": {
                 "힘": 20,
                 "HP": 20
@@ -8985,7 +8985,7 @@
                 "성장",
                 "물리 전투"
               ],
-              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 융합으로 남는다.",
+              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 같은 루트 재완료로 쌓여 남는다.",
               "growthPoints": {
                 "힘": 20,
                 "HP": 20
@@ -9894,7 +9894,10 @@
                 "탈것"
               ],
               "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 궁술이 저절로 오른다.",
-              "growthPoints": {},
+              "growthPoints": {
+                "기술": 15,
+                "수비": 10
+              },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
@@ -9944,7 +9947,10 @@
                 "탈것"
               ],
               "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 궁술이 저절로 오른다.",
-              "growthPoints": {},
+              "growthPoints": {
+                "기술": 15,
+                "수비": 10
+              },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
@@ -10126,7 +10132,7 @@
                 "성장",
                 "방어"
               ],
-              "reason": "수비 보완 성장판 · 회복 필요 전투는 가디언으로 교체 · 백마법 사용 불가",
+              "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 소피아·피아나·파비오",
               "growthPoints": {
                 "수비": 30,
                 "속도": -10
@@ -10162,7 +10168,7 @@
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
               "compact": {
-                "reason": "수비 보완 성장판 · 회복 필요 전투는 가디언으로 교체 · 백마법 사용 불가",
+                "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 소피아·피아나·파비오",
                 "exceptions": []
               }
             }
@@ -10178,7 +10184,7 @@
                 "성장",
                 "방어"
               ],
-              "reason": "수비 보완 성장판 · 회복 필요 전투는 가디언으로 교체 · 백마법 사용 불가",
+              "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 소피아·피아나·파비오",
               "growthPoints": {
                 "수비": 30,
                 "속도": -10
@@ -10214,7 +10220,7 @@
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
               "compact": {
-                "reason": "수비 보완 성장판 · 회복 필요 전투는 가디언으로 교체 · 백마법 사용 불가",
+                "reason": "수비 보완 성장판 · 백마법 사용 불가 · 회복은 소피아·피아나·파비오",
                 "exceptions": []
               }
             }
@@ -11881,6 +11887,53 @@
           "mode": "progression",
           "steps": [
             {
+              "class": "주술사",
+              "label": "합류 기준 · 유지 가능",
+              "purposes": [
+                "성장",
+                "마법·회복"
+              ],
+              "reason": "합류 병종. 창을 쓰지 않아 비행술 D·창술 C를 훈련해 천익병 시험을 준비한다.",
+              "growthPoints": {
+                "마력": 15,
+                "마방": 10
+              },
+              "movement": 4,
+              "masterPurpose": false,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "마도의 기본",
+                  "effect": "마력·마방 +1.",
+                  "originalName": "Magic Basics",
+                  "originalEffect": "Grants Mag/Res+1",
+                  "kind": "마스터 보상"
+                }
+              ],
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
+              "next": {
+                "phase": "1",
+                "class": "천익병",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "비행술 D",
+                "choice": "검술 C / 창술 C",
+                "recommendedLevel": "20",
+                "renown": "4",
+                "license": "중급 시험 증표",
+                "unlock": "–",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624038",
+                "optional": false,
+                "tier": "중급직"
+              },
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624050",
+              "compact": {
+                "reason": "합류 병종",
+                "exceptions": []
+              }
+            },
+            {
               "class": "천익병",
               "label": "첫 전직 · 시험 필요",
               "purposes": [
@@ -11934,7 +11987,7 @@
                 "이동",
                 "창·도끼 전투"
               ],
-              "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다. 창술이 저절로 올라 3부 홀리 랜서의 창술 A를 채운다.",
+              "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다. 창술이 저절로 올라 3부 홀리 랜서의 창술 A를 채운다. 해금은 세오도라 1부 11장 군비증강 전부 달성 또는 카이편 명성 8 아우로라 의뢰이고 뒤 루트로 이월된다.",
               "growthPoints": {
                 "수비": 10,
                 "마방": 10

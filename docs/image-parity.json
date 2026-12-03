@@ -239,7 +239,7 @@
       "part": "1",
       "chapter": "8장",
       "old": {
-        "portraits": 57,
+        "portraits": 55,
         "skills": 38,
         "gods": 20,
         "classes": 16,
@@ -247,7 +247,7 @@
         "locations": 4
       },
       "expected": {
-        "portraits": 57,
+        "portraits": 55,
         "skills": 38,
         "gods": 20,
         "classes": 16,
@@ -255,7 +255,7 @@
         "locations": 4
       },
       "rendered": {
-        "portraits": 57,
+        "portraits": 55,
         "skills": 38,
         "gods": 20,
         "classes": 16,
@@ -268,7 +268,7 @@
       "part": "1",
       "chapter": "9장",
       "old": {
-        "portraits": 49,
+        "portraits": 47,
         "skills": 40,
         "gods": 28,
         "classes": 4,
@@ -276,7 +276,7 @@
         "locations": 7
       },
       "expected": {
-        "portraits": 49,
+        "portraits": 47,
         "skills": 40,
         "gods": 28,
         "classes": 4,
@@ -284,7 +284,7 @@
         "locations": 7
       },
       "rendered": {
-        "portraits": 49,
+        "portraits": 47,
         "skills": 40,
         "gods": 28,
         "classes": 4,
@@ -297,7 +297,7 @@
       "part": "1",
       "chapter": "10장",
       "old": {
-        "portraits": 53,
+        "portraits": 51,
         "skills": 37,
         "gods": 20,
         "classes": 1,
@@ -305,7 +305,7 @@
         "locations": 6
       },
       "expected": {
-        "portraits": 53,
+        "portraits": 51,
         "skills": 37,
         "gods": 20,
         "classes": 1,
@@ -313,7 +313,7 @@
         "locations": 6
       },
       "rendered": {
-        "portraits": 53,
+        "portraits": 51,
         "skills": 37,
         "gods": 20,
         "classes": 1,
@@ -326,7 +326,7 @@
       "part": "1",
       "chapter": "11장",
       "old": {
-        "portraits": 70,
+        "portraits": 67,
         "skills": 57,
         "gods": 26,
         "classes": 8,
@@ -334,7 +334,7 @@
         "locations": 7
       },
       "expected": {
-        "portraits": 70,
+        "portraits": 67,
         "skills": 57,
         "gods": 26,
         "classes": 8,
@@ -342,7 +342,7 @@
         "locations": 7
       },
       "rendered": {
-        "portraits": 70,
+        "portraits": 67,
         "skills": 57,
         "gods": 26,
         "classes": 8,
@@ -355,7 +355,7 @@
       "part": "1",
       "chapter": "12장",
       "old": {
-        "portraits": 83,
+        "portraits": 82,
         "skills": 39,
         "gods": 8,
         "classes": 4,
@@ -363,7 +363,7 @@
         "locations": 6
       },
       "expected": {
-        "portraits": 83,
+        "portraits": 82,
         "skills": 39,
         "gods": 8,
         "classes": 4,
@@ -371,7 +371,7 @@
         "locations": 6
       },
       "rendered": {
-        "portraits": 83,
+        "portraits": 82,
         "skills": 39,
         "gods": 8,
         "classes": 4,
@@ -645,7 +645,7 @@
       "part": "1",
       "chapter": "9장",
       "old": {
-        "portraits": 73,
+        "portraits": 76,
         "skills": 59,
         "gods": 39,
         "classes": 7,
@@ -674,7 +674,7 @@
       "part": "1",
       "chapter": "10장",
       "old": {
-        "portraits": 50,
+        "portraits": 52,
         "skills": 41,
         "gods": 21,
         "classes": 5,
@@ -703,7 +703,7 @@
       "part": "1",
       "chapter": "11장",
       "old": {
-        "portraits": 72,
+        "portraits": 76,
         "skills": 71,
         "gods": 33,
         "classes": 3,
@@ -732,7 +732,7 @@
       "part": "1",
       "chapter": "12장",
       "old": {
-        "portraits": 81,
+        "portraits": 83,
         "skills": 66,
         "gods": 21,
         "classes": 2,
@@ -877,10 +877,10 @@
       "part": "1",
       "chapter": "4장",
       "old": {
-        "portraits": 38,
+        "portraits": 39,
         "skills": 13,
         "gods": 10,
-        "classes": 1,
+        "classes": 0,
         "guides": 7,
         "locations": 10
       },
@@ -888,7 +888,7 @@
         "portraits": 38,
         "skills": 13,
         "gods": 10,
-        "classes": 1,
+        "classes": 0,
         "guides": 7,
         "locations": 10
       },
@@ -896,7 +896,7 @@
         "portraits": 38,
         "skills": 13,
         "gods": 10,
-        "classes": 1,
+        "classes": 0,
         "guides": 7,
         "locations": 10
       }
@@ -907,25 +907,25 @@
       "chapter": "5장",
       "old": {
         "portraits": 47,
-        "skills": 55,
+        "skills": 54,
         "gods": 24,
-        "classes": 5,
+        "classes": 4,
         "guides": 5,
         "locations": 6
       },
       "expected": {
         "portraits": 47,
-        "skills": 55,
+        "skills": 54,
         "gods": 24,
-        "classes": 5,
+        "classes": 4,
         "guides": 5,
         "locations": 6
       },
       "rendered": {
         "portraits": 47,
-        "skills": 55,
+        "skills": 54,
         "gods": 24,
-        "classes": 5,
+        "classes": 4,
         "guides": 5,
         "locations": 6
       }
@@ -967,7 +967,7 @@
         "portraits": 34,
         "skills": 26,
         "gods": 10,
-        "classes": 11,
+        "classes": 13,
         "guides": 4,
         "locations": 7
       },
@@ -975,7 +975,7 @@
         "portraits": 33,
         "skills": 26,
         "gods": 10,
-        "classes": 11,
+        "classes": 13,
         "guides": 4,
         "locations": 7
       },
@@ -983,7 +983,7 @@
         "portraits": 33,
         "skills": 26,
         "gods": 10,
-        "classes": 11,
+        "classes": 13,
         "guides": 4,
         "locations": 7
       }
@@ -993,26 +993,26 @@
       "part": "1",
       "chapter": "8장",
       "old": {
-        "portraits": 55,
-        "skills": 44,
+        "portraits": 54,
+        "skills": 42,
         "gods": 22,
-        "classes": 6,
+        "classes": 7,
         "guides": 5,
         "locations": 7
       },
       "expected": {
-        "portraits": 54,
-        "skills": 44,
+        "portraits": 53,
+        "skills": 42,
         "gods": 22,
-        "classes": 6,
+        "classes": 7,
         "guides": 5,
         "locations": 7
       },
       "rendered": {
-        "portraits": 54,
-        "skills": 44,
+        "portraits": 53,
+        "skills": 42,
         "gods": 22,
-        "classes": 6,
+        "classes": 7,
         "guides": 5,
         "locations": 7
       }
@@ -1025,7 +1025,7 @@
         "portraits": 101,
         "skills": 93,
         "gods": 42,
-        "classes": 3,
+        "classes": 5,
         "guides": 11,
         "locations": 14
       },
@@ -1033,7 +1033,7 @@
         "portraits": 100,
         "skills": 93,
         "gods": 42,
-        "classes": 3,
+        "classes": 5,
         "guides": 11,
         "locations": 14
       },
@@ -1041,7 +1041,7 @@
         "portraits": 100,
         "skills": 93,
         "gods": 42,
-        "classes": 3,
+        "classes": 5,
         "guides": 11,
         "locations": 14
       }
@@ -1051,26 +1051,26 @@
       "part": "1",
       "chapter": "10장",
       "old": {
-        "portraits": 51,
-        "skills": 23,
+        "portraits": 52,
+        "skills": 25,
         "gods": 8,
-        "classes": 9,
+        "classes": 11,
         "guides": 3,
         "locations": 5
       },
       "expected": {
-        "portraits": 51,
-        "skills": 23,
+        "portraits": 52,
+        "skills": 25,
         "gods": 8,
-        "classes": 9,
+        "classes": 11,
         "guides": 3,
         "locations": 5
       },
       "rendered": {
-        "portraits": 51,
-        "skills": 23,
+        "portraits": 52,
+        "skills": 25,
         "gods": 8,
-        "classes": 9,
+        "classes": 11,
         "guides": 3,
         "locations": 5
       }
@@ -1080,26 +1080,26 @@
       "part": "1",
       "chapter": "11장",
       "old": {
-        "portraits": 58,
+        "portraits": 60,
         "skills": 42,
         "gods": 20,
-        "classes": 8,
+        "classes": 10,
         "guides": 5,
         "locations": 8
       },
       "expected": {
-        "portraits": 58,
+        "portraits": 60,
         "skills": 42,
         "gods": 20,
-        "classes": 8,
+        "classes": 10,
         "guides": 5,
         "locations": 8
       },
       "rendered": {
-        "portraits": 58,
+        "portraits": 60,
         "skills": 42,
         "gods": 20,
-        "classes": 8,
+        "classes": 10,
         "guides": 5,
         "locations": 8
       }
@@ -1109,7 +1109,7 @@
       "part": "1",
       "chapter": "12장",
       "old": {
-        "portraits": 109,
+        "portraits": 111,
         "skills": 61,
         "gods": 20,
         "classes": 2,
@@ -1117,7 +1117,7 @@
         "locations": 13
       },
       "expected": {
-        "portraits": 107,
+        "portraits": 109,
         "skills": 61,
         "gods": 20,
         "classes": 2,
@@ -1125,7 +1125,7 @@
         "locations": 13
       },
       "rendered": {
-        "portraits": 107,
+        "portraits": 109,
         "skills": 61,
         "gods": 20,
         "classes": 2,
@@ -1370,7 +1370,7 @@
       "part": "1",
       "chapter": "8장",
       "old": {
-        "portraits": 58,
+        "portraits": 61,
         "skills": 55,
         "gods": 19,
         "classes": 15,
@@ -1399,7 +1399,7 @@
       "part": "1",
       "chapter": "9장",
       "old": {
-        "portraits": 38,
+        "portraits": 40,
         "skills": 39,
         "gods": 10,
         "classes": 5,
@@ -1428,7 +1428,7 @@
       "part": "1",
       "chapter": "10장",
       "old": {
-        "portraits": 59,
+        "portraits": 63,
         "skills": 73,
         "gods": 15,
         "classes": 5,
@@ -1457,7 +1457,7 @@
       "part": "1",
       "chapter": "11장",
       "old": {
-        "portraits": 39,
+        "portraits": 41,
         "skills": 37,
         "gods": 7,
         "classes": 5,
@@ -1486,7 +1486,7 @@
       "part": "1",
       "chapter": "12장",
       "old": {
-        "portraits": 83,
+        "portraits": 86,
         "skills": 71,
         "gods": 13,
         "classes": 5,

@@ -12681,11 +12681,11 @@
         },
         {
           "category": "막타 배분",
-          "text": "디트리히·에스메랄다·파비오만 독점하지 않도록 실제 준비된 미카엘라·우술라에게 안전한 막타 · 소피아/피아나/마법 가능 리네의 회복 역할 보존"
+          "text": "디트리히·에스메랄다·파비오만 독점하지 않도록 실제 준비된 미카엘라·우술라에게 안전한 막타 · 소피아/피아나/파비오의 회복 역할 보존"
         },
         {
           "category": "주의",
-          "text": "초기 회복은 실제 사용 가능한 파비오 마법·회복 도구 · 피아나 명성7 합류 뒤 근접 회복, 리네 가디언 합류 뒤 리브로"
+          "text": "초기 회복은 실제 사용 가능한 파비오 마법·회복 도구 · 피아나 명성7 합류 뒤 근접 회복 · 소피아 합류 뒤 리브로"
         },
         {
           "category": "주의",
@@ -13207,7 +13207,7 @@
         {
           "id": "team-dietrich-healing--20261106-rine-libro",
           "category": "육성",
-          "text": "리네는 백마술 B와 백마법 사용 자격을 갖춘 전투만 리브로 · 소피아 합류 뒤 원격 회복을 넘기고 헤비 아머 수비 성장 · 초급/경기병 상태를 힐러로 세지 않음",
+          "text": "리네는 헤비 아머라 백마법을 쓰지 않는다 · 원격 회복은 소피아, 근접 회복은 피아나·파비오 · 리네는 수비 성장 · 초급/경기병 상태를 힐러로 세지 않음",
           "inheritLegacy": false
         }
       ],
@@ -13215,7 +13215,7 @@
       "notes": [
         {
           "category": "회복 분담",
-          "text": "소피아 합류 전 피아나 근접 회복·파비오 보조·도구 · 리네 가디언 리브로 · 소피아 비숍 합류 뒤 원격 회복을 넘기고 리네 헤비 아머 성장"
+          "text": "소피아 합류 전 피아나 근접 회복·파비오 보조·도구 · 소피아 비숍 합류 뒤 원격 회복을 넘기고 리네 헤비 아머 성장(백마법 없음)"
         }
       ],
       "curated": true
@@ -13611,14 +13611,14 @@
         {
           "id": "ready-dietrich-ultand--readiness-start",
           "category": "육성 시작",
-          "text": "초반 대체·실전 예비 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성 · 실제 시험 전 현재 자격·합격률 확인",
+          "text": "이야기 주력 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성 · 실제 시험 전 현재 자격·합격률 확인",
           "inheritLegacy": false
         }
       ],
       "notes": [
         {
           "category": "육성 목적",
-          "text": "초반 대체·실전 예비"
+          "text": "이야기 주력"
         },
         {
           "category": "레벨업 전",
@@ -14718,26 +14718,6 @@
           "id": "ready-dietrich-mikaela--readiness-middle",
           "category": "준비",
           "text": "8장 종료 전까지 미카엘라의 Lv20·아처 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
-          "inheritLegacy": false
-        }
-      ],
-      "notes": [],
-      "figures": [],
-      "curated": true
-    },
-    {
-      "id": "ready-dietrich-ultand-middle",
-      "stage": "dietrich-plan",
-      "route": "dietrich",
-      "title": "8장 종료 전 · 울턴드 중급 자격",
-      "people": [
-        "울턴드"
-      ],
-      "actions": [
-        {
-          "id": "ready-dietrich-ultand--readiness-middle",
-          "category": "준비",
-          "text": "8장 종료 전까지 울턴드의 Lv20·천익병(비행술 D·창술 C) 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
           "inheritLegacy": false
         }
       ],
@@ -16528,6 +16508,26 @@
       "curated": true
     },
     {
+      "id": "ready-dietrich-ultand-middle",
+      "stage": "dietrich-plan",
+      "route": "dietrich",
+      "title": "10장 종료 전 · 울턴드 중급 자격",
+      "people": [
+        "울턴드"
+      ],
+      "actions": [
+        {
+          "id": "ready-dietrich-ultand--readiness-middle",
+          "category": "준비",
+          "text": "10장 종료 전까지 울턴드의 Lv20·천익병(비행술 D·창술 C) 확인 · 이미 중급 이상·Lv20이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음",
+          "inheritLegacy": false
+        }
+      ],
+      "notes": [],
+      "figures": [],
+      "curated": true
+    },
+    {
       "id": "calendar-dietrich-ch10",
       "stage": "dietrich-plan",
       "title": "10장 시작 · 관전·행사·선택 장면 달력 확인",
@@ -16993,7 +16993,7 @@
         {
           "id": "restore-dietrich-sofia--readiness-handoff",
           "category": "준비",
-          "text": "원격 회복은 소피아에게, 근접 회복은 피아나·파비오에게 분담 · 리네는 헤비 아머 수비 성장, 회복 공백·리브로 고갈 때만 가디언",
+          "text": "원격 회복은 소피아에게, 근접 회복은 피아나·파비오에게 분담 · 리네는 헤비 아머 수비 성장(백마법 없음)",
           "inheritLegacy": false
         }
       ],
@@ -17283,7 +17283,7 @@
       "notes": [
         {
           "category": "주의",
-          "text": "리네 가디언, 파비오·단테 트루바두르(해금이 안 되면 바테스)를 Lv35에서 합격시킵니다. 우술라는 전차병(중급)으로 키웁니다."
+          "text": "리네 헤비 아머, 파비오·단테 트루바두르(해금이 안 되면 바테스)를 Lv35에서 합격시킵니다. 우술라는 전차병(중급)으로 키웁니다."
         },
         {
           "category": "주의",
@@ -17798,7 +17798,7 @@
         {
           "id": "ready-dietrich-esmeralda--readiness-skills",
           "category": "준비",
-          "text": "에스메랄다의 창술 B · 비행술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "에스메랄다의 창술 B · 비행술 C(드래군 시험)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17838,7 +17838,7 @@
         {
           "id": "ready-dietrich-ultand--readiness-skills",
           "category": "준비",
-          "text": "울턴드의 비행술 D · 창술 C를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "울턴드의 창술 B · 비행술 C(드래군 시험)를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],
@@ -17878,7 +17878,7 @@
         {
           "id": "ready-dietrich-ursula--readiness-skills",
           "category": "준비",
-          "text": "우술라의 궁술 B · 기마술 D를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
+          "text": "우술라의 기마술 D(전차병 시험 전, 9장 종료 전) · 궁술 B를 1부12장 주 전투 전까지 준비 · 출격하지 않는 예약 인물도 투기장·여관 훈련 유지",
           "inheritLegacy": false
         }
       ],

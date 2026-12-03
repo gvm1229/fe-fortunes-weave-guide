@@ -24,7 +24,7 @@
     {
       "source": "data/chapter-gold.json",
       "target": "content/data/chapter-gold.json",
-      "sha256": "8a4b23c3312e23842e1361e5802fbf6dfd372ade1ad07c104c04c7e8777df9cf"
+      "sha256": "74b57b6fa3f83506ad9836b4b26a6680c01dce2dd20dd072616bb85d937aac4b"
     },
     {
       "source": "data/chapter-progression.json",
@@ -44,7 +44,7 @@
     {
       "source": "data/class-path-reasons.json",
       "target": "content/data/class-path-reasons.json",
-      "sha256": "735c78b1c3a7fd82003db830b57610f73398e0ce5a166c2c5bfbe07ff6334df7"
+      "sha256": "fb8af1673e587cd1fcb1cbbf120cb7a2895ddd2116f38524313748dbe349a901"
     },
     {
       "source": "data/final-roster.json",
@@ -89,12 +89,12 @@
     {
       "source": "data/phase-goals.json",
       "target": "content/data/phase-goals.json",
-      "sha256": "0fbf3c23f7ee7420ffc540a1110b25ab7ccd3c4ea66cabee8941e449f61ffa53"
+      "sha256": "d0b0f58ba38f154e5fb3f58947cf1bc77cc6e1e0d1ec066a8419c1b7131cd881"
     },
     {
       "source": "data/playbook.json",
       "target": "content/data/playbook.json",
-      "sha256": "6235c34465e1964978c5eee1400db28fe4c8519b509bbc0e8ccaaead2c1b2ed5"
+      "sha256": "7bba47f828e131fc7e1e8920a3f1531b174c6b220a9969089cf601be68cc47c8"
     },
     {
       "source": "data/purchase-plan.json",
@@ -129,7 +129,7 @@
     {
       "source": "data/roster-plan.json",
       "target": "content/data/roster-plan.json",
-      "sha256": "cf15ba2ea99abd28d6bc43495452ca6c59977a27185b52c82eef22bd2d4dd37c"
+      "sha256": "2ef1c7d209b602527c9452c65ec4b142e4d73d8c064b8ce18df91911a53b8fc0"
     },
     {
       "source": "data/roster-selection-sources.json",
@@ -139,7 +139,7 @@
     {
       "source": "data/roster-selection.json",
       "target": "content/data/roster-selection.json",
-      "sha256": "f57a4c839b801d7d7896038458d8d8a69f9e77900db5a36467ddd9be8aea9d16"
+      "sha256": "77e4fee1221ebbf0e23a857f71d6993772b0f0bea68a8f564bd575cdf233adde"
     },
     {
       "source": "data/starter-handoffs.json",
@@ -199,7 +199,7 @@
     {
       "source": "data/training-priorities.json",
       "target": "content/data/training-priorities.json",
-      "sha256": "c61f2bd6591856672538d8c067695a1847973aada3f505263f08698a26de7440"
+      "sha256": "638f9187db169d3a5b1d4a43c7855d6cbd552e6ddcf3c6315a1e4157cbd8d24f"
     },
     {
       "source": "data/training-sources.json",
@@ -209,7 +209,7 @@
     {
       "source": "data/unit-readiness.json",
       "target": "content/data/unit-readiness.json",
-      "sha256": "f681080e3f86ebb16eb3e1bf67d566ca3468bc0a8a7f5ddf3b8538a11cffdbb6"
+      "sha256": "fb16116b36b0a934fc48f2510de6fe7e9d0e913196bdc2982b3716516069bd98"
     },
     {
       "source": "data/weapon-buy-sources.json",
@@ -224,7 +224,7 @@
     {
       "source": "data/weekly-training.json",
       "target": "content/data/weekly-training.json",
-      "sha256": "6e3be3705f0a8efc3f39ab4a02c28dfc4bdf07fe7bd2f132e63b1dabe5aaff0e"
+      "sha256": "cf7d6ac99e5fee8ecb5d88bf2839f92655ca53fbb4dd2dec4b9ac662e46150d7"
     },
     {
       "source": "notes/arena-training-review.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "c56e8928292b589eb0927905fcb293e4f280ffbfb69468ac95571c80c090adb7"
+      "sha256": "44c25c06c1b8f742b37be7b484d5a524157c9db531e3f97aa9f0b1bf74aa2877"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "c56e8928292b589eb0927905fcb293e4f280ffbfb69468ac95571c80c090adb7",
+  "generatedSourceSha256": "44c25c06c1b8f742b37be7b484d5a524157c9db531e3f97aa9f0b1bf74aa2877",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {
