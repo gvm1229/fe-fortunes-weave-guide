@@ -1,6 +1,6 @@
 // 참조 글 문법(docs/canon-restructure-plan.md 2절). 글 속 이름을 맨글자 대신 "이 인물·이 병종" 표시로 적고, 토큰 배열로 풀어 화면과 검사가 함께 쓴다.
 //   이름: {c:id} 인물 · {class:id} 병종 · {skill:id:B} 기능(등급 생략 가능) · {item:id:3} 물품(수량 생략 가능)
-//   값: {gold:1000} · {renown:6} · {lv:20} · {support:id:B} 지원(그 인물과의 지원 등급)
+//   값: {gold:1000} · {renown:6} · {lv:20} · {support:id:3} 지원(그 인물과의 지원 단계 1~3, 자료가 쓰는 '지원 1·2·3')
 //   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)이 생기기 전이라 지금은 풀면 "아직 없음" 오류를 낸다.
 //   글자 { } 자체는 {{ }}로 적는다.
 // 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
@@ -19,7 +19,7 @@ export type RefToken =
   | { t: 'build'; route: string; character: string; part: string; field: string }
   | { t: 'exam'; id: string };
 
-const RANK = /^[SABCDE]\+?$/, NUM = /^\d+$/, SUPPORT = /^[SABC]$/;
+const RANK = /^[SABCDE]\+?$/, NUM = /^\d+$/, SUPPORT = /^[1-3]$/;
 /** 참조 하나({ } 안 글)를 토큰으로. 모양이 틀리면 던진다. */
 function one(body: string, where: string): RefToken {
   const [kind, ...args] = body.split(':');
@@ -52,7 +52,9 @@ export function parseRefs(text: string, where = ''): RefToken[] {
   }
   return out;
 }
-/** 토큰이 가리키는 id가 정본에 있는지. 없는 것을 모두 돌려준다. 계산 참조는 아직 풀 수 없어 그대로 실패로 센다. */
+/** 루트판 루트(계산 참조 {build:<루트>/<인물>:…}). */
+export const BUILD_ROUTES = ['theodora', 'leda', 'dietrich', 'cai', 'part3'] as const;
+/** 토큰이 가리키는 id가 정본에 있는지. 없는 것을 모두 돌려준다. 계산 참조는 루트·인물·병종 id만 본다(값은 2단계에서 푼다). */
 export function missingRefs(tokens: RefToken[], canon: Canon): string[] {
   const has = { person: new Set(canon.characters.characters.map((c) => c.id)), class: new Set(canon.classes.classes.map((c) => c.id)), skill: new Set(canon.skills.skills.map((s) => s.id)), item: new Set(canon.items.items.map((i) => i.id)) };
   const bad: string[] = [];
@@ -61,6 +63,7 @@ export function missingRefs(tokens: RefToken[], canon: Canon): string[] {
     else if ((k.t === 'class' || k.t === 'exam') && !has.class.has(k.id)) bad.push(`${k.t}:${k.id}`);
     else if (k.t === 'skill' && !has.skill.has(k.id)) bad.push(`skill:${k.id}`);
     else if (k.t === 'item' && !has.item.has(k.id)) bad.push(`item:${k.id}`);
+    else if (k.t === 'build') { if (!(BUILD_ROUTES as readonly string[]).includes(k.route)) bad.push(`build-route:${k.route}`); if (!has.person.has(k.character)) bad.push(`build-person:${k.character}`); }
   }
   return bad;
 }

@@ -83,7 +83,7 @@
 
 참조 문법(`lib/canon/refs.ts`):
 - 이름: `{c:id}`, `{class:id}`, `{skill:id:B}`, `{item:id:3}`
-- 값: `{gold:1000}`, `{renown:6}`, `{lv:20}`, `{support:id:B}`
+- 값: `{gold:1000}`, `{renown:6}`, `{lv:20}`, `{support:id:3}`(지원 단계 1~3)
 - 계산 참조: `{build:dietrich/esmeralda:1.final}`(그 루트판 1부 마지막 병종), `{exam:class-id}`(시험 조건)
 
 계산 참조로 적은 줄은 병종을 바꾸면 저절로 바뀐다.
@@ -195,7 +195,7 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - `content/canon/skills.json`(12개, id = yuphastemple 숙련 id), `classes.json`(61개, id = yuphastemple `classId`), `characters.json`(62명, id = yuphas slug), `items.json`(281개, id = 지금 열쇠 그대로: 한국어 이름, 한국어가 없으면 영어 이름).
   - `lib/canon/schema.ts`(zod), `refs.ts`(참조 문법, 계산 참조는 2단계 전까지 "아직 없음" 오류), `load.ts`(읽기), `legacy.ts`(정본 → 옛 파일 모양).
   - `scripts/canon-check.mjs`: 관문 첫 단계. 모양·참조 id·그림 경로 대소문자(U84)·참조 문법 시험, 그리고 옛 파일 재생성 비교.
-- 재생성 비교(깊이 같음): 전부 = `class-details.json`, `people-display.json`, `assets/classes/manifest.json`, `yuphas-classes.json`, `assets/items/manifest.json`, `affordable-gifts.json`. 일부 = `yuphas-links.json`(물품·인물·병종), `yuphas-names.json`(인물·병종·물품·enOnly, usedIn 제외), `weekly-training.json`(훈련 종류), `character-copy.json`(인물 이름).
+- 재생성 비교(깊이 같음): 전부 = `class-details.json`, `people-display.json`, `assets/classes/manifest.json`, `yuphas-classes.json`, `assets/items/manifest.json`, `affordable-gifts.json`. 일부 = `yuphas-links.json`(물품·인물·병종), `yuphas-names.json`(인물·병종·물품·enOnly, usedIn 제외), `weekly-training.json`(훈련 종류), `character-copy.json`(인물 이름), `yuphas-images.json`(기능 그림 `skills`, 물품 종류 그림 `yuphasTypeIcon`). 기능 id 목록은 `lib/check-state.ts`의 `SKILL_IDS`와 같다.
 - 정본을 읽게 바꾼 곳(서버 코드, 화면 글 스냅숏 같음): `lib/character-data.ts`(시험 조건·무기), `lib/content.ts`(초상화·비싼 선물·싼 선물), `lib/team.ts`·`lib/yuphas-profile.ts`(병종 그림), `lib/prep.ts`(얼굴), 두 화면 `page.tsx`(병종 표), `scripts/ids-check.mjs --live`(육성 기록 열쇠, 기능 열쇠 검사 더함).
 - 아직 옛 파일을 읽는 곳(옛 파일은 정본과 같게 유지):
   - 브라우저 코드: `game-text.tsx`·`documents.tsx`·`source-markup.tsx`(그림 목록·인물 표), `class-picker.tsx`·`yuphas.tsx`·`build-editor.tsx`(`lib/yuphas-classes.ts`), `lib/portraits.ts`, `lib/yuphas.ts`(`yuphas-links.json`). 정본 파일을 통째로 가져오면 브라우저가 받는 양이 늘어서, 화면 자료를 만드는 `views.ts`가 생기는 2단계 뒤로 미룬다.

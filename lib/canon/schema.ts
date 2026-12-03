@@ -50,8 +50,8 @@ export const ClassesFile = z.object({
 }).strict();
 
 export const Item = z.object({
-  /** 지금 자료의 열쇠 그대로(한국어 이름, 한국어가 없으면 yuphastemple 영어 이름). */
-  id: z.string().min(1), ko: z.string().nullable(), en: z.string().nullable(), koStatus: KoStatus, slug: z.string().nullable(), kind: z.string(), linkVerified: z.boolean(),
+  /** 지금 자료의 열쇠 그대로(한국어 이름, 한국어가 없으면 yuphastemple 영어 이름). 참조 글 {item:id:N}에 들어가므로 : { }는 쓰지 않는다. */
+  id: z.string().regex(/^[^:{}]+$/), ko: z.string().nullable(), en: z.string().nullable(), koStatus: KoStatus, slug: z.string().nullable(), kind: z.string(), linkVerified: z.boolean(),
   aliases: z.array(z.string()).optional(), source: NameSource.optional(),
   /** yuphastemple 종류 그림(yuphas-images.json yuphasTypeIcon). */
   yuphasIcon: sitePath.nullable().optional(),

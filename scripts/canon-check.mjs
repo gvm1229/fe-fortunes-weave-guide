@@ -7,6 +7,7 @@
 //   4. 재생성 자체 검사: 1단계가 대신하는 옛 파일을 정본에서 다시 만들어 지금 파일과 깊이 같은지(옛 파일은 지우기 전까지 정본과 같아야 한다).
 //      전부: class-details.json · people-display.json · assets/classes/manifest.json · yuphas-classes.json · assets/items/manifest.json · affordable-gifts.json
 //      일부(정본이 가진 칸만): yuphas-links.json 물품·인물·병종 · yuphas-names.json 인물·병종·물품·enOnly(usedIn 제외) · weekly-training.json 훈련 종류 · character-copy.json 인물 이름
+//            · yuphas-images.json 기능 그림(skills)·물품 종류 그림(yuphasTypeIcon) · 기능 id 목록 = lib/check-state.ts SKILL_IDS(육성 기록 열쇠)
 //   5. 참조 글 문법(lib/canon/refs.ts) 자체 시험
 // release.mjs가 먼저 돌린 뒤 verify.mjs를 부를 때는 CANON_CHECK_DONE=1을 넘겨 같은 검사를 두 번 돌리지 않는다.
 import assert from 'node:assert/strict';
@@ -15,8 +16,10 @@ import { SkillsFile, ClassesFile, ItemsFile, CharactersFile } from '../lib/canon
 import { loadCanon } from '../lib/canon/load.ts';
 import { classDetailsFile, classManifestFile, yuphasClassesFile, peopleDisplayFile, itemManifestFile, affordableGiftsFile, yuphasLinkSections, yuphasNameSections } from '../lib/canon/legacy.ts';
 import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
+import { SKILL_IDS } from '../lib/check-state.ts';
 
-if (process.env.CANON_CHECK_DONE !== '1') {
+if (process.env.CANON_CHECK_DONE === '1') console.log('건너뜀: 정본 사전 검사는 release.mjs 첫 단계에서 이미 돌았다(CANON_CHECK_DONE=1)');
+else {
   const read = p => JSON.parse(readFileSync(p, 'utf8'));
   const canon = loadCanon();
   // 1. 모양
@@ -66,14 +69,19 @@ if (process.env.CANON_CHECK_DONE !== '1') {
   for (const k of ['people', 'classes', 'items', 'enOnly']) assert.deepStrictEqual(plain(madeNames[k]), noUsed(names[k]), `yuphas-names.json ${k}가 정본과 다르다`);
   const types = read('content/data/weekly-training.json').types;
   for (const [type, list] of Object.entries(types)) assert.deepEqual(new Set(list), new Set(skills.filter(s => s.training.includes(type)).map(s => s.ko)), `주간 훈련 종류 ${type}의 기능이 정본 training과 다르다`);
+  const images = read('content/data/yuphas-images.json');
+  for (const s of skills) assert.deepStrictEqual(s.yuphasIcons, images.skills[s.icon], `기능 ${s.id} 그림이 yuphas-images.json skills와 다르다`);
+  for (const i of items) assert.equal(i.yuphasIcon ?? null, images.items[i.id]?.yuphasTypeIcon ?? null, `물품 ${i.id} 종류 그림이 yuphas-images.json과 다르다`);
+  assert.deepEqual(new Set(skills.map(s => s.id)), new Set(SKILL_IDS), '기능 id 목록이 lib/check-state.ts SKILL_IDS(육성 기록 열쇠)와 다르다');
   const copy = read('content/character-copy.json');
   for (const name of [...Object.keys(copy.reasons), ...Object.keys(copy.routeReasons).map(k => k.split(':')[1])]) assert.ok(koNames.has(name), `character-copy.json 인물이 인물 사전에 없음: ${name}`);
   // 5. 참조 글 문법
-  const sample = parseRefs('{c:esmeralda} {class:sentinel} 시험: {skill:spear:A} · {item:태양 열매:3} · {gold:1000} · {renown:6} · {lv:20} · {support:leda:B} {{그대로}}', '자체 시험');
-  assert.equal(plainText(sample, canon), '에스메랄다 홀리 랜서 시험: 창술 A · 태양 열매 ×3 · 1,000G · 명성 6 · Lv20 · 레다 지원 B {그대로}');
+  const sample = parseRefs('{c:esmeralda} {class:sentinel} 시험: {skill:spear:A} · {item:태양 열매:3} · {gold:1000} · {renown:6} · {lv:20} · {support:leda:3} {{그대로}}', '자체 시험');
+  assert.equal(plainText(sample, canon), '에스메랄다 홀리 랜서 시험: 창술 A · 태양 열매 ×3 · 1,000G · 명성 6 · Lv20 · 레다 지원 3 {그대로}');
   assert.deepEqual(missingRefs(parseRefs('{c:nobody} {class:nothing} {skill:sword} {item:없는 물품}'), canon), ['person:nobody', 'class:nothing', 'item:없는 물품']);
-  for (const bad of ['{c:}', '{skill:sword:Z}', '{gold:1,000}', '{x:1}', '{c:leda', 'a } b', '{support:leda:D}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
+  for (const bad of ['{c:}', '{skill:sword:Z}', '{gold:1,000}', '{x:1}', '{c:leda', 'a } b', '{support:leda:B}', '{support:leda:4}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
   assert.throws(() => plainText(parseRefs('{exam:sentinel}'), canon), /아직 없음/);
   assert.deepEqual(parseRefs('{build:dietrich/esmeralda:1.final}'), [{ t: 'build', route: 'dietrich', character: 'esmeralda', part: '1', field: 'final' }]);
-  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부와 3개 일부 재생성 같음 (${process.uptime().toFixed(1)}초)`);
+  assert.deepEqual(missingRefs(parseRefs('{build:dietrich/esmeralda:1.final} {build:nowhere/nobody:2.final}'), canon), ['build-route:nowhere', 'build-person:nobody']);
+  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·5개 일부 재생성 같음 · 기능 id = SKILL_IDS (${process.uptime().toFixed(1)}초)`);
 }

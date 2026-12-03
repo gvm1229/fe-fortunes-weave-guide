@@ -69,12 +69,14 @@ async function buildPreview(dir, exec = async (args, opts) => run(process.execPa
 const TSC = ['node_modules/typescript/bin/tsc', '--noEmit'];
 // 정본 사전 검사(scripts/canon-check.mjs)는 관문 첫 단계로 따로 돌리므로, verify.mjs가 다시 부를 때는 건너뛰게 한다(2026-12-04 1단계).
 const CANON_DONE = { ...process.env, CANON_CHECK_DONE: '1' };
+// 첫 단계는 바깥 환경에 CANON_CHECK_DONE이 남아 있어도 반드시 돈다(Fable 검토 지적 2).
+const CANON_FIRST = { ...process.env, CANON_CHECK_DONE: '' };
 
 async function check() {
   rmSync(GATE, { force: true });
   const hash = sourceHash(), timings = [], started = Date.now();
   const step = async (name, fn) => { const t = Date.now(); try { return await fn(); } finally { timings.push({ step: name, seconds: Math.round((Date.now() - t) / 100) / 10 }); } };
-  await step('scripts/canon-check.mjs', () => run(process.execPath, ['scripts/canon-check.mjs']));
+  await step('scripts/canon-check.mjs', () => run(process.execPath, ['scripts/canon-check.mjs'], { env: CANON_FIRST }));
   await step('scripts/ids-check.mjs', () => run(process.execPath, ['scripts/ids-check.mjs']));
   for (const f of DATA) await step(f, () => run(process.execPath, [f], { env: CANON_DONE }));
   await step('tsc --noEmit', () => run(process.execPath, TSC));
@@ -109,7 +111,7 @@ async function check() {
 /** 빠른 검사: 관문 기록(.tmp/release-gate.json)과 검사용 빌드(.tmp/complete-preview/out)를 건드리지 않는다. 실패가 있어도 모든 단계를 돌린 뒤 실패를 모아 알린다. */
 async function fast() {
   const started = Date.now(), results = [];
-  const canon = await runBuffered(['scripts/canon-check.mjs']); printResult(canon); results.push(canon);
+  const canon = await runBuffered(['scripts/canon-check.mjs'], { env: CANON_FIRST }); printResult(canon); results.push(canon);
   const ids = await runBuffered(['scripts/ids-check.mjs']); printResult(ids); results.push(ids);
   // 자료 검사와 tsc는 빌드와 상관없으므로 빌드·스냅숏과 동시에 돌리고, 출력은 끝난 뒤 순서대로 낸다.
   // 다만 빌드 준비(public/assets 복사 등)가 끝난 뒤에 시작한다: 복사 중인 파일을 verify가 읽지 않게(Fable 검토 지적 3).
