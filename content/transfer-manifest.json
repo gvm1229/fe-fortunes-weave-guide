@@ -44,7 +44,7 @@
     {
       "source": "data/class-path-reasons.json",
       "target": "content/data/class-path-reasons.json",
-      "sha256": "8005c18ae1a460aacf866224eae6b3f20716b58434792755ebeb9905324414f4"
+      "sha256": "735c78b1c3a7fd82003db830b57610f73398e0ce5a166c2c5bfbe07ff6334df7"
     },
     {
       "source": "data/final-roster.json",
@@ -69,7 +69,7 @@
     {
       "source": "data/multi-route-audit.json",
       "target": "content/data/multi-route-audit.json",
-      "sha256": "6bc017ce7dbdbf7c9d1cc8058175e7c8f94af59c65571f5762e97428b9dec4e5"
+      "sha256": "16765499e6cab566835661911126825bff118b608d3ab4f4f123a6ae102f6209"
     },
     {
       "source": "data/optional-growth-review.json",
@@ -89,7 +89,7 @@
     {
       "source": "data/phase-goals.json",
       "target": "content/data/phase-goals.json",
-      "sha256": "83564420b56d49afb5083a1ce15c415aee3ab9800c064d9574935264e4309b11"
+      "sha256": "0fbf3c23f7ee7420ffc540a1110b25ab7ccd3c4ea66cabee8941e449f61ffa53"
     },
     {
       "source": "data/playbook.json",
@@ -199,7 +199,7 @@
     {
       "source": "data/training-priorities.json",
       "target": "content/data/training-priorities.json",
-      "sha256": "183e84a69940cee411f4ed74d98d2692835dfcb654c19577354adbae98b81029"
+      "sha256": "c61f2bd6591856672538d8c067695a1847973aada3f505263f08698a26de7440"
     },
     {
       "source": "data/training-sources.json",
@@ -209,7 +209,7 @@
     {
       "source": "data/unit-readiness.json",
       "target": "content/data/unit-readiness.json",
-      "sha256": "fcfe74adf0307ac4c1d3c6b8bee96b9017b3680034da617fdb559a69e3d38686"
+      "sha256": "f681080e3f86ebb16eb3e1bf67d566ca3468bc0a8a7f5ddf3b8538a11cffdbb6"
     },
     {
       "source": "data/weapon-buy-sources.json",
@@ -224,7 +224,7 @@
     {
       "source": "data/weekly-training.json",
       "target": "content/data/weekly-training.json",
-      "sha256": "3747444522e014f93be415e6be4f03f45ffe9f9ceab821840e54aaf4d41b115f"
+      "sha256": "6e3be3705f0a8efc3f39ab4a02c28dfc4bdf07fe7bd2f132e63b1dabe5aaff0e"
     },
     {
       "source": "notes/arena-training-review.md",
@@ -1019,7 +1019,7 @@
     {
       "source": "notes/knowledge/preferences.md",
       "target": "content/notes/knowledge/preferences.md",
-      "sha256": "7062be82fb489a627fc0c146d5fecb4e65171e2db21997c4d4b43d4403d0ea5b"
+      "sha256": "8d0ecf1eab8a3d865a033ff119e8e81554c57d912e6ddbca61d7c8863a400a53"
     },
     {
       "source": "notes/knowledge/README.md",
@@ -1804,7 +1804,7 @@
     {
       "source": "personalized-app/src/content.json",
       "target": "content/source/react-content.json",
-      "sha256": "7b5d4b59e29a8a07e80ab4f34ab2ec43bd6f31819890420ad915305c61427e6f"
+      "sha256": "385f0302f9990be4b23cff013e3cb0ee1b3fe2530977766b1bc59729fca19ab5"
     },
     {
       "source": "personalized-app/src/timeskip-portraits.json",
@@ -1977,7 +1977,7 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "7b5d4b59e29a8a07e80ab4f34ab2ec43bd6f31819890420ad915305c61427e6f",
+  "generatedSourceSha256": "385f0302f9990be4b23cff013e3cb0ee1b3fe2530977766b1bc59729fca19ab5",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {

@@ -8833,7 +8833,7 @@
           "steps": [
             {
               "class": "투사",
-              "label": "선택 경유",
+              "label": "합류 기준 · 유지 가능",
               "purposes": [
                 "성장",
                 "물리 전투"
@@ -8855,20 +8855,20 @@
                   "kind": "마스터 보상"
                 }
               ],
-              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
               "next": {
                 "phase": "1",
-                "class": "검사",
+                "class": "브리건드",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "검술 C",
-                "choice": "–",
+                "required": "–",
+                "choice": "검술 C / 도끼술 C",
                 "recommendedLevel": "20",
                 "renown": "4",
                 "license": "중급 시험 증표",
                 "unlock": "–",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624044",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624048",
                 "optional": false,
                 "tier": "중급직"
               },
@@ -8879,73 +8879,73 @@
               }
             },
             {
-              "class": "검사",
+              "class": "브리건드",
               "label": "선택 경유",
               "purposes": [
                 "성장",
-                "검 전투"
+                "물리 전투"
               ],
-              "reason": "검을 쓰면서 속도·기술을 보완한다. 다음 검 병과의 선행 자격은 아니다.",
+              "reason": "힘을 보완하며 검을 계속 쓴다. 워리어 시험(검술 B)으로 가는 길이다.",
               "growthPoints": {
-                "속도": 15,
-                "기술": 10
+                "힘": 15,
+                "속도": 5
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "뛰어난 기술",
-                  "effect": "필살이 발생하면 피해 +6.",
-                  "originalName": "Ravaging Arts",
-                  "originalEffect": "If unit makes a critical, deal +6 damage.",
+                  "name": "재정비",
+                  "effect": "적이 내 공격을 피하면 해당 전투 동안 내 회피 +20.",
+                  "originalName": "Regroup",
+                  "originalEffect": "When foe avoids an attack, grants Avo +20 to unit during combat.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "1",
-                "class": "사도",
+                "class": "워리어",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "검술 B",
-                "choice": "–",
+                "required": "–",
+                "choice": "검술 B / 도끼술 B / 격투술 B",
                 "recommendedLevel": "35",
                 "renown": "8",
                 "license": "상급 시험 증표",
                 "unlock": "–",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624030",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
                 "optional": false,
                 "tier": "상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624044",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624048",
               "compact": {
-                "reason": "검을 쓰면서 속도·기술을 보완한다",
+                "reason": "힘을 보완하며 검을 계속 쓴다",
                 "exceptions": []
               }
             },
             {
-              "class": "사도",
+              "class": "워리어",
               "label": "이 부의 목표",
               "purposes": [
                 "성장",
-                "검 전투"
+                "물리 전투"
               ],
-              "reason": "속도·기술을 보완하며 검 공격과 필살을 활용한다.",
+              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 융합으로 남는다.",
               "growthPoints": {
-                "속도": 15,
-                "기술": 10
+                "힘": 20,
+                "HP": 20
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "후비심",
-                  "effect": "필살 공격으로 적을 처치하면 자신의 HP를 조금 회복합니다.",
-                  "originalName": "Ever Vigilant",
-                  "originalEffect": "After defeating a foe with a critical attack, restores a little HP to unit.",
+                  "name": "숙련된 기술",
+                  "effect": "전투 기술로 공격할 때 명중 +10.",
+                  "originalName": "Practiced Art",
+                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -8966,9 +8966,9 @@
                 "optional": false,
                 "tier": "신장직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624030",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
               "compact": {
-                "reason": "속도·기술을 보완하며 검 공격과 필살을 활용한다",
+                "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -8979,26 +8979,26 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "사도",
+              "class": "워리어",
               "label": "현재 목표 유지",
               "purposes": [
                 "성장",
-                "검 전투"
+                "물리 전투"
               ],
-              "reason": "속도·기술을 보완하며 검 공격과 필살을 활용한다.",
+              "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다. 검을 그대로 써 검술이 저절로 오르고, 사도 마스터 기술은 융합으로 남는다.",
               "growthPoints": {
-                "속도": 15,
-                "기술": 10
+                "힘": 20,
+                "HP": 20
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "후비심",
-                  "effect": "필살 공격으로 적을 처치하면 자신의 HP를 조금 회복합니다.",
-                  "originalName": "Ever Vigilant",
-                  "originalEffect": "After defeating a foe with a critical attack, restores a little HP to unit.",
+                  "name": "숙련된 기술",
+                  "effect": "전투 기술로 공격할 때 명중 +10.",
+                  "originalName": "Practiced Art",
+                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9019,9 +9019,9 @@
                 "optional": false,
                 "tier": "신장직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624030",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
               "compact": {
-                "reason": "속도·기술을 보완하며 검 공격과 필살을 활용한다",
+                "reason": "옛 판 사도(속도·기술)와 다른 HP +20·힘 +20·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -9078,7 +9078,7 @@
                 "성장",
                 "창 전투"
               ],
-              "reason": "창을 쓰는 초반 전열. 수비를 보완하지만 속도 성장에는 불리하다.",
+              "reason": "창을 쓰는 초반 전열. 비행술 D를 훈련해 천익병 시험을 준비한다.",
               "growthPoints": {
                 "수비": 10,
                 "속도": -5
@@ -9098,17 +9098,17 @@
               "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
               "next": {
                 "phase": "1",
-                "class": "중갑 보병",
+                "class": "천익병",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "중장술 E+",
-                "choice": "창술 C / 도끼술 C",
+                "required": "비행술 D",
+                "choice": "검술 C / 창술 C",
                 "recommendedLevel": "20",
                 "renown": "4",
                 "license": "중급 시험 증표",
                 "unlock": "–",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624049",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624038",
                 "optional": false,
                 "tier": "중급직"
               },
@@ -9119,73 +9119,73 @@
               }
             },
             {
-              "class": "중갑 보병",
+              "class": "천익병",
               "label": "선택 경유",
               "purposes": [
-                "성장",
-                "방어"
+                "이동",
+                "검·창 전투"
               ],
-              "reason": "수비 성장을 우선하는 물리 벽. 이동·속도와 교환하는 선택이다.",
+              "reason": "헤비 아머의 속도·마방 깎임을 없앤다(속도 0·마방 +5·HP +10). 날면서 창을 써 창술이 저절로 오른다.",
               "growthPoints": {
-                "수비": 25,
-                "속도": -5
+                "마방": 5,
+                "마력": 5
               },
-              "movement": 4,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "대반격",
-                  "effect": "적이 먼저 공격하면 해당 전투 동안 공격력 +3.",
-                  "originalName": "Great Counter",
-                  "originalEffect": "If foe attacks first, grants Atk +3 to unit during combat.",
+                  "name": "천마의 가호",
+                  "effect": "마방 +3.",
+                  "originalName": "Protecting Wings",
+                  "originalEffect": "Grants Res +3.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "1",
-                "class": "헤비 아머",
+                "class": "드래군",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "중장술 D",
-                "choice": "창술 B / 도끼술 B",
+                "required": "비행술 C",
+                "choice": "도끼술 B / 창술 B",
                 "recommendedLevel": "35",
-                "renown": "8",
+                "renown": "–",
                 "license": "상급 시험 증표",
-                "unlock": "–",
+                "unlock": "· 명성 Lv.8에서 아우로라의 의뢰 클리어 이 조건은 카이편 경로다. 세오도라편은 11장까지 군비증강 전부 달성 으로 열리고, 해금은 뒤 루트로 이월된다",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
                 "optional": false,
                 "tier": "상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624049",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624038",
               "compact": {
-                "reason": "수비 성장을 우선하는 물리 벽",
+                "reason": "헤비 아머의 속도·마방 깎임을 없앤다(속도 0·마방 +5·HP +10)",
                 "exceptions": []
               }
             },
             {
-              "class": "헤비 아머",
+              "class": "드래군",
               "label": "이 부의 목표",
               "purposes": [
-                "성장",
-                "방어"
+                "이동",
+                "창·도끼 전투"
               ],
-              "reason": "물리 수비 성장을 집중 보완한다. 낮은 이동과 속도 감소를 감수한다.",
+              "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 헤비 아머 판의 약점을 메운다. 해금은 세오도라 1부 11장 군비증강 전부 달성이고 뒤 루트로 이월된다.",
               "growthPoints": {
-                "수비": 30,
-                "속도": -10
+                "수비": 10,
+                "마방": 10
               },
-              "movement": 4,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "집중 반격",
-                  "effect": "적이 먼저 공격하면 해당 전투 동안 명중 +10.",
-                  "originalName": "Focused Counter",
-                  "originalEffect": "If foe attacks first, grants Hit +10 to unit during combat.",
+                  "name": "농성 무너트리기",
+                  "effect": "적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.",
+                  "originalName": "Besieger",
+                  "originalEffect": "If foe is on favorable terrain, grants Hit +20 to unit during combat.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9206,9 +9206,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
               "compact": {
-                "reason": "물리 수비 성장을 집중 보완한다",
+                "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 헤비 아머 판의 약점을 메운다",
                 "exceptions": []
               }
             }
@@ -9219,26 +9219,26 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "헤비 아머",
+              "class": "드래군",
               "label": "현재 목표 유지",
               "purposes": [
-                "성장",
-                "방어"
+                "이동",
+                "창·도끼 전투"
               ],
-              "reason": "물리 수비 성장을 집중 보완한다. 낮은 이동과 속도 감소를 감수한다.",
+              "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 헤비 아머 판의 약점을 메운다. 해금은 세오도라 1부 11장 군비증강 전부 달성이고 뒤 루트로 이월된다.",
               "growthPoints": {
-                "수비": 30,
-                "속도": -10
+                "수비": 10,
+                "마방": 10
               },
-              "movement": 4,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "집중 반격",
-                  "effect": "적이 먼저 공격하면 해당 전투 동안 명중 +10.",
-                  "originalName": "Focused Counter",
-                  "originalEffect": "If foe attacks first, grants Hit +10 to unit during combat.",
+                  "name": "농성 무너트리기",
+                  "effect": "적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.",
+                  "originalName": "Besieger",
+                  "originalEffect": "If foe is on favorable terrain, grants Hit +20 to unit during combat.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9259,9 +9259,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624034",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
               "compact": {
-                "reason": "물리 수비 성장을 집중 보완한다",
+                "reason": "속도 +5·마방 +10·수비 +10·HP +15로 옛 헤비 아머 판의 약점을 메운다",
                 "exceptions": []
               }
             }
@@ -9313,7 +9313,7 @@
           "steps": [
             {
               "class": "주술사",
-              "label": "선택 경유",
+              "label": "합류 기준 · 유지 가능",
               "purposes": [
                 "성장",
                 "마법·회복"
@@ -9335,7 +9335,7 @@
                   "kind": "마스터 보상"
                 }
               ],
-              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
               "next": {
                 "phase": "1",
                 "class": "샤먼",
@@ -9365,7 +9365,7 @@
                 "성장",
                 "마법 전투"
               ],
-              "reason": "흑마법 사용 횟수를 늘리며 마력·속도 자료를 키운다.",
+              "reason": "흑마법 횟수를 늘린다. 트루바두르 해금 전에는 샤먼으로 레벨업한다.",
               "growthPoints": {
                 "마력": 15,
                 "속도": 10
@@ -9385,47 +9385,47 @@
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "1",
-                "class": "바테스",
+                "class": "트루바두르",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 B",
-                "choice": "–",
+                "required": "기마술 D",
+                "choice": "백마술 B / 흑마술 B",
                 "recommendedLevel": "35",
-                "renown": "8",
+                "renown": "–",
                 "license": "상급 시험 증표",
-                "unlock": "–",
+                "unlock": "· 명성 Lv.10에서 백발귀의 의뢰 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
                 "optional": false,
                 "tier": "상급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624042",
               "compact": {
-                "reason": "흑마법 사용 횟수를 늘리며 마력·속도 자료를 키운다",
+                "reason": "흑마법 횟수를 늘린다",
                 "exceptions": []
               }
             },
             {
-              "class": "바테스",
+              "class": "트루바두르",
               "label": "이 부의 목표",
               "purposes": [
-                "성장",
-                "마법 전투"
+                "이동",
+                "회복"
               ],
-              "reason": "흑마법 횟수·명중을 보완한다. 검·흑마법·백마법을 함께 운용할 수 있다.",
+              "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 바테스로 간다.",
               "growthPoints": {
-                "마력": 20,
-                "마방": 15
+                "마력": 15,
+                "수비": 5
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "속도의 주박",
-                  "effect": "인접한 적의 속도 -3.",
-                  "originalName": "Bind Speed",
-                  "originalEffect": "Inflict Spd -3 on adjacent foes.",
+                  "name": "용기의 노래",
+                  "effect": "범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.",
+                  "originalName": "Song of Courage",
+                  "originalEffect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9446,9 +9446,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
               "compact": {
-                "reason": "흑마법 횟수·명중을 보완한다",
+                "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -9459,26 +9459,26 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "바테스",
+              "class": "트루바두르",
               "label": "현재 목표 유지",
               "purposes": [
-                "성장",
-                "마법 전투"
+                "이동",
+                "회복"
               ],
-              "reason": "흑마법 횟수·명중을 보완한다. 검·흑마법·백마법을 함께 운용할 수 있다.",
+              "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 바테스로 간다.",
               "growthPoints": {
-                "마력": 20,
-                "마방": 15
+                "마력": 15,
+                "수비": 5
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "속도의 주박",
-                  "effect": "인접한 적의 속도 -3.",
-                  "originalName": "Bind Speed",
-                  "originalEffect": "Inflict Spd -3 on adjacent foes.",
+                  "name": "용기의 노래",
+                  "effect": "범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.",
+                  "originalName": "Song of Courage",
+                  "originalEffect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9499,9 +9499,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
               "compact": {
-                "reason": "흑마법 횟수·명중을 보완한다",
+                "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -9554,120 +9554,120 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "투사",
+              "class": "사냥병",
               "label": "합류 기준 · 유지 가능",
               "purposes": [
                 "성장",
-                "물리 전투"
+                "활 전투"
               ],
-              "reason": "초반 힘·HP를 보완하며 검·도끼·격투를 사용한다.",
+              "reason": "시작 궁술 D로 바로 시험을 본다. 활 전투로 궁술이 저절로 오른다.",
               "growthPoints": {
-                "힘": 10,
-                "HP": 10
+                "속도": 10,
+                "기술": 10
               },
               "movement": 4,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "공격의 기본",
-                  "effect": "힘 +1.",
-                  "originalName": "Attack Basics",
-                  "originalEffect": "Grants Str +1.",
+                  "name": "수렵의 기본",
+                  "effect": "기술·속도 +1.",
+                  "originalName": "Hunting Basics",
+                  "originalEffect": "Grants Dex/Spd +1",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
               "next": {
                 "phase": "1",
-                "class": "브리건드",
+                "class": "아처",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "–",
-                "choice": "검술 C / 도끼술 C",
+                "required": "궁술 C",
+                "choice": "–",
                 "recommendedLevel": "20",
                 "renown": "4",
                 "license": "중급 시험 증표",
                 "unlock": "–",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624048",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624046",
                 "optional": false,
                 "tier": "중급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624054",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624053",
               "compact": {
-                "reason": "초반 힘·HP를 보완하며 검·도끼·격투를 사용한다",
+                "reason": "시작 궁술 D로 바로 시험을 본다",
                 "exceptions": []
               }
             },
             {
-              "class": "브리건드",
+              "class": "아처",
               "label": "선택 경유",
               "purposes": [
                 "성장",
-                "물리 전투"
+                "활 전투"
               ],
-              "reason": "힘 성장을 보완하면서 검·도끼·격투를 계속 사용한다.",
+              "reason": "활 전투로 궁술을 올리고 기술·속도를 보완한다.",
               "growthPoints": {
-                "힘": 15,
-                "속도": 5
+                "기술": 15,
+                "속도": 10
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "재정비",
-                  "effect": "적이 내 공격을 피하면 해당 전투 동안 내 회피 +20.",
-                  "originalName": "Regroup",
-                  "originalEffect": "When foe avoids an attack, grants Avo +20 to unit during combat.",
+                  "name": "호조",
+                  "effect": "적을 처치할 때마다 이 전투 맵이 끝날 때까지 명중 +3. 최대 +30.",
+                  "originalName": "Crescendo",
+                  "originalEffect": "After defeating a foe, grants Hit +3 until the end of the map. (Max +30)",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "1",
-                "class": "워리어",
+                "class": "레인저",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
                 "required": "–",
-                "choice": "검술 B / 도끼술 B / 격투술 B",
+                "choice": "궁술 B / 검술 B",
                 "recommendedLevel": "35",
                 "renown": "8",
                 "license": "상급 시험 증표",
-                "unlock": "–",
+                "unlock": "· 명성 Lv.10에서 도전장 「도전자 모집! 필멸의 오우코」 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
                 "optional": false,
                 "tier": "상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624048",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624046",
               "compact": {
-                "reason": "힘 성장을 보완하면서 검·도끼·격투를 계속 사용한다",
+                "reason": "활 전투로 궁술을 올리고 기술·속도를 보완한다",
                 "exceptions": []
               }
             },
             {
-              "class": "워리어",
+              "class": "레인저",
               "label": "이 부의 목표",
               "purposes": [
-                "성장",
-                "물리 전투"
+                "검·활 전투",
+                "성장"
               ],
-              "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+              "reason": "옛 워리어 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다. 도끼·격투는 옛 판에서 융합으로 받는다.",
               "growthPoints": {
-                "힘": 20,
-                "HP": 20
+                "속도": 15,
+                "마방": 10
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "숙련된 기술",
-                  "effect": "전투 기술로 공격할 때 명중 +10.",
-                  "originalName": "Practiced Art",
-                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
+                  "name": "반격 사격",
+                  "effect": "활 장비 중 50% 확률로 인접한 적에게 반격합니다.",
+                  "originalName": "Countershot",
+                  "originalEffect": "When equipped with a bow, unit can counter adjacent foes during combat. Trigger % = 50.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9688,9 +9688,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
               "compact": {
-                "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+                "reason": "옛 워리어 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다",
                 "exceptions": []
               }
             }
@@ -9701,26 +9701,26 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "워리어",
+              "class": "레인저",
               "label": "현재 목표 유지",
               "purposes": [
-                "성장",
-                "물리 전투"
+                "검·활 전투",
+                "성장"
               ],
-              "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+              "reason": "옛 워리어 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다. 도끼·격투는 옛 판에서 융합으로 받는다.",
               "growthPoints": {
-                "힘": 20,
-                "HP": 20
+                "속도": 15,
+                "마방": 10
               },
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "숙련된 기술",
-                  "effect": "전투 기술로 공격할 때 명중 +10.",
-                  "originalName": "Practiced Art",
-                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
+                  "name": "반격 사격",
+                  "effect": "활 장비 중 50% 확률로 인접한 적에게 반격합니다.",
+                  "originalName": "Countershot",
+                  "originalEffect": "When equipped with a bow, unit can counter adjacent foes during combat. Trigger % = 50.",
                   "kind": "마스터 보상"
                 }
               ],
@@ -9741,9 +9741,9 @@
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
               "compact": {
-                "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+                "reason": "옛 워리어 판(HP·힘)과 다른 속도 +15·기술 +15·마방 +10으로 큰다",
                 "exceptions": []
               }
             }
@@ -9846,7 +9846,7 @@
                 "성장",
                 "활 전투"
               ],
-              "reason": "초반 활 사용과 궁술 준비를 맡고 속도·기술을 보완한다.",
+              "reason": "활 전투로 궁술을 올린다. 기마술 D를 훈련해 전차병 시험을 준비한다.",
               "growthPoints": {
                 "속도": 10,
                 "기술": 10
@@ -9866,117 +9866,67 @@
               "skip": "합류 화면에서 보유 자격을 먼저 확인한다. 이미 가진 자격은 다시 시험 보지 않는다.",
               "next": {
                 "phase": "1",
-                "class": "아처",
+                "class": "전차병",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "궁술 C",
+                "required": "기마술 D, 궁술 C",
                 "choice": "–",
                 "recommendedLevel": "20",
                 "renown": "4",
                 "license": "중급 시험 증표",
                 "unlock": "–",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624046",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624047",
                 "optional": false,
                 "tier": "중급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624053",
               "compact": {
-                "reason": "초반 활 사용과 궁술 준비를 맡고 속도·기술을 보완한다",
+                "reason": "활 전투로 궁술을 올린다",
                 "exceptions": []
               }
             },
             {
-              "class": "아처",
-              "label": "선택 경유",
-              "purposes": [
-                "성장",
-                "활 전투"
-              ],
-              "reason": "활 전투로 궁술을 준비하고 기술·속도를 보완한다.",
-              "growthPoints": {
-                "기술": 15,
-                "속도": 10
-              },
-              "movement": 5,
-              "masterPurpose": false,
-              "masterRequired": false,
-              "masterRewards": [
-                {
-                  "name": "호조",
-                  "effect": "적을 처치할 때마다 이 전투 맵이 끝날 때까지 명중 +3. 최대 +30.",
-                  "originalName": "Crescendo",
-                  "originalEffect": "After defeating a foe, grants Hit +3 until the end of the map. (Max +30)",
-                  "kind": "마스터 보상"
-                }
-              ],
-              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
-              "next": {
-                "phase": "1",
-                "class": "레인저",
-                "previousClassRequired": false,
-                "previousMasterRequired": false,
-                "required": "–",
-                "choice": "궁술 B / 검술 B",
-                "recommendedLevel": "35",
-                "renown": "8",
-                "license": "상급 시험 증표",
-                "unlock": "· 명성 Lv.10에서 도전장 「도전자 모집! 필멸의 오우코」 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
-                "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
-                "optional": false,
-                "tier": "상급직"
-              },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624046",
-              "compact": {
-                "reason": "활 전투로 궁술을 준비하고 기술·속도를 보완한다",
-                "exceptions": []
-              }
-            },
-            {
-              "class": "레인저",
+              "class": "전차병",
               "label": "이 부의 목표",
               "purposes": [
-                "검·활 전투",
-                "성장"
+                "성장",
+                "탈것"
               ],
-              "reason": "검·활을 함께 쓰는 보병. 속도 보완과 상자·탐색 기능을 활용한다.",
-              "growthPoints": {
-                "속도": 15,
-                "마방": 10
-              },
+              "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 궁술이 저절로 오른다.",
+              "growthPoints": {},
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "반격 사격",
-                  "effect": "활 장비 중 50% 확률로 인접한 적에게 반격합니다.",
-                  "originalName": "Countershot",
-                  "originalEffect": "When equipped with a bow, unit can counter adjacent foes during combat. Trigger % = 50.",
+                  "name": "돌격 태세",
+                  "effect": "돌진을 쓰면 다음 자신의 페이즈까지 물리 방어 +10.",
+                  "originalName": "Charger",
+                  "originalEffect": "When using Charge, grants Prt +10 until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "3",
-                "class": "마스터 아치",
+                "class": "섀도 시커",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "궁술 A",
-                "choice": "–",
+                "required": "–",
+                "choice": "궁술 A / 검술 A",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624358",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624047",
               "compact": {
-                "reason": "검·활을 함께 쓰는 보병",
+                "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5)",
                 "exceptions": []
               }
             }
@@ -9987,49 +9937,46 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "레인저",
+              "class": "전차병",
               "label": "현재 목표 유지",
               "purposes": [
-                "검·활 전투",
-                "성장"
+                "성장",
+                "탈것"
               ],
-              "reason": "검·활을 함께 쓰는 보병. 속도 보완과 상자·탐색 기능을 활용한다.",
-              "growthPoints": {
-                "속도": 15,
-                "마방": 10
-              },
+              "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5). 활만 써 궁술이 저절로 오른다.",
+              "growthPoints": {},
               "movement": 5,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "반격 사격",
-                  "effect": "활 장비 중 50% 확률로 인접한 적에게 반격합니다.",
-                  "originalName": "Countershot",
-                  "originalEffect": "When equipped with a bow, unit can counter adjacent foes during combat. Trigger % = 50.",
+                  "name": "돌격 태세",
+                  "effect": "돌진을 쓰면 다음 자신의 페이즈까지 물리 방어 +10.",
+                  "originalName": "Charger",
+                  "originalEffect": "When using Charge, grants Prt +10 until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
               "next": {
                 "phase": "3",
-                "class": "마스터 아치",
+                "class": "섀도 시커",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "궁술 A",
-                "choice": "–",
+                "required": "–",
+                "choice": "궁술 A / 검술 A",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624362",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624358",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624384",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624047",
               "compact": {
-                "reason": "검·활을 함께 쓰는 보병",
+                "reason": "옛 레인저 판·세오도라 워리어 판과 다른 기술 +15·수비 +10으로 큰다(속도 -5)",
                 "exceptions": []
               }
             }
@@ -10942,7 +10889,7 @@
                 "성장",
                 "마법 전투"
               ],
-              "reason": "흑마법 사용 횟수를 늘리며 마력·속도 자료를 키운다.",
+              "reason": "흑마법 횟수를 늘린다. 트루바두르 해금 전에는 샤먼으로 레벨업한다.",
               "growthPoints": {
                 "마력": 15,
                 "속도": 10
@@ -10962,70 +10909,70 @@
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "1",
-                "class": "바테스",
+                "class": "트루바두르",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 B",
-                "choice": "–",
+                "required": "기마술 D",
+                "choice": "백마술 B / 흑마술 B",
                 "recommendedLevel": "35",
-                "renown": "8",
+                "renown": "–",
                 "license": "상급 시험 증표",
-                "unlock": "–",
+                "unlock": "· 명성 Lv.10에서 백발귀의 의뢰 클리어 · 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
                 "optional": false,
                 "tier": "상급직"
               },
               "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624042",
               "compact": {
-                "reason": "흑마법 사용 횟수를 늘리며 마력·속도 자료를 키운다",
+                "reason": "흑마법 횟수를 늘린다",
                 "exceptions": []
               }
             },
             {
-              "class": "바테스",
+              "class": "트루바두르",
               "label": "이 부의 목표",
               "purposes": [
-                "성장",
-                "마법 전투"
+                "이동",
+                "회복"
               ],
-              "reason": "흑마법 횟수·명중을 보완한다. 검·흑마법·백마법을 함께 운용할 수 있다.",
+              "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 바테스로 간다.",
               "growthPoints": {
-                "마력": 20,
-                "마방": 15
+                "마력": 15,
+                "수비": 5
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "속도의 주박",
-                  "effect": "인접한 적의 속도 -3.",
-                  "originalName": "Bind Speed",
-                  "originalEffect": "Inflict Spd -3 on adjacent foes.",
+                  "name": "용기의 노래",
+                  "effect": "범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.",
+                  "originalName": "Song of Courage",
+                  "originalEffect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
                 "phase": "3",
-                "class": "드루이드",
+                "class": "발키리움",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 A",
-                "choice": "–",
+                "required": "기마술 D",
+                "choice": "백마술 A / 흑마술 A",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
-                "unlock": "· 구세편 1구간 클리어",
+                "unlock": "· 구세편 3구간에서 「주라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624360",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624450",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
               "compact": {
-                "reason": "흑마법 횟수·명중을 보완한다",
+                "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -11036,49 +10983,49 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "바테스",
+              "class": "트루바두르",
               "label": "현재 목표 유지",
               "purposes": [
-                "성장",
-                "마법 전투"
+                "이동",
+                "회복"
               ],
-              "reason": "흑마법 횟수·명중을 보완한다. 검·흑마법·백마법을 함께 운용할 수 있다.",
+              "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다. 해금되면 바로 전직하고, 끝내 안 열리면 바테스로 간다.",
               "growthPoints": {
-                "마력": 20,
-                "마방": 15
+                "마력": 15,
+                "수비": 5
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "속도의 주박",
-                  "effect": "인접한 적의 속도 -3.",
-                  "originalName": "Bind Speed",
-                  "originalEffect": "Inflict Spd -3 on adjacent foes.",
+                  "name": "용기의 노래",
+                  "effect": "범위 안 아군의 기술·속도 +2. 다음 자신의 페이즈까지 적용됩니다.",
+                  "originalName": "Song of Courage",
+                  "originalEffect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
               "next": {
                 "phase": "3",
-                "class": "드루이드",
+                "class": "발키리움",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 A",
-                "choice": "–",
+                "required": "기마술 D",
+                "choice": "백마술 A / 흑마술 A",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
-                "unlock": "· 구세편 1구간 클리어",
+                "unlock": "· 구세편 3구간에서 「주라 신전」 복원 후 발생하는 서브 퀘스트 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624360",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624450",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624032",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624234",
               "compact": {
-                "reason": "흑마법 횟수·명중을 보완한다",
+                "reason": "바테스(수비 -10)와 달리 마력 +15·마방 +15·수비 +5로 큰다",
                 "exceptions": []
               }
             }
@@ -11934,49 +11881,96 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "워리어",
-              "label": "선택 · 생략 가능",
+              "class": "천익병",
+              "label": "첫 전직 · 시험 필요",
               "purposes": [
-                "성장",
-                "물리 전투"
+                "이동",
+                "검·창 전투"
               ],
-              "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+              "reason": "날면서 창을 써 창술·비행술이 저절로 오른다. 시험 전 비행술 D·창술 C는 훈련으로 채운다.",
               "growthPoints": {
-                "힘": 20,
-                "HP": 20
+                "마방": 5,
+                "마력": 5
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "숙련된 기술",
-                  "effect": "전투 기술로 공격할 때 명중 +10.",
-                  "originalName": "Practiced Art",
-                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
+                  "name": "천마의 가호",
+                  "effect": "마방 +3.",
+                  "originalName": "Protecting Wings",
+                  "originalEffect": "Grants Res +3.",
                   "kind": "마스터 보상"
                 }
               ],
-              "skip": "현재 자격으로 역할을 맡길 수 있으면 이 시험은 생략한다.",
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
               "next": {
-                "phase": "3",
-                "class": "드루이드",
+                "phase": "1",
+                "class": "드래군",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 A",
+                "required": "비행술 C",
+                "choice": "도끼술 B / 창술 B",
+                "recommendedLevel": "35",
+                "renown": "–",
+                "license": "상급 시험 증표",
+                "unlock": "· 명성 Lv.8에서 아우로라의 의뢰 클리어 이 조건은 카이편 경로다. 세오도라편은 11장까지 군비증강 전부 달성 으로 열리고, 해금은 뒤 루트로 이월된다",
+                "conditionNotes": [],
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
+                "optional": false,
+                "tier": "상급직"
+              },
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624038",
+              "compact": {
+                "reason": "날면서 창을 써 창술·비행술이 저절로 오른다",
+                "exceptions": []
+              }
+            },
+            {
+              "class": "드래군",
+              "label": "이 부의 목표",
+              "purposes": [
+                "이동",
+                "창·도끼 전투"
+              ],
+              "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다. 창술이 저절로 올라 3부 홀리 랜서의 창술 A를 채운다.",
+              "growthPoints": {
+                "수비": 10,
+                "마방": 10
+              },
+              "movement": 6,
+              "masterPurpose": false,
+              "masterRequired": false,
+              "masterRewards": [
+                {
+                  "name": "농성 무너트리기",
+                  "effect": "적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.",
+                  "originalName": "Besieger",
+                  "originalEffect": "If foe is on favorable terrain, grants Hit +20 to unit during combat.",
+                  "kind": "마스터 보상"
+                }
+              ],
+              "skip": "동급 대체 가능. 상위 자격 보유 시 생략한다.",
+              "next": {
+                "phase": "3",
+                "class": "홀리 랜서",
+                "previousClassRequired": false,
+                "previousMasterRequired": false,
+                "required": "창술 A",
                 "choice": "–",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624360",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624356",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
               "compact": {
-                "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+                "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다",
                 "exceptions": []
               }
             }
@@ -11987,49 +11981,49 @@
           "mode": "progression",
           "steps": [
             {
-              "class": "워리어",
+              "class": "드래군",
               "label": "현재 목표 유지",
               "purposes": [
-                "성장",
-                "물리 전투"
+                "이동",
+                "창·도끼 전투"
               ],
-              "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다. 활·마법은 사용할 수 없다.",
+              "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다. 창술이 저절로 올라 3부 홀리 랜서의 창술 A를 채운다.",
               "growthPoints": {
-                "힘": 20,
-                "HP": 20
+                "수비": 10,
+                "마방": 10
               },
-              "movement": 5,
+              "movement": 6,
               "masterPurpose": false,
               "masterRequired": false,
               "masterRewards": [
                 {
-                  "name": "숙련된 기술",
-                  "effect": "전투 기술로 공격할 때 명중 +10.",
-                  "originalName": "Practiced Art",
-                  "originalEffect": "Grants Hit +10 when attacking, with a combat art.",
+                  "name": "농성 무너트리기",
+                  "effect": "적이 유리한 지형에 있으면 해당 전투 동안 명중 +20.",
+                  "originalName": "Besieger",
+                  "originalEffect": "If foe is on favorable terrain, grants Hit +20 to unit during combat.",
                   "kind": "마스터 보상"
                 }
               ],
               "skip": "보유 자격이면 재시험·하급 마스터 반복 없음.",
               "next": {
                 "phase": "3",
-                "class": "드루이드",
+                "class": "홀리 랜서",
                 "previousClassRequired": false,
                 "previousMasterRequired": false,
-                "required": "흑마술 A",
+                "required": "창술 A",
                 "choice": "–",
                 "recommendedLevel": "45",
                 "renown": "–",
                 "license": "최상급 시험 증표",
                 "unlock": "· 구세편 1구간 클리어",
                 "conditionNotes": [],
-                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624360",
+                "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624356",
                 "optional": false,
                 "tier": "최상급직"
               },
-              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624037",
+              "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624233",
               "compact": {
-                "reason": "힘·HP 성장을 우선하고 검·도끼·격투를 사용한다",
+                "reason": "HP +15·수비 +10·마방 +10으로 카이 비숍판과 다른 능력을 키운다",
                 "exceptions": []
               }
             }
