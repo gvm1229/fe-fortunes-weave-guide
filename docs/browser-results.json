@@ -1300,7 +1300,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2311,
+      "imageCount": 2273,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -3310,7 +3310,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2311,
+      "imageCount": 2273,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -5320,7 +5320,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2311,
+      "imageCount": 2273,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -7330,7 +7330,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2311,
+      "imageCount": 2273,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8431,7 +8431,7 @@
         "locations": 58
       },
       "expected": {
-        "portraits": 498,
+        "portraits": 457,
         "skills": 481,
         "gods": 109,
         "classes": 69,
@@ -8439,7 +8439,7 @@
         "locations": 58
       },
       "actual": {
-        "portraits": 498,
+        "portraits": 457,
         "skills": 481,
         "gods": 109,
         "classes": 69,

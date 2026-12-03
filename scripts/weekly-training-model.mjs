@@ -9,6 +9,8 @@
 // 중급 시험 기능을 그 앞 병종이 저절로 올리지 못하면, 기한이 지나도 그 기능으로 "모자란 등급 단계 수"(E→D 1번, E→C 2번 …)만큼
 //   앉을 때까지는 저절로 안 오르는 미달자로 남는다(중급 병종이 되려면 그 기능이 먼저 있어야 하므로).
 // 카이 루트 전차병 인물은 content/cai-charioteer.json의 경로가 우선이다(경로·중급 병종·중급 시험을 그 경로에서 읽는다).
+//   경로에서 중급 병종 뒤에 전차병이 오면(병사→경기병→전차병) 전차병 시험 기능도 그 바로 앞 병종 기준으로 세고, 마감은 12장(합류가 늦으면 합류 장)이다.
+// 시험 기능(중급 시험·전차병 시험)이 목표 목록에 없으면 "시험 필수" 목표로 더해 계산한다(카이 전차병 인물은 cai-charioteer skills의 글).
 import { readFileSync } from 'node:fs';
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
 const W = { sword: '검술', spear: '창술', axe: '도끼술', bow: '궁술', gauntlet: '격투술', black_magic: '흑마술', white_magic: '백마술' }, M = { infantry: '보병술', armor: '중갑술', riding: '기마술', flying: '비행술' };
@@ -34,18 +36,28 @@ export function weeklyModel(o = {}) {
     for (const part of midExam(r, n).split(/\s*[·,]\s*/).filter(Boolean)) { const opts = part.split(/\s*\/\s*/).map(x => x.match(/^(\S+)\s+([SABCDE])/)).filter(Boolean).map(m => ({ skill: same(m[1]), rank: m[2] }));
       if (!opts.length || opts.some(x => uses(pre, x.skill))) continue; out.push(opts.find(x => goals.some(g => same(g.skill) === x.skill)) || opts[0]); }
     return out; };
+  // 시험 기능 전부: 중급 시험(마감 중급 기한) + 카이 전차병 경로의 뒤 전차병 시험(마감 12장, 합류가 늦으면 합류 장).
+  const examNeeds = (r, n) => { const out = midNeeds(r, n).map(x => ({ ...x, deadline: midBy(r, n), exam: midClass(r, n) })), P = path(r, n), i = P.indexOf('전차병');
+    if (charioteer(r, n) && i > 0 && i > P.indexOf(midClass(r, n))) { const before = P[i - 1], c = cd['전차병'];
+      for (const part of [c.required, c.choice].filter(x => x && x !== '–').join(' · ').split(/\s*[·,]\s*/)) { const m = part.match(/^(\S+)\s+([SABCDE])/); if (m && !uses(before, m[1]) && !out.some(x => x.skill === same(m[1]))) out.push({ skill: same(m[1]), rank: m[2], deadline: Math.max(12, ur[r]?.[n]?.joinTargetChapter ?? 1), exam: '전차병' }); } }
+    return out; };
+  const caiSkill = s => (J('content/cai-charioteer.json').skills || []).find(k => same(k.skill) === s);
+  // 계산에 쓰는 1부 목표: training-priorities 목표 + 목록에 없는 시험 기능("시험 필수", 카이 전차병 인물은 cai-charioteer skills 글).
+  const goalsOf = (r, n) => { const gs = [...(tp[r]?.[n]?.['1']?.goals || [])];
+    for (const x of examNeeds(r, n)) if (!gs.some(g => same(g.skill) === x.skill)) { const k = charioteer(r, n) ? caiSkill(x.skill) : null; gs.push({ skill: x.skill, target: x.rank, kind: '시험 필수', when: k?.when || `${x.exam} 시험 전`, why: k?.why || `${x.exam} 시험 조건`, priority: 0 }); }
+    return gs; };
   const steps = rk => Math.max(1, RANKS.indexOf(rk) - RANKS.indexOf('E'));
   const current = (r, n, ch) => ch <= midBy(r, n) ? preClass(r, n) : midClass(r, n);
   const auto = (r, n, ch, s) => uses(current(r, n, ch), s);
-  const deadline = (r, n, s) => midNeeds(r, n).some(x => x.skill === same(s)) || midExam(r, n).split(/[\s·/,]+/).map(same).includes(same(s)) ? midBy(r, n) : 12;
+  const deadline = (r, n, s) => { const x = examNeeds(r, n).find(x => x.skill === same(s)); return x ? x.deadline : midExam(r, n).split(/[\s·/,]+/).map(same).includes(same(s)) ? midBy(r, n) : 12; };
   const role = (r, n) => rs[r]?.people?.[n]?.roles?.['1'];
   const joined = (r, n, ch) => { const u = ur[r]?.[n]; return !!u && (u.joinTargetChapter ?? 1) <= ch; };
   const usable = (r, n, ch) => !avoid.has(n) && role(r, n) !== '수집' && joined(r, n, ch);
   const live = g => !/충족/.test(g.when) && g.kind !== '다른 루트';
   const banned = (e, a, b) => e.type === '전투병' && [a, b].sort().join() === ['녹투라', '토비아스'].sort().join();
   // 그 종류에서 가장 앞선 목표와 단계: 0 저절로 안 오르는 미달자, 1 저절로 오르는 미달자(주력 무기 등), 2 선택 목표·선택 출격.
-  const learner = (r, n, ch, e, seats) => { if (!usable(r, n, ch)) return null; let out = null; const need = midNeeds(r, n);
-    for (const g of tp[r]?.[n]?.['1']?.goals || []) { if (!e.skills.includes(g.skill) || !live(g)) continue;
+  const learner = (r, n, ch, e, seats) => { if (!usable(r, n, ch)) return null; let out = null; const need = examNeeds(r, n);
+    for (const g of goalsOf(r, n)) { if (!e.skills.includes(g.skill) || !live(g)) continue;
       const sat = seats?.[n]?.[same(g.skill)] || 0, mn = need.find(x => x.skill === same(g.skill)), stuck = !!mn && sat < steps(mn.rank);
       const a = auto(r, n, ch, g.skill) && !stuck, dl = deadline(r, n, g.skill), opt = g.kind === '선택' || role(r, n) === '선택';
       const tier = opt ? 2 : (!a && (dl >= ch || stuck)) ? 0 : 1, key = [tier, tier === 0 ? dl : 0, sat, KIND[g.kind] ?? 5, g.priority ?? 9];
@@ -69,8 +81,8 @@ export function weeklyModel(o = {}) {
     for (const [r, keys] of Object.entries(byRoute)) { const seats = {};
       for (const k of keys.sort((a, b) => +a.split(':')[1] - +b.split(':')[1])) { out[k] = {};
         for (const e of wt[k]) { const a = assign(k, e, seats); out[k][e.type] = a;
-          for (const n of a.pair) for (const g of tp[r]?.[n]?.['1']?.goals || []) if (e.skills.includes(g.skill)) { const s = same(g.skill); (seats[n] ??= {})[s] = (seats[n][s] || 0) + 1; } } } }
+          for (const n of a.pair) for (const g of goalsOf(r, n)) if (e.skills.includes(g.skill)) { const s = same(g.skill); (seats[n] ??= {})[s] = (seats[n][s] || 0) + 1; } } } }
     return out;
   }
-  return { plan, assign, learners, teacherOk, auto, current, preClass, midClass, midNeeds, midBy, deadline };
+  return { plan, assign, learners, teacherOk, auto, current, preClass, midClass, midNeeds, examNeeds, goalsOf, midBy, deadline, usable };
 }

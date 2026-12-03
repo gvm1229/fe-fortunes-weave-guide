@@ -336,12 +336,13 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
       assert.ok(e.pair.includes(e.teacher) && l && model.teacherOk(route, ch, e, e.teacher, l), `[U86] ${k} ${e.type} 스승 ${e.teacher}: 그 기능을 실제로 쓰고 등급이 같거나 높아야 함`);
       assert.ok(!e.alternates.some(n => by[n].tier === 0), `[U86] ${k} ${e.type}: 미달자가 대기인데 스승이 앉음`); }
     if (e.alternates.some(n => by[n].tier === 0)) assert.ok(e.pair.every(n => by[n]?.tier === 0), `[U86] ${k} ${e.type}: 저절로 안 오르는 미달자(${e.alternates.filter(n => by[n].tier === 0).join('·')})가 대기인데 저절로 오르는 사람이 앉음`); }
-  // [U86] 앞 병종이 저절로 올리지 못하는 중급 시험 기능(시험 필수가 아니어도)과 시험 필수 목표는 마감 장(합류가 늦으면 합류 장)까지 그 종류 짝에 한 번 이상 앉는다.
-  { for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const [n, P] of Object.entries(tp[route] || {})) { const mids = model.midNeeds(route, n).map(x => x.skill);
-      for (const g of (P['1']?.goals || []).filter(g => g.kind !== '다른 루트' && !/충족/.test(g.when) && (g.kind === '시험 필수' || mids.includes(g.skill === '중장술' ? '중갑술' : g.skill)))) {
-        if (rs0[route]?.people?.[n]?.roles?.['1'] === '수집' || avoid0.has(n)) continue;
-        const dl = model.deadline(route, n, g.skill), rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= dl).flatMap(([, es]) => es.filter(e => e.skills.includes(g.skill)));
-        assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${g.skill}(${g.kind}): ${dl}장까지 훈련 짝에 없음`); } } }
+  // [U86] 시험 기능(앞 병종이 저절로 올리지 못하는 중급 시험 기능 + 카이 전차병 경로의 뒤 전차병 시험 기능, model.examNeeds)과 시험 필수 목표는
+  //   목표 목록에 있든 없든 마감 장(합류가 늦으면 합류 장)까지 그 종류 짝에 한 번 이상 앉는다.
+  { for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const n of Object.keys(tp[route] || {})) {
+      if (rs0[route]?.people?.[n]?.roles?.['1'] === '수집' || avoid0.has(n)) continue;
+      const need = [...model.examNeeds(route, n).map(x => ({ skill: x.skill, dl: x.deadline, why: x.exam + ' 시험' })), ...model.goalsOf(route, n).filter(g => g.kind === '시험 필수' && !/충족/.test(g.when)).map(g => ({ skill: g.skill, dl: model.deadline(route, n, g.skill), why: '시험 필수' }))];
+      for (const x of need) { const rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= x.dl).flatMap(([, es]) => es.filter(e => e.skills.includes(x.skill)));
+        assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${x.skill}(${x.why}): ${x.dl}장까지 훈련 짝에 없음`); } } }
   // 할 일 화면 훈련 표의 머리 글은 규칙과 같다.
   assert.ok(read('content/data/weekly-training.json').rule.startsWith('이번 주 메뉴에 열린 종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자'), '[U86] 주간 훈련 규칙 글');
   assert.ok(!JSON.stringify(rc.stages).includes('추천 2명 · 다음 후보'), '[U86] 훈련 표 머리 옛 글');
@@ -385,6 +386,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     // M5: 디트리히 할 일에 '마법 가능 리네'(헤비 아머는 백마법 불가)가 남지 않는다.
     for (const g of pbk.groups.filter(g => /^dietrich/.test(g.stage))) assert.ok(!JSON.stringify(g).includes('마법 가능 리네'), '[U90] 디트리히 ' + g.id + ' 마법 가능 리네');
     assert.ok(!readFileSync('content/data/starter-handoffs.json', 'utf8').includes('마법 가능 리네'), '[U90] 1부 시작 인계 자료 마법 가능 리네');
+    assert.ok(!readFileSync('content/notes/chapter-route-plan.md', 'utf8').includes('마법 가능 리네'), '[U90] 참고 문서 chapter-route-plan.md 마법 가능 리네');
     // 인물 카드 원본의 역할 칸(data-role·역할 배지)과 표시 자료 역할이 편성 이유(roster-selection)와 같다: 디트리히 재진행 7명 + 카타냐.
     for (const [n, slug] of Object.entries({ 디트리히: 'dietrich', 에스메랄다: 'esmeralda', 미카엘라: 'mikaela', 우술라: 'ursula', 파비오: 'fabio', 단테: 'dante', 울턴드: 'ultand', 카타냐: 'catania' })) { const p = rc.people.find(x => x.id === 'person-dietrich-' + slug), q = dp.people.find(x => x.id === p.id), R = rsel.dietrich.people[n].roles;
       for (const ph of ['1', '2', '3']) { assert.ok(p.html.includes(`data-role${ph}="${R[ph]}"`) && (!p.html.includes('class="unit-role') || p.html.includes(`<strong class="unit-role role-${R[ph]}" data-goal-phase="${ph}">${R[ph]}<`)), `[U90] ${n} 카드 ${ph}부 역할`); assert.equal(q.roles[ph], R[ph], `[U90] ${n} 표시 카드 ${ph}부 역할`); } }
