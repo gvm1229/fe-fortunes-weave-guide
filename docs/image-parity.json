@@ -994,25 +994,25 @@
       "chapter": "8장",
       "old": {
         "portraits": 55,
-        "skills": 40,
+        "skills": 44,
         "gods": 22,
-        "classes": 5,
+        "classes": 6,
         "guides": 5,
         "locations": 7
       },
       "expected": {
         "portraits": 54,
-        "skills": 40,
+        "skills": 44,
         "gods": 22,
-        "classes": 5,
+        "classes": 6,
         "guides": 5,
         "locations": 7
       },
       "rendered": {
         "portraits": 54,
-        "skills": 40,
+        "skills": 44,
         "gods": 22,
-        "classes": 5,
+        "classes": 6,
         "guides": 5,
         "locations": 7
       }
@@ -1023,7 +1023,7 @@
       "chapter": "9장",
       "old": {
         "portraits": 101,
-        "skills": 91,
+        "skills": 93,
         "gods": 42,
         "classes": 3,
         "guides": 11,
@@ -1031,7 +1031,7 @@
       },
       "expected": {
         "portraits": 100,
-        "skills": 91,
+        "skills": 93,
         "gods": 42,
         "classes": 3,
         "guides": 11,
@@ -1039,7 +1039,7 @@
       },
       "rendered": {
         "portraits": 100,
-        "skills": 91,
+        "skills": 93,
         "gods": 42,
         "classes": 3,
         "guides": 11,
@@ -1083,7 +1083,7 @@
         "portraits": 58,
         "skills": 42,
         "gods": 20,
-        "classes": 7,
+        "classes": 8,
         "guides": 5,
         "locations": 8
       },
@@ -1091,7 +1091,7 @@
         "portraits": 58,
         "skills": 42,
         "gods": 20,
-        "classes": 7,
+        "classes": 8,
         "guides": 5,
         "locations": 8
       },
@@ -1099,7 +1099,7 @@
         "portraits": 58,
         "skills": 42,
         "gods": 20,
-        "classes": 7,
+        "classes": 8,
         "guides": 5,
         "locations": 8
       }
@@ -2127,7 +2127,7 @@
         "portraits": 24,
         "skills": 3,
         "gods": 0,
-        "classes": 10,
+        "classes": 11,
         "guides": 0,
         "locations": 0
       },
@@ -2135,7 +2135,7 @@
         "portraits": 24,
         "skills": 3,
         "gods": 0,
-        "classes": 10,
+        "classes": 11,
         "guides": 0,
         "locations": 0
       },
@@ -2143,7 +2143,7 @@
         "portraits": 24,
         "skills": 3,
         "gods": 0,
-        "classes": 10,
+        "classes": 11,
         "guides": 0,
         "locations": 0
       }
