@@ -51,10 +51,10 @@ function check(add) {
   }
   // 2) 기준 목록은 마지막 배포(origin/main) 판에서 더하기만 했다(줄 삭제·값 변경 금지). origin/main에 파일이 없으면 HEAD 판과 비교한다.
   //    (HEAD만 보면 배포 전 로컬 커밋에서 지운 줄을 놓친다. Fable 검토 지적 2)
-  let headRef = 'origin/main', head = spawnSync('git', ['show', `origin/main:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 });
-  if (head.status !== 0) { headRef = 'HEAD'; head = spawnSync('git', ['show', `HEAD:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 }); }
-  console.log(head.status === 0 ? `기준 목록 더하기만 비교: ${headRef} 판` : '기준 목록 더하기만 비교: origin/main·HEAD 모두 파일 없음(건너뜀)');
-  if (head.status === 0) {
+  //    origin/main과 HEAD 두 판 모두와 비교한다(배포 전 로컬 커밋 사이의 삭제도 잡음, Fable 0단계 재검토 지적 2).
+  const refs = ['origin/main', 'HEAD'].map(ref => [ref, spawnSync('git', ['show', `${ref}:${BASELINE}`], { encoding: 'utf8', maxBuffer: 64 << 20 })]).filter(([, r]) => r.status === 0);
+  console.log(refs.length ? `기준 목록 더하기만 비교: ${refs.map(([ref]) => ref).join('·')} 판` : '기준 목록 더하기만 비교: origin/main·HEAD 모두 파일 없음(건너뜀)');
+  for (const [headRef, head] of refs) {
     for (const [id, h] of Object.entries(JSON.parse(head.stdout).ids)) {
       const b = base[id];
       if (!b) errors.push(`기준 목록에서 지운 ID: ${id} (${headRef}에 있음)`);

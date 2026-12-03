@@ -116,7 +116,7 @@ async function fast() {
   startSide();// 준비 단계에서 실패했어도 자료 검사·tsc는 돌린다
   build.seconds = (Date.now() - t) / 1000; results.push(build);
   if (build.code) printResult(build);
-  else { console.log(`\n== next build (${FAST_PREVIEW})  (${build.seconds.toFixed(1)}초)`); const snap = await runBuffered(['scripts/render-text.mjs', '--check', '--out', join(FAST_PREVIEW, 'out')]); printResult(snap); results.push(snap); }
+  else { console.log(`\n== next build (${FAST_PREVIEW})  (${build.seconds.toFixed(1)}초)`); const snap = await runBuffered(['scripts/render-text.mjs', '--check', '--out', `${FAST_PREVIEW}/out`]); printResult(snap); results.push(snap); }
   for (const r of await side) { printResult(r); results.push(r); }
   console.log('\n단계별 시간(초):\n' + results.map(r => `  ${r.seconds.toFixed(1).padStart(7)}  ${r.name}${r.code ? '  ← 실패' : ''}`).join('\n') + `\n  ${((Date.now() - started) / 1000).toFixed(1).padStart(7)}  전체`);
   const failed = results.filter(r => r.code);
