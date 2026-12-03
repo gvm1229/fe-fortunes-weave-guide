@@ -1,8 +1,14 @@
-// 주간 훈련 짝을 고르는 규칙(U86, 2026-12-03 사용자 결정). fix-review33 스크립트와 rules-check가 함께 쓴다.
-// 1. 그 종류 기능을 지금 병종으로 저절로 올리지 못하는 미달자(선택 목표·선택 출격 제외)를 먼저, 마감이 이른 순으로 앉힌다.
-// 2. 남는 자리는 다른 미달자가 없을 때만 스승(그 기능이 저절로 오르고 목표 등급이 같거나 높은 사람) 또는 주력 무기 미달자.
+// 주간 훈련 짝을 고르는 규칙(U86, 2026-12-03 사용자 결정). fix-review33·34 스크립트와 rules-check가 함께 쓴다.
+// 1. 그 종류 기능을 지금 병종으로 저절로 올리지 못하는 미달자(선택 목표·선택 출격 제외)를 먼저 앉힌다.
+//    순서: 마감이 이른 사람 → 그 기능으로 이미 앉은 횟수가 적은 사람(같은 마감끼리 돌아가며) → 목표 종류(시험 필수·함께 준비·실전 추천·주력) → 목표 우선순위.
+// 2. 남는 자리는 다른 미달자가 없을 때만 스승 또는 주력 무기 미달자. 스승은 그 기능을 첫 병종과 지금 병종 모두 실제로 쓰고(저절로 오름)
+//    목표 등급이 배우는 사람과 같거나 높은 사람이다. 등급이 높은 사람 → 그 기능이 주력 목표인 사람 순.
 // 3. 앉을 사람이 정말 없을 때만 1명이나 빈 칸. 토비아스+녹투라 전투병 조는 피한다.
-// 지금 병종: 중급 기한(unit-readiness middleBy) 전까지는 1부 경로 첫 병종, 그 뒤는 중급 병종.
+// 지금 병종: 중급 기한(unit-readiness middleBy)까지는 중급 병종 바로 앞 병종(중급 시험을 준비하며 쓰는 병종)을 5장부터 쓴다고 본다
+//   (바꾸는 정확한 시점은 자료에 없다). 기한 뒤는 중급 병종이다.
+// 중급 시험 기능을 그 앞 병종이 저절로 올리지 못하면, 기한이 지나도 그 기능으로 "모자란 등급 단계 수"(E→D 1번, E→C 2번 …)만큼
+//   앉을 때까지는 저절로 안 오르는 미달자로 남는다(중급 병종이 되려면 그 기능이 먼저 있어야 하므로).
+// 카이 루트 전차병 인물은 content/cai-charioteer.json의 경로가 우선이다(경로·중급 병종·중급 시험을 그 경로에서 읽는다).
 import { readFileSync } from 'node:fs';
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
 const W = { sword: '검술', spear: '창술', axe: '도끼술', bow: '궁술', gauntlet: '격투술', black_magic: '흑마술', white_magic: '백마술' }, M = { infantry: '보병술', armor: '중갑술', riding: '기마술', flying: '비행술' };
@@ -13,33 +19,58 @@ const same = s => s === '중장술' ? '중갑술' : s, chOf = t => +((t || '').m
 const cmp = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
 export function weeklyModel(o = {}) {
   const tp = o.tp || J('content/data/training-priorities.json').routes, pg = o.pg || J('content/data/phase-goals.json').routes, ur = o.ur || J('content/data/unit-readiness.json').routes, rs = o.rs || J('content/data/roster-selection.json').routes;
-  const yc = J('content/data/yuphas-classes.json').classes, cai = J('content/cai-charioteer.json').people, avoid = new Set([...J('content/data/final-roster.json').avoidDefault, '누조']);
+  const wt = o.wt || J('content/data/weekly-training.json').chapters;
+  const yc = J('content/data/yuphas-classes.json').classes, cd = J('content/data/class-details.json').classes, cai = J('content/cai-charioteer.json').people, avoid = new Set([...J('content/data/final-roster.json').avoidDefault, '누조']);
   const byKo = Object.fromEntries(Object.values(yc).map(c => [c.ko, c]));
-  const current = (r, n, ch) => { const path = (r === 'cai' && cai[n]?.['1']?.classes) || pg[r]?.[n]?.['1']?.classes || [], u = ur[r]?.[n]; return ch <= chOf(u?.middleBy) ? path[0] : (u?.middleClass || path.at(-1)); };
-  const auto = (r, n, ch, s) => { const c = byKo[current(r, n, ch)]; return !!c && [...c.weapons.map(w => W[w]), ...c.moves.map(m => M[m])].includes(same(s)); };
-  const deadline = (r, n, s) => { const u = ur[r]?.[n]; return (u?.middleExam || '').split(/[\s·/,]+/).map(same).includes(same(s)) ? chOf(u.middleBy) : 12; };
+  const uses = (cls, s) => { const c = byKo[cls]; return !!c && [...c.weapons.map(w => W[w]), ...c.moves.map(m => M[m])].includes(same(s)); };
+  const charioteer = (r, n) => r === 'cai' && !!cai[n]?.['1']?.classes;
+  const path = (r, n) => (charioteer(r, n) && cai[n]['1'].classes) || pg[r]?.[n]?.['1']?.classes || [];
+  const midClass = (r, n) => { const P = path(r, n), m = ur[r]?.[n]?.middleClass; return P.includes(m) ? m : P.find(c => cd[c]?.tier === '중급직') || P.at(-1); };
+  const preClass = (r, n) => { const P = path(r, n), i = P.indexOf(midClass(r, n)); return i > 0 ? P[i - 1] : P[0]; };
+  const midBy = (r, n) => Math.max(chOf(ur[r]?.[n]?.middleBy), ur[r]?.[n]?.joinTargetChapter ?? 1);
+  const midExam = (r, n) => { const u = ur[r]?.[n], m = midClass(r, n); if (u?.middleClass === m) return u.middleExam || ''; const c = cd[m]; return [c?.required, c?.choice].filter(x => x && x !== '–').join(' · '); };
+  // 중급 시험 기능 중 앞 병종이 저절로 올리지 못하는 것: [{ skill, rank }]. "A / B"는 하나만 있으면 되므로 둘 다 안 오를 때만, 목표가 있는 쪽을 센다.
+  const midNeeds = (r, n) => { const goals = tp[r]?.[n]?.['1']?.goals || [], pre = preClass(r, n), out = [];
+    for (const part of midExam(r, n).split(/\s*[·,]\s*/).filter(Boolean)) { const opts = part.split(/\s*\/\s*/).map(x => x.match(/^(\S+)\s+([SABCDE])/)).filter(Boolean).map(m => ({ skill: same(m[1]), rank: m[2] }));
+      if (!opts.length || opts.some(x => uses(pre, x.skill))) continue; out.push(opts.find(x => goals.some(g => same(g.skill) === x.skill)) || opts[0]); }
+    return out; };
+  const steps = rk => Math.max(1, RANKS.indexOf(rk) - RANKS.indexOf('E'));
+  const current = (r, n, ch) => ch <= midBy(r, n) ? preClass(r, n) : midClass(r, n);
+  const auto = (r, n, ch, s) => uses(current(r, n, ch), s);
+  const deadline = (r, n, s) => midNeeds(r, n).some(x => x.skill === same(s)) || midExam(r, n).split(/[\s·/,]+/).map(same).includes(same(s)) ? midBy(r, n) : 12;
   const role = (r, n) => rs[r]?.people?.[n]?.roles?.['1'];
   const joined = (r, n, ch) => { const u = ur[r]?.[n]; return !!u && (u.joinTargetChapter ?? 1) <= ch; };
   const usable = (r, n, ch) => !avoid.has(n) && role(r, n) !== '수집' && joined(r, n, ch);
   const live = g => !/충족/.test(g.when) && g.kind !== '다른 루트';
-  // 그 종류에서 가장 앞선 목표와 단계: 0 저절로 안 오르는 미달자, 1 저절로 오르는 미달자(주력 무기 등), 2 선택 목표·선택 출격·마감 지남.
-  const learner = (r, n, ch, e) => { if (!usable(r, n, ch)) return null; let out = null;
+  const banned = (e, a, b) => e.type === '전투병' && [a, b].sort().join() === ['녹투라', '토비아스'].sort().join();
+  // 그 종류에서 가장 앞선 목표와 단계: 0 저절로 안 오르는 미달자, 1 저절로 오르는 미달자(주력 무기 등), 2 선택 목표·선택 출격.
+  const learner = (r, n, ch, e, seats) => { if (!usable(r, n, ch)) return null; let out = null; const need = midNeeds(r, n);
     for (const g of tp[r]?.[n]?.['1']?.goals || []) { if (!e.skills.includes(g.skill) || !live(g)) continue;
-      const a = auto(r, n, ch, g.skill), dl = deadline(r, n, g.skill), opt = g.kind === '선택' || role(r, n) === '선택';
-      const tier = opt ? 2 : (!a && dl >= ch) ? 0 : 1, key = [tier, tier === 0 ? dl : 0, KIND[g.kind] ?? 5, g.priority ?? 9];
+      const sat = seats?.[n]?.[same(g.skill)] || 0, mn = need.find(x => x.skill === same(g.skill)), stuck = !!mn && sat < steps(mn.rank);
+      const a = auto(r, n, ch, g.skill) && !stuck, dl = deadline(r, n, g.skill), opt = g.kind === '선택' || role(r, n) === '선택';
+      const tier = opt ? 2 : (!a && (dl >= ch || stuck)) ? 0 : 1, key = [tier, tier === 0 ? dl : 0, sat, KIND[g.kind] ?? 5, g.priority ?? 9];
       if (!out || cmp(key, out.key) < 0) out = { n, g, tier, dl, key }; }
     return out; };
-  const banned = (e, a, b) => e.type === '전투병' && [a, b].sort().join() === ['녹투라', '토비아스'].sort().join();
-  // 스승: 그 기능이 저절로 오르고 목표 등급이 배우는 사람과 같거나 높다.
-  const teacherOk = (r, ch, e, t, l) => { const g = (tp[r]?.[t]?.['1']?.goals || []).find(x => x.skill === l.g.skill && !/충족/.test(x.when)); return !!g && usable(r, t, ch) && auto(r, t, ch, l.g.skill) && rank(g.target) >= rank(l.g.target) && !banned(e, l.n, t); };
-  const learners = (key, e) => { const [r, c] = key.split(':'), ch = +c; return Object.keys(tp[r] || {}).map((n, i) => { const b = learner(r, n, ch, e); return b && { ...b, i }; }).filter(Boolean).sort((a, b) => cmp(a.key, b.key) || a.i - b.i); };
-  function assign(key, e) {
-    const [r, c] = key.split(':'), ch = +c, names = Object.keys(tp[r] || {}), ls = learners(key, e), pair = []; let teacher;
+  const teacherGoal = (r, t, s) => (tp[r]?.[t]?.['1']?.goals || []).find(x => x.skill === s && !/충족/.test(x.when));
+  const teacherOk = (r, ch, e, t, l) => { const g = teacherGoal(r, t, l.g.skill); return !!g && usable(r, t, ch) && uses(path(r, t)[0], l.g.skill) && auto(r, t, ch, l.g.skill) && rank(g.target) >= rank(l.g.target) && !banned(e, l.n, t); };
+  const learners = (key, e, seats) => { const [r, c] = key.split(':'), ch = +c; return Object.keys(tp[r] || {}).map((n, i) => { const b = learner(r, n, ch, e, seats); return b && { ...b, i }; }).filter(Boolean).sort((a, b) => cmp(a.key, b.key) || a.i - b.i); };
+  function assign(key, e, seats) {
+    const [r, c] = key.split(':'), ch = +c, names = Object.keys(tp[r] || {}), ls = learners(key, e, seats), pair = []; let teacher;
     if (ls.length) { const s1 = ls[0]; pair.push(s1.n); const rest = ls.slice(1).filter(x => !banned(e, s1.n, x.n)), t0 = rest.find(x => x.tier === 0);
-      if (s1.tier === 0 && !t0) { const t = names.filter(n => n !== s1.n && teacherOk(r, ch, e, n, s1)).sort((a, b) => rank((tp[r][b]['1'].goals.find(g => g.skill === s1.g.skill)).target) - rank((tp[r][a]['1'].goals.find(g => g.skill === s1.g.skill)).target) || names.indexOf(a) - names.indexOf(b))[0];
+      if (s1.tier === 0 && !t0) { const s = s1.g.skill, t = names.filter(n => n !== s1.n && teacherOk(r, ch, e, n, s1)).sort((a, b) => rank(teacherGoal(r, b, s).target) - rank(teacherGoal(r, a, s).target) || (teacherGoal(r, a, s).kind === '주력' ? 0 : 1) - (teacherGoal(r, b, s).kind === '주력' ? 0 : 1) || names.indexOf(a) - names.indexOf(b))[0];
         if (t) { pair.push(t); teacher = t; } else if (rest.length) pair.push(rest[0].n); }
       else if (rest.length) pair.push((t0 || rest[0]).n); }
-    return { pair, teacher, alternates: ls.map(x => x.n).filter(n => !pair.includes(n)).slice(0, 3) };
+    return { pair, teacher, alternates: ls.map(x => x.n).filter(n => !pair.includes(n)).slice(0, 3), learners: ls };
   }
-  return { assign, learner, learners, teacherOk, auto, current, deadline };
+  // 루트마다 장 순서대로 배정하고, 앉은 사람의 그 종류 목표 기능마다 앉은 횟수를 센다.
+  function plan() {
+    const out = {}, byRoute = {};
+    for (const k of Object.keys(wt)) (byRoute[k.split(':')[0]] ??= []).push(k);
+    for (const [r, keys] of Object.entries(byRoute)) { const seats = {};
+      for (const k of keys.sort((a, b) => +a.split(':')[1] - +b.split(':')[1])) { out[k] = {};
+        for (const e of wt[k]) { const a = assign(k, e, seats); out[k][e.type] = a;
+          for (const n of a.pair) for (const g of tp[r]?.[n]?.['1']?.goals || []) if (e.skills.includes(g.skill)) { const s = same(g.skill); (seats[n] ??= {})[s] = (seats[n][s] || 0) + 1; } } } }
+    return out;
+  }
+  return { plan, assign, learners, teacherOk, auto, current, preClass, midClass, midNeeds, midBy, deadline };
 }

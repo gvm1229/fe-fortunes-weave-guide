@@ -181,7 +181,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2525,
+      "imageCount": 2529,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -556,7 +556,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#2A0A17",
-      "imageCount": 2606,
+      "imageCount": 2628,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -2191,7 +2191,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2525,
+      "imageCount": 2529,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -2566,7 +2566,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#2A0A17",
-      "imageCount": 2606,
+      "imageCount": 2628,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -4201,7 +4201,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2525,
+      "imageCount": 2529,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -4576,7 +4576,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#2A0A17",
-      "imageCount": 2606,
+      "imageCount": 2628,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -6211,7 +6211,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2525,
+      "imageCount": 2529,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -6586,7 +6586,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#2A0A17",
-      "imageCount": 2606,
+      "imageCount": 2628,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8221,7 +8221,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2527,
+      "imageCount": 2531,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8283,7 +8283,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2527,
+      "imageCount": 2531,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8347,7 +8347,7 @@
         "locations": 70
       },
       "expected": {
-        "portraits": 510,
+        "portraits": 514,
         "skills": 360,
         "gods": 178,
         "classes": 55,
@@ -8355,7 +8355,7 @@
         "locations": 70
       },
       "actual": {
-        "portraits": 510,
+        "portraits": 514,
         "skills": 360,
         "gods": 178,
         "classes": 55,
@@ -8375,7 +8375,7 @@
         "locations": 55
       },
       "expected": {
-        "portraits": 545,
+        "portraits": 567,
         "skills": 468,
         "gods": 235,
         "classes": 25,
@@ -8383,7 +8383,7 @@
         "locations": 55
       },
       "actual": {
-        "portraits": 545,
+        "portraits": 567,
         "skills": 468,
         "gods": 235,
         "classes": 25,

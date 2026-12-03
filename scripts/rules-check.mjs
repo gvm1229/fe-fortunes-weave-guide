@@ -321,25 +321,27 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
           assert.deepEqual(names(divs[0]), e.pair, `[U86] 할 일 표 ${route} ${num}장 ${type} 짝`); assert.deepEqual(names(divs[1]), e.alternates, `[U86] 할 일 표 ${route} ${num}장 ${type} 대기`); seen.add(`${route}:${num}|${type}`); return; } } n.children.forEach(walk); };
         for (const b of ch.blocks) (b.notes || []).forEach(walk); } }
     for (const [k, es] of Object.entries(wt)) for (const e of es) assert.ok(seen.has(`${k}|${e.type}`), `[U86] 할 일 표에 없는 줄 ${k} ${e.type}`); }
-  // [U86] 주간 훈련 짝(종류마다 한 주 2명): 지금 병종으로 그 기능이 저절로 오르지 않는 미달자를 먼저 앉힌다(scripts/weekly-training-model.mjs).
-  //   남는 자리는 다른 미달자가 없을 때만 스승(teacher, 그 기능이 저절로 오르고 목표 등급이 같거나 높음) 또는 저절로 오르는 미달자(주력 무기 등).
-  //   1명·빈 칸은 앉을 사람이 정말 없을 때만. 대기 명단은 그 종류 목표가 있는 사람만.
-  const model = weeklyModel();
+  // [U86] 주간 훈련 짝(종류마다 한 주 2명): 지금 병종으로 그 기능이 저절로 오르지 않는 미달자를 먼저 앉힌다(규칙 전문: scripts/weekly-training-model.mjs 머리말).
+  //   남는 자리는 다른 미달자가 없을 때만 스승(teacher, 그 기능을 첫 병종·지금 병종 모두 실제로 쓰고 목표 등급이 같거나 높음) 또는 저절로 오르는 미달자.
+  //   같은 마감끼리는 앉은 횟수가 적은 사람부터 돌아가며 앉는다. 1명·빈 칸은 앉을 사람이 정말 없을 때만. 대기 명단은 그 종류 목표가 있는 사람만.
+  const rs0 = read('content/data/roster-selection.json').routes, avoid0 = new Set([...read('content/data/final-roster.json').avoidDefault, '누조']);
+  const model = weeklyModel(), wplan = model.plan();
   for (const [k, es] of Object.entries(wt)) for (const e of es) {
-    const ls = model.learners(k, e), by = Object.fromEntries(ls.map(l => [l.n, l])), [route, c] = k.split(':'), ch = +c;
+    const a = wplan[k][e.type], by = Object.fromEntries(a.learners.map(l => [l.n, l])), [route, c] = k.split(':'), ch = +c;
+    assert.deepEqual({ pair: e.pair, teacher: e.teacher, alternates: e.alternates }, { pair: a.pair, teacher: a.teacher, alternates: a.alternates }, `[U86] ${k} ${e.type} 짝이 훈련 규칙 계산과 다름`);
     assert.ok(e.pair.length <= 2 && (e.pair.length === 2 || !e.alternates.length), `[U86] ${k} ${e.type} 짝 수(대기 명단이 있으면 2명)`);
     for (const n of e.alternates) assert.ok(by[n], `[U86] ${k} ${e.type} 대기 ${n}: 그 종류 목표 없음`);
     for (const n of e.pair) assert.ok(by[n] || n === e.teacher, `[U86] ${k} ${e.type} 짝 ${n}: 그 종류 목표 없음(스승 표시도 없음)`);
     if (e.teacher) { const l = e.pair.map(n => by[n]).find(x => x && x.tier === 0 && x.n !== e.teacher);
-      assert.ok(e.pair.includes(e.teacher) && l && model.teacherOk(route, ch, e, e.teacher, l), `[U86] ${k} ${e.type} 스승 ${e.teacher}: 저절로 오르고 등급이 같거나 높아야 함`);
+      assert.ok(e.pair.includes(e.teacher) && l && model.teacherOk(route, ch, e, e.teacher, l), `[U86] ${k} ${e.type} 스승 ${e.teacher}: 그 기능을 실제로 쓰고 등급이 같거나 높아야 함`);
       assert.ok(!e.alternates.some(n => by[n].tier === 0), `[U86] ${k} ${e.type}: 미달자가 대기인데 스승이 앉음`); }
-    if (e.alternates.some(n => by[n].tier === 0)) assert.ok(e.pair.every(n => by[n]?.tier === 0), `[U86] ${k} ${e.type}: 저절로 안 오르는 미달자(${e.alternates.filter(n => by[n].tier === 0).join('·')})가 대기인데 저절로 오르는 사람이 앉음`);
-    const best = ls.filter(l => l.tier === 0).slice(0, 2).map(l => l.n);
-    for (const n of best) assert.ok(e.pair.includes(n), `[U86] ${k} ${e.type}: 마감이 이른 미달자 ${n}이 짝에 없음`); }
-  // [U86] 시험 필수 목표는 마감 장까지(육성 준비의 중급 시험 기능이면 그 기한, 아니면 12장) 그 종류 짝에 한 번 이상 앉는다.
-  { for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const [n, P] of Object.entries(tp[route] || {})) for (const g of (P['1']?.goals || []).filter(g => g.kind === '시험 필수')) {
-      const dl = model.deadline(route, n, g.skill), rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= dl).flatMap(([, es]) => es.filter(e => e.skills.includes(g.skill)));
-      assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${g.skill} 시험 필수: ${dl}장까지 훈련 짝에 없음`); } }
+    if (e.alternates.some(n => by[n].tier === 0)) assert.ok(e.pair.every(n => by[n]?.tier === 0), `[U86] ${k} ${e.type}: 저절로 안 오르는 미달자(${e.alternates.filter(n => by[n].tier === 0).join('·')})가 대기인데 저절로 오르는 사람이 앉음`); }
+  // [U86] 앞 병종이 저절로 올리지 못하는 중급 시험 기능(시험 필수가 아니어도)과 시험 필수 목표는 마감 장(합류가 늦으면 합류 장)까지 그 종류 짝에 한 번 이상 앉는다.
+  { for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const [n, P] of Object.entries(tp[route] || {})) { const mids = model.midNeeds(route, n).map(x => x.skill);
+      for (const g of (P['1']?.goals || []).filter(g => g.kind !== '다른 루트' && !/충족/.test(g.when) && (g.kind === '시험 필수' || mids.includes(g.skill === '중장술' ? '중갑술' : g.skill)))) {
+        if (rs0[route]?.people?.[n]?.roles?.['1'] === '수집' || avoid0.has(n)) continue;
+        const dl = model.deadline(route, n, g.skill), rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= dl).flatMap(([, es]) => es.filter(e => e.skills.includes(g.skill)));
+        assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${g.skill}(${g.kind}): ${dl}장까지 훈련 짝에 없음`); } } }
   // 할 일 화면 훈련 표의 머리 글은 규칙과 같다.
   assert.ok(read('content/data/weekly-training.json').rule.startsWith('이번 주 메뉴에 열린 종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자'), '[U86] 주간 훈련 규칙 글');
   assert.ok(!JSON.stringify(rc.stages).includes('추천 2명 · 다음 후보'), '[U86] 훈련 표 머리 옛 글');
@@ -382,6 +384,10 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     assert.equal(rsel.dietrich.people['카타냐'].roles['2'], '보완', '[U90] 카타냐 디트리히 2부 예비'); assert.ok(rsel.dietrich.part2Core.includes('울턴드') && !rsel.dietrich.part2Core.includes('카타냐'), '[U90] 디트리히 2부 핵심 명단');
     // M5: 디트리히 할 일에 '마법 가능 리네'(헤비 아머는 백마법 불가)가 남지 않는다.
     for (const g of pbk.groups.filter(g => /^dietrich/.test(g.stage))) assert.ok(!JSON.stringify(g).includes('마법 가능 리네'), '[U90] 디트리히 ' + g.id + ' 마법 가능 리네');
+    assert.ok(!readFileSync('content/data/starter-handoffs.json', 'utf8').includes('마법 가능 리네'), '[U90] 1부 시작 인계 자료 마법 가능 리네');
+    // 인물 카드 원본의 역할 칸(data-role·역할 배지)과 표시 자료 역할이 편성 이유(roster-selection)와 같다: 디트리히 재진행 7명 + 카타냐.
+    for (const [n, slug] of Object.entries({ 디트리히: 'dietrich', 에스메랄다: 'esmeralda', 미카엘라: 'mikaela', 우술라: 'ursula', 파비오: 'fabio', 단테: 'dante', 울턴드: 'ultand', 카타냐: 'catania' })) { const p = rc.people.find(x => x.id === 'person-dietrich-' + slug), q = dp.people.find(x => x.id === p.id), R = rsel.dietrich.people[n].roles;
+      for (const ph of ['1', '2', '3']) { assert.ok(p.html.includes(`data-role${ph}="${R[ph]}"`) && (!p.html.includes('class="unit-role') || p.html.includes(`<strong class="unit-role role-${R[ph]}" data-goal-phase="${ph}">${R[ph]}<`)), `[U90] ${n} 카드 ${ph}부 역할`); assert.equal(q.roles[ph], R[ph], `[U90] ${n} 표시 카드 ${ph}부 역할`); } }
     for (const st of rc.stages.filter(s => /^dietrich/.test(s.id))) for (const b of st.blocks) assert.ok(!/마법 가능 (<a [^>]*><span>)?리네/.test(b.html.replace(/<img [^>]*>/g, '')), '[U90] 디트리히 원본 ' + b.id + ' 마법 가능 리네'); }
   // [U90] 장별 골드의 울턴드 시험비는 기본 항목(이번 장 지출): 10장 천익병 중급, 12장 드래군 상급(옛 물리판·선택 추가 아님).
   { const g = read('content/data/chapter-gold.json').routes.dietrich, has2 = (c, w) => g.find(x => x.chapter === c).items.some(i => i.label.includes('울턴드') && i.label.includes(w)); assert.ok(has2(10, '천익병') && has2(12, '드래군'), '[U90] 울턴드 시험비 기본 항목'); assert.ok(!g.some(c => (c.extras || []).some(x => x.label.includes('울턴드'))), '[U90] 울턴드 시험비가 선택 추가에 남음'); }

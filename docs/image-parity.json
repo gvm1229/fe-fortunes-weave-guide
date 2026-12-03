@@ -334,7 +334,7 @@
         "locations": 7
       },
       "expected": {
-        "portraits": 73,
+        "portraits": 76,
         "skills": 57,
         "gods": 26,
         "classes": 8,
@@ -342,7 +342,7 @@
         "locations": 7
       },
       "rendered": {
-        "portraits": 73,
+        "portraits": 76,
         "skills": 57,
         "gods": 26,
         "classes": 8,
@@ -363,7 +363,7 @@
         "locations": 6
       },
       "expected": {
-        "portraits": 84,
+        "portraits": 85,
         "skills": 39,
         "gods": 8,
         "classes": 4,
@@ -371,7 +371,7 @@
         "locations": 6
       },
       "rendered": {
-        "portraits": 84,
+        "portraits": 85,
         "skills": 39,
         "gods": 8,
         "classes": 4,
@@ -653,7 +653,7 @@
         "locations": 8
       },
       "expected": {
-        "portraits": 67,
+        "portraits": 73,
         "skills": 59,
         "gods": 39,
         "classes": 7,
@@ -661,7 +661,7 @@
         "locations": 8
       },
       "rendered": {
-        "portraits": 67,
+        "portraits": 73,
         "skills": 59,
         "gods": 39,
         "classes": 7,
@@ -682,7 +682,7 @@
         "locations": 4
       },
       "expected": {
-        "portraits": 46,
+        "portraits": 50,
         "skills": 41,
         "gods": 21,
         "classes": 5,
@@ -690,7 +690,7 @@
         "locations": 4
       },
       "rendered": {
-        "portraits": 46,
+        "portraits": 50,
         "skills": 41,
         "gods": 21,
         "classes": 5,
@@ -711,7 +711,7 @@
         "locations": 4
       },
       "expected": {
-        "portraits": 64,
+        "portraits": 72,
         "skills": 71,
         "gods": 33,
         "classes": 3,
@@ -719,7 +719,7 @@
         "locations": 4
       },
       "rendered": {
-        "portraits": 64,
+        "portraits": 72,
         "skills": 71,
         "gods": 33,
         "classes": 3,
@@ -740,7 +740,7 @@
         "locations": 3
       },
       "expected": {
-        "portraits": 77,
+        "portraits": 81,
         "skills": 67,
         "gods": 21,
         "classes": 2,
@@ -748,7 +748,7 @@
         "locations": 3
       },
       "rendered": {
-        "portraits": 77,
+        "portraits": 81,
         "skills": 67,
         "gods": 21,
         "classes": 2,
