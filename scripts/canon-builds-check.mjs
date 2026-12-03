@@ -5,11 +5,9 @@
 //      표시가 경로 안 병종에 붙어 있어도 실패(표시가 낡음). 기능 기한 exam:<병종>도 경로 안이어야 한다.
 //   4. 맨이름: 참조 밖 글에 인물·병종·기능·물품 이름이 그대로 있으면 실패(lib/canon/names.ts)
 //   5. [U91] 틀이 새로 만드는 문장은 두괄식 단답형·명사형: lib/canon/templates/*.ts의 글 조각과 틀 결과(모든 갈래를 자리표시 값으로 돌림)가 "~다"·"~함"·"~니다"로 끝나지 않는다
-//   6. 재생성 자체 검사: 루트판에서 옛 파일 7개의 인물 칸을 다시 만들어 지금 파일과 비교. 다른 줄은 content/canon/migration-allow.json regen과 정확히 같아야 한다(빠짐·남음 모두 실패)
-//   7. 화면 글 스냅숏: migration-allow.json snapshotBase 커밋과 비교해 바뀐 줄(content/snapshot/*.txt)은 모두 snapshot에 있고, 남는 항목도 없어야 한다
+//   6. 재생성 자체 검사: 루트판에서 옛 파일 7개의 인물 칸을 다시 만들어 지금 파일과 비교한 다른 줄을 diffs에 넣는다(허용 목록 대조는 scripts/lib/migration-allow.mjs, canon-check가 한 번에 한다)
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { spawnSync } from 'node:child_process';
+import { readFileSync, readdirSync } from 'node:fs';
 import { BuildFile, BUILD_FILES } from '../lib/canon/schema.ts';
 import { BUILD_ROUTE_FILES } from '../lib/canon/load.ts';
 import { parseRefs, missingRefs } from '../lib/canon/refs.ts';
@@ -24,7 +22,33 @@ const plain = v => JSON.parse(JSON.stringify(v));
 /** 노드 안의 모든 글(열쇠·경로와 함께). */
 function* strings(v, at = '') { if (typeof v === 'string') yield [at, v]; else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* strings(v[i], `${at}[${i}]`); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* strings(x, at ? `${at}.${k}` : k); }
 
-export function checkBuilds(canon) {
+const ENDING = /(?:다|함|니다|요)[.!]?[)」\]]*\s*$/;
+const segments = text => text.split(/ · |(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
+/** [U91] 틀 문장 끝맺음 검사(팀 틀 검사 scripts/canon-team-check.mjs도 쓴다). */
+export const nounOnly = (text, where) => { for (const s of segments(text)) assert.ok(!ENDING.test(s), `[U91] 틀 문장이 명사형이 아니다(${where}): ${JSON.stringify(s)}`); };
+
+/** 참조 글 하나: 문법·참조 id·낡은 참조(allowed = 그 인물 경로의 병종 id, 없으면 보지 않음)·맨이름. 참조 수와 경로 밖 표시 수를 돌려준다. */
+export function checkRefText(canon, where, at, text, allowed) {
+  let refs = 0, others = 0;
+  const tokens = parseRefs(text, `${where} ${at}`);
+  const missing = missingRefs(tokens, canon);
+  assert.deepEqual(missing, [], `${where} ${at} 없는 참조: ${missing.join(', ')}`);
+  for (const k of tokens) {
+    if (k.t !== 'text') refs++;
+    if (k.t === 'class' && allowed) {
+      if (k.other) { others++; assert.ok(!allowed.has(k.id), `${where} ${at} 경로 안 병종에 other 표시(낡은 표시): {class:${k.id}:other}`); }
+      else assert.ok(allowed.has(k.id), `${where} ${at} 낡은 참조: 이 인물 경로에 없는 병종 {class:${k.id}} — 경로를 고치거나, 일부러면 {class:${k.id}:other}`);
+    }
+  }
+  const bare = bareNames(tokens.filter(k => k.t === 'text').map(k => k.text).join('\u0000'), canon);
+  assert.deepEqual(bare.map(h => h.name), [], `${where} ${at} 맨이름(참조로 적는다): ${bare.map(h => `${h.name} → {${h.ref}}`).join(', ')}`);
+  return { refs, others };
+}
+/** 노드 안의 모든 글(열쇠·경로와 함께). */
+export { strings };
+
+export function checkBuilds(canon, diffs = []) {
+  const before = diffs.length;
   // 1. 모양·id
   assert.deepEqual([...BUILD_FILES], [...BUILD_ROUTE_FILES], 'schema.ts BUILD_FILES와 load.ts BUILD_ROUTE_FILES가 다르다');
   const has = { c: new Set(canon.characters.characters.map(c => c.id)), class: new Set(canon.classes.classes.map(c => c.id)), skill: new Set(canon.skills.skills.map(s => s.id)) };
@@ -51,20 +75,7 @@ export function checkBuilds(canon) {
     for (const id of [...f.roster.part1Core, ...f.roster.part2Core, ...f.roster.part2Development, ...f.roster.plan.rows, ...(f.charioteer?.excluded || [])]) assert.ok(has.c.has(id), `${where} 명단 인물 id 없음: ${id}`);
     for (const id of f.roster.plan.rows) assert.ok(seen.has(id), `${where} 명단 줄 인물에 사본이 없다: ${id}`);
     // 2. 참조 · 3. 낡은 참조 · 4. 맨이름
-    const check = (at, text, allowed) => {
-      const tokens = parseRefs(text, `${where} ${at}`);
-      const missing = missingRefs(tokens, canon);
-      assert.deepEqual(missing, [], `${where} ${at} 없는 참조: ${missing.join(', ')}`);
-      for (const k of tokens) {
-        if (k.t !== 'text') refs++;
-        if (k.t === 'class' && allowed) {
-          if (k.other) { others++; assert.ok(!allowed.has(k.id), `${where} ${at} 경로 안 병종에 other 표시(낡은 표시): {class:${k.id}:other}`); }
-          else assert.ok(allowed.has(k.id), `${where} ${at} 낡은 참조: 이 인물 경로에 없는 병종 {class:${k.id}} — 경로를 고치거나, 일부러면 {class:${k.id}:other}`);
-        }
-      }
-      const bare = bareNames(tokens.filter(k => k.t === 'text').map(k => k.text).join('\u0000'), canon);
-      assert.deepEqual(bare.map(h => h.name), [], `${where} ${at} 맨이름(참조로 적는다): ${bare.map(h => `${h.name} → {${h.ref}}`).join(', ')}`);
-    };
+    const check = (at, text, allowed) => { const c = checkRefText(canon, where, at, text, allowed); refs += c.refs; others += c.others; };
     for (const b of f.records) {
       const allowed = pathClasses(b);
       for (const [at, text] of strings(b)) if (at !== 'character') check(`${b.character}.${at}`, text, b.parts ? allowed : undefined);
@@ -74,9 +85,6 @@ export function checkBuilds(canon) {
   }
   // 5. [U91] 틀 끝맺음
   // 끝맺음 뒤 닫는 괄호·낫표가 붙어도 잡는다("…유지한다)", Fable 검토 L2). "~없음"·"~있음" 같은 명사형은 허용.
-  const ENDING = /(?:다|함|니다|요)[.!]?[)」\]]*\s*$/;
-  const segments = text => text.split(/ · |(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
-  const nounOnly = (text, where) => { for (const s of segments(text)) assert.ok(!ENDING.test(s), `[U91] 틀 문장이 명사형이 아니다(${where}): ${JSON.stringify(s)}`); };
   for (const file of readdirSync('lib/canon/templates').filter(f => f.endsWith('.ts'))) {
     const src = readFileSync(`lib/canon/templates/${file}`, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/(?<=[;,{}()\]])\s*\/\/.*$/gm, '');
     for (const m of src.matchAll(/'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g)) {
@@ -99,8 +107,6 @@ export function checkBuilds(canon) {
     for (const t of [s.join, s.battle, ...s.goals, ...s.stop, ...s.caution]) out(t, `personSummary ${name}/${part}/${lane}`);
   }
   // 6. 재생성 자체 검사
-  const allow = read('content/canon/migration-allow.json');
-  const diffs = [];
   const cmp = (file, before, after) => { for (const d of deepDiff(before, plain(after))) diffs.push({ path: `${file}#${d.path}`, before: d.before, after: d.after }); };
   cmp('content/data/phase-goals.json', read('content/data/phase-goals.json').routes, L.phaseGoalsRoutes(canon));
   cmp('content/data/training-priorities.json', read('content/data/training-priorities.json').routes, L.trainingPrioritiesRoutes(canon));
@@ -112,33 +118,5 @@ export function checkBuilds(canon) {
   cmp('content/data/class-path-reasons.json', L.projectClassPathReasons(read('content/data/class-path-reasons.json').routes), L.classPathReasonParts(canon));
   const sh = read('content/data/starter-handoffs.json').routes;
   cmp('content/data/starter-handoffs.json', Object.fromEntries(Object.entries(sh).map(([k, v]) => [k, { starter: v.starter, automatic: v.automatic }])), L.starterParts(canon));
-  const key = d => JSON.stringify([d.path, d.before ?? null, d.after ?? null]);
-  const got = new Set(diffs.map(key)), listed = new Set(allow.regen.map(key));
-  const missing = diffs.filter(d => !listed.has(key(d))), extra = allow.regen.filter(d => !got.has(key(d)));
-  assert.deepEqual(missing.map(d => d.path), [], `루트판 재생성이 옛 파일과 다른데 허용 목록(content/canon/migration-allow.json regen)에 없다:\n${missing.slice(0, 10).map(d => `  ${d.path}: ${JSON.stringify(d.before)} → ${JSON.stringify(d.after)}`).join('\n')}`);
-  assert.deepEqual(extra.map(d => d.path), [], `허용 목록 regen에 있는데 실제로는 다르지 않다(목록을 줄인다):\n${extra.slice(0, 10).map(d => `  ${d.path}`).join('\n')}`);
-  for (const d of allow.regen) assert.ok(typeof d.reason === 'string' && d.reason.length > 5, `허용 목록 이유 없음: ${d.path}`);
-  // 7. 스냅숏 바뀐 줄: 허용 목록의 snapshotBase 커밋과 지금 파일을 줄 묶음(같은 줄의 개수)으로 비교한다. 바뀐 줄은 모두 목록에 있어야 하고,
-  //    목록에 있는데 실제로 바뀌지 않은 쌍(남는 항목)도 실패다(Fable 검토 L4). 배포 뒤에는 snapshot을 비우고 snapshotBase를 그 커밋으로 옮긴다.
-  let snapLines = 0;
-  const base = allow.snapshotBase;
-  const git = base && spawnSync('git', ['rev-parse', '--verify', base + '^{commit}'], { encoding: 'utf8' });
-  if (base) assert.ok(git.status === 0, `migration-allow.json snapshotBase 커밋이 없다: ${base}`);
-  if (!base) assert.deepEqual(allow.snapshot, [], 'snapshot 항목이 있으면 snapshotBase(비교할 커밋)가 있어야 한다');
-  if (base && existsSync('content/snapshot')) {
-    const allowed = new Map();
-    for (const e of allow.snapshot) { assert.ok(typeof e.reason === 'string' && e.reason.length > 5, `허용 목록 이유 없음: ${e.path}`); for (const [side, v] of [['-', e.before], ['+', e.after]]) if (v != null) { const k = `${e.path}\u0000${side}\u0000${v}`; allowed.set(k, (allowed.get(k) || 0) + (e.count || 1)); } }
-    const changedAll = new Map();
-    const count = text => { const m = new Map(); for (const l of text.split(/\r?\n/)) m.set(l, (m.get(l) || 0) + 1); return m; };
-    const files = new Set([...readdirSync('content/snapshot').filter(f => f.endsWith('.txt')).map(f => `content/snapshot/${f}`), ...allow.snapshot.map(e => e.path)]);
-    for (const path of files) {
-      const old = spawnSync('git', ['show', `${base}:${path}`], { encoding: 'utf8', maxBuffer: 1 << 28 });
-      const before = count(old.status === 0 ? old.stdout : ''), after = count(existsSync(path) ? readFileSync(path, 'utf8') : '');
-      for (const [side, x, y] of [['-', before, after], ['+', after, before]]) for (const [line, n] of x) { const changed = n - (y.get(line) || 0); if (changed > 0) { changedAll.set(`${path}\u0000${side}\u0000${line}`, changed); snapLines += changed; } }
-    }
-    for (const [k, n] of changedAll) { const ok = allowed.get(k) || 0, [path, side, line] = k.split('\u0000'); assert.ok(ok >= n, `화면 글 스냅숏 ${path}의 바뀐 줄(${side}, ${n}번)이 허용 목록(migration-allow.json snapshot)에 없다: ${JSON.stringify(line)}`); }
-    const unused = [...allowed].filter(([k, n]) => n > (changedAll.get(k) || 0)).map(([k, n]) => { const [path, side, line] = k.split('\u0000'); return `  ${path} ${side} ${JSON.stringify(line)}: 목록 ${n}번 · 실제 ${changedAll.get(k) || 0}번`; });
-    assert.deepEqual(unused, [], `허용 목록 snapshot에 실제로 바뀌지 않은 항목이 남아 있다(목록을 줄인다):\n${unused.slice(0, 15).join('\n')}`);
-  }
-  return `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·재생성 다른 줄 ${diffs.length}개 = 허용 목록·스냅숏 바뀐 줄 ${snapLines}개 = 허용 목록(기준 ${base || '없음'})`;
+  return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
 }

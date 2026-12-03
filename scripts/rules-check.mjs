@@ -5,6 +5,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { weeklyModel } from './weekly-training-model.mjs';
 import { canonRead, canonText } from './lib/canon-read.mjs';
+import { routeRosterView } from '../lib/canon/views.ts';
+import { spaced } from '../lib/canon/templates/team.ts';
 // 루트판이 맡은 옛 파일(phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons)은 루트판에서 만든 자료를 읽는다(2026-12-04 2단계, scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
 const read = f => canonRead(f);
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
@@ -371,16 +373,14 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     // 편성 이유에 옛 병종이 남지 않는다(파비오·단테의 "해금 안 되면 바테스"는 허용).
     for (const n of Object.keys(plan)) for (const p of ['1', '2']) { const t = sel[n].reasons[p]; assert.ok(!t.includes(OLD[n]) || (OLD[n] === '바테스' && t.includes('해금')), `[U90] ${n} 디트리히 편성 이유 ${p}부에 옛 병종 ${OLD[n]}`); }
     assert.ok(!/물리|빈칸일 때만/.test(Object.values(sel['울턴드'].reasons).join(' ')), '[U90] 울턴드 편성 이유 옛 물리판'); }
-  // [U90] 팀 화면 루트 편성(원본 react-content teamSections.routes와 표시 display-parity routeTeams)의 디트리히 병종이 부별 목표와 같다.
+  // [U90] 팀 화면 루트 편성(원본 react-content teamSections.routes와 화면 자료 lib/canon/views.ts routeRosterView — 3단계 전에는 표시 display-parity routeTeams HTML)의 디트리히 병종이 부별 목표와 같다.
   { const sel = read('content/data/roster-selection.json').routes.dietrich.people, h = rc.teamSections.routes, panel = h.slice(h.indexOf('id="panel-dietrich"'), h.indexOf('id="panel-cai"'));
-    const text = n => typeof n === 'string' ? n : n.children.map(text).join('');
-    const treeUnits = nodes => { const out = {}; const walk = n => { if (typeof n === 'string') return; if (n.tag === 'li') { const b = JSON.stringify(n).match(/"tag":"b","attrs":\{\},"children":\["([^"]+)"\]/)?.[1], c = JSON.stringify(n).match(/"data-class-name":"([^"]+)"/)?.[1]; if (b && c) out[b] = c; } n.children.forEach(walk); }; nodes.forEach(walk); return out; };
-    for (const p of ['1', '2']) { const s = panel.indexOf(`data-content-phase="${p}"`), part = panel.slice(s, panel.indexOf('</ul></section>', s));
-      const src = Object.fromEntries([...part.matchAll(/<div class="name-line"><b>([^<]+)<\/b>(?:(?!<\/li>).)*?data-class-name="([^"]+)"/gs)].map(m => [m[1], m[2]])), shown = treeUnits(dp.routeTeams.dietrich.parts[p].tree);
+    for (const p of ['1', '2']) { const s = panel.indexOf(`data-content-phase="${p}"`), part = panel.slice(s, panel.indexOf('</ul></section>', s)), view = routeRosterView('dietrich', p).part;
+      const src = Object.fromEntries([...part.matchAll(/<div class="name-line"><b>([^<]+)<\/b>(?:(?!<\/li>).)*?data-class-name="([^"]+)"/gs)].map(m => [m[1], m[2]])), shown = Object.fromEntries(view.units.map(u => [u.name, u.className]));
       for (const n of Object.keys(plan)) if (n !== '단테') { assert.equal(src[n], pg.dietrich[n][p].classes.at(-1), `[U90] 팀 원본 디트리히 ${p}부 ${n}`); assert.equal(shown[n], pg.dietrich[n][p].classes.at(-1), `[U90] 팀 화면 디트리히 ${p}부 ${n}`);
         // 역할 글은 편성 이유(roster-selection)와 같다.
-        assert.ok(part.includes(`<b>${n}</b></div><p class="unit-role">${sel[n].reasons[p]}</p>`), `[U90] 팀 원본 디트리히 ${p}부 ${n} 역할 글`); assert.ok(JSON.stringify(dp.routeTeams.dietrich.parts[p].tree).includes(JSON.stringify(sel[n].reasons[p])), `[U90] 팀 화면 디트리히 ${p}부 ${n} 역할 글`); } }
-    assert.ok(!text({ children: dp.routeTeams.cai.parts['1'].tree }).includes('창 A는 최종 홀리 랜서 전까지 준비'), '[U90] 팀 화면 카이 울턴드 창술은 디트리히판 융합'); }
+        assert.ok(part.includes(`<b>${n}</b></div><p class="unit-role">${sel[n].reasons[p]}</p>`), `[U90] 팀 원본 디트리히 ${p}부 ${n} 역할 글`); assert.equal(view.units.find(u => u.name === n)?.reason, spaced(sel[n].reasons[p]), `[U90] 팀 화면 디트리히 ${p}부 ${n} 역할 글`); } }
+    assert.ok(!JSON.stringify(routeRosterView('cai', '1')).includes('창 A는 최종 홀리 랜서 전까지 준비'), '[U90] 팀 화면 카이 울턴드 창술은 디트리히판 융합'); }
   // [U90] 2부 본대(roster-selection 2부 역할 본대)는 모두 그 루트 2부 편성 묶음 인물에 있다. 디트리히 2부: 울턴드 본대, 카타냐 예비(사용자 결정).
   { const pbk = read('content/data/playbook.json'), rsel = read('content/data/roster-selection.json').routes, GID = { theodora: 'team-war-theodora', leda: 'team-war-leda', dietrich: 'team-war-dietrich', cai: 'team-cai-war' };
     for (const [route, gid] of Object.entries(GID)) { const g = pbk.groups.find(x => x.id === gid) || assert.fail('[U90] 2부 편성 묶음 ' + gid); for (const [n, v] of Object.entries(rsel[route].people)) if (v.roles['2'] === '본대') assert.ok(g.people.includes(n), `[U90] ${route} 2부 본대 ${n}이 2부 편성 묶음에 없음`); }

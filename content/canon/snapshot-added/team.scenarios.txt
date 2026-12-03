@@ -1,0 +1,1683 @@
+# 팀 · 최종 25인 · 편성안·체험 교체·시간 경과 초상화를 바꾼 뒤(편성안 3개 · 체험 2개)
+
+## 편성안 현재 25인·병과 수정
+### 글 (86)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 19명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+시로코
+디 아바타르
+검·마법 혼합 공격
+파비오
+드루이드
+흑마법·지속 화력
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+피터르
+보우 나이트
+기마 활·장거리 저격
+이니오니
+마스터 아치
+활 단발 화력
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+피아나
+발키리움
+기동 구조·큰 회복
+티아라
+무희
+2칸 춤·보조
+### 그림 (107)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c13.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c11.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c09.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 활
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c20.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+파비오 드루이드 흑마법·지속 화력 [파비오, 드루이드, 흑마법·지속 화력]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+피터르 보우 나이트 기마 활·장거리 저격 [피터르, 보우 나이트, 기마 활·장거리 저격]
+이니오니 마스터 아치 활 단발 화력 [이니오니, 마스터 아치, 활 단발 화력]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+피아나 발키리움 기동 구조·큰 회복 [피아나, 발키리움, 기동 구조·큰 회복]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 네 진영장 포함
+### 글 (94)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 18명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+베르트랑
+디 이터널
+도끼·격투·블레이즈
+미카엘라
+대신
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+시로코
+디 아바타르
+검·마법 혼합 공격
+타리문
+드루이드
+흑마법·블레이즈 약화
+파비오
+대신
+아나톨리아
+드루이드
+빠른 흑마법 공격
+올림피아
+대신
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+피터르
+보우 나이트
+기마 활·장거리 저격
+이니오니
+마스터 아치
+활 단발 화력
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+오르헬
+와이즈맨
+전열 유지·회복
+피아나
+대신
+티아라
+무희
+2칸 춤·보조
+### 그림 (112)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c22.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c13.webp | 
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c25.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c11.webp | 
+/assets/portraits/c31.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c20.webp | 
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c09.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 활
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c28.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+베르트랑 디 이터널 도끼·격투·블레이즈 [베르트랑, 디 이터널, 도끼·격투·블레이즈, 미카엘라 대신]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+타리문 드루이드 흑마법·블레이즈 약화 [타리문, 드루이드, 흑마법·블레이즈 약화, 파비오 대신]
+아나톨리아 드루이드 빠른 흑마법 공격 [아나톨리아, 드루이드, 빠른 흑마법 공격, 올림피아 대신]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+피터르 보우 나이트 기마 활·장거리 저격 [피터르, 보우 나이트, 기마 활·장거리 저격]
+이니오니 마스터 아치 활 단발 화력 [이니오니, 마스터 아치, 활 단발 화력]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+오르헬 와이즈맨 전열 유지·회복 [오르헬, 와이즈맨, 전열 유지·회복, 피아나 대신]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 역할 균형 추천
+### 글 (92)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 20명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+시로코
+디 아바타르
+검·마법 혼합 공격
+아나톨리아
+드루이드
+빠른 흑마법 공격
+파비오
+대신
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+피터르
+보우 나이트
+기마 활·장거리 저격
+이니오니
+마스터 아치
+활 단발 화력
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+오르헬
+와이즈맨
+전열 유지·회복
+피아나
+대신
+홍화
+발키리움
+기동 레스큐·워프
+울턴드
+대신
+티아라
+무희
+2칸 춤·보조
+### 그림 (111)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c13.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c31.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c11.webp | 
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c09.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 활
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c20.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c28.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/portraits/c02.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+아나톨리아 드루이드 빠른 흑마법 공격 [아나톨리아, 드루이드, 빠른 흑마법 공격, 파비오 대신]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+피터르 보우 나이트 기마 활·장거리 저격 [피터르, 보우 나이트, 기마 활·장거리 저격]
+이니오니 마스터 아치 활 단발 화력 [이니오니, 마스터 아치, 활 단발 화력]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+오르헬 와이즈맨 전열 유지·회복 [오르헬, 와이즈맨, 전열 유지·회복, 피아나 대신]
+홍화 발키리움 기동 레스큐·워프 [홍화, 발키리움, 기동 레스큐·워프, 울턴드 대신]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 현재 25인·병과 수정 · 체험 트로이아 체험 · 피터르 대신
+### 글 (88)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 20명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+트로이아
+배틀 몽크
+격투·보조 회복
+피터르
+대신
+시로코
+디 아바타르
+검·마법 혼합 공격
+파비오
+드루이드
+흑마법·지속 화력
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+이니오니
+마스터 아치
+활 단발 화력
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+피아나
+발키리움
+기동 구조·큰 회복
+티아라
+무희
+2칸 춤·보조
+### 그림 (108)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c13.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c03.webp | 
+/assets/classes/war-monk.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c09.webp | 
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c11.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 활
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c20.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+트로이아 배틀 몽크 격투·보조 회복 [트로이아, 배틀 몽크, 격투·보조 회복, 피터르 대신]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+파비오 드루이드 흑마법·지속 화력 [파비오, 드루이드, 흑마법·지속 화력]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+이니오니 마스터 아치 활 단발 화력 [이니오니, 마스터 아치, 활 단발 화력]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+피아나 발키리움 기동 구조·큰 회복 [피아나, 발키리움, 기동 구조·큰 회복]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 현재 25인·병과 수정 · 체험 아스완 체험 · 이니오니 대신
+### 글 (88)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 19명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+시로코
+디 아바타르
+검·마법 혼합 공격
+파비오
+드루이드
+흑마법·지속 화력
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+피터르
+보우 나이트
+기마 활·장거리 저격
+아스완
+보우 나이트
+기마 활·명중형 궁수
+이니오니
+대신
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+피아나
+발키리움
+기동 구조·큰 회복
+티아라
+무희
+2칸 춤·보조
+### 그림 (109)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c13.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c11.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c09.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c61.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c20.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+파비오 드루이드 흑마법·지속 화력 [파비오, 드루이드, 흑마법·지속 화력]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+피터르 보우 나이트 기마 활·장거리 저격 [피터르, 보우 나이트, 기마 활·장거리 저격]
+아스완 보우 나이트 기마 활·명중형 궁수 [아스완, 보우 나이트, 기마 활·명중형 궁수, 이니오니 대신]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+피아나 발키리움 기동 구조·큰 회복 [피아나, 발키리움, 기동 구조·큰 회복]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 현재 25인·병과 수정 · 체험 모두
+### 글 (90)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 20명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+트로이아
+배틀 몽크
+격투·보조 회복
+피터르
+대신
+시로코
+디 아바타르
+검·마법 혼합 공격
+파비오
+드루이드
+흑마법·지속 화력
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+아스완
+보우 나이트
+기마 활·명중형 궁수
+이니오니
+대신
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+피아나
+발키리움
+기동 구조·큰 회복
+티아라
+무희
+2칸 춤·보조
+### 그림 (110)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c04.webp | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c05.webp | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c06.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c07.webp | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c13.webp | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/c21.webp | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c12.webp | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c10.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c03.webp | 
+/assets/classes/war-monk.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c09.webp | 
+/assets/portraits/c19.webp | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c11.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/c24.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c16.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c61.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c58.webp | 
+/assets/portraits/c26.webp | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c45.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/c36.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c39.webp | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/c42.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c20.webp | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c50.webp | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c08.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+트로이아 배틀 몽크 격투·보조 회복 [트로이아, 배틀 몽크, 격투·보조 회복, 피터르 대신]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+파비오 드루이드 흑마법·지속 화력 [파비오, 드루이드, 흑마법·지속 화력]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+아스완 보우 나이트 기마 활·명중형 궁수 [아스완, 보우 나이트, 기마 활·명중형 궁수, 이니오니 대신]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+피아나 발키리움 기동 구조·큰 회복 [피아나, 발키리움, 기동 구조·큰 회복]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택
+
+## 편성안 현재 25인·병과 수정 · 시간 경과 후 초상화
+### 글 (86)
+루트 선택
+최종 25인
+백마술
+루트 편성
+25명 · 여성 19명
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험
+아스완 체험
+시간 경과 후 초상화
+이스마르
+더 트라이던트
+창 전열·명부 대응
+카이
+더 캐벌리어
+기동 공격·돌파
+디트리히
+더 블레이드
+검·보스 마무리
+세오도라
+홀리 랜서
+창 전열·군단
+레다
+디 압사라스
+춤·노래
+미카엘라
+디 이터널
+도끼·근접 화력
+무우
+더 갓 핸드
+격투 전열·보조 마법
+그자람
+소드 마스터
+고속 검·물리 마무리
+에스메랄다
+포트리스
+창 전열·물리 탱커
+리네
+홀리 랜서
+전열·리브로 회복
+울턴드
+홀리 랜서
+창 전열·인접 회복
+시로코
+디 아바타르
+검·마법 혼합 공격
+파비오
+드루이드
+흑마법·지속 화력
+단테
+발키리움
+기동 마법·프리즈
+릴리안
+보우 나이트
+기동 활·안전한 마무리
+피터르
+보우 나이트
+기마 활·장거리 저격
+이니오니
+마스터 아치
+활 단발 화력
+우술라
+더 캘러미티
+검·활 공격·상자·탐색
+로레타
+보우 나이트
+기마 활·명중 보강 난사·회피 보조
+카타냐
+성천익병
+비행 급습·마무리
+알렉산드라
+성천익병
+비행 기동·후열 급습
+소피아
+와이즈맨
+리브로·원격 회복
+올림피아
+와이즈맨
+회복·마법 봉쇄
+피아나
+발키리움
+기동 구조·큰 회복
+티아라
+무희
+2칸 춤·보조
+### 그림 (107)
+/assets/portraits/eshmel-female.png | 
+/assets/classes/the-trident.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/cai.png | 
+/assets/classes/the-cavalier.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/post-timeskip/dietrich.png | 
+/assets/classes/the-blade.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/post-timeskip/theodora.png | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/leda.png | 
+/assets/classes/the-apsara.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/mikaela.png | 
+/assets/classes/the-eternal.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/portraits/post-timeskip/mu.png | 
+/assets/classes/the-godhand.webp | 
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c34.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/post-timeskip/esmeralda.png | 
+/assets/classes/castle-knight.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/axe.webp | 도끼
+/assets/portraits/c30.webp | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/ultand.png | 
+/assets/classes/sentinel.webp | 
+/assets/skills/lance.webp | 창
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/sirocco.png | 
+/assets/classes/the-avatar.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/c11.webp | 
+/assets/classes/druid.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/brawl.webp | 격투
+/assets/skills/black-magic.webp | 흑마법
+/assets/portraits/post-timeskip/dante.png | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/lilian.png | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/peter.png | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/inyoni.png | 
+/assets/classes/bow-adept.webp | 
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/ursula.png | 
+/assets/classes/the-calamity.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/loretta.png | 
+/assets/classes/bow-knight.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+/assets/portraits/post-timeskip/catania.png | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/post-timeskip/alexandra.png | 
+/assets/classes/celestial-trooper.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/lance.webp | 창
+/assets/portraits/post-timeskip/sofia.png | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/olympia.png | 
+/assets/classes/wiseman.webp | 
+/assets/skills/axe.webp | 도끼
+/assets/skills/brawl.webp | 격투
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/fianna.png | 
+/assets/classes/valkyrium.webp | 
+/assets/skills/black-magic.webp | 흑마법
+/assets/skills/white-magic.webp | 백마술
+/assets/portraits/post-timeskip/tialla.png | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 검
+/assets/skills/bow.webp | 활
+### 단추 (35)
+최종 25인
+백마술
+루트 편성
+현재 25인·병과 수정
+네 진영장 포함
+역할 균형 추천
+트로이아 체험 [트로이아 체험 · 피터르 대신]
+아스완 체험 [아스완 체험 · 이니오니 대신]
+시간 경과 후 초상화
+옵션
+이스마르 더 트라이던트 창 전열·명부 대응 [이스마르, 더 트라이던트, 창 전열·명부 대응]
+카이 더 캐벌리어 기동 공격·돌파 [카이, 더 캐벌리어, 기동 공격·돌파]
+디트리히 더 블레이드 검·보스 마무리 [디트리히, 더 블레이드, 검·보스 마무리]
+세오도라 홀리 랜서 창 전열·군단 [세오도라, 홀리 랜서, 창 전열·군단]
+레다 디 압사라스 춤·노래 [레다, 디 압사라스, 춤·노래]
+미카엘라 디 이터널 도끼·근접 화력 [미카엘라, 디 이터널, 도끼·근접 화력]
+무우 더 갓 핸드 격투 전열·보조 마법 [무우, 더 갓 핸드, 격투 전열·보조 마법]
+그자람 소드 마스터 고속 검·물리 마무리 [그자람, 소드 마스터, 고속 검·물리 마무리]
+에스메랄다 포트리스 창 전열·물리 탱커 [에스메랄다, 포트리스, 창 전열·물리 탱커]
+리네 홀리 랜서 전열·리브로 회복 [리네, 홀리 랜서, 전열·리브로 회복]
+울턴드 홀리 랜서 창 전열·인접 회복 [울턴드, 홀리 랜서, 창 전열·인접 회복]
+시로코 디 아바타르 검·마법 혼합 공격 [시로코, 디 아바타르, 검·마법 혼합 공격]
+파비오 드루이드 흑마법·지속 화력 [파비오, 드루이드, 흑마법·지속 화력]
+단테 발키리움 기동 마법·프리즈 [단테, 발키리움, 기동 마법·프리즈]
+릴리안 보우 나이트 기동 활·안전한 마무리 [릴리안, 보우 나이트, 기동 활·안전한 마무리]
+피터르 보우 나이트 기마 활·장거리 저격 [피터르, 보우 나이트, 기마 활·장거리 저격]
+이니오니 마스터 아치 활 단발 화력 [이니오니, 마스터 아치, 활 단발 화력]
+우술라 더 캘러미티 검·활 공격·상자·탐색 [우술라, 더 캘러미티, 검·활 공격·상자·탐색]
+로레타 보우 나이트 기마 활·명중 보강 난사·회피 보조 [로레타, 보우 나이트, 기마 활·명중 보강 난사·회피 보조]
+카타냐 성천익병 비행 급습·마무리 [카타냐, 성천익병, 비행 급습·마무리]
+알렉산드라 성천익병 비행 기동·후열 급습 [알렉산드라, 성천익병, 비행 기동·후열 급습]
+소피아 와이즈맨 리브로·원격 회복 [소피아, 와이즈맨, 리브로·원격 회복]
+올림피아 와이즈맨 회복·마법 봉쇄 [올림피아, 와이즈맨, 회복·마법 봉쇄]
+피아나 발키리움 기동 구조·큰 회복 [피아나, 발키리움, 기동 구조·큰 회복]
+티아라 무희 2칸 춤·보조 [티아라, 무희, 2칸 춤·보조]
+### 링크 (1)
+/ | 루트 선택

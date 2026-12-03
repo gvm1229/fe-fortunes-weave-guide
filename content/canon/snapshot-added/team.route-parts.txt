@@ -1,0 +1,2388 @@
+# 팀 · 루트 편성 탭 루트 4개 × 2부
+
+## 세오도라 1부
+### 글 (139)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+세오도라 1부 우선 전력
+6명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+세오도라
+보나파르트
+토비아스
+녹투라
+릴리안
+소피아
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+세오도라
+고유 창으로 정면을 버티며 백마술·군단으로 아군 보조
+병종
+가디언
+상급직
+병종 무기
+창술
+백마술
+핵심 백마술
+엔젤
+C
+리브로
+B
+매직 실드
+A
+목표
+창
+B
+· 권장 Lv35 ·
+명성
+8
+토비아스
+세오도라 전용의 높은 힘·수비 전열 · 초기 약한 동료를 지키고 2부까지 물리 화력 담당
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+검/도끼/
+격투
+B
+중 하나 · 권장 Lv35 ·
+명성
+8
+보나파르트
+세오도라 전용의 고유 공격 마법·
+토치
+Torch
+↗
+·근접 회복 · 초기부터 안정된 마법 전력
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+사일런스
+A
+목표
+흑마술
+B
+· 권장 Lv35 ·
+명성
+8
+릴리안
+초기 활·보병 전력 · 늦은 궁수 합류 전 비행 적과 원거리 마무리 담당
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+백마술 · 병종 변경 시
+리브로
+B
+현재 병종에서는 사용 불가
+보우 나이트·스나이퍼에서는 백마술 사용 불가 · 리브로를 배워도 현 편성의 회복 담당으로 세지 않음 · 궁수 육성에 백마술 B 추가 훈련 강제 없음
+목표
+궁술
+B
+· Lv35·
+명성
+8
+에서 스나이퍼 ·
+궁술
+B
+확보 뒤 여유 훈련으로
+기마술
+D
+준비
+소피아
+개인 회복 보정과 백마술으로 멀리 떨어진 아군의 체력 복구
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+백마술
+B
+· 권장 Lv35 ·
+명성
+8
+녹투라
+도끼·격투의 물리 마무리 · 시작 동료만으로 부족한 전열 보강
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+검/도끼/
+격투
+B
+중 하나 · 권장 Lv35 ·
+명성
+8
+### 그림 (38)
+/assets/portraits/c06.webp | 
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c15.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c14.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c16.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/portraits/c42.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c41.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/brawl.webp | 
+### 단추 (18)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+가디언
+엔젤 C
+리브로 B
+매직 실드 A
+워리어
+바테스
+사일런스 A
+스나이퍼
+리브로 B
+비숍
+리브로 B
+워리어
+### 링크 (2)
+/theodora/1/ | 이 편성의 공략
+https://yuphastemple.com/?item=torch | Torch ↗
+
+## 세오도라 2부
+### 글 (195)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+세오도라 2부 우선 전력
+10명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+세오도라
+보나파르트
+토비아스
+녹투라
+릴리안
+소피아
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+세오도라
+고유 창으로 정면을 버티며 백마술·군단으로 아군 보조
+병종
+가디언
+상급직
+병종 무기
+창술
+백마술
+핵심 백마술
+엔젤
+C
+리브로
+B
+매직 실드
+A
+목표
+HP·수비 기준판에 레벨업 배분 ·
+창
+A
+준비
+토비아스
+세오도라 전용의 높은 힘·수비 전열 · 초기 약한 동료를 지키고 2부까지 물리 화력 담당
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+힘·기술·속도 기준판에 레벨업 배분 · 주력 무기 A 준비
+보나파르트
+세오도라 전용의 고유 공격 마법·
+토치
+Torch
+↗
+·근접 회복 · 초기부터 안정된 마법 전력
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+사일런스
+A
+목표
+마력·마방 기준판에 레벨업 배분 ·
+흑마술
+A
+준비
+릴리안
+초기 활·보병 전력 · 늦은 궁수 합류 전 비행 적과 원거리 마무리 담당
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+백마술 · 병종 변경 시
+리브로
+B
+현재 병종에서는 사용 불가
+보우 나이트·스나이퍼에서는 백마술 사용 불가 · 리브로를 배워도 현 편성의 회복 담당으로 세지 않음 · 궁수 육성에 백마술 B 추가 훈련 강제 없음
+목표
+힘·기술·속도 기준판 ·
+궁술
+A
+·
+기마술
+D
+준비 · 스나이퍼 자연 마스터로 사격의 달인 명중+15 권장
+소피아
+개인 회복 보정과 백마술으로 멀리 떨어진 아군의 체력 복구
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+마력·마방 기준판에 레벨업 배분 ·
+백마술
+A
+준비
+녹투라
+도끼·격투의 물리 마무리 · 시작 동료만으로 부족한 전열 보강
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+힘·기술·속도 기준판에 레벨업 배분 · 주력 무기 A 준비
+리네
+수비·마방으로 물리·마법 공격을 받아내는 전열 겸
+리브로
+Physic
+↗
+회복 담당
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+마력·마방·
+리브로
+Physic
+↗
+에 레벨업 배분 ·
+백마술
+A
+준비
+단테
+흑마법으로 공격하고 프리즈로 위험한 적의 이동 봉쇄
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+프리즈
+A
+목표
+마력·마방 기준판에 레벨업 배분 ·
+흑마술
+A
+준비
+알렉산드라
+전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략
+병종
+천익병
+중급직
+병종 무기
+검술
+창술
+목표
+천익병·전용 페가수스 등록
+로레타
+기준 카이판 · 검·속도 · 아지랑이·모면 · 해당 성장·기능을 확보할 추가 판
+병종
+사도
+상급직
+병종 무기
+검술
+창술
+백마술 · 병종 변경 시
+레스큐
+S
+현재 병종에서는 사용 불가
+목표
+검·속도판 ·
+검
+A
+아지랑이,
+보병술
+C
+모면 · 로그 마스터 그림자숨기는 실제 회피 운용에 필요할 때만
+### 그림 (61)
+/assets/portraits/c06.webp | 
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c15.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c14.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c16.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/portraits/c42.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c41.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c30.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c24.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c45.webp | 
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/infantry.webp | 
+### 단추 (25)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+가디언
+엔젤 C
+리브로 B
+매직 실드 A
+워리어
+바테스
+사일런스 A
+스나이퍼
+리브로 B
+비숍
+리브로 B
+워리어
+비숍
+리브로 B
+바테스
+프리즈 A
+천익병
+사도
+레스큐 S
+### 링크 (4)
+/theodora/2/ | 이 편성의 공략
+https://yuphastemple.com/?item=torch | Torch ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+
+## 레다 1부
+### 글 (203)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+레다 1부 우선 전력
+9명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+레다
+무우
+시로코
+올림피아
+그자람
+카타냐
+에스메랄다
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+레다
+춤·노래로 주력의 행동을 늘리고
+칼라의 활
+Kalla's Bow
+↗
+로 보조 공격
+병종
+무희
+상급직
+병종 무기
+검술
+궁술
+목표
+무희 시험은
+궁술
+B
+·병종 해금·권장 Lv35·
+명성
+8
+.
+칼라의 활
+Kalla's Bow
+↗
+장착은
+궁술
+A
+.
+무우
+격투로 전열을 뚫고 백마술으로 회복·이동 보조
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+백마술 · 병종 변경 시
+워프
+A
+현재 병종에서는 사용 불가
+목표
+검/도끼/
+격투
+B
+중 하나 · 권장 Lv35 ·
+명성
+8
+시로코
+검·흑마로 적의 약한 방어를 공략하고 백마술으로 회복·이동 보조
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+레스트
+C
+리저브
+A
+워프
+S
+목표
+흑마술
+B
+· 권장 Lv35 ·
+명성
+8
+올림피아
+리브로
+Physic
+↗
+로 원격 회복을 맡고
+사일런스
+Silence
+↗
+로 위험한 마법 적 봉쇄
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+사일런스
+A
+버서크
+S
+목표
+백마술
+B
+· 권장 Lv35 ·
+명성
+8
+그자람
+기준 카이판 · 검·속도 · 해당 성장·기능을 확보할 추가 판
+병종
+사도
+상급직
+병종 무기
+검술
+창술
+목표
+검
+B
+· 권장 Lv35 ·
+명성
+8
+에스메랄다
+기준 디트리히판 · 마방 · 가디언 성장 · 해당 성장·기능을 확보할 추가 판
+병종
+가디언
+상급직
+병종 무기
+창술
+백마술
+목표
+창
+B
+· 권장 Lv35 ·
+명성
+8
+카타냐
+비행으로 약한 적을 노리고 공속 우위의 명중 보정으로 마무리
+병종
+사도
+상급직
+병종 무기
+검술
+창술
+백마술 · 병종 변경 시
+엔젤
+C
+리브로
+B
+워프
+A
+현재 병종에서는 사용 불가
+성천익병에서는 백마술 사용 불가. 주력은 비행 공격이며 이 마법을 쓰려고 추가 반복 훈련을 강제하지 않음.
+목표
+검
+B
+· 권장 Lv35 ·
+명성
+8
+소피아
+개인 회복 보정과 백마술으로 멀리 떨어진 아군의 체력 복구
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+백마술
+B
+·
+리브로
+Physic
+↗
+와 중급 이상 자격 준비 · 현재 루트의 원격 회복 담당 · 세 번째 스탯 반복 작업 없음
+이니오니
+활 장비의 힘 보정으로 원거리 단발 화력 담당
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+목표
+궁술
+B→A
+. 레다의 무희 전환 뒤 활 공격을 이어받는다.
+### 그림 (57)
+/assets/portraits/c07.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c21.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c19.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c20.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c34.webp | 
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/portraits/c12.webp | 
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c36.webp | 
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/assets/portraits/c42.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c58.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+### 단추 (26)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+무희
+워리어
+워프 A
+바테스
+레스트 C
+리저브 A
+워프 S
+비숍
+리브로 B
+사일런스 A
+버서크 S
+사도
+가디언
+사도
+엔젤 C
+리브로 B
+워프 A
+비숍
+리브로 B
+스나이퍼
+### 링크 (6)
+/leda/1/ | 이 편성의 공략
+https://yuphastemple.com/?item=kallas-bow | Kalla's Bow ↗
+https://yuphastemple.com/?item=kallas-bow | Kalla's Bow ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=silence | Silence ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+
+## 레다 2부
+### 글 (213)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+레다 2부 우선 전력
+11명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+레다
+무우
+시로코
+올림피아
+그자람
+카타냐
+에스메랄다
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+레다
+춤·노래로 주력의 행동을 늘리고
+칼라의 활
+Kalla's Bow
+↗
+로 보조 공격
+병종
+무희
+상급직
+병종 무기
+검술
+궁술
+목표
+힘·기술·속도 기준판에 레벨업 배분 · 주력 무기 A 준비
+무우
+격투로 전열을 뚫고 백마술으로 회복·이동 보조
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+백마술 · 병종 변경 시
+워프
+A
+현재 병종에서는 사용 불가
+목표
+힘·기술·속도 기준판에 레벨업 배분 · 주력 무기 A 준비
+시로코
+검·흑마로 적의 약한 방어를 공략하고 백마술으로 회복·이동 보조
+병종
+바테스
+상급직
+병종 무기
+검술
+격투술
+흑마술
+백마술
+핵심 백마술
+레스트
+C
+리저브
+A
+워프
+S
+목표
+마력 중심의 기준판에 레벨업 배분 ·
+흑마술
+A
+준비
+올림피아
+리브로
+Physic
+↗
+로 원격 회복을 맡고
+사일런스
+Silence
+↗
+로 위험한 마법 적 봉쇄
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+사일런스
+A
+버서크
+S
+목표
+마력·마방 기준판에 레벨업 배분 ·
+백마술
+A
+준비
+그자람
+기준 카이판 · 검·속도 · 해당 성장·기능을 확보할 추가 판
+병종
+사도
+상급직
+병종 무기
+검술
+창술
+목표
+검 기준판에 레벨업 배분 · 주력 무기 A 준비
+에스메랄다
+기준 디트리히판 · 마방 · 가디언 성장 · 해당 성장·기능을 확보할 추가 판
+병종
+가디언
+상급직
+병종 무기
+창술
+백마술
+목표
+가디언에서 마방 보완에 레벨업 배분 ·
+창
+A
+준비
+카타냐
+비행으로 약한 적을 노리고 공속 우위의 명중 보정으로 마무리
+병종
+사도
+상급직
+병종 무기
+검술
+창술
+백마술 · 병종 변경 시
+엔젤
+C
+리브로
+B
+워프
+A
+현재 병종에서는 사용 불가
+성천익병에서는 백마술 사용 불가. 주력은 비행 공격이며 이 마법을 쓰려고 추가 반복 훈련을 강제하지 않음.
+목표
+힘·속도·검 기준판에 레벨업 배분 · 주력 무기 A 준비
+피아나
+기동
+레스큐
+Rescue
+↗
+로 아군을 끌어내고 큰 회복으로 전열 재정비
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+엔젤
+C
+레스큐
+S
+목표
+마법·구조 기준판에 레벨업 배분 ·
+백마술
+A
+준비
+소피아
+개인 회복 보정과 백마술으로 멀리 떨어진 아군의 체력 복구
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+리브로
+Physic
+↗
+원격 회복을 맡길 실전 비숍 ·
+백마술
+B
+가 최소,
+리커버
+Recover
+↗
+A는 필요할 때만 · 마력·마방 별도 반복 작업 없음
+이니오니
+활 장비의 힘 보정으로 원거리 단발 화력 담당
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+목표
+2부에서 사용할 기능·성장 병종만 준비.
+하르빈
+레다 재행동과 이니오니를 보완하는 기마 궁수 · 1부부터 실제 체험,2부 본대,3부 예비
+병종
+포레스트 나이트
+상급직
+병종 무기
+검술
+궁술
+목표
+레다 2부 본대 기마 궁수 · 이니오니와 사격 분담 ·
+궁술
+A
+는 2연속 활 기술 체험용 여유 목표
+### 그림 (64)
+/assets/portraits/c07.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/classes/dancer.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c21.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/portraits/c19.webp | 
+/assets/classes/ovate.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c20.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c34.webp | 
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c12.webp | 
+/assets/classes/guardian.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c36.webp | 
+/assets/classes/shido.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c42.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c58.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c51.webp | 
+/assets/classes/forest-knight.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+### 단추 (30)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+무희
+워리어
+워프 A
+바테스
+레스트 C
+리저브 A
+워프 S
+비숍
+리브로 B
+사일런스 A
+버서크 S
+사도
+가디언
+사도
+엔젤 C
+리브로 B
+워프 A
+비숍
+엔젤 C
+레스큐 S
+비숍
+리브로 B
+스나이퍼
+포레스트 나이트
+### 링크 (7)
+/leda/2/ | 이 편성의 공략
+https://yuphastemple.com/?item=kallas-bow | Kalla's Bow ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=silence | Silence ↗
+https://yuphastemple.com/?item=rescue | Rescue ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=recover | Recover ↗
+
+## 디트리히 1부
+### 글 (225)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+디트리히 1부 우선 전력
+10명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+디트리히
+에스메랄다
+파비오
+미카엘라
+우술라
+울턴드
+리네
+소피아
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+디트리히
+고유 검과 검 특기로 강적·보스를 빠르게 마무리
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+검술
+C
+로 브리건드 →
+검술
+B
+로 워리어 · 권장 Lv35 ·
+명성
+8
+에스메랄다
+1·2부 드래군: 창 비행 전열(속도·마방 보완) · 3부 포트리스
+병종
+드래군
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+비행술
+D
+(훈련)·
+창술
+C
+로 천익병 →
+창술
+B
+·
+비행술
+C
+로 드래군 · 드래군 해금은 세오도라 1부 11장 군비증강 전부 달성(뒤 루트로 이월) · 권장 Lv35
+파비오
+흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략
+병종
+트루바두르
+상급직
+병종 무기
+흑마술
+백마술
+목표
+흑마술
+C
+로 샤먼 →
+기마술
+D
+(훈련)·
+흑마술
+B
+로 트루바두르 · 권장 Lv35
+미카엘라
+기준 카이판 · 디트리히 재진행 레인저로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서
+병종
+레인저
+상급직
+병종 무기
+검술
+궁술
+목표
+궁술
+D
+로 사냥병 →
+궁술
+C
+로 아처 →
+궁술
+B
+로 레인저 · 권장 Lv35 ·
+명성
+8
+· 레인저가 열려 있으면 그대로, 아니면
+명성
+10
+「도전자 모집! 필멸의 오우코」 클리어와 흥행 「신상품을 만들어 선보이고 싶다 4」 클리어로 연다
+우술라
+검·활 특기로 싸우며 자물쇠 열기·고급 탐색과 도구 주머니 접근을 맡는 탐색 담당
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+합류(
+명성
+7
+) 뒤 사냥병에서
+기마술
+D
+(훈련)·
+궁술
+C
+로 전차병
+울턴드
+창술 A판 · 천익병 → 드래군으로 1·2부 실제 출격 · 3부 홀리 랜서 시험 전 카이판에 융합(파편 300)
+병종
+드래군
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+합류(6장,
+명성
+5
+) 뒤
+비행술
+D
+·
+창술
+C
+를 훈련해 천익병 →
+창술
+B
+·
+비행술
+C
+로 드래군 · 드래군 해금은 세오도라 1부 11장 군비증강 전부 달성(뒤 루트로 이월) · 날면서 창을 쓰면
+창술
+이 저절로 오름
+리네
+기준 세오도라판 · 수비 · 중갑 성장 · 해당 성장·기능을 확보할 추가 판
+병종
+헤비 아머
+상급직
+병종 무기
+창술
+도끼술
+백마술 · 병종 변경 시
+리브로
+B
+현재 병종에서는 사용 불가
+목표
+수비 보완판 ·
+창
+B
+·
+중갑술
+D
+로 헤비 아머(
+백마술
+불가) · 회복은 소피아·피아나·파비오 · 세오도라 비숍판과 비교
+알렉산드라
+기준 세오도라판 · 현재 루트 비행 전력·탈것 등록 · 해당 성장·기능을 확보할 추가 판
+병종
+천익병
+중급직
+병종 무기
+검술
+창술
+목표
+천익병 유지 ·
+검
+C
+로
+선더 소드
+Levin Sword
+↗
+게이츠
+디트리히 전용 창·기마 전력 · 12장 합류부터 2부의 넓은 전장 대응
+병종
+바딩거
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+가입 상급 자격 활용. 실제 자격이 다르면
+창
+B
+로 가디언 직접 응시 가능.
+소피아
+리브로
+Physic
+↗
+의 큰 원격 회복·개인 회복+10으로 전열 유지 · 리네를 중갑 수비 성장에 남길 여유 확보
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+백마술
+B
+·
+리브로
+Physic
+↗
+와 중급 이상 자격 준비 · 현재 루트의 원격 회복 담당 · 세 번째 스탯 반복 작업 없음
+### 그림 (73)
+/assets/portraits/c05.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/sword.webp | 
+/assets/portraits/c12.webp | 
+/assets/classes/dragoon.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/flying.webp | 
+/assets/portraits/c11.webp | 
+/assets/classes/troubadour.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c13.webp | 
+/assets/classes/ranger.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c26.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c10.webp | 
+/assets/classes/dragoon.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/flying.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c30.webp | 
+/assets/classes/dreadnought.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/c23.webp | 
+/assets/classes/bardinger.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c42.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+### 단추 (18)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+워리어
+드래군
+트루바두르
+레인저
+전차병
+드래군
+헤비 아머
+리브로 B
+천익병
+바딩거
+비숍
+리브로 B
+### 링크 (4)
+/dietrich/1/ | 이 편성의 공략
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+
+## 디트리히 2부
+### 글 (204)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+디트리히 2부 우선 전력
+11명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+디트리히
+에스메랄다
+파비오
+미카엘라
+우술라
+울턴드
+리네
+소피아
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+디트리히
+고유 검과 검 특기로 강적·보스를 빠르게 마무리
+병종
+워리어
+상급직
+병종 무기
+검술
+도끼술
+격투술
+목표
+워리어에서 HP·힘·수비 보완 ·
+검술
+A
+준비(검을 써 저절로 오름)
+에스메랄다
+1·2부 드래군: 창 비행 전열(속도·마방 보완) · 3부 포트리스
+병종
+드래군
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+드래군에서 속도·마방 보완 ·
+창술
+A
+·
+비행술
+C
+준비(날면서 창을 써 저절로 오름)
+파비오
+흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략
+병종
+트루바두르
+상급직
+병종 무기
+흑마술
+백마술
+목표
+트루바두르에서 마력·마방·수비 보완 ·
+흑마술
+A
+준비 · 해금이 끝내 안 되면 바테스
+미카엘라
+기준 카이판 · 디트리히 재진행 레인저로 속도·기술·마방 보완 · 도끼·격투는 옛 완료 자료에서
+병종
+레인저
+상급직
+병종 무기
+검술
+궁술
+목표
+레인저에서 속도·기술·마방 보완 ·
+궁술
+A
+준비(활을 써 저절로 오름)
+우술라
+검·활 특기로 싸우며 자물쇠 열기·고급 탐색과 도구 주머니 접근을 맡는 탐색 담당
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병에서 기술·수비 보완 ·
+궁술
+A
+준비(활을 써 저절로 오름)
+울턴드
+창술 A판 · 천익병 → 드래군으로 1·2부 실제 출격 · 3부 홀리 랜서 시험 전 카이판에 융합(파편 300)
+병종
+드래군
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+드래군으로 실제 출격 유지 ·
+창술
+A
+까지(날면서 창을 써 저절로 오름) · 3부 홀리 랜서 시험 전 카이판에 융합(파편 300) 필수
+리네
+기준 세오도라판 · 수비 · 중갑 성장 · 해당 성장·기능을 확보할 추가 판
+병종
+헤비 아머
+상급직
+병종 무기
+창술
+도끼술
+백마술 · 병종 변경 시
+리브로
+B
+현재 병종에서는 사용 불가
+목표
+수비 보완판 ·
+창
+B
+·
+중갑술
+D
+로 헤비 아머(
+백마술
+불가) · 회복은 소피아·피아나·파비오 · 세오도라 비숍판과 비교
+알렉산드라
+기준 세오도라판 · 현재 루트 비행 전력·탈것 등록 · 해당 성장·기능을 확보할 추가 판
+병종
+천익병
+중급직
+병종 무기
+검술
+창술
+목표
+천익병·전용 페가수스 등록
+피아나
+소피아 합류 전 근접 회복 공백을 메우고 2부 회복·구조 인원 보강 ·
+리브로
+Physic
+↗
+대체는 불가
+병종
+트루바두르
+상급직
+병종 무기
+흑마술
+백마술
+핵심 백마술
+엔젤
+C
+레스큐
+S
+목표
+HP·수비 보완에 레벨업 배분 ·
+백마술
+A
+준비
+게이츠
+디트리히 전용 창·기마 전력 · 12장 합류부터 2부의 넓은 전장 대응
+병종
+바딩거
+상급직
+병종 무기
+검술
+창술
+도끼술
+목표
+창
+A
+·
+기마
+B
+준비. 인접 수비+3
+지원
+과 기동 전열로 2부 우선 육성.
+소피아
+리브로
+Physic
+↗
+의 큰 원격 회복·개인 회복+10으로 전열 유지 · 리네를 중갑 수비 성장에 남길 여유 확보
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+리브로
+Physic
+↗
+원격 회복을 맡길 실전 비숍 ·
+백마술
+B
+가 최소,
+리커버
+Recover
+↗
+A는 필요할 때만 · 마력·마방 별도 반복 작업 없음
+### 그림 (67)
+/assets/portraits/c05.webp | 
+/assets/classes/warrior.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/sword.webp | 
+/assets/portraits/c12.webp | 
+/assets/classes/dragoon.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/flying.webp | 
+/assets/portraits/c11.webp | 
+/assets/classes/troubadour.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/black-magic.webp | 
+/assets/portraits/c13.webp | 
+/assets/classes/ranger.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c26.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c10.webp | 
+/assets/classes/dragoon.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c30.webp | 
+/assets/classes/dreadnought.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/armor.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c50.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/troubadour.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c23.webp | 
+/assets/classes/bardinger.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/lance.webp | 
+/assets/skills/riding.webp | 
+/assets/portraits/c42.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+### 단추 (21)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+워리어
+드래군
+트루바두르
+레인저
+전차병
+드래군
+헤비 아머
+리브로 B
+천익병
+트루바두르
+엔젤 C
+레스큐 S
+바딩거
+비숍
+리브로 B
+### 링크 (5)
+/dietrich/2/ | 이 편성의 공략
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=recover | Recover ↗
+
+## 카이 1부
+### 글 (225)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+카이 1부 우선 전력
+9명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+카이
+티아라
+피터르
+그자람
+미카엘라
+울턴드
+로레타
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+카이
+기마 이동과 활 공격으로 약한 전선을 돌파
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병 · 권장 Lv20 ·
+명성
+4
+·
+기마술
+D
+·
+궁술
+C
+티아라
+개인 스킬의 1~2칸 춤으로 주력 공격수의 재행동 담당
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+C
+엔젤
+A
+목표
+백마술
+B
+· 권장 Lv35 ·
+명성
+8
+피터르
+활 기술 사거리+1로 반격 밖에서 적을 줄이는 저격 담당
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병:
+기마
+D
+·
+궁술
+C
+, 친밀도 5는 성장 권장. 포레스트 나이트 자격만:
+기마
+D
+·
+궁술
+B
+·권장 Lv35·
+명성
+8
+.
+그자람
+검·보병 특기와 검 필살 보정으로 빠른 물리 마무리
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병:
+기마
+D
+·
+궁술
+C
+, 친밀도 5는 성장 권장. 포레스트 나이트 자격만:
+기마
+D
+·
+궁술
+B
+·권장 Lv35·
+명성
+8
+.
+미카엘라
+도끼·격투로 전열 적을 처치하고 블레이즈로 근접 화력 보강
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병:
+기마
+D
+·
+궁술
+C
+, 친밀도 5는 성장 권장. 포레스트 나이트 자격만:
+기마
+D
+·
+궁술
+B
+·권장 Lv35·
+명성
+8
+.
+울턴드
+창으로 전열을 보조하고 인접 회복·엔젤로 아군 유지·명마 적 처리
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+엔젤
+C
+이머지스
+B
+매직 실드
+A
+목표
+마력·마방과
+백마술
+회복판 ·
+백마술
+B
+비숍으로 인접 회복 ·
+창술
+A
+는 디트리히판(드래군)이 올리고 3부 홀리 랜서 시험 전 카이판에 융합(파편 300) ·
+리브로
+Physic
+↗
+·
+리커버
+Recover
+↗
+미습득
+세테스
+카이 1·2부의 활·기마 전열 ·
+아살
+Assal
+↗
+확보와 늦은 동료의 성장 시간 확보
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병 · 권장 Lv20 ·
+명성
+4
+·
+기마술
+D
+·
+궁술
+C
+누조
+네 루트 모두 투자 없이 12장에 영입해
+선더 소드
+Levin Sword
+↗
+지참품만 확보
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+목표
+궁술
+B
+· 권장 Lv35 ·
+명성
+8
+로레타
+병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합
+병종
+전차병
+중급직
+병종 무기
+궁술
+백마술 · 병종 변경 시
+레스큐
+S
+현재 병종에서는 사용 불가
+목표
+힘·기술·수비 보완판 ·
+궁술
+C
+·
+기마술
+D
+전차병, 탈것 친밀도 5 성장 권장 ·
+궁술
+A
+난사까지 훈련
+### 그림 (61)
+/assets/portraits/c04.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c08.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c09.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c34.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c13.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c10.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c44.webp | 
+/yuphas/icons/items/spear.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c57.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c45.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+### 단추 (21)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+전차병
+비숍
+리브로 C
+엔젤 A
+전차병
+전차병
+전차병
+비숍
+엔젤 C
+이머지스 B
+매직 실드 A
+전차병
+스나이퍼
+전차병
+레스큐 S
+### 링크 (5)
+/cai/1/ | 이 편성의 공략
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=recover | Recover ↗
+https://yuphastemple.com/?item=assal | Assal ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+
+## 카이 2부
+### 글 (224)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+이 편성의 공략
+카이 2부 우선 전력
+12명 후보
+이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
+카이
+티아라
+피터르
+그자람
+미카엘라
+울턴드
+로레타
+명단 크기는 출격 수와 별개
+보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선
+신규 대상은 실제 출격과 기능을 확인해 교대
+카이
+기마 이동과 활 공격으로 약한 전선을 돌파
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병으로 레벨업 ·
+창
+A
+준비
+티아라
+개인 스킬의 1~2칸 춤으로 주력 공격수의 재행동 담당
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+C
+엔젤
+A
+목표
+카이 2부 회복 유지.
+백마술
+B
+와 3부 무희용
+궁술
+B
+를 준비.
+백마술
+A
+는 선택.
+피터르
+활 기술 사거리+1로 반격 밖에서 적을 줄이는 저격 담당
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병에서 한혈마 성장 · 실전은 보유 상급 활용 ·
+궁술
+A
+준비
+그자람
+검·보병 특기와 검 필살 보정으로 빠른 물리 마무리
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병에서 한혈마 성장 · 실전은 보유 상급 활용 ·
+궁술
+A
+준비
+미카엘라
+도끼·격투로 전열 적을 처치하고 블레이즈로 근접 화력 보강
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병에서 한혈마 성장 · 실전은 보유 상급 활용 ·
+궁술
+A
+준비
+울턴드
+창으로 전열을 보조하고 인접 회복·엔젤로 아군 유지·명마 적 처리
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+엔젤
+C
+이머지스
+B
+매직 실드
+A
+목표
+마력·마방과
+백마술
+회복판 ·
+백마술
+B
+비숍으로 인접 회복 ·
+창술
+A
+는 디트리히판(드래군)이 올리고 3부 홀리 랜서 시험 전 카이판에 융합(파편 300) ·
+리브로
+Physic
+↗
+·
+리커버
+Recover
+↗
+미습득
+녹투라
+기준 세오도라판 · 현재 루트 실전·기능 보완 · 해당 성장·기능을 확보할 추가 판
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병으로 레벨업 · 주력 무기 A 준비
+세테스
+카이 1·2부의 활·기마 전열 ·
+아살
+Assal
+↗
+확보와 늦은 동료의 성장 시간 확보
+병종
+전차병
+중급직
+병종 무기
+궁술
+목표
+전차병으로 레벨업 ·
+창
+A
+준비
+누조
+네 루트 모두 투자 없이 12장에 영입해
+선더 소드
+Levin Sword
+↗
+지참품만 확보
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+목표
+힘·기술·속도 기준판에 레벨업 배분 ·
+궁술
+A
+준비
+알렉산드라
+전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략
+병종
+천익병
+중급직
+병종 무기
+검술
+창술
+목표
+천익병·전용 페가수스 등록
+로레타
+병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합
+병종
+스나이퍼
+상급직
+병종 무기
+궁술
+백마술 · 병종 변경 시
+레스큐
+S
+현재 병종에서는 사용 불가
+목표
+힘·기술·수비 보완판 ·
+궁술
+C
+·
+기마술
+D
+전차병, 탈것 친밀도 5 성장 권장 ·
+궁술
+A
+난사까지 훈련
+리네
+티아라의 원격 회복을 분담 · 2부 계획 정원 13 중 여유 칸을 회복으로 보강
+병종
+비숍
+상급직
+병종 무기
+도끼술
+격투술
+흑마술
+백마술
+핵심 백마술
+리브로
+B
+목표
+티아라와
+리브로
+Physic
+↗
+분담 ·
+백마술
+B
+·비숍 최소 준비, 전용 스탯 반복 작업 없음
+### 그림 (67)
+/assets/portraits/c04.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c08.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/white-magic.webp | 
+/assets/portraits/c09.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c34.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c13.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c10.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/white-magic.webp | 
+/assets/skills/lance.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/portraits/c41.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c44.webp | 
+/yuphas/icons/items/spear.webp | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c57.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c39.webp | 
+/assets/classes/wing-soldier.webp | 
+/assets/skills/sword.webp | 
+/assets/skills/lance.webp | 
+/assets/portraits/c45.webp | 
+/assets/classes/sniper.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/bow.webp | 
+/assets/skills/riding.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/c30.webp | 
+/assets/classes/bishop.webp | 
+/assets/skills/axe.webp | 
+/assets/skills/brawl.webp | 
+/assets/skills/black-magic.webp | 
+/assets/skills/white-magic.webp | 
+/yuphas/icons/items/white_magic.webp | 
+/assets/skills/white-magic.webp | 
+### 단추 (25)
+세오도라
+레다
+디트리히
+카이
+1부
+2부
+전차병
+비숍
+리브로 C
+엔젤 A
+전차병
+전차병
+전차병
+비숍
+엔젤 C
+이머지스 B
+매직 실드 A
+전차병
+전차병
+스나이퍼
+천익병
+스나이퍼
+레스큐 S
+비숍
+리브로 B
+### 링크 (6)
+/cai/2/ | 이 편성의 공략
+https://yuphastemple.com/?item=physic | Physic ↗
+https://yuphastemple.com/?item=recover | Recover ↗
+https://yuphastemple.com/?item=assal | Assal ↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
+https://yuphastemple.com/?item=physic | Physic ↗

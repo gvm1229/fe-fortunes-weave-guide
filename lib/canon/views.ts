@@ -1,11 +1,13 @@
 // 화면 자료(docs/canon-restructure-plan.md 3절·2단계). 루트판(content/canon/builds)과 사전에서 인물 카드·서랍·준비도 자료를 서버에서 만든다.
 // 브라우저 부품은 여기서 만든 결과 글만 받는다(정본 JSON을 브라우저 묶음에 넣지 않는다). 초상화·yuphastemple 정보는 lib/content.ts peopleFor가 붙인다.
-// 아직 옛 자료를 읽는 칸(3단계 이후에 옮김): 인물 목록·카드 순서(content/derived/presentation.json parity.people), 영입 조건(recruitment-gates),
-//   영입 배정(recruit-all-plan), 영입만 카드(recruit-only-cards), 지양 명단(final-roster), 인물 설명(character-copy).
+// 3단계(2026-12-04): 인물 목록·카드 순서(루트판 cards·order), 영입 조건·영입 배정·영입만 카드(content/canon/recruits.json), 지양 명단·인물 설명(content/canon/team.json·루트판 description)도 정본에서 읽는다.
+// 팀 화면 자료(teamView·routeRosterView)도 여기서 만든다(옛 lib/team.ts의 표시 자료 HTML 뜯기를 대신함).
 // node가 바로 읽으므로 @/ 경로 별칭·server-only를 쓰지 않는다.
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Build, Canon } from './schema.ts';
+import { displayTeamFile, teamWhiteFile, peopleCards, recruitAssignments, recruitOnlyCardsFile, recruitmentGatesFile, characterCopyFile } from './legacy-team.ts';
+import { routeUnit, routeIntro, partTitle, partCount, TEAM_PHRASES, type RoutePart, type RouteIntro } from './templates/team.ts';
 import { loadCanon, perCanon } from './load.ts';
 import { textOf, phaseGoalsRoutes, unitReadinessRoutes } from './legacy-builds.ts';
 import { classManifestFile } from './legacy.ts';
@@ -13,6 +15,8 @@ import { readable } from './readable.ts';
 import { classKo, goalWhen, skillKo } from './templates/path.ts';
 import { personSummary, personDetail, charioteerSkills, charioteerGoal, charioteerPart2Goal, dipWithExams, joinFromTasks, recruitOnlyReason, type Exam, type PersonData, type Summary, type DetailPair, type SkillGoal } from './templates/person.ts';
 
+/** 표시 자료 트리(lib/content.ts Tree와 같은 모양). */
+type Tree = string | { tag: string; attrs: Record<string, string>; children: Tree[] };
 export type ViewRoute = 'theodora' | 'leda' | 'dietrich' | 'cai' | 'part3';
 export type CheapGift = { name: string; cost: number | null; icon?: string; reaction: string; url?: string };
 /** 브라우저가 받는 인물 자료. */
@@ -72,8 +76,17 @@ export function personData(canon: Canon, route: string, name: string, part: stri
 type Gate = { route: string; [k: string]: unknown };
 type GateChar = { routes: Record<string, Record<string, unknown>>; gates: Gate[] };
 const ROUTE_KO: Record<string, string> = { theodora: '세오도라', leda: '레다', dietrich: '디트리히', cai: '카이' };
+/** 인물 카드가 읽는 영입·설명 자료(정본에서 옛 모양으로, 정본 한 벌마다 한 번). */
+const recruitData = perCanon((canon) => ({
+  people: peopleCards(canon) as { id: string; name: string; route: PersonView['route']; kind: string; order: string }[],
+  gates: recruitmentGatesFile(canon).characters as unknown as Record<string, GateChar>,
+  assignments: recruitAssignments(canon) as { name: string; route: string; prerequisite: string; deadline: { chapter: string } }[],
+  avoidList: displayTeamFile(canon).proposal.avoidDefault,
+  copy: characterCopyFile(canon) as { reasons: Record<string, string>; routeReasons: Record<string, string> },
+  recruitOnly: recruitOnlyCardsFile(canon).cards as { route: PersonView['route']; name: string; chapter: string; pairs: string[]; pairs3: string[]; note?: string }[],
+}));
 /** 한 루트·부 화면의 인물 카드 전부(옛 lib/content.ts peopleFor의 자료 부분). */
-export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon = loadCanon(), root: string = process.cwd()): PersonView[] {
+export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon = loadCanon()): PersonView[] {
   const { pg, ur } = legacy(canon);
   const characters = new Map(canon.characters.characters.map((c) => [c.ko, c])), items = new Map(canon.items.items.map((i) => [i.id, i]));
   const classes = classManifestFile(canon).classes as Record<string, { file: string; tier: string; slug?: string; weapons?: string[] }>;
@@ -82,11 +95,9 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
   // 「비싼 선물」에는 500G 이하로 살 수 있는 물품을 빼서 싼 선물과 겹치지 않게 한다(검토 11 M2).
   const cheapCost = new Map([...canon.items.items.filter((i) => i.gift && i.ko && i.gift.cost != null).map((i) => [i.ko as string, i.gift!.cost as number] as const), ...Object.entries(canon.items.affordable.otherCosts).filter(([, v]) => typeof v === 'number').map(([k, v]) => [k, v as number] as const)]);
   const expensive = (name: string) => (characters.get(name)?.gifts || []).filter((g) => !((cheapCost.get(g) ?? Infinity) <= 500));
-  const presentation = json<{ parity: { people: { id: string; name: string; route: PersonView['route']; kind: string; order: string }[] }; records: { 'recruitment-gates': { characters: Record<string, GateChar> } } }>(root, 'derived/presentation');
-  const readableGates = presentation.records['recruitment-gates'].characters, gates = json<{ characters: Record<string, GateChar> }>(root, 'data/recruitment-gates').characters;
-  const assignments = json<{ assignments: { name: string; route: string; prerequisite: string; deadline: { chapter: string } }[] }>(root, 'data/recruit-all-plan').assignments;
-  const avoidList = json<{ avoidDefault: string[] }>(root, 'data/final-roster').avoidDefault;
-  const copy = json<{ reasons: Record<string, string>; routeReasons: Record<string, string> }>(root, 'character-copy');
+  const { people, gates, assignments, avoidList, copy, recruitOnly: recruitOnlyCards } = recruitData(canon);
+  // 영입 조건은 표시용 문장 나누기(readable)를 한 것을 쓴다(옛 표시 자료 presentation records['recruitment-gates']와 같은 규칙). 원본 값은 gates.
+  const readableGates = readable(gates) as unknown as Record<string, GateChar>;
   const characterReason = (name: string, r: string) => copy.routeReasons[`${r}:${name}`] || copy.reasons[name] || '';
   const tags = (rec: unknown) => { const g = (rec && typeof rec === 'object' ? rec : {}) as { sup?: string | number; fame?: string | number }; return { sup: g.sup, fame: g.fame }; };
   const finish = (base: Omit<PersonView, 'summary' | 'detail' | 'data' | 'recruitment'>, d: PersonData, readiness: unknown, goal: unknown, recruitment: unknown, gateList: Gate[], joinPlan?: string): PersonView => {
@@ -95,7 +106,7 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
     const detail = personDetail({ data: d, readiness, goal, gates: gateList, recruitment }, part, [summary.reason, summary.join, summary.battle, ...summary.goals, ...summary.stop, ...summary.caution], classes);
     return { ...base, recruitment: tags(recruitment), summary, detail, data: { avoid: d.avoid, finalClasses: d.finalClasses, next: d.next, skills: d.skills } };
   };
-  const cards = presentation.parity.people.filter((p) => route === 'part3' || p.route === route).map((p) => {
+  const cards = people.filter((p) => route === 'part3' || p.route === route).map((p) => {
     const goal = pg[p.route]?.[p.name]?.[part];
     const assignment = assignments.find((a) => a.name === p.name && a.route === p.route), automatic = assignment && (/자동/.test(assignment.prerequisite) || assignment.prerequisite === '진영장');
     const d = personData(canon, p.route, p.name, part, avoidList);
@@ -110,7 +121,7 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
   });
   // 카드가 없던 지원 대화용 영입 동료(2026-11-15 사용자 지시: 13명 모두 서랍과 선물). 육성 자료 없이 영입·대화·선물만 보인다.
   // 2026-11-15 Fable 검토 11 M3: 다른 루트에 카드가 있어도 이 루트에서 영입하면 같은 꼴의 카드를 단다.
-  const recruitOnly = json<{ cards: { route: PersonView['route']; name: string; chapter: string; pairs: string[]; pairs3: string[]; note?: string }[] }>(root, 'data/recruit-only-cards').cards.filter((c) => route === 'part3' || c.route === route).map((c) => {
+  const recruitOnly = recruitOnlyCards.filter((c) => route === 'part3' || c.route === route).map((c) => {
     const assignment = assignments.find((a) => a.name === c.name && a.route === c.route), automatic = !!assignment && /자동/.test(assignment.prerequisite);
     const dungeon = !!c.note && /던전/.test(c.note), merge = !!c.note && /능력 융합/.test(c.note);
     const reasonText = recruitOnlyReason({ dungeon, merge, pairs: c.pairs, pairs3: c.pairs3, part, routeKo: ROUTE_KO[c.route] });
@@ -126,4 +137,39 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
 export function personView(route: Exclude<ViewRoute, 'part3'>, id: string, part: '1' | '2' | '3', canon: Canon = loadCanon()): PersonView | undefined {
   const ko = canon.characters.characters.find((c) => c.id === id)?.ko;
   return peopleView(route, part, canon).find((p) => p.name === ko && p.route === route && !p.id.includes('-recruit-'));
+}
+
+// ---- 팀 화면(3단계) ----
+const ROUTES = ['theodora', 'leda', 'dietrich', 'cai'] as const;
+/** 팀 '루트 편성' 탭 한 화면(루트·부): 루트판 명단(1부 part1Core, 2부 part2Core)의 사본마다 편성 카드. 머리는 명단 요약. */
+export function routeRosterView(route: (typeof ROUTES)[number], part: '1' | '2', canon: Canon = loadCanon()): { intro: RouteIntro; part: RoutePart } {
+  const f = canon.builds[route], ids = part === '1' ? f.roster.part1Core : f.roster.part2Core;
+  const classes = classManifestFile(canon).classes as Record<string, { file: string; tier: string; slug?: string; weapons?: string[] }>;
+  const units = ids.map((id) => { const b = f.records.find((x) => x.character === id); if (!b) throw new Error(`루트 명단 인물에 사본이 없다: ${route} ${id}`); return routeUnit(canon, route, part, b, classes, (ko) => examFor(canon, ko)); });
+  return { intro: routeIntro(canon, route, ROUTE_KO[route]), part: { title: partTitle(part), count: partCount(units.length), note: TEAM_PHRASES.partNote, units } };
+}
+/** 융합 기준판: 그 인물의 루트판 사본이 가리키는 기준 루트(사본마다 같다, canon-check가 확인). 사본이 없으면 없음. */
+export function fusionBase(canon: Canon, character: string): string | undefined {
+  for (const r of ROUTES) { const b = canon.builds[r].records.find((x) => x.character === character); if (b?.base) return b.base; }
+  return undefined;
+}
+/** 팀 화면 자료(최종 25인 격자·인물 창·루트 편성). 브라우저는 이 결과만 받는다. 시험 조건·yuphastemple 정보는 lib/team.ts가 붙인다. */
+export function teamView(canon: Canon = loadCanon(), root: string = process.cwd()) {
+  const t = canon.team, d = displayTeamFile(canon), K = (id: string) => canon.characters.characters.find((c) => c.id === id)!.ko;
+  const units = Object.fromEntries(t.units.map((u) => {
+    const x = d.units[K(u.character)] as ReturnType<typeof displayTeamFile>['units'][string] & { loss?: string };
+    return [x.name, { name: x.name, role: x.role as string, class: x.class, classSlug: x.classSlug, classTier: x.classTier, portrait: x.portrait, female: x.female, favorite: x.favorite, reviewUrl: x.reviewUrl,
+      classReason: x.classReason as string, overviewReason: x.overviewReason as string, growthGoal: x.growthGoal as { via: string; skill: string; rank: string; unlock: string } | null,
+      displayGroupRank: x.displayGroupRank, displayPriority: x.displayPriority, loss: x.loss,
+      weapons: x.weapons.map((w) => ({ label: w.label, icon: w.icon })), usableWeapons: x.usableWeapons.map((w) => ({ label: w.label, icon: w.icon })),
+      specialtyIcons: x.specialtyIcons, signatureWeapons: x.signatureWeapons.map((w) => ({ name: w.name, icon: w.icon, rank: w.rank ?? '', note: w.note })),
+      /** 인물 설명(팀 인물 창 '역할 설명', 없으면 병종 이유). */
+      description: t.descriptions[u.character] !== undefined ? textOf(canon, t.descriptions[u.character]) : '',
+      route: fusionBase(canon, u.character) }];
+  }));
+  const proposal = { scenarios: d.proposal.scenarios.map((s) => ({ id: s.id, title: s.title as string, swaps: s.swaps })), trials: d.proposal.trials.map((x) => ({ id: x.id, outgoing: x.outgoing, incoming: x.incoming, label: x.label as string })), roleTradeoffs: d.proposal.roleTradeoffs as Record<string, string> };
+  // 백마술 책(팀 화면 '백마술' 탭)은 아직 옛 표시 자료의 문서 트리(6단계 블록 전환 때 옮김).
+  const sections = json<{ parity: { teamSections: { spells: { tree: Tree[] } } } }>(root, 'derived/presentation').parity.teamSections;
+  const routeParts = Object.fromEntries(ROUTES.map((r) => { const one = routeRosterView(r, '1', canon), two = routeRosterView(r, '2', canon); return [r, { intro: one.intro, parts: { 1: one.part, 2: two.part } }]; }));
+  return { baseline: d.baseline, units, proposal, sections: { spells: sections.spells }, white: teamWhiteFile(canon, true), routeParts };
 }

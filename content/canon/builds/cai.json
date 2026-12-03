@@ -106,6 +106,21 @@
     "weaponNote": "{class:charioteer}은 활만 쓴다. 최종 병종에 필요한 창·검·도끼·격투 등급은 훈련으로 따로 올린다.",
     "alexandra": "{c:alexandra}는 {class:wing-soldier} 유지. 부케팔라스는 비행 병종일 때만 탈 수 있어 {class:charioteer}으로 바꾸지 않는다(2026-11-14 사용자 확인)."
   },
+  "cards": [
+    "cai",
+    "tialla",
+    "peter",
+    "ultand",
+    "guzran",
+    "mikaela",
+    "seteth",
+    "nuzzuo",
+    "loretta",
+    "noctula",
+    "ninae",
+    "alexandra",
+    "io"
+  ],
   "records": [
     {
       "character": "cai",
@@ -332,7 +347,8 @@
         "part3": "1~3구간 {class:charioteer}으로 레벨업. 4구간에 {class:the-cavalier} 시험({skill:riding:A}·{skill:spear:S})과 마스터. 레벨업이 끝나 갈 때 바꾼다.",
         "card": "기마 이동으로 빈틈에 접근합니다. {class:charioteer}의 활 공격으로 적의 약한 전선을 뚫습니다.",
         "team": "기마 이동과 활 공격으로 약한 전선을 돌파"
-      }
+      },
+      "order": "0-0-0"
     },
     {
       "character": "tialla",
@@ -541,7 +557,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:commoner}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-1-1"
     },
     {
       "character": "peter",
@@ -793,7 +810,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:charioteer}의 한혈마 성장 2배가 목적. 이미 조건을 갖췄다면 {class:hunter} 시험 없이 바로 {class:charioteer}. 성장할 때 {class:charioteer}, 어려운 실전은 보유 상급 자격 활용.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-2-2"
     },
     {
       "character": "guzran",
@@ -1038,7 +1056,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:charioteer}의 말 성장 2배가 목적. {class:hunter}·{class:archer:other}를 모두 거칠 필요 없음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-2-3"
     },
     {
       "character": "mikaela",
@@ -1284,7 +1303,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "한혈마 친밀도 5·기마 D·{skill:bow:C}가 되면 {class:charioteer} 직접. 말 성장 2배를 실제 레벨업에 쓰므로 이 중급 유지에는 분명한 목적이 있음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-5-4"
     },
     {
       "character": "ultand",
@@ -1475,7 +1495,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "현재 마법 자격 유지. 해금 뒤 {skill:black_magic:B}·기마 조건을 확인해 {class:caladrius:other} 직접. 기마 D/B 자료 차이는 실제 시험창 확인.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "1-0-5"
     },
     {
       "character": "noctula",
@@ -1695,7 +1716,9 @@
       "charioteer": {
         "dip": "{class:warrior:other} · 숙련된 기술(전투 기술 명중 +10)",
         "part3": "성장은 {class:charioteer}이 크게 앞선다(180 대 50). {class:battlemaster}는 전투가 어려운 지도에서만 쓴다. 활 {class:charioteer}으로 남아도 된다."
-      }
+      },
+      "order": "2-4-6",
+      "description": "필요할 때 이 루트의 앞줄을 보강합니다. {c:theodora}에서 키운 {c:noctula}에게 부족한 기능도 보탭니다."
     },
     {
       "character": "seteth",
@@ -1921,7 +1944,8 @@
         "part3": "{class:charioteer}으로 레벨업. {class:orichalda}는 시험과 마스터만 먼저 해 두고 마지막 구간에 바꾼다.",
         "card": "{c:cai} 1·2부에서 활과 기마 전력을 보탭니다. {item:아살}을 확보하고 늦게 합류한 동료의 육성 시간을 벌어 줍니다.",
         "team": "{c:cai} 1·2부의 활·기마 전열 · {item:아살} 확보와 늦은 동료의 성장 시간 확보"
-      }
+      },
+      "order": "2-6-7"
     },
     {
       "character": "nuzzuo",
@@ -2099,7 +2123,8 @@
         "lowerMasteryRequired": false,
         "role": "본대",
         "roleReason": "네 루트 모두 투자 없이 12장에 영입해 {item:선더 소드} 지참품만 확보"
-      }
+      },
+      "order": "2-6-8"
     },
     {
       "character": "io",
@@ -2262,7 +2287,8 @@
       "charioteer": {
         "dip": "{class:light-cavalry} · 체력의 강화(최대 HP +3)",
         "part3": "로시난({class:charioteer} +60)을 3부로 데려가려면 {c:cai} 루트의 {c:io}를 고른다. {class:orichalda}로 바꾸면 로시난 보너스가 +30으로 줄어 늦게 바꾼다."
-      }
+      },
+      "order": "2-10-9"
     },
     {
       "character": "alexandra",
@@ -2466,7 +2492,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:wing-soldier}으로 합류. 그대로 사용하며 초급직·다른 중급직의 능력 보완은 기본에서 제외.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-7-10"
     },
     {
       "character": "loretta",
@@ -2715,7 +2742,8 @@
         "preparation": "힘·기술·수비 보완판 · {skill:bow:C}·{skill:riding:D} {class:charioteer}, 탈것 친밀도5 성장 권장 · {skill:bow:A} 난사까지 훈련",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-7-11"
     },
     {
       "character": "ninae",
@@ -2906,7 +2934,10 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:armored-ornius-rider:other}은 HP·힘·수비 성장에 실제 시간을 쓸 때만. 늦고 {class:bardinger:other} 조건이 이미 되면 바로 상급으로 가거나 기존 기병을 유지.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-6-12",
+      "cardSlug": "rine",
+      "description": "{c:tialla}의 원거리 회복 부담을 나눕니다. 2부의 계획된 13명 중 여유 자리를 회복 역할로 채웁니다."
     }
   ]
 }

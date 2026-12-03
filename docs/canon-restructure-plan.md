@@ -237,6 +237,31 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - `derive-checklist`가 옛 파일로 만드는 표시 자료의 phase-goals·unit-readiness 칸(이제 화면이 읽지 않음): 7단계에서 지운다.
   - 손 글과 손 글 낱말 바꾸기(`hand-text.ts`의 "~합니다" 문장), 토큰을 그리는 `RichText` 부품: 5단계 이후. 지금은 틀 결과를 글로 바꿔 `GameText`가 그린다.
 
+## 3단계 결과 (2026-12-04)
+
+- 시작 전 정리: `migration-allow.json`의 `snapshot`을 비우고 `snapshotBase`를 2단계 배포 커밋 `5abcec1`로 옮겼다(`regen` 69줄은 7단계까지 둠). 스냅숏을 바꾸기 전 코드로 넓혔다: `team.scenarios.txt`(편성안 3개·체험 교체 하나씩·모두·시간 경과 초상화를 바꾼 뒤의 최종 25인 격자), `team.route-parts.txt`(루트 편성 탭 루트 4개 × 1·2부 전부, 전에는 세오도라 1부만). 새 파일은 `snapshotBase`에 없으므로 비교 기준 사본을 `content/canon/snapshot-added/`에 두고 `snapshotAdded`에 이유와 함께 적었다(배포 뒤 사본과 함께 비운다).
+- 새로 만든 것:
+  - `content/canon/team.json`: 최종 25인(`final`)·팀 화면 단위 34명(25명 + 교체 후보 9명, 후보 표는 단위의 `candidate` 칸에서 만듦)·편성안·체험 교체·교체 손익·정렬(`group`·`groupRank`·`priority`)·최종 병종 덮어쓰기·경유 목표·백마술 강조 21명·지양 명단·최종 명단 근거(옛 final-roster)·인물 설명(옛 character-copy reasons). 병종 등급·그림·사용 가능 무기, 무기 라벨·그림, 특기 그림, 백마술 HTML·트리는 저장하지 않고 만든다.
+  - `content/canon/recruits.json`: 영입 배정 63건·루트별 영입 명단(옛 final-roster recruitByRoute)·영입만 카드 36장(대화 쌍은 인물 id 쌍)·영입 조건 63명 전부(첫 병종은 병종 id). 인물 사전에 없는 클라프카는 `name`.
+  - 루트판에 더한 칸: `cards`(인물 탭 카드 순서), 사본의 `order`(정렬 열쇠)·`cardSlug`(리네 카드 id `person-<루트>-rine` 보존 3건)·`description`(옛 character-copy routeReasons 18건).
+  - `lib/canon/templates/team.ts`(루트 편성 카드·머리·백마술 강조 틀), `lib/canon/legacy-team.ts`(정본 → 옛 파일 모양), `views.ts` `routeRosterView(route, part)`·`teamView()`·`fusionBase()`, `scripts/canon-team-check.mjs`, `scripts/lib/migration-allow.mjs`(허용 목록 대조를 한 곳으로), `scripts/lib/route-teams-legacy.mjs`(옛 HTML 뜯기, 비교 전용), 한 번 쓴 이전 스크립트 `scripts/archive/make-team-20261204.mjs`.
+- 화면: `lib/team.ts`의 HTML 뜯기(`routeUnit`·`routePart`·`routeIntro`)를 지웠다. 팀 화면은 `teamView`(정본) 결과만 받고 `lib/team.ts`는 시험 조건·yuphastemple 정보만 붙인다. 브라우저에 넘기던 `routeTeams` HTML 트리와 `whiteHighlightHtml`을 빼서 팀 화면 HTML이 3.57MB → 3.04MB. `lib/character-summary.ts`(character-copy.json을 브라우저 묶음에 넣던 것)를 지우고 설명은 서버가 단위에 넣는다(`description`). 정적 묶음에 정본 글이 없음을 확인했다.
+- 인물 카드: 카드 목록·순서(옛 `presentation.json` parity.people), 영입 조건·배정·영입만 카드, 지양 명단, 인물 설명을 모두 정본에서 읽는다(인물 스냅숏 같음).
+- 정한 것:
+  - 부별 편성 이유(손 글 칸 17개)는 한 벌로 합치지 않는다. 부마다 뜻이 다르다(예: 릴리안 1·2부 "초기 활·보병 전력" ↔ 사본 이유 "최종 기마 궁수 역할 계승"). 팀 카드는 그 부의 편성 이유 → 사본 이유 → 명단 이유 순으로 읽는다(카이 전차병은 전차병 팀 글 먼저).
+  - 융합 기준판은 team.json에 다시 적지 않는다. 루트판 사본의 `base`가 한 곳이고, canon-check가 같은 인물의 사본이 모두 같은 기준판을 가리키고 그 루트에 사본이 있는지 본다(계획 표와 다른 점, P07).
+  - 백마술 강조는 화면 값(옛 표시 자료 트리)을 따른다. 옛 `team-white-highlights.json`은 세오도라 A 등급을 "배리어"로 적었지만 화면은 줄곧 "매직 실드"였다(어느 쪽이 맞는지 원본 공략 확인 전이라 미확인, P09). 팀 단위가 아닌 보나파르트만 그 파일에서 옮겼다.
+  - 루트 편성 카드의 손 글은 옛 카드처럼 띄어쓰기를 맞춘다(한글 바로 뒤 숫자·쉼표 뒤 한글 앞 한 칸, `spaced`). 문장이 셋 이상이면 문장마다 한 줄.
+- 검사: `canon-team-check` — zod(TeamFile·RecruitsFile·루트판 카드 칸)·id·편성안/체험/손익 인물·백마술 물품·참조 글 1,284칸(참조 686·경로 밖 표시 9)·맨이름·낡은 참조(인물 글은 그 인물 경로 + 팀 최종 병종·덮어쓰기·경유, 영입 글은 그 루트 사본 경로)·융합 기준판·[U91] 팀 틀 80개·재생성 비교(display-parity team·teamWhite, react-content team, presentation teamWhite·parity.people·records['recruitment-gates'], final-roster, character-copy, recruit-all-plan assignments, recruit-only-cards, recruitment-gates, final25.json, 루트 편성 카드 8화면 = 옛 HTML 뜯기). 그림 경로 검사(U84)가 팀 초상화까지 본다.
+- 읽는 곳을 바꾼 검사(`scripts/lib/canon-read.mjs`에 옛 파일 8개를 더함, assert는 그대로): `rules-check`(이미 canonRead, [U90] 팀 루트 편성은 옛 HTML 대신 `routeRosterView`를 보고 역할 글은 포함 대신 같음으로), `verify`·`verify-redesign`·`verify-character-copy`·`verify-character-data`·`verify-feature-parity`(팀 단위 검사는 정본, 옛 원본끼리 대조는 그대로), `team-fit-check`·`feature-browser-check`·`rules-browser-check`, `weekly-training-model`(지양 명단).
+- 허용 목록 regen 3단계 12줄: 인물 목록 옛 표시 자료의 부별 역할(누조 수집, 화면이 읽지 않던 칸) 5 · final-roster 이스마르 백마술 보조 무기 1 · 디트리히 울턴드 카드 백마술 칸 2 · 카이 누조 카드 이유·목표 4. 스냅숏은 `team.route-parts.txt` 59줄(38항목)만 바뀜(같은 두 카드). 다른 화면 스냅숏(인물·서랍·팀 격자·인물 창·문서)은 같다.
+- 관문: `fast` 127.4초(빌드 24.3 · 스냅숏 101.5 · verify 9.0 · canon-check 1.6). `check` 통과 1,226.9초(브라우저 12개 동시 4 1,072.5, 가장 긴 것 button-gap 1,072.5), 원본 해시 `786bae5a012bf453`.
+- 미룬 것:
+  - 팀 '백마술' 탭의 백마술 책(`teamSections.spells` 문서 트리)과 그 원자료 `team-white-spells.json`·`team-white-highlights.json`: 6단계(블록).
+  - `recruit-all-plan.json`의 지원 규칙·중복 영입·추가 결정·수정 기록·비표준 합류·미확인·pairCoverage: 지원 쌍(`supports.json`) 단계. `roster-plan` collectOnly: 화면이 읽지 않음, 7단계에서 옛 파일과 함께 정리.
+  - 옛 파일(`final-roster`·`recruit-*`·`recruitment-gates`·`character-copy`·display-parity team·teamWhite·routeTeams)과 `route-teams-legacy.mjs`: 7단계에서 지운다(그 전까지 canon-check가 정본과 비교).
+  - `lib/final25.ts`는 브라우저 부품이 쓰므로 정본 대신 생성 파일 `content/derived/final25.json`을 그대로 읽는다(canon-check가 팀 단위 이름과 같은지 본다).
+
 ## 확인 못 한 것
 
 - 관문 단계별 실제 시간

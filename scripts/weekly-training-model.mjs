@@ -14,9 +14,11 @@
 // 시험 기능(중급 시험·전차병 시험)이 목표 목록에 없으면 "시험 필수" 목표로 더해 계산한다(카이 전차병 인물은 cai-charioteer skills의 글).
 import { readFileSync } from 'node:fs';
 import { loadCanon } from '../lib/canon/load.ts';
+import { canonRead } from './lib/canon-read.mjs';
 import { yuphasClassesFile, classDetailsFile } from '../lib/canon/legacy.ts';
 import { phaseGoalsRoutes, trainingPrioritiesRoutes, unitReadinessRoutes, rosterSelectionParts, caiCharioteerFile } from '../lib/canon/legacy-builds.ts';
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
+// 지양 명단은 팀 정본(content/canon/team.json avoid, 2026-12-04 3단계)에서 만든 final-roster 모양.
 let built;
 /** 루트판에서 만든 옛 모양(한 번만 만든다). */
 export function fromBuilds() {
@@ -33,7 +35,7 @@ const cmp = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) re
 export function weeklyModel(o = {}) {
   const B = fromBuilds(), tp = o.tp || B.tp, pg = o.pg || B.pg, ur = o.ur || B.ur, rs = o.rs || B.rs;
   const wt = o.wt || J('content/data/weekly-training.json').chapters;
-  const yc = B.yc, cd = B.cd, cai = B.cai.people, avoid = new Set([...J('content/data/final-roster.json').avoidDefault, '누조']);
+  const yc = B.yc, cd = B.cd, cai = B.cai.people, avoid = new Set([...canonRead('content/data/final-roster.json').avoidDefault, '누조']);
   const byKo = Object.fromEntries(Object.values(yc).map(c => [c.ko, c]));
   const uses = (cls, s) => { const c = byKo[cls]; return !!c && [...c.weapons.map(w => W[w]), ...c.moves.map(m => M[m])].includes(same(s)); };
   const charioteer = (r, n) => r === 'cai' && !!cai[n]?.['1']?.classes;

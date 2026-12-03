@@ -9,7 +9,9 @@
 //      일부(정본이 가진 칸만): yuphas-links.json 물품·인물·병종 · yuphas-names.json 인물·병종·물품·enOnly(usedIn 제외) · weekly-training.json 훈련 종류 · character-copy.json 인물 이름
 //            · yuphas-images.json 기능 그림(skills)·물품 종류 그림(yuphasTypeIcon) · 기능 id 목록 = lib/check-state.ts SKILL_IDS(육성 기록 열쇠)
 //   5. 참조 글 문법(lib/canon/refs.ts) 자체 시험(계산 참조 {build:…}·{exam:…}·경로 밖 표시 {class:id:other} 포함)
-//   6. 루트판(content/canon/builds, 2단계): scripts/canon-builds-check.mjs — 모양·참조·낡은 참조·맨이름·[U91] 틀 끝맺음·옛 파일 재생성과 허용 목록·스냅숏 바뀐 줄과 허용 목록
+//   6. 루트판(content/canon/builds, 2단계): scripts/canon-builds-check.mjs — 모양·참조·낡은 참조·맨이름·[U91] 틀 끝맺음·옛 파일 재생성 다른 줄
+//   7. 팀·영입 정본(content/canon/team.json·recruits.json, 3단계): scripts/canon-team-check.mjs — 모양·id·참조·맨이름·낡은 참조·융합 기준판·[U91] 팀 틀·옛 파일·화면 읽기 재생성 다른 줄
+//   8. 허용 목록(scripts/lib/migration-allow.mjs): 재생성 다른 줄 전부 = regen, 스냅숏 바뀐 줄 = snapshot(새 스냅숏 파일은 snapshotAdded 사본과 비교), 빠짐·남음 모두 실패
 // release.mjs가 먼저 돌린 뒤 verify.mjs를 부를 때는 CANON_CHECK_DONE=1을 넘겨 같은 검사를 두 번 돌리지 않는다.
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -19,6 +21,8 @@ import { classDetailsFile, classManifestFile, yuphasClassesFile, peopleDisplayFi
 import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
 import { SKILL_IDS } from '../lib/check-state.ts';
 import { checkBuilds } from './canon-builds-check.mjs';
+import { checkTeam } from './canon-team-check.mjs';
+import { checkAllow } from './lib/migration-allow.mjs';
 
 if (process.env.CANON_CHECK_DONE === '1') console.log('건너뜀: 정본 사전 검사는 release.mjs 첫 단계에서 이미 돌았다(CANON_CHECK_DONE=1)');
 else {
@@ -90,6 +94,11 @@ else {
   assert.deepEqual(parseRefs('{build:dietrich/esmeralda:1.final}'), [{ t: 'build', route: 'dietrich', character: 'esmeralda', part: '1', field: 'final' }]);
   assert.deepEqual(missingRefs(parseRefs('{build:dietrich/esmeralda:1.final} {build:nowhere/nobody:2.final}'), canon), ['build-route:nowhere', 'build-person:nobody']);
   // 6. 루트판(2단계): scripts/canon-builds-check.mjs
-  const builds = checkBuilds(canon);
-  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·5개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds} (${process.uptime().toFixed(1)}초)`);
+  const diffs = [];
+  const builds = checkBuilds(canon, diffs);
+  // 7. 팀·영입 정본(3단계): scripts/canon-team-check.mjs
+  const team = checkTeam(canon, diffs);
+  // 8. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)
+  const allowed = checkAllow(diffs);
+  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·5개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds.summary} · ${team.summary} · ${allowed} (${process.uptime().toFixed(1)}초)`);
 }

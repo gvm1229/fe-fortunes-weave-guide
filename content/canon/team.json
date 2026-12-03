@@ -1,0 +1,2771 @@
+{
+  "note": "팀 화면 정본(docs/canon-restructure-plan.md 1절·3단계). 최종 25인(final)·팀 화면 단위(units: 25명 + 교체 후보)·편성안(scenarios)·체험 교체(trials)·교체 손익(roleTradeoffs)·정렬(group·groupRank·priority)·백마술 강조(white)·지양 명단(avoid)·최종 명단 근거(roster)·인물 설명(descriptions). 융합 기준판은 루트판 사본의 base(같은 인물의 사본은 모두 같은 기준판, canon-check가 확인). 병종·무기 그림·등급·사용 가능 무기·후보 목록·백마술 HTML은 저장하지 않고 lib/canon/legacy-team.ts·views.ts가 만든다. 글 속 이름은 참조.",
+  "date": "2026-11-04",
+  "status": "proposal-only",
+  "defaultScenario": "current",
+  "final": [
+    "eshmel",
+    "dietrich",
+    "cai",
+    "theodora",
+    "leda",
+    "mikaela",
+    "mu",
+    "guzran",
+    "esmeralda",
+    "catania",
+    "ninae",
+    "sirocco",
+    "fabio",
+    "dante",
+    "tialla",
+    "ultand",
+    "lilian",
+    "peter",
+    "inyoni",
+    "ursula",
+    "alexandra",
+    "loretta",
+    "sofia",
+    "olympia",
+    "fianna"
+  ],
+  "units": [
+    {
+      "character": "eshmel",
+      "role": "창 전열·명부 대응",
+      "class": "the-trident",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "portrait": "assets/portraits/eshmel-female.png",
+      "presentation": "팀 화면 여성판 표시",
+      "classReason": "창 특기·신장직으로 명부 적을 처리하고 전열 유지",
+      "overviewReason": "창 특기로 명부 적 처리",
+      "keyBadge": "",
+      "group": "anchor",
+      "groupRank": 0,
+      "priority": 0,
+      "reviewUrl": "notes/team-specialty/eshmel.html",
+      "strengths": [
+        "spear",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "소렐의 휘창",
+          "skill": "spear",
+          "japanese": "ソレルの輝槍",
+          "kind": "무기",
+          "rank": "A",
+          "source": "https://game8.jp/fe-banshisenko/822164",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/shining-spear/",
+          "id": "shining-spear",
+          "note": "강화창으로 근접 화력·회복 전투 기술 활용"
+        },
+        {
+          "item": "슬렌드 스피어",
+          "skill": "spear",
+          "japanese": "スレンドスピア",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/819501",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "pilum",
+          "note": "근접 반격을 피하는 1~2칸 투창"
+        }
+      ]
+    },
+    {
+      "character": "dietrich",
+      "role": "검·보스 마무리",
+      "class": "the-blade",
+      "weapons": [
+        {
+          "skill": "sword",
+          "priority": "주력"
+        }
+      ],
+      "female": false,
+      "classReason": "고유 검과 검 특기로 강적·보스를 빠르게 마무리",
+      "overviewReason": "고유 검으로 보스 마무리",
+      "keyBadge": "",
+      "group": "lord",
+      "groupRank": 1,
+      "priority": 2,
+      "reviewUrl": "notes/team-specialty/dietrich.html",
+      "strengths": [
+        "sword",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "강화 앤서러",
+          "skill": "sword",
+          "japanese": "アンスウェラー改",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/822268",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "answerer-arisen",
+          "note": "고유 전투 기술을 쓰는 전용 주력"
+        },
+        {
+          "item": "사검 벨로키네",
+          "skill": "sword",
+          "japanese": "邪剣ヴェロキネ",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/819519",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13028686/bea60b6f357a0e5a401cf0a557bd03a6.webp/show",
+          "cursed": true,
+          "curse": 2,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-ea9379ad0d17.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/veroquine/",
+          "requirements": [
+            {
+              "skill": "검술",
+              "rank": "B"
+            },
+            {
+              "skill": "도끼술",
+              "rank": "C"
+            }
+          ],
+          "id": "veroquine",
+          "note": "{skill:sword:B}·{skill:axe:C} 필요 · 주보 · 절화 활용"
+        }
+      ]
+    },
+    {
+      "character": "cai",
+      "role": "기동 공격·돌파",
+      "class": "the-cavalier",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        }
+      ],
+      "female": false,
+      "classReason": "기마 이동과 창 범위 공격으로 약한 전선을 돌파",
+      "overviewReason": "기마 기동으로 적진 돌파",
+      "keyBadge": "",
+      "group": "lord",
+      "groupRank": 1,
+      "priority": 1,
+      "reviewUrl": "notes/team-specialty/cai.html",
+      "strengths": [
+        "sword",
+        "spear",
+        "white_magic",
+        "riding"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "아우로라의 성창",
+          "skill": "spear",
+          "japanese": "アウロラの星槍",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819504",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/star-spear/",
+          "id": "star-spear",
+          "note": "9장 지급창을 활용하는 기본 주력"
+        },
+        {
+          "item": "나이트 킬러",
+          "skill": "spear",
+          "japanese": "ナイトキラー",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819505",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "ridersbane",
+          "note": "기마 적의 약점을 노리는 보조"
+        }
+      ]
+    },
+    {
+      "character": "theodora",
+      "role": "창 전열·군단",
+      "class": "sentinel",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "고유 창으로 정면을 버티며 백마법·군단으로 아군 보조",
+      "overviewReason": "고유 창으로 전열 유지",
+      "keyBadge": "",
+      "group": "lord",
+      "groupRank": 1,
+      "priority": 3,
+      "reviewUrl": "notes/team-specialty/theodora.html",
+      "strengths": [
+        "spear",
+        "white_magic",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "마하마두의 창",
+          "skill": "spear",
+          "japanese": "マハマドゥの槍",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819513",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/mahadus-spear/",
+          "id": "mahadu-s-spear",
+          "note": "1부에서 확보하는 로드의 주력 창"
+        },
+        {
+          "item": "슬렌드 스피어",
+          "skill": "spear",
+          "japanese": "スレンドスピア",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/819501",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "pilum",
+          "note": "근접 반격을 피하는 1~2칸 투창"
+        }
+      ]
+    },
+    {
+      "character": "leda",
+      "role": "춤·노래",
+      "class": "the-apsara",
+      "weapons": [
+        {
+          "skill": "sword",
+          "priority": "주력"
+        },
+        {
+          "skill": "bow",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "춤·노래로 주력의 행동을 늘리고 {item:칼라의 활}로 보조 공격",
+      "overviewReason": "춤·노래로 주력 재행동",
+      "keyBadge": "",
+      "group": "lord",
+      "groupRank": 1,
+      "priority": 4,
+      "reviewUrl": "notes/team-specialty/leda.html",
+      "strengths": [
+        "sword",
+        "bow",
+        "white_magic",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "칼라의 활",
+          "skill": "bow",
+          "japanese": "カーラの弓",
+          "kind": "무기",
+          "rank": "A",
+          "source": "https://game8.jp/fe-banshisenko/822280",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "kalla-s-bow",
+          "note": "먼 적을 공격하는 전투 기술용. 재행동이 먼저"
+        },
+        {
+          "item": "재계의 검",
+          "skill": "sword",
+          "japanese": "清めの剣",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819533",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "cleansing-blade",
+          "note": "검 공격이 필요한 명부 적에게만 사용"
+        }
+      ]
+    },
+    {
+      "character": "mikaela",
+      "role": "도끼·근접 화력",
+      "class": "the-eternal",
+      "weapons": [
+        {
+          "skill": "axe",
+          "priority": "주력"
+        },
+        {
+          "skill": "gauntlet",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "도끼·격투로 전열 적을 처치하고 블레이즈로 근접 화력 보강",
+      "overviewReason": "근접 공격으로 전열 돌파",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 5,
+      "reviewUrl": "notes/team-specialty/mikaela.html",
+      "strengths": [
+        "axe",
+        "bow",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "잘목시스",
+          "skill": "axe",
+          "japanese": "ザルモクシス",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819493",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-10bcdf2e5f08.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zalmoxis/",
+          "id": "zalmoxis",
+          "note": "전열을 뚫는 고위력 도끼·전투 기술"
+        },
+        {
+          "item": "반격의 건틀릿",
+          "skill": "gauntlet",
+          "japanese": "反撃の籠手",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819460",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "id": "counter-gauntlets",
+          "note": "후공으로 싸울 때 선택하는 근접 보조"
+        }
+      ]
+    },
+    {
+      "character": "mu",
+      "role": "격투 전열·보조 마법",
+      "class": "the-godhand",
+      "weapons": [
+        {
+          "skill": "gauntlet",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "격투로 전열을 뚫고 백마법으로 회복·이동 보조",
+      "overviewReason": "격투 공격·백마 보조",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 7,
+      "reviewUrl": "notes/team-specialty/mu.html",
+      "strengths": [
+        "sword",
+        "axe",
+        "gauntlet",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "건곤권",
+          "skill": "gauntlet",
+          "japanese": "乾坤圏",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/819459",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "id": "qiankun-circles",
+          "note": "1~2칸 격투로 반격 범위 조절"
+        },
+        {
+          "item": "큰 곰의 오른 발톱",
+          "skill": "gauntlet",
+          "japanese": "大熊の右鉤爪",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/819458",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13028687/38afa98f0550d42e280a56b1e8cd2f41.webp/show",
+          "cursed": true,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-fffc003ab338.webp",
+          "id": "ursa-s-right-claw",
+          "note": "가벼운 주보로 근접 화력 보강. 백사 확인"
+        }
+      ]
+    },
+    {
+      "character": "guzran",
+      "role": "고속 검·물리 마무리",
+      "class": "swordmaster",
+      "weapons": [
+        {
+          "skill": "sword",
+          "priority": "주력"
+        }
+      ],
+      "female": false,
+      "classReason": "검·보병 특기와 검 필살 보정으로 빠른 물리 마무리",
+      "overviewReason": "검 특기로 물리 마무리",
+      "keyBadge": "검 필살+7",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 8,
+      "reviewUrl": "notes/team-specialty/guzran.html",
+      "strengths": [
+        "sword",
+        "gauntlet",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "킬 소드",
+          "skill": "sword",
+          "japanese": "キルソード",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819523",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "killing-edge",
+          "note": "검 필살 보정과 전투 기술 활용"
+        },
+        {
+          "item": "플리사",
+          "skill": "sword",
+          "japanese": "フリッサ",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819522",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "flyssa",
+          "note": "높은 물리 방어를 가진 적에게 교체"
+        }
+      ]
+    },
+    {
+      "character": "esmeralda",
+      "role": "창 전열·물리 탱커",
+      "class": "castle-knight",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "고유 창을 유지하고 중갑 수비로 물리 공격을 받아내는 전열",
+      "overviewReason": "중갑 수비로 물리 피해 감당",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 9,
+      "reviewUrl": "notes/team-specialty/esmeralda.html",
+      "strengths": [
+        "spear",
+        "axe",
+        "armor"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "마창 그라시더",
+          "skill": "spear",
+          "japanese": "魔槍グラシーダ",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/819500",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "grasitha",
+          "note": "본인만 쓸 수 있는 전투 기술을 갖춘 주력"
+        },
+        {
+          "item": "신자의 작살",
+          "skill": "spear",
+          "japanese": "シンザのモリ",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819515",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "sinza-s-trident",
+          "note": "고유 작살의 투척 전투 기술용"
+        }
+      ]
+    },
+    {
+      "character": "catania",
+      "role": "비행 급습·마무리",
+      "class": "celestial-trooper",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "sword",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "비행으로 약한 적을 노리고 공속 우위의 명중 보정으로 마무리",
+      "overviewReason": "명중+20 · 비행 급습",
+      "keyBadge": "공속 우위 3+",
+      "group": "mobility",
+      "groupRank": 5,
+      "priority": 23,
+      "reviewUrl": "notes/team-specialty/catania.html",
+      "strengths": [
+        "sword",
+        "spear",
+        "flying"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "선더 소드",
+          "skill": "sword",
+          "japanese": "サンダーソード",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819521",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "levin-sword",
+          "note": "마법검 기준판으로 육성한 경우 고수비 적 공략"
+        },
+        {
+          "item": "언월도",
+          "skill": "spear",
+          "japanese": "偃月刀",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/819502",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "guandao",
+          "note": "가벼운 물리 창으로 공격 속도·명중 보존"
+        }
+      ]
+    },
+    {
+      "character": "ninae",
+      "role": "전열·{item:리브로} 회복",
+      "class": "sentinel",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "수비·마방으로 물리·마법 공격을 받아내는 전열 겸 {item:리브로} 회복 담당",
+      "overviewReason": "수비·마방으로 물리·마법 공격 감당",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 10,
+      "reviewUrl": "notes/team-specialty/ninae.html",
+      "strengths": [
+        "spear",
+        "white_magic",
+        "riding"
+      ],
+      "favorite": true,
+      "signatureWeapons": [
+        {
+          "item": "다 미나의 창",
+          "skill": "spear",
+          "japanese": "ダ・ミナの槍",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819507",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "da-mina-spear",
+          "note": "창 전투 기술로 전열 보조"
+        },
+        {
+          "item": "리브로",
+          "skill": "white_magic",
+          "japanese": "リブロー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818754",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "physic",
+          "note": "{skill:white_magic}B. 떨어진 아군 회복"
+        }
+      ]
+    },
+    {
+      "character": "sirocco",
+      "role": "검·마법 혼합 공격",
+      "class": "the-avatar",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "sword",
+          "priority": "보조"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": false,
+      "classReason": "검·흑마로 적의 약한 방어를 공략하고 백마법으로 회복·이동 보조",
+      "overviewReason": "검·흑마 공격·백마 보조",
+      "keyBadge": "",
+      "group": "magic",
+      "groupRank": 3,
+      "priority": 13,
+      "reviewUrl": "notes/team-specialty/sirocco.html",
+      "strengths": [
+        "sword",
+        "black_magic",
+        "white_magic",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "선더 소드",
+          "skill": "sword",
+          "japanese": "サンダーソード",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819521",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "levin-sword",
+          "note": "검·마법 혼합 육성의 마법검 주력"
+        },
+        {
+          "item": "트론",
+          "skill": "black_magic",
+          "japanese": "トロン",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818772",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "thoron",
+          "note": "{skill:black_magic}A. 높은 마력으로 원거리 공격"
+        }
+      ]
+    },
+    {
+      "character": "fabio",
+      "role": "흑마법·지속 화력",
+      "class": "druid",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "sword",
+          "priority": "보조"
+        }
+      ],
+      "female": false,
+      "classReason": "흑마법 횟수를 확보해 고수비 적을 원거리에서 반복 공략",
+      "overviewReason": "마법 횟수로 지속 공격",
+      "keyBadge": "",
+      "group": "magic",
+      "groupRank": 3,
+      "priority": 14,
+      "reviewUrl": "notes/team-specialty/fabio.html",
+      "strengths": [
+        "black_magic",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "데스",
+          "skill": "black_magic",
+          "japanese": "デスΓ",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818774",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "death",
+          "note": "{skill:black_magic}B. 원거리 공격. 무게·공격 속도 확인"
+        },
+        {
+          "item": "루나",
+          "skill": "black_magic",
+          "japanese": "ルナΛ",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818768",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "luna",
+          "note": "{skill:black_magic}A. 상대의 마법 방어를 공략할 선택지"
+        }
+      ]
+    },
+    {
+      "character": "dante",
+      "role": "기동 마법·{item:프리즈}",
+      "class": "valkyrium",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "흑마법으로 공격하고 {item:프리즈}로 위험한 적의 이동 봉쇄",
+      "overviewReason": "기동 공격·적 이동 봉쇄",
+      "keyBadge": "",
+      "group": "magic",
+      "groupRank": 3,
+      "priority": 17,
+      "reviewUrl": "notes/team-specialty/dante.html",
+      "strengths": [
+        "black_magic",
+        "white_magic",
+        "authority"
+      ],
+      "favorite": true,
+      "signatureWeapons": [
+        {
+          "item": "트론",
+          "skill": "black_magic",
+          "japanese": "トロン",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818772",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "thoron",
+          "note": "{skill:black_magic}A. 기본 공격 마법"
+        },
+        {
+          "item": "셰이버",
+          "skill": "black_magic",
+          "japanese": "シェイバー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818778",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "cutting-gale",
+          "note": "{skill:black_magic}B. 적·무게에 맞춰 고르는 바람 마법"
+        }
+      ]
+    },
+    {
+      "character": "tialla",
+      "role": "2칸 춤·보조",
+      "class": "dancer",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "개인 스킬의 1~2칸 춤으로 주력 공격수의 재행동 담당",
+      "overviewReason": "주력 재행동 담당",
+      "keyBadge": "춤 1~2칸",
+      "group": "refresh",
+      "groupRank": 7,
+      "priority": 31,
+      "reviewUrl": "notes/team-specialty/tialla.html",
+      "strengths": [
+        "black_magic",
+        "white_magic",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "미니 보우",
+          "skill": "bow",
+          "japanese": "ショートボウ",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/822149",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "mini-bow",
+          "note": "춤이 필요 없는 턴의 1~2칸 보조"
+        },
+        {
+          "item": "독의 활",
+          "skill": "bow",
+          "japanese": "毒の弓",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/819476",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "venin-bow",
+          "note": "춤이 필요 없는 턴에 독을 노리는 선택"
+        }
+      ]
+    },
+    {
+      "character": "ultand",
+      "role": "창 전열·인접 회복",
+      "class": "sentinel",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "창으로 전열을 보조하고 인접 회복·{item:엔젤}로 아군 유지·명마 적 처리",
+      "overviewReason": "창·{item:엔젤}로 전열·명마 적 대응",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 11,
+      "reviewUrl": "notes/team-specialty/ultand.html",
+      "strengths": [
+        "spear",
+        "white_magic",
+        "flying"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "아살",
+          "skill": "spear",
+          "japanese": "聖槍アッサル",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/819509",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "assal",
+          "note": "창으로 전열의 공격 보조"
+        },
+        {
+          "item": "엔젤",
+          "skill": "white_magic",
+          "japanese": "エンジェル",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818766",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "seraphim",
+          "note": "{skill:white_magic}C. 명마 특효 공격"
+        }
+      ]
+    },
+    {
+      "character": "lilian",
+      "role": "기동 활·안전한 마무리",
+      "class": "bow-knight",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "기마 이동으로 반격 불가 사격 위치 확보 · 안전책 명중+10과 Lv35 고유 강화 스킬의 100% 선공 공격력+5 활용",
+      "overviewReason": "반격 밖 사격·명중 100% 선공 강화",
+      "keyBadge": "안전한 사격",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 18,
+      "reviewUrl": "notes/team-specialty/lilian.html",
+      "strengths": [
+        "bow",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "다 미나의 활",
+          "skill": "bow",
+          "japanese": "ダ・ミナの弓",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819475",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "da-mina-bow",
+          "note": "반격 불가 위치와 예측 명중 100%를 확인해 일반 사격"
+        },
+        {
+          "item": "롱 보우",
+          "skill": "bow",
+          "japanese": "ロングボウ",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819474",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "longbow",
+          "note": "반격 범위 밖 사격 · 거리에 따른 실제 명중은 예측창 확인"
+        }
+      ]
+    },
+    {
+      "character": "peter",
+      "role": "기마 활·장거리 저격",
+      "class": "bow-knight",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": false,
+      "classReason": "활 기술 사거리+1로 반격 밖에서 적을 줄이는 저격 담당",
+      "overviewReason": "반격 밖 저격",
+      "keyBadge": "활 기술 사거리+1",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 19,
+      "reviewUrl": "notes/team-specialty/peter.html",
+      "strengths": [
+        "bow",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "롱 보우",
+          "skill": "bow",
+          "japanese": "ロングボウ",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819474",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "longbow",
+          "note": "활 전투 기술 사거리 보정과 저격 병행"
+        },
+        {
+          "item": "다 미나의 활",
+          "skill": "bow",
+          "japanese": "ダ・ミナの弓",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819475",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "da-mina-bow",
+          "note": "전투 기술 명중 보정의 일반 주력"
+        }
+      ]
+    },
+    {
+      "character": "inyoni",
+      "role": "활 단발 화력",
+      "class": "bow-adept",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "활 장비의 힘 보정으로 원거리 단발 화력 담당",
+      "overviewReason": "원거리 단발 화력",
+      "keyBadge": "활 장비 힘+3",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 20,
+      "reviewUrl": "notes/team-specialty/inyoni.html",
+      "strengths": [
+        "axe",
+        "bow"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "배틀 보우",
+          "skill": "bow",
+          "japanese": "バトルボウ",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819472",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "war-bow",
+          "note": "힘 보정과 함께 단발 화력 확보. 명중 확인"
+        },
+        {
+          "item": "말 킬러의 활",
+          "skill": "bow",
+          "japanese": "馬殺しの弓",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819471",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/horsekiller-bow/",
+          "id": "horsekiller-bow",
+          "note": "기마 적을 상대하는 특효 선택"
+        }
+      ]
+    },
+    {
+      "character": "ursula",
+      "role": "검·활 공격·상자·탐색",
+      "class": "the-calamity",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        },
+        {
+          "skill": "sword",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "검·활 특기로 싸우며 자물쇠 열기·고급 탐색과 도구 주머니 접근을 맡는 탐색 담당",
+      "overviewReason": "검·활 공격과 상자·고급 탐색",
+      "keyBadge": "자물쇠 열기·고급 탐색",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 22,
+      "reviewUrl": "notes/team-specialty/ursula.html",
+      "strengths": [
+        "sword",
+        "bow",
+        "gauntlet"
+      ],
+      "favorite": true,
+      "signatureWeapons": [
+        {
+          "item": "다 미나의 활",
+          "skill": "bow",
+          "japanese": "ダ・ミナの弓",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819475",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "da-mina-bow",
+          "note": "활 전투 기술 명중 보정의 기본 주력"
+        },
+        {
+          "item": "플리사",
+          "skill": "sword",
+          "japanese": "フリッサ",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819522",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "flyssa",
+          "note": "중갑 상대 물리검 보조. 마력 육성 불필요"
+        }
+      ]
+    },
+    {
+      "character": "alexandra",
+      "role": "비행 기동·후열 급습",
+      "class": "celestial-trooper",
+      "weapons": [
+        {
+          "skill": "sword",
+          "priority": "주력"
+        },
+        {
+          "skill": "spear",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략",
+      "overviewReason": "지형을 넘어 후열 공략",
+      "keyBadge": "",
+      "group": "mobility",
+      "groupRank": 5,
+      "priority": 24,
+      "reviewUrl": "notes/team-specialty/alexandra.html",
+      "strengths": [
+        "sword",
+        "spear",
+        "flying"
+      ],
+      "favorite": true,
+      "signatureWeapons": [
+        {
+          "item": "선더 소드",
+          "skill": "sword",
+          "japanese": "サンダーソード",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819521",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "levin-sword",
+          "note": "기존 마법검 기준판으로 고수비 적 공략"
+        },
+        {
+          "item": "쇼트 스피어",
+          "skill": "spear",
+          "japanese": "ショートスピア",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819506",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027786/4d3457237d82bbd64dc433323308eef1.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-1474739a52a9.webp",
+          "id": "short-spear",
+          "note": "물리 투창으로 적의 방어·반격에 대응"
+        }
+      ]
+    },
+    {
+      "character": "loretta",
+      "role": "기마 활·명중 보강 난사·회피 보조",
+      "class": "bow-knight",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 {class:charioteer}의 힘·기술을 결합",
+      "overviewReason": "활 명중 보강 난사 · 온전한 체력 유지",
+      "keyBadge": "활 명중+10",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 25,
+      "reviewUrl": "notes/team-specialty/loretta.html",
+      "strengths": [
+        "sword",
+        "spear",
+        "flying"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "다 미나의 활",
+          "skill": "bow",
+          "japanese": "ダ・ミナの弓",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819475",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "da-mina-bow",
+          "note": "명중을 보강해 난사·활 전투 기술 사용"
+        },
+        {
+          "item": "미니 보우",
+          "skill": "bow",
+          "japanese": "ショートボウ",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/822149",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "mini-bow",
+          "note": "사거리 1~2 · 근접 반격이 필요한 활 전투"
+        }
+      ]
+    },
+    {
+      "character": "sofia",
+      "role": "{item:리브로}·원격 회복",
+      "class": "wiseman",
+      "weapons": [
+        {
+          "skill": "white_magic",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "개인 회복 보정과 백마법으로 멀리 떨어진 아군의 체력 복구",
+      "overviewReason": "원격 회복 담당",
+      "keyBadge": "회복량+10",
+      "group": "healing",
+      "groupRank": 6,
+      "priority": 26,
+      "reviewUrl": "notes/team-specialty/sofia.html",
+      "strengths": [
+        "bow",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "리브로",
+          "skill": "white_magic",
+          "japanese": "リブロー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818754",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "physic",
+          "note": "{skill:white_magic}B. 원격 회복이 우선"
+        },
+        {
+          "item": "리자이어",
+          "skill": "white_magic",
+          "japanese": "リザイア",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818755",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "nosferatu",
+          "note": "{skill:white_magic}C. 공격이 필요한 턴의 흡수 마법"
+        }
+      ]
+    },
+    {
+      "character": "olympia",
+      "role": "회복·마법 봉쇄",
+      "class": "wiseman",
+      "weapons": [
+        {
+          "skill": "white_magic",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "{item:리브로}로 원격 회복을 맡고 {item:사일런스}로 위험한 마법 적 봉쇄",
+      "overviewReason": "원격 치유·마법 적 봉쇄",
+      "keyBadge": "",
+      "group": "healing",
+      "groupRank": 6,
+      "priority": 27,
+      "reviewUrl": "notes/team-specialty/olympia.html",
+      "strengths": [
+        "axe",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "리브로",
+          "skill": "white_magic",
+          "japanese": "リブロー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818754",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "physic",
+          "note": "{skill:white_magic}B. 원격 회복"
+        },
+        {
+          "item": "사일런스",
+          "skill": "white_magic",
+          "japanese": "サイレス",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818764",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "silence",
+          "note": "{skill:white_magic}A. 위험한 마법 적 봉쇄"
+        }
+      ]
+    },
+    {
+      "character": "fianna",
+      "role": "기동 구조·큰 회복",
+      "class": "valkyrium",
+      "weapons": [
+        {
+          "skill": "white_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "black_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "기동 {item:레스큐}로 아군을 끌어내고 큰 회복으로 전열 재정비",
+      "overviewReason": "{item:레스큐}로 아군 구조",
+      "keyBadge": "",
+      "group": "healing",
+      "groupRank": 6,
+      "priority": 29,
+      "reviewUrl": "notes/team-specialty/fianna.html",
+      "strengths": [
+        "black_magic",
+        "white_magic",
+        "riding"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "엔젤",
+          "skill": "white_magic",
+          "japanese": "エンジェル",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818766",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "seraphim",
+          "note": "{skill:white_magic}C. 명마 상대 공격"
+        },
+        {
+          "item": "레스큐",
+          "skill": "white_magic",
+          "japanese": "レスキュー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://yuphastemple.com/?item=rescue",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "rescue",
+          "note": "{skill:white_magic}S. 아군을 끌어내는 구조"
+        }
+      ]
+    },
+    {
+      "character": "anatolia",
+      "role": "빠른 흑마법 공격",
+      "class": "druid",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "gauntlet",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "흑마 특기와 높은 속도로 고수비 적·남은 적을 마법으로 처리",
+      "overviewReason": "속도를 살린 마법 처치",
+      "keyBadge": "",
+      "group": "magic",
+      "groupRank": 3,
+      "priority": 16,
+      "reviewUrl": "notes/team-specialty/anatolia.html",
+      "strengths": [
+        "gauntlet",
+        "black_magic",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "트론",
+          "skill": "black_magic",
+          "japanese": "トロン",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818772",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "thoron",
+          "note": "{skill:black_magic}A. 빠른 원거리 공격"
+        },
+        {
+          "item": "엑스칼리버",
+          "skill": "black_magic",
+          "japanese": "エクスカリバー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/826987",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "excalibur",
+          "note": "{skill:black_magic}S까지 준비한 뒤의 상위 공격 마법"
+        },
+        {
+          "name": "샐러맨더",
+          "skill": "gauntlet",
+          "japanese": "サラマンダー",
+          "kind": "무기",
+          "rank": "격투술 E",
+          "source": "https://game8.jp/fe-banshisenko/817514",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "id": "salamander",
+          "note": "마법 피해 건틀릿(사거리 1-2) · 공략 자료 기준, 게임 확인 전"
+        }
+      ],
+      "candidate": {
+        "slug": "anatolia",
+        "proposalRole": "고유 공격 마법·원거리 견제",
+        "join": "본인 외전 완료 → 3부 초반. 로컬 상세 일정은 1구간 게스트·2구간 정식 합류.",
+        "gain": "Glass Wheel·Sword of Judgment·Earth’s Jaws 등 고유 마법으로 일반 흑마법사와 다른 공격 수단을 얻는다. 격투 무기로 샐러맨더를 쓴다.",
+        "cost": "{class:druid}의 {skill:black_magic:A}·해금을 확인. 샐러맨더(격투 E 건틀릿 · 마법 피해 · 사거리 1-2)를 든다(공략 자료 기준, 게임 확인 전). 백마법은 이 병종에서 못 쓴다.",
+        "decision": "우선 편입 제안",
+        "replace": "{c:olympia}(네 진영장 포함) / {c:fabio}(역할 균형 추천)",
+        "loss": "네 진영장 포함에서는 {c:olympia}의 원격 회복·상태 제어 대신 고유 흑마법 · 역할 균형 추천에서는 {c:fabio}의 암흑 마법·기존 완성도 대신 고유 마법과 빠른 성장 선택 · {class:druid}에서는 백마법 시전 불가",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623966"
+      }
+    },
+    {
+      "character": "orchel",
+      "role": "전열 유지·회복",
+      "class": "wiseman",
+      "weapons": [
+        {
+          "skill": "white_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "axe",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "수비·마방으로 전선 가까이 버티며 원격·범위 회복 담당",
+      "overviewReason": "양쪽 방어로 전열 회복",
+      "keyBadge": "",
+      "group": "healing",
+      "groupRank": 6,
+      "priority": 28,
+      "reviewUrl": "notes/team-specialty/orchel.html",
+      "strengths": [
+        "axe",
+        "black_magic",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "엔젤",
+          "skill": "white_magic",
+          "japanese": "エンジェル",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818766",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "seraphim",
+          "note": "{skill:white_magic}D. 명마 상대 공격"
+        },
+        {
+          "item": "리브로",
+          "skill": "white_magic",
+          "japanese": "リブロー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818754",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "physic",
+          "note": "{skill:white_magic}C. 원격 회복"
+        }
+      ],
+      "candidate": {
+        "slug": "orchel",
+        "proposalRole": "단단한 회복수·백마법",
+        "join": "본인 외전 완료 → 3부 초반. 로컬 상세 일정은 1구간 게스트·2구간 정식 합류.",
+        "gain": "{skill:white_magic:C} {item:리브로}·{skill:white_magic:S} {item:리저브}(Fortify)로 원거리·범위 회복을 맡긴다. 수비·마방 성장률은 각각 60%다. 이는 합류 능력치가 아닌 성장률이다.",
+        "cost": "{class:wiseman}은 {skill:white_magic:A}. S 범위 회복은 나중 목표이며 합류 즉시 쓸 수 있다고 가정하지 않는다. 마법 병종에서도 중갑 약점이 남고 기병·비행 전직은 불가하다. 도끼는 이미 자격이 있을 때만 보조로 쓴다.",
+        "decision": "우선 편입 제안",
+        "replace": "{c:fianna}(두 비교안)",
+        "loss": "{c:fianna}의 기동·{item:레스큐} 대신 {item:리브로}·{item:리저브} 확보 · 역할 균형 추천은 {c:hong-hua}가 {item:레스큐} 계승, 네 진영장 포함은 {c:fianna} 예비로 구조 보완 · 기병·비행 불가",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624393"
+      }
+    },
+    {
+      "character": "hong-hua",
+      "role": "기동 {item:레스큐}·{item:워프}",
+      "class": "valkyrium",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "{item:레스큐}로 아군을 구출하고 {item:워프}로 주력의 전선 도달 보조",
+      "overviewReason": "구조·{item:워프}로 위치 재정비",
+      "keyBadge": "",
+      "group": "healing",
+      "groupRank": 6,
+      "priority": 30,
+      "reviewUrl": "notes/team-specialty/hong-hua.html",
+      "strengths": [
+        "black_magic",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "레스큐",
+          "skill": "white_magic",
+          "japanese": "レスキュー",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://yuphastemple.com/?item=rescue",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "rescue",
+          "note": "{skill:white_magic}B. 아군 구조"
+        },
+        {
+          "item": "워프",
+          "skill": "white_magic",
+          "japanese": "ワープ",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818752",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007575/9cfcd74aa7a79f2d2e0dbdfa3e5b5258.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-cae5fd8b4ffa.webp",
+          "id": "warp",
+          "note": "{skill:white_magic}S. 아군을 원하는 위치로 이동"
+        }
+      ],
+      "candidate": {
+        "slug": "hong-hua",
+        "proposalRole": "{item:레스큐}·흑백마법",
+        "join": "서막에서 먼저 등장하며 3부에 다시 사용. 네 주인공의 1·2부 스카우트 대상은 아니다.",
+        "gain": "{skill:white_magic:B}에서 {item:레스큐}. {c:fianna}의 S보다 기능 목표가 낮고 공격 마법·벽 생성도 함께 운용할 수 있다. 개인 스킬은 마법 장비 시 명중 +10이다.",
+        "cost": "처음부터 {item:레스큐}가 있다고 보지 않는다. {skill:white_magic:B}와 시전 가능 병종부터 확인한다. {class:ovate:other} 유지로 먼저 써도 된다. 최종 {class:valkyrium}은 {skill:riding:D}·{skill:black_magic:A} 또는 {skill:white_magic:A}, 3구간 주라 신전 해금이 필요하다. {class:druid:other}에서는 {item:레스큐} 불가.",
+        "decision": "레스큐 준비 후 편입",
+        "replace": "{c:ultand}(역할 균형 추천)",
+        "loss": "{c:ultand}의 창·{item:엔젤}·인접 회복 대신 기동 흑마법·{item:레스큐} · 창 전열은 {c:theodora}·{c:ninae} 유지 · {c:hong-hua} {skill:white_magic:B}와 시전 병종 준비 전에는 {c:fianna} 유지 · {c:hong-hua}는 {item:리브로} 미습득",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624012"
+      }
+    },
+    {
+      "character": "talimun",
+      "role": "흑마법·블레이즈 약화",
+      "class": "druid",
+      "weapons": [
+        {
+          "skill": "black_magic",
+          "priority": "주력"
+        },
+        {
+          "skill": "sword",
+          "priority": "보조"
+        }
+      ],
+      "female": false,
+      "classReason": "검과 흑마법으로 적의 약한 방어를 골라 공략",
+      "overviewReason": "검·마법으로 약한 방어 공략",
+      "keyBadge": "",
+      "group": "magic",
+      "groupRank": 3,
+      "priority": 15,
+      "reviewUrl": "notes/team-specialty/talimun.html",
+      "strengths": [
+        "sword",
+        "black_magic",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "트론",
+          "skill": "black_magic",
+          "japanese": "トロン",
+          "kind": "마법",
+          "rank": null,
+          "source": "https://game8.jp/fe-banshisenko/818772",
+          "listSource": "https://game8.jp/fe-banshisenko/817283",
+          "imageSource": "https://img.game8.jp/13007556/b9ebbf92f619ab66992d27ee53752a83.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-08c97b353f3f.webp",
+          "id": "thoron",
+          "note": "{skill:black_magic}A. 마력 주력 공격"
+        },
+        {
+          "item": "재계의 검",
+          "skill": "sword",
+          "japanese": "清めの剣",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819533",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027785/83b67bd5599aa44038f3840b5d18b078.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-3e8974379abc.webp",
+          "id": "cleansing-blade",
+          "note": "명부 적과 검 공격이 필요한 상황의 보조"
+        }
+      ],
+      "candidate": {
+        "slug": "talimun",
+        "join": "본인 외전 완료 → 1구간 후반 정식 합류. {c:leda} 외의 1부에서 외전을 회수한다.",
+        "gain": "루츠 마력 +3, 명중·공속 등을 낮추는 블레이즈 아츠가 차별점이다. 로컬은 버스트 때 최대 HP가 줄지 않는 저항 스킬을 기록한다. 다른 모든 불이익까지 사라진다는 뜻은 아니다.",
+        "cost": "{class:druid} {skill:black_magic:A}·해금부터. 검은 보조 자격을 이미 갖춘 경우에만. {c:sirocco}의 {class:the-avatar:other} 자리를 빼앗지 않는다. 행운 +3은 개인 효과이며 평상시 전원 +5라고 계산하지 않는다.",
+        "decision": "수장 포함안 본대·추천안 예비",
+        "replace": "{c:fabio}",
+        "loss": "{c:fabio}의 {item:루나} 등 암흑마법과 이미 쌓은 마력을 포기하는 교체다. {c:fabio}의 마력은 재육성·융합 뒤 다시 확인한다. {c:talimun}이 무조건 더 강하다고 단정하지 않는다.",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624392"
+      }
+    },
+    {
+      "character": "bertrand",
+      "role": "도끼·격투·블레이즈",
+      "class": "the-eternal",
+      "weapons": [
+        {
+          "skill": "axe",
+          "priority": "주력"
+        },
+        {
+          "skill": "gauntlet",
+          "priority": "보조"
+        }
+      ],
+      "female": false,
+      "classReason": "높은 힘과 다양한 근접 특기로 강적에게 화력 집중",
+      "overviewReason": "근접 공격으로 강적 압박",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 6,
+      "reviewUrl": "notes/team-specialty/bertrand.html",
+      "strengths": [
+        "sword",
+        "axe",
+        "gauntlet",
+        "authority"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "잘목시스",
+          "skill": "axe",
+          "japanese": "ザルモクシス",
+          "kind": "무기",
+          "rank": "E",
+          "source": "https://game8.jp/fe-banshisenko/819493",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027788/6460258a43d88b35ad5128524e6f381f.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-10bcdf2e5f08.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zalmoxis/",
+          "id": "zalmoxis",
+          "note": "{c:mikaela} 대신 편성하는 경우 같은 도끼 배정"
+        },
+        {
+          "item": "다 미나의 건틀릿",
+          "skill": "gauntlet",
+          "japanese": "ダ・ミナの籠手",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819463",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "id": "da-mina-gauntlets",
+          "note": "높은 힘으로 격투 전투 기술 사용"
+        }
+      ],
+      "candidate": {
+        "slug": "bertrand",
+        "join": "본인 외전 완료 → 1구간 후반 정식 합류. 이 진행에서 외전을 클리어해야 한다.",
+        "gain": "물리 공격과 블레이즈를 맡긴다. 개인 스킬의 공속 무관 추격은 기본 5% 확률이며 확정 추격이 아니다.",
+        "cost": "가입 후 힘·공격 속도·수비·마방·기능을 확인한다. {class:battlemaster}는 도끼/격투/검 중 A 조건 하나를 확인한다. {class:battlemaster}를 거쳐 {skill:axe:S}를 준비한다. 3부 4구간에 천관의 신전에서 {item:심판의 천칭}을 확보하고 실제 시험 조건·합격률 100%를 확인한 뒤 {class:the-eternal}로 전직한다. 도달 전에는 {class:battlemaster}로 싸운다. {c:mikaela}와 동시에 같은 신장직을 쓰지 않는다.",
+        "decision": "수장 포함안 본대·추천안 예비",
+        "replace": "{c:mikaela}",
+        "loss": "근접으로 키울 {c:mikaela}의 성장·한혈마 보완을 예비로 돌린다. 후기 자동 성장으로 합류 능력이 낮았다는 경험담이 있어, 성장률 합계만으로 우위를 매기지 않는다.",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624391"
+      }
+    },
+    {
+      "character": "troy",
+      "role": "격투·보조 회복",
+      "class": "war-monk",
+      "weapons": [
+        {
+          "skill": "gauntlet",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "격투로 근접 적을 처리하고 백마법으로 같은 전선의 아군 회복",
+      "overviewReason": "격투 처치·아군 회복",
+      "keyBadge": "",
+      "group": "melee",
+      "groupRank": 2,
+      "priority": 12,
+      "reviewUrl": "notes/team-specialty/troy.html",
+      "strengths": [
+        "gauntlet",
+        "black_magic",
+        "white_magic"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "체르베루스",
+          "skill": "gauntlet",
+          "japanese": "ツェルベルス",
+          "kind": "무기",
+          "rank": "A",
+          "source": "https://game8.jp/fe-banshisenko/819457",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [
+            "트로이아"
+          ],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/zerberus/",
+          "id": "zerberus",
+          "note": "본인 전용 휴대 화기. 마법 피해·잔탄 확인"
+        },
+        {
+          "item": "다 미나의 건틀릿",
+          "skill": "gauntlet",
+          "japanese": "ダ・ミナの籠手",
+          "kind": "무기",
+          "rank": "C",
+          "source": "https://game8.jp/fe-banshisenko/819463",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027784/57c2531e2f6370f38a1cb0c44010e326.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d377c1b7902a.webp",
+          "id": "da-mina-gauntlets",
+          "note": "힘을 쓰는 일반 격투·전투 기술"
+        }
+      ],
+      "candidate": {
+        "slug": "troy",
+        "proposalRole": "격투·대공·보조 회복",
+        "join": "Troy의 로컬 이름은 {c:troy}. 여성이다. 서막에서 먼저 등장하고 3부에 다시 사용한다.",
+        "gain": "건틀릿 명중 +10. Lv50 {item:체르베루스}는 비행 특효, Lv60 강화형을 배운다. {class:war-monk}에서 격투와 백마법을 함께 사용한다.",
+        "cost": "{class:war-monk}는 {skill:white_magic:D}·{skill:gauntlet:B}. {item:리브로}는 {skill:white_magic:A+}까지 필요하므로 처음부터 주력 힐러로 세지 않는다. {class:the-godhand:other}는 {c:mu}가 사용하므로 최상급직 유지.",
+        "decision": "체험 교체 후보",
+        "replace": "{c:peter}(선택 체험)",
+        "loss": "{c:peter}의 활 기술 사거리+1 대신 격투·대공·보조 회복 선택 · {c:mu}와 격투 역할이 겹치고 {item:리브로}는 {skill:white_magic:A+} 필요 · 기본 역할 균형 추천은 {c:peter} 유지",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624013"
+      }
+    },
+    {
+      "character": "aswan",
+      "role": "기마 활·명중형 궁수",
+      "class": "bow-knight",
+      "weapons": [
+        {
+          "skill": "bow",
+          "priority": "주력"
+        }
+      ],
+      "female": true,
+      "classReason": "활 명중+20 개인 스킬로 부족한 원거리 명중 보강",
+      "overviewReason": "명중 보정으로 원거리 보충",
+      "keyBadge": "",
+      "group": "bow",
+      "groupRank": 4,
+      "priority": 21,
+      "reviewUrl": "notes/team-specialty/aswan.html",
+      "strengths": [
+        "bow",
+        "authority",
+        "infantry"
+      ],
+      "favorite": false,
+      "signatureWeapons": [
+        {
+          "item": "이데아의 활",
+          "skill": "bow",
+          "japanese": "イデアの弓",
+          "kind": "무기",
+          "rank": "B",
+          "source": "https://game8.jp/fe-banshisenko/822160",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "nameSource": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/idahs-bow/",
+          "id": "idah-s-bow",
+          "note": "합류 지참 활의 전투 기술 활용"
+        },
+        {
+          "item": "수렵의 활",
+          "skill": "bow",
+          "japanese": "獣狩りの弓",
+          "kind": "무기",
+          "rank": "D",
+          "source": "https://game8.jp/fe-banshisenko/819477",
+          "listSource": "https://game8.jp/fe-banshisenko/817514",
+          "imageSource": "https://img.game8.jp/13027787/4ea24420373cb90207e80928b18eea52.webp/show",
+          "cursed": false,
+          "restrictedTo": [],
+          "icon": "assets/weapons/item-d36f4cad9901.webp",
+          "id": "hunter-s-bow",
+          "note": "야수 상대의 명중·유효를 비교해 교체"
+        }
+      ],
+      "candidate": {
+        "slug": "aswan",
+        "join": "2부 3장 게스트 생존 → 3부 5구간 합류. {c:cai}·{c:leda} 완료 조건은 Game8에서 추정으로 표시하며 사용자 계획은 두 루트 모두 완료한다.",
+        "gain": "활 장비 중 명중 +20. 명중이 부족한 전투에서 분명한 장점이다. 합류 때 얻는 고유 활·요구 기능은 실제 소지품에서 함께 확인한다.",
+        "cost": "{class:bow-knight}의 {skill:riding:D}·{skill:bow:A}와 해금(3구간 「칼라 신전」 서브 퀘스트)을 확인한다. 5구간 합류라 {class:bow-adept:other} 단계는 선택이다. {skill:riding:D}가 없으면 그만큼만 올린다. {class:the-calamity:other}는 {c:ursula} 확정 · {c:aswan}은 {class:bow-knight}",
+        "decision": "체험 교체 후보",
+        "replace": "{c:inyoni}",
+        "loss": "{c:halvin}·{c:peter}·{c:ursula}는 유지하고 {c:inyoni}와 비교한다({c:aswan}은 {class:bow-knight}라 말을 탄다). 높은 명중은 더 높은 피해를 보장하지 않는다. 실제 피해·공속·전투 기술이 이미 키운 {c:inyoni}보다 낫거나 명중 문제를 해결할 때만 교체한다.",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624395"
+      }
+    },
+    {
+      "character": "centurio",
+      "role": "{item:레스큐} 예비·방어",
+      "class": "guardian",
+      "weapons": [
+        {
+          "skill": "spear",
+          "priority": "주력"
+        },
+        {
+          "skill": "white_magic",
+          "priority": "보조"
+        }
+      ],
+      "female": false,
+      "classReason": "전투 지양 · 일반 편성 제외",
+      "overviewReason": "전투 지양 · 일반 편성 제외",
+      "keyBadge": "",
+      "group": "other",
+      "groupRank": 99,
+      "priority": 99,
+      "reviewUrl": "",
+      "favorite": false,
+      "signatureWeapons": [],
+      "candidate": {
+        "slug": "centurio",
+        "join": "3부 2구간 구출 의뢰 완료 → 다그시온에서 본인과 대화.",
+        "gain": "{skill:white_magic:C} {item:레스큐} 후보. 적 턴 첫 전투의 피해 반감으로 안전하게 아군을 회수할 자리를 만들 수 있다.",
+        "cost": "현재 {skill:white_magic:C}·배운 {item:레스큐}·{class:guardian}의 {skill:spear:B} 및 시험 조건을 확인한다. 피해 반감은 적 턴의 첫 전투만이며 연속 공격 전체를 항상 반감하는 능력이 아니다.",
+        "decision": "지양 · 전투 제외",
+        "replace": "대안이 없는 필수 상황만",
+        "loss": "사용자 지양 대상이다. 대안이 있으면 본대·일반 실전 예비로 쓰지 않는다. 영입 조건은 수집 여부를 판단하기 위한 정보로 남기며, 같은 역할의 선호 동료가 있으므로 이 인물의 육성을 요구하지 않는다. 마법 공격은 {c:hong-hua}, 여성 선호는 {c:fianna}·{c:hong-hua}가 유리하다. {class:castle-knight:other}에서는 백마법을 못 쓴다.",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624394"
+      }
+    },
+    {
+      "character": "tahonia",
+      "role": "격투 예비",
+      "class": "battlemaster",
+      "weapons": [
+        {
+          "skill": "gauntlet",
+          "priority": "주력"
+        },
+        {
+          "skill": "axe",
+          "priority": "보조"
+        }
+      ],
+      "female": true,
+      "classReason": "전투 지양 · 일반 편성 제외",
+      "overviewReason": "전투 지양 · 일반 편성 제외",
+      "keyBadge": "",
+      "group": "other",
+      "groupRank": 99,
+      "priority": 99,
+      "reviewUrl": "",
+      "favorite": false,
+      "signatureWeapons": [],
+      "candidate": {
+        "slug": "tahonia",
+        "join": "2부 3장 게스트 생존 → 3부 5구간 합류.",
+        "gain": "건틀릿 전투 기술 사용 중 15% 확률로 공속과 관계없이 추격한다. 확정 효과는 아니다.",
+        "cost": "현재 기능으로 최상급 시험이 되는지 확인한다. 늦은 시점의 S 훈련·전용 신장직을 추가 목표로 만들지 않는다.",
+        "decision": "지양 · 전투 제외",
+        "replace": "대안이 없는 필수 상황만",
+        "loss": "사용자 지양 대상이다. 대안이 있으면 본대·일반 실전 예비로 쓰지 않는다. 영입 조건은 수집 여부를 판단하기 위한 정보로 남기며, 같은 역할의 선호 동료가 있으므로 이 인물의 육성을 요구하지 않는다. {c:mu}·{c:mikaela}·{c:bertrand}·{c:troy}와 겹친다. 여성 선호를 반영해도 합류가 늦고 고유 역할이 작아, 이미 완성된 동료를 자동으로 밀어내지는 않는다.",
+        "source": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624396"
+      }
+    }
+  ],
+  "white": {
+    "eshmel": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        }
+      ]
+    },
+    "theodora": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        },
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "원거리 회복"
+        },
+        {
+          "item": "매직 실드",
+          "rank": "A",
+          "purpose": "마법 대응"
+        }
+      ]
+    },
+    "mu": {
+      "spells": [
+        {
+          "item": "워프",
+          "rank": "A",
+          "purpose": "아군 이동"
+        }
+      ]
+    },
+    "catania": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        },
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "원격 회복"
+        },
+        {
+          "item": "워프",
+          "rank": "A",
+          "purpose": "아군 이동"
+        }
+      ],
+      "note": "{class:celestial-trooper}에서는 백마법 사용 불가. 주력은 비행 공격이며 이 마법을 쓰려고 추가 반복 훈련을 강제하지 않음."
+    },
+    "ninae": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "원거리 회복"
+        }
+      ]
+    },
+    "sirocco": {
+      "spells": [
+        {
+          "item": "레스트",
+          "rank": "C",
+          "purpose": "상태 이상 해제"
+        },
+        {
+          "item": "리저브",
+          "rank": "A",
+          "purpose": "범위 회복"
+        },
+        {
+          "item": "워프",
+          "rank": "S",
+          "purpose": "아군 이동"
+        }
+      ]
+    },
+    "dante": {
+      "spells": [
+        {
+          "item": "프리즈",
+          "rank": "A",
+          "purpose": "적 이동 제어"
+        }
+      ]
+    },
+    "tialla": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "C",
+          "purpose": "원거리 회복"
+        },
+        {
+          "item": "엔젤",
+          "rank": "A",
+          "purpose": "명마 특효"
+        }
+      ]
+    },
+    "ultand": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        },
+        {
+          "item": "이머지스",
+          "rank": "B",
+          "purpose": "필살 회피 +30"
+        },
+        {
+          "item": "매직 실드",
+          "rank": "A",
+          "purpose": "마법 대응"
+        }
+      ]
+    },
+    "lilian": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "병과 변경 시 원거리 회복"
+        }
+      ],
+      "note": "{class:bow-knight}·{class:sniper}에서는 백마법 사용 불가 · {item:리브로}를 배워도 현 편성의 회복 담당으로 세지 않음 · 궁수 육성에 {skill:white_magic:B} 추가 훈련 강제 없음"
+    },
+    "loretta": {
+      "spells": [
+        {
+          "item": "레스큐",
+          "rank": "S",
+          "purpose": "아군 구조"
+        }
+      ]
+    },
+    "sofia": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "원거리 회복"
+        }
+      ]
+    },
+    "olympia": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "B",
+          "purpose": "원거리 회복"
+        },
+        {
+          "item": "사일런스",
+          "rank": "A",
+          "purpose": "적 마법 봉쇄"
+        },
+        {
+          "item": "버서크",
+          "rank": "S",
+          "purpose": "적 교란"
+        }
+      ]
+    },
+    "fianna": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        },
+        {
+          "item": "레스큐",
+          "rank": "S",
+          "purpose": "아군 구조"
+        }
+      ]
+    },
+    "anatolia": {
+      "spells": [
+        {
+          "item": "사일런스",
+          "rank": "C",
+          "purpose": "적 마법 봉쇄"
+        },
+        {
+          "item": "매직 실드",
+          "rank": "B",
+          "purpose": "마법 대응"
+        },
+        {
+          "item": "워프",
+          "rank": "A",
+          "purpose": "아군 이동"
+        }
+      ],
+      "note": "학습표 기준. {class:druid}에서는 백마법을 시전하지 못하며 실제 사용할 전투는 {class:ovate:other}·{class:valkyrium:other} 등 보유 자격으로 변경."
+    },
+    "orchel": {
+      "spells": [
+        {
+          "item": "엔젤",
+          "rank": "C",
+          "purpose": "명마 특효"
+        },
+        {
+          "item": "리브로",
+          "rank": "C",
+          "purpose": "원거리 회복"
+        },
+        {
+          "item": "리저브",
+          "rank": "S",
+          "purpose": "범위 회복"
+        },
+        {
+          "item": "스타라이트",
+          "rank": "B",
+          "purpose": "명마 특효 · 3칸 공격"
+        }
+      ]
+    },
+    "hong-hua": {
+      "spells": [
+        {
+          "item": "레스큐",
+          "rank": "B",
+          "purpose": "아군 구조"
+        },
+        {
+          "item": "워프",
+          "rank": "S",
+          "purpose": "아군 이동"
+        }
+      ]
+    },
+    "troy": {
+      "spells": [
+        {
+          "item": "리브로",
+          "rank": "A+",
+          "purpose": "원거리 회복"
+        },
+        {
+          "item": "레스트",
+          "rank": "A+",
+          "purpose": "상태 이상 해제"
+        },
+        {
+          "item": "배리어",
+          "rank": "S",
+          "purpose": "다음 전투 피해 반감"
+        }
+      ]
+    },
+    "centurio": {
+      "spells": [
+        {
+          "item": "레스큐",
+          "rank": "C",
+          "purpose": "아군 구조"
+        }
+      ]
+    },
+    "tahonia": {
+      "spells": [
+        {
+          "item": "레스큐",
+          "rank": "A",
+          "purpose": "아군 구조"
+        }
+      ]
+    },
+    "bonaventure": {
+      "spells": [
+        {
+          "item": "사일런스",
+          "rank": "A",
+          "purpose": "적 마법 봉쇄"
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "current",
+      "title": "현재 25인·병과 수정",
+      "short": "승인 명단 유지 · 특기 재배치",
+      "description": "현재 25명 유지 · {c:ursula} 탐색, {c:loretta} 명중 보강 난사, {c:guzran} 검 공격 · 신장직 8종 배정",
+      "swaps": {}
+    },
+    {
+      "id": "leaders",
+      "title": "네 진영장 포함",
+      "short": "4명 교대 · 수장 전원 사용",
+      "description": "{c:ultand} 유지 · {c:fianna} 대신 {c:orchel}의 {item:리브로}·{item:리저브}, {c:olympia} 대신 {c:anatolia}의 공격 마법 · {c:mikaela}·{c:fabio}는 {c:bertrand}·{c:talimun}으로 교대 · {item:레스큐}·{c:olympia}의 {item:사일런스}·{item:버서크}는 예비로 분리",
+      "swaps": {
+        "mikaela": "bertrand",
+        "fabio": "talimun",
+        "olympia": "anatolia",
+        "fianna": "orchel"
+      }
+    },
+    {
+      "id": "recommend",
+      "title": "역할 균형 추천",
+      "short": "3명 교대 · 원격 회복·구조 분담",
+      "description": "{c:fianna} 대신 {c:orchel}의 {item:리브로}·{item:리저브}, {c:ultand} 대신 {c:hong-hua}의 {item:레스큐}, {c:fabio} 대신 {c:anatolia}의 고유 흑마법 · {c:olympia}·{c:loretta}·{c:peter} 유지 · {c:hong-hua} {skill:white_magic:B}와 시전 병종 준비 전에는 {c:fianna} 유지",
+      "swaps": {
+        "fabio": "anatolia",
+        "ultand": "hong-hua",
+        "fianna": "orchel"
+      }
+    }
+  ],
+  "trials": [
+    {
+      "id": "troy",
+      "incoming": "troy",
+      "outgoing": "peter",
+      "label": "{c:troy} 체험 · {c:peter} 대신"
+    },
+    {
+      "id": "aswan",
+      "incoming": "aswan",
+      "outgoing": "inyoni",
+      "label": "{c:aswan} 체험 · {c:inyoni} 대신"
+    }
+  ],
+  "finalClassOverrides": {
+    "mikaela": "the-eternal",
+    "bertrand": "the-eternal",
+    "ultand": "sentinel",
+    "dante": "valkyrium",
+    "fianna": "valkyrium",
+    "peter": "bow-knight",
+    "catania": "celestial-trooper",
+    "guzran": "swordmaster",
+    "ursula": "the-calamity",
+    "eshmel": "the-trident",
+    "dietrich": "the-blade",
+    "cai": "the-cavalier",
+    "theodora": "sentinel",
+    "leda": "the-apsara",
+    "mu": "the-godhand",
+    "esmeralda": "castle-knight",
+    "ninae": "sentinel",
+    "sirocco": "the-avatar",
+    "fabio": "druid",
+    "tialla": "dancer",
+    "halvin": "forest-knight",
+    "inyoni": "bow-adept",
+    "alexandra": "celestial-trooper",
+    "loretta": "bow-knight",
+    "sofia": "wiseman",
+    "olympia": "wiseman",
+    "lilian": "bow-knight"
+  },
+  "growthGoals": {
+    "mikaela": {
+      "via": "battlemaster",
+      "skill": "axe",
+      "rank": "S",
+      "unlock": "3부 4구간 · {item:심판의 천칭}"
+    },
+    "bertrand": {
+      "via": "battlemaster",
+      "skill": "axe",
+      "rank": "S",
+      "unlock": "3부 4구간 · {item:심판의 천칭}"
+    }
+  },
+  "pendingDivineClasses": [],
+  "roleTradeoffs": [
+    {
+      "from": "fabio",
+      "to": "anatolia",
+      "text": "마력 성장 50% 동일 · 속도 성장 35%→50%와 고유 마법을 택하는 여성 공격수 교체 · {c:fabio}의 암흑 마법과 기존 완성도는 포기 · 합류 후 실제 마력·공속 비교"
+    },
+    {
+      "from": "olympia",
+      "to": "hong-hua",
+      "text": "{item:리브로}·{item:사일런스}·{item:버서크} 대신 {item:레스큐}B·{item:워프}S와 기동 마법을 얻는다. 원격 회복은 {c:sofia}·{c:ninae}가 맡으며 실제 학습·시전 가능 상태를 확인한다."
+    },
+    {
+      "from": "peter",
+      "to": "troy",
+      "text": "선택 체험 · 활 기술 사거리+1 대신 격투·대공·보조 회복 · {c:mu}와 역할 중복 · {item:리브로}는 {skill:white_magic:A+} 필요 · 기본 추천은 {c:peter} 유지"
+    },
+    {
+      "from": "loretta",
+      "to": "orchel",
+      "text": "명중 보강 난사 궁수 대신 높은 양쪽 방어와 원격·범위 회복 확보 · {c:loretta}의 활 화력·회피 보조는 포기"
+    },
+    {
+      "from": "ultand",
+      "to": "anatolia",
+      "text": "네 수장을 전원 쓰기 위한 정원 선택이다. 빠른 흑마 공격을 얻지만 {c:ultand}의 창·인접 회복은 잃는다. 같은 역할의 단순 상위 교체는 아니다."
+    },
+    {
+      "from": "mikaela",
+      "to": "bertrand",
+      "text": "도끼·격투 전열과 {class:the-eternal} 담당을 바꾼다. 실제 능력·전투 기술을 확인하고 {c:mikaela}를 예비로 남긴다."
+    },
+    {
+      "from": "fabio",
+      "to": "talimun",
+      "text": "네 수장을 함께 쓰는 선택이다. {c:fabio}의 마법 목록 대신 {c:talimun}의 검·흑마와 행운 보조를 얻는다."
+    },
+    {
+      "from": "olympia",
+      "to": "orchel",
+      "text": "{item:리브로}·마법 봉쇄 대신 높은 수비·마방과 범위 회복을 얻는다. {c:orchel}의 느린 속도와 기마·비행 금지를 감안한다."
+    },
+    {
+      "from": "fianna",
+      "to": "orchel",
+      "text": "기동 {item:레스큐} 대신 {item:리브로}·{item:리저브}와 높은 수비·마방의 회복 담당 확보 · 역할 균형에서는 {c:hong-hua}의 {item:레스큐} B로 구조 계승 · 네 진영장 포함에서는 {c:fianna} 예비로 구조 보완"
+    },
+    {
+      "from": "olympia",
+      "to": "anatolia",
+      "text": "{c:ultand}의 창 전열 유지 · {c:olympia}의 원격 회복·{item:사일런스}·{item:버서크} 대신 고유 흑마법 공격 · 회복은 {c:sofia}·{c:orchel}·{c:ninae}·{c:theodora}에게 분담"
+    },
+    {
+      "from": "ultand",
+      "to": "hong-hua",
+      "text": "{c:ultand}의 창·{item:엔젤}·인접 소량 회복 대신 기동 흑마법·{item:레스큐} B·{item:워프} S · 창 전열은 {c:theodora}·{c:ninae} 유지 · {c:hong-hua} {item:레스큐} 준비 전에는 {c:fianna} 유지"
+    }
+  ],
+  "sortingNote": "{c:eshmel}→{c:cai}·{c:dietrich}·{c:theodora}·{c:leda}→근접→마법 전투→활→기동→회복. 활 기마병은 주력인 활, 기동 마법 공격수는 마법, 구조·회복 마법사는 회복으로 분류. {class:dancer} {c:tialla}는 회복 담당 뒤의 재행동 보조로 마지막 배치",
+  "avoid": [
+    "yang-jie",
+    "kiroc",
+    "benditz",
+    "majide",
+    "goliath",
+    "zarcone",
+    "dadao",
+    "jasmine",
+    "centurio",
+    "tahonia"
+  ],
+  "avoidRule": "{c:yang-jie}·{c:kiroc}·{c:benditz}·{c:majide}·{c:goliath}·{c:zarcone}·{c:dadao}·{c:jasmine}·{c:centurio}·{c:tahonia}은 영입만 하고 출격·육성하지 않음. 지원 대화를 위한 영입과 전투 사용을 구별.",
+  "roster": {
+    "count": 50,
+    "uniquePool": [
+      "gaitz",
+      "goliath",
+      "guzran",
+      "nezha",
+      "noctula",
+      "nydine",
+      "nuzzuo",
+      "dante",
+      "dadao",
+      "diego",
+      "dietrich",
+      "lysander",
+      "leda",
+      "loretta",
+      "ludia",
+      "ninae",
+      "lilian",
+      "majide",
+      "mu",
+      "mikaela",
+      "benditz",
+      "buccar",
+      "bonaventure",
+      "sha-lan",
+      "theodora",
+      "seteth",
+      "sofia",
+      "sirocco",
+      "simon",
+      "alexandra",
+      "yang-jie",
+      "esmeralda",
+      "olympia",
+      "ursula",
+      "ultand",
+      "inyoni",
+      "io",
+      "jasmine",
+      "zarcone",
+      "jester",
+      "cai",
+      "catania",
+      "kiroc",
+      "tobias",
+      "tialla",
+      "fabio",
+      "peppe",
+      "fianna",
+      "peter",
+      "halvin"
+    ],
+    "trainedCandidates": [
+      "gaitz",
+      "guzran",
+      "noctula",
+      "nuzzuo",
+      "dante",
+      "dietrich",
+      "lysander",
+      "leda",
+      "loretta",
+      "ludia",
+      "ninae",
+      "lilian",
+      "mu",
+      "mikaela",
+      "bonaventure",
+      "theodora",
+      "seteth",
+      "sofia",
+      "sirocco",
+      "alexandra",
+      "esmeralda",
+      "olympia",
+      "ursula",
+      "ultand",
+      "inyoni",
+      "cai",
+      "catania",
+      "tobias",
+      "tialla",
+      "fabio",
+      "fianna",
+      "peter",
+      "halvin"
+    ],
+    "backup": [
+      "gaitz",
+      "noctula",
+      "nuzzuo",
+      "lysander",
+      "ludia",
+      "halvin",
+      "bonaventure",
+      "seteth",
+      "tobias"
+    ],
+    "minimumPrepOnly": [
+      "sha-lan",
+      "io",
+      "jasmine",
+      "jester"
+    ],
+    "notCounted": [
+      "{c:creek}·{c:nathan}의2부 합류",
+      "3부 신규 동료",
+      "{c:buccar}의 장기 합류 여부"
+    ],
+    "stageDeployments": {
+      "normal": 9,
+      "large": 17,
+      "final": 25
+    },
+    "proof": "최종25명은 {c:eshmel}와 1·2부 육성24명 · {c:lilian}은 {c:theodora} 기준판의 {class:bow-knight} · {c:halvin}은 {c:leda}1·2부 실전 체험 후3부 예비 · 최종 밖9명도 실제 출격할 때만 추가 투자 · 지양10명 제외",
+    "classNotes": [
+      "{c:ursula} {class:the-calamity} · {c:guzran} {class:swordmaster} · {c:inyoni} {class:bow-adept} 유지 · {c:peter}·{c:loretta}·{c:aswan}·{c:lilian}은 {class:bow-knight}(3부 1구간 뒤 {class:bow-adept}로 스카이 헌터 먼저)",
+      "{c:ursula}는 검·활 특기와 자물쇠 열기·고급 탐색 · {c:loretta}는 {skill:bow:A} 난사와 활 명중 보강 · {c:dietrich} {class:the-blade} 고정",
+      "{c:eshmel} 트라이던트 · {c:cai} 캐벌리어 · {c:dietrich} 블레이드 · {c:leda} 압사라스 · {c:mikaela} 이터널 · {c:mu} 갓 핸드 · {c:sirocco} 아바타르 · {c:ursula} 캘러미티",
+      "{c:lilian}은 {class:sniper} → {class:bow-adept} → {class:bow-knight} · {skill:bow:A}·{skill:riding:D} · 사격의 달인 명중+15 권장 · {class:forest-knight} 선행 시험/마스터 불필요 · {class:bow-adept} 최종은 {c:inyoni} 1명"
+    ],
+    "weaponMeaning": "최종 병종에서 실제 사용할 주력·보조 무기 종류와 마법. 병종의 모든 사용 가능 무기나 현재 보유 아이템 목록이 아님. 마법검은 검에 포함. 모든 보조 무기를 추가로 최상위 훈련하라는 뜻이 아님.",
+    "approved": "2026-11-07 {c:halvin} 대신 {c:lilian} 최종25명 승인 · {c:halvin} 최소1루트 실전 사용 희망",
+    "appliedToPersonalGuide": true,
+    "dance": {
+      "person": "tialla",
+      "class": "dancer",
+      "range": "1~2칸",
+      "reason": "참모의 재능은 아군 대상 전투 기술인 춤에도 사거리+1을 적용.",
+      "healers": [
+        "sofia",
+        "olympia",
+        "ninae"
+      ],
+      "otherDancer": "{c:leda} · {class:the-apsara}",
+      "notRequired": "{class:dancer} 마스터는2칸 춤의 선행 조건이 아님.",
+      "sources": [
+        "https://annasnotebook.net/en/skills/tacticians-wit/",
+        "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81199147"
+      ]
+    }
+  },
+  "descriptions": {
+    "theodora": "창으로 앞줄을 지키고, {skill:white_magic}과 군단으로 동료를 돕습니다.",
+    "tobias": "힘과 수비가 높아 초반 동료를 지킵니다. 2부까지 물리 공격을 맡습니다.",
+    "bonaventure": "초반부터 마법 공격을 맡습니다. {item:토치}와 가까운 동료의 회복도 담당합니다.",
+    "lilian": "말을 타고 이동하며 활로 공격합니다. 적이 반격할 수 없는 위치에서 마무리하는 궁수입니다.",
+    "sofia": "{item:리브로}로 멀리 떨어진 동료를 회복합니다. 개인 회복 보정을 살리는 회복 담당입니다.",
+    "noctula": "도끼와 격투로 적을 마무리합니다. 시작 동료만으로 부족한 앞줄을 보강합니다.",
+    "ninae": "물리·마법 공격을 받아내며 앞줄을 지킵니다. {item:리브로}로 동료의 회복도 나눠 맡습니다.",
+    "dante": "흑마법으로 공격합니다. 위험한 적은 {item:프리즈}로 움직이지 못하게 합니다.",
+    "alexandra": "전용 탈것으로 지형을 넘습니다. 검과 창으로 뒤쪽의 적을 공격합니다.",
+    "sirocco": "적의 약점에 맞춰 검과 흑마법을 바꿔 씁니다. {skill:white_magic}으로 회복과 이동도 돕습니다.",
+    "ursula": "검과 활로 싸우며 상자 열기와 탐색을 맡습니다. 도구 주머니를 쓸 수 있는 점도 활용합니다.",
+    "lysander": "초반에 기동력과 창 공격을 보탭니다. 다른 주력 동료가 합류하기 전 빈 역할을 맡습니다.",
+    "io": "전용 말을 확보해 보존합니다. {c:dietrich} 초반에는 이동과 레버 조작도 맡습니다.",
+    "nuzzuo": "{item:선더 소드}를 들고 오므로 네 루트 모두 12장에 영입합니다. 출격·훈련·시험에는 쓰지 않습니다.",
+    "loretta": "활 명중 보정을 모아 난사로 공격합니다. 검으로 키운 속도와 {class:charioteer}의 힘·기술을 함께 활용합니다.",
+    "ludia": "빠른 검 공격수로 준비해 둡니다. 2부에서 주력 검수가 못 나오는 전투나 빈자리를 맡습니다.",
+    "leda": "춤과 노래로 주력 동료가 다시 행동하게 합니다. 공격이 필요하면 {item:칼라의 활}을 씁니다.",
+    "mu": "격투로 앞줄의 적을 쓰러뜨립니다. {skill:white_magic}으로 동료의 회복과 이동도 돕습니다.",
+    "olympia": "{item:리브로}로 멀리 있는 동료를 회복합니다. {item:사일런스}로 위험한 적의 마법을 막습니다.",
+    "guzran": "빠른 검 공격으로 적을 마무리합니다. 검 필살 보정과 검·보병 특기를 활용합니다.",
+    "esmeralda": "고유 창을 유지하고 앞줄에서 물리 공격을 받아냅니다. 중갑 병종의 수비를 활용합니다.",
+    "catania": "비행으로 약한 적에게 접근해 마무리합니다. 공격 속도가 앞설 때 받는 명중 보정을 활용합니다.",
+    "fianna": "{item:레스큐}로 위험한 위치의 동료를 데려옵니다. 큰 회복으로 앞줄을 다시 정비합니다.",
+    "buccar": "{c:leda} 초반에 앞줄을 지킵니다. {c:mu}와 이후 창 동료가 역할을 맡으면 추가 육성을 멈춥니다.",
+    "inyoni": "힘 보정을 살려 활 한 발의 위력을 높입니다. 원거리에서 큰 피해를 주는 역할입니다.",
+    "jasmine": "동료 수집을 위해 영입합니다. 사용자 선택에 따라 전투·훈련·시험에는 투입하지 않습니다.",
+    "sha-lan": "대화와 동료 수집을 위해 영입합니다. 회복 예비 인원이지만 최종 25명의 육성을 늦추는 반복 훈련은 하지 않습니다.",
+    "halvin": "{c:leda} 1·2부에서 직접 써 볼 기마 궁수입니다. 2부 본대로 쓰고 3부에는 예비로 남깁니다.",
+    "dietrich": "고유 검으로 강적과 우두머리를 마무리합니다. 검 특기를 살리는 공격 담당입니다.",
+    "fabio": "수비가 높은 적을 흑마법으로 공격합니다. 마법 사용 횟수를 확보해 여러 번 공격합니다.",
+    "mikaela": "도끼와 격투로 앞줄의 적을 쓰러뜨립니다. 블레이즈로 가까운 적에 대한 화력도 보탭니다.",
+    "gaitz": "{c:dietrich} 12장부터 쓸 창·기마 동료입니다. 2부의 넓은 전장에서 이동력을 활용합니다.",
+    "jester": "전용 의뢰와 지참 검을 확보합니다. 주력 전투 동료처럼 반복 육성하지 않습니다.",
+    "ultand": "창으로 앞줄을 돕고 가까운 동료를 회복합니다. {item:엔젤}로 명마 적도 상대합니다.",
+    "cai": "기마 이동으로 빈틈에 접근합니다. 창의 범위 공격으로 적의 약한 전선을 뚫습니다.",
+    "tialla": "1~2칸 거리의 동료에게 춤을 사용합니다. 주력 공격수가 한 번 더 행동하게 돕습니다.",
+    "peter": "활 전투 기술의 사거리 +1을 활용합니다. 적의 반격 범위 밖에서 공격하는 저격수입니다.",
+    "seteth": "{c:cai} 1·2부에서 창과 기마 전력을 보탭니다. {item:아살}을 확보하고 늦게 합류한 동료의 육성 시간을 벌어 줍니다.",
+    "eshmel": "창 특기와 신장직을 활용해 앞줄을 지킵니다. 명부의 적을 처리하는 역할입니다.",
+    "anatolia": "높은 속도와 흑마법 특기를 살립니다. 수비가 높은 적이나 남은 적을 마법으로 마무리합니다.",
+    "orchel": "수비와 마방으로 앞줄 가까이 버팁니다. 멀리 있는 동료와 여러 동료의 회복을 맡습니다.",
+    "hong-hua": "{item:레스큐}로 동료를 구출합니다. {item:워프}로 주력 동료를 필요한 위치까지 옮깁니다.",
+    "talimun": "검과 흑마법을 함께 씁니다. 적의 물리 방어와 마법 방어 중 약한 쪽을 노립니다.",
+    "bertrand": "높은 힘과 근접 특기를 활용합니다. 도끼·격투·블레이즈로 강적에게 피해를 집중합니다.",
+    "troy": "격투로 가까운 적을 처리합니다. 같은 전선의 동료를 {skill:white_magic}으로 회복합니다.",
+    "aswan": "개인 스킬의 활 명중 +20을 활용합니다. 원거리 공격의 명중이 부족할 때 보강합니다.",
+    "centurio": "동료 수집 대상으로 남깁니다. 사용자 선택에 따라 일반 전투 편성과 육성에서 제외합니다.",
+    "tahonia": "동료 수집 대상으로 남깁니다. 사용자 선택에 따라 일반 전투 편성과 육성에서 제외합니다."
+  }
+}

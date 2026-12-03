@@ -32,10 +32,10 @@ const ids=read('content/check-ids.json');
 const hash=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
 assert.equal(playbook.groups.flatMap(g=>g.actions).length,1966);// 2026-12-03 +1: 디트리히 2부 울턴드 드래군 줄
 assert.equal(new Set(ids).size,2969);// 2026-12-03 +1: team-war-dietrich--ultand-dragoon ·// 2026-12-01 +10: 자코네 디트리히·마지데 세오도라 새 영입 묶음(옛 ID는 은퇴로 보존)
-assert.equal(read('content/data/recruit-all-plan.json').assignments.length,63);
+assert.equal(canonRead('content/data/recruit-all-plan.json').assignments.length,63);
 assert.equal(playbook.stages.length,9);
 {const old=read('content/source/react-content.json');assert.deepEqual(new Set(ids),new Set(old.allTaskIds));const actionIds=[...old.stages.flatMap(s=>s.blocks.flatMap(b=>[...b.html.matchAll(/data-task-id="([^"]+)"/g)].map(m=>m[1])))];assert.deepEqual(new Set(actionIds),new Set(playbook.groups.flatMap(g=>g.actions.map(a=>a.id))));}
-assert.equal(read('content/data/final-roster.json').final25Example.length,25);
+assert.equal(canonRead('content/data/final-roster.json').final25Example.length,25);
 assert.equal(manifest.referenceDocs,318);
 for(const f of manifest.sourceFiles){assert.ok(existsSync(f.target),f.target);assert.equal(hash(f.target),f.sha256,`이전 파일 변경: ${f.target}`);}
 assert.equal(hash('content/source/react-content.json'),manifest.generatedSourceSha256,'생성 화면 대조 사본 변경');
@@ -88,7 +88,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  const run=readFileSync('scripts/run.mjs','utf8');assert.ok(!run.includes("cpSync('content/theodora-progress-import.json'")&&run.includes("rmSync('public/reference-data/checklist.json'"),'run.mjs가 체크 기록을 공개함');}
 // 2026-11-14 전원 영입 필수 · 1부 연회 반복 필수(docs/fable-plan-recruit-feast.md 3판 C.2).
 {
-  const ov=read('content/display-overrides.json'),plan=read('content/data/recruit-all-plan.json'),checklist=read('content/derived/checklist.json');
+  const ov=read('content/display-overrides.json'),plan=canonRead('content/data/recruit-all-plan.json'),checklist=read('content/derived/checklist.json');
   const shown=(g,a)=>Object.hasOwn(ov.actions,a.id)?ov.actions[a.id]:a.text, title=g=>Object.hasOwn(ov.groups,g.id)?ov.groups[g.id]:g.title;
   const banned=['선택 영입','영입을 생략','추가 영입하기로 골랐으면','우리가 확인하지 않았다','식당 식사를 반복'];
   for(const g of playbook.groups){for(const w of banned){assert.ok(!title(g).includes(w),g.id+' 제목 '+w);for(const a of g.actions){assert.ok(!shown(g,a).includes(w),a.id+' '+w);assert.ok(!a.category.includes(w),a.id+' 칩 '+w);}}}
@@ -111,7 +111,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   const pc=plan.pairCoverage,inRoute=(r,n)=>pc.routeRoster[r].includes(n)||(pc.paralogues[r]||[]).includes(n);
   for(const p of pc.pairs.filter(p=>['해결','위험'].includes(p.status))){const [a,b]=p.pair.split('–');assert.ok(p.routes.some(r=>inRoute(r,a)&&inRoute(r,b)),'덮개 '+p.pair);}
   // 명단 두 곳이 같다. 합류 확인 묶음은 12장에 있다.
-  const fr=read('content/data/final-roster.json');for(const r of ['theodora','leda','dietrich','cai']){assert.deepEqual(fr.recruitByRoute[r],pc.routeRoster[r],r+' recruitByRoute=routeRoster');assert.equal(chapterOf(r+'-plan',`team-${r}-recruit-audit`),'12장',r+' 합류 확인 12장');}
+  const fr=canonRead('content/data/final-roster.json');for(const r of ['theodora','leda','dietrich','cai']){assert.deepEqual(fr.recruitByRoute[r],pc.routeRoster[r],r+' recruitByRoute=routeRoster');assert.equal(chapterOf(r+'-plan',`team-${r}-recruit-audit`),'12장',r+' 합류 확인 12장');}
   // 4·5판: 누조는 네 루트 12장(선더 소드), 이오는 디트리히·카이만, 레다 제스터·골라이어스는 10장, 디트리히 7장 합류 육성 묶음은 7장.
   for(const r of ['theodora','leda','dietrich','cai'])assert.ok(pc.routeRoster[r].includes('누조'),r+' 누조');
   for(const r of ['theodora','leda'])assert.ok(!pc.routeRoster[r].includes('이오'),r+' 이오 없음');
@@ -144,7 +144,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
 {const {chapterTitle}=await import('./checklist-source.mjs');for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
 for(const st of read('content/derived/checklist.json').stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
 // 2026-11-15: 그 루트 카드가 없던 영입 동료(처음 13명 18장 + 다른 루트 주 카드가 있는 18장 = 36장)에 싼 선물이 있고, 할 일 목록에서 그 루트에 영입한다.
-{const cards=read('content/data/recruit-only-cards.json').cards,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
+{const cards=canonRead('content/data/recruit-only-cards.json').cards,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
  const have=new Set(read('content/source/react-content.json').people.map(p=>p.route+':'+p.name));for(const c of cards){assert.ok(!have.has(c.route+':'+c.name),'카드 중복 '+c.name);const g=gifts.people[c.name];assert.ok(g?.cheap?.length===6&&g.cheap.every(id=>gifts.items[id]&&gifts.items[id].cost<=500),c.name+' 싼 선물 6개');}}
 // 2026-11-15: 진행 기록 문서(progress.md, git 무시)는 사이트에 없다.
 // 2026-11-28 사용자 결정(U25 수정): 개인 진행 문장 금지 검사를 없앴다. 개인화 공략이라 개인 사정(예: 진행 중인 디트리히 2부 먼저 완료)을 글로 써도 된다.

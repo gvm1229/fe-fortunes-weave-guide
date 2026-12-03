@@ -1,0 +1,4343 @@
+{
+  "note": "영입 정본(docs/canon-restructure-plan.md 1절·3단계). 영입 배정(assignments, 한 인물 한 루트 기준)·루트별 영입 명단(byRoute)·영입만 카드(cards)·영입 조건(gates: 루트별 지원·명성·첫 병종과 추가 조건). 인물 사전에 없는 인물(클라프카)은 name. 글 속 이름은 참조.",
+  "plan": {
+    "date": "2026-11-12",
+    "version": 1
+  },
+  "assignments": [
+    {
+      "character": "theodora",
+      "route": "theodora",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "진영장",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "루트 주인공",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "bonaventure",
+      "route": "theodora",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:theodora} 전용",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "tobias",
+      "route": "theodora",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:theodora} 전용",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "lysander",
+      "route": "theodora",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(4장)",
+      "deadline": {
+        "chapter": "4장",
+        "dates": ""
+      },
+      "role": "보완",
+      "avoid": false,
+      "reason": "{c:theodora} 자동 합류",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "lilian",
+      "route": "theodora",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(4장)",
+      "deadline": {
+        "chapter": "4장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:theodora} 자동 합류",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "leda",
+      "route": "leda",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "진영장",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "루트 주인공",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "dietrich",
+      "route": "dietrich",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "진영장",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "루트 주인공",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "cai",
+      "route": "cai",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "진영장",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "루트 주인공",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "sirocco",
+      "route": "leda",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:leda} 자동. {c:theodora}판은 능력 보완 중복",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "mu",
+      "route": "leda",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:leda} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "olympia",
+      "route": "leda",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(3장)",
+      "deadline": {
+        "chapter": "3장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:leda} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "buccar",
+      "route": "leda",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "{c:leda} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "esmeralda",
+      "route": "dietrich",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(2장)",
+      "deadline": {
+        "chapter": "2장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:dietrich} 자동. {c:leda}판은 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "mikaela",
+      "route": "dietrich",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(4장)",
+      "deadline": {
+        "chapter": "4장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:dietrich} 자동. {c:cai}판은 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "fabio",
+      "route": "dietrich",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:dietrich} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "tialla",
+      "route": "cai",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:cai} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "peter",
+      "route": "cai",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동",
+      "deadline": {
+        "chapter": "1장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:cai} 자동",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "ultand",
+      "route": "cai",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "자동(6장)",
+      "deadline": {
+        "chapter": "6장",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:cai} 자동. {c:dietrich}판은 조건부 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "sofia",
+      "route": "theodora",
+      "fame": 2,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "가장 쉬운 조건",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "noctula",
+      "route": "theodora",
+      "fame": 3,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "가장 쉬운 조건. {c:cai}판은 실전 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "ninae",
+      "route": "theodora",
+      "fame": 6,
+      "sup": 3,
+      "items": [
+        "{item:반짝반짝어} 1"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "희망 인물. {c:dietrich}·{c:cai}판은 능력 보완·회복 실전",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "dante",
+      "route": "theodora",
+      "fame": 6,
+      "sup": 3,
+      "items": [],
+      "gold": 8000,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "희망 인물. {c:dietrich}판은 선택 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "alexandra",
+      "route": "theodora",
+      "fame": 6,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "8장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "희망 인물. 네 루트 모두 탈것 보존",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "ursula",
+      "route": "dietrich",
+      "fame": 7,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:talimun} 외전 클리어 + 질문 3개 '예'",
+      "deadline": {
+        "chapter": "9장 외전 9/17~9/19, 10/1~10/12",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "희망 인물. {c:theodora}판은 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "io",
+      "route": "dietrich",
+      "fame": 3,
+      "sup": 2,
+      "items": [],
+      "gold": 800,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "보완",
+      "avoid": false,
+      "reason": "가장 쉬운 조건(800G). 나머지 세 루트는 탈것 보존",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "nuzzuo",
+      "route": "cai",
+      "fame": 6,
+      "sup": 2,
+      "items": [
+        "{item:철의 활} 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "12장",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "{c:cai} 궁수. {c:theodora}·{c:dietrich}판은 {item:선더 소드} 지참품 조건부",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "loretta",
+      "route": "theodora",
+      "fame": 5,
+      "sup": 3,
+      "items": [
+        "{item:철의 검} 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:leda}(5/3)와 같고 먼저 진행. {c:cai}판은 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "ludia",
+      "route": "theodora",
+      "fame": 7,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "칼리아네이라 항구 정보 → 보고",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "보완",
+      "avoid": false,
+      "reason": "{c:leda}(7/3)와 같고 먼저 진행",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "guzran",
+      "route": "leda",
+      "fame": 3,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:cai}(2/1)도 쉬움. 두 판 모두 능력 보완 목적",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "catania",
+      "route": "leda",
+      "fame": 2,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "가장 쉬운 조건. {c:dietrich}판은 능력 보완",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "fianna",
+      "route": "leda",
+      "fame": 5,
+      "sup": 3,
+      "items": [],
+      "gold": 3000,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "가장 쉬운 조건. {c:dietrich}판은 실전 회복",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "inyoni",
+      "route": "leda",
+      "fame": 7,
+      "sup": 1,
+      "items": [],
+      "gold": 3000,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "9장~(7/10쯤 등장)",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "가장 쉬운 조건(3,000G)",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+      ]
+    },
+    {
+      "character": "jasmine",
+      "route": "theodora",
+      "fame": 8,
+      "sup": 3,
+      "items": [],
+      "gold": 5000,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "6장~(5/8쯤 등장)",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집",
+      "avoid": true,
+      "reason": "{c:ursula}–{c:jasmine}(1부 한정)을 보려면 {c:ursula}가 있는 {c:theodora}·{c:dietrich}여야 한다. 그중 {c:theodora}가 조건이 가장 낮다(명성8·지원3·5,000G). {c:leda}(지원2·500G)는 {c:ursula}가 없다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/"
+      ]
+    },
+    {
+      "character": "sha-lan",
+      "route": "leda",
+      "fame": 8,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:anatolia} 외전 클리어 + 질문 3개",
+      "deadline": {
+        "chapter": "10장 외전 10/5~10/17",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "{c:dietrich}(10/3)보다 쉬움",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240"
+      ]
+    },
+    {
+      "character": "halvin",
+      "route": "leda",
+      "fame": 7,
+      "sup": 3,
+      "items": [
+        "{item:대추야자} 10"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "보완",
+      "avoid": false,
+      "reason": "{c:leda} 1부 한정 대화({c:sha-lan}–{c:halvin}, {c:jester}–{c:halvin}, {c:diego}–{c:halvin})와 {c:leda} 실전. {c:theodora}·{c:dietrich}에서도 영입해 그 루트 한정 대화를 본다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "gaitz",
+      "route": "dietrich",
+      "fame": 10,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:bertrand} 외전(9/17 하루) + 12장 진입",
+      "deadline": {
+        "chapter": "9장 9/17",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:dietrich} 전용",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240"
+      ]
+    },
+    {
+      "character": "jester",
+      "route": "dietrich",
+      "fame": 6,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "전투 의뢰 3개 연속",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "가장 쉬운 조건",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "seteth",
+      "route": "cai",
+      "fame": 6,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "황혼의 흉적 토벌 의뢰",
+      "deadline": {
+        "chapter": "3장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "{c:theodora}(6/3)와 같지만 {c:cai} 실전·{c:loretta} A 대화",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "data/recruitment-gates.json"
+      ]
+    },
+    {
+      "character": "nydine",
+      "route": "theodora",
+      "fame": 5,
+      "sup": 3,
+      "items": [
+        "{item:철의 도끼} 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": false,
+      "reason": "{c:dante}·{c:lilian}(1·2부 한정 C·B)과 {c:bonaventure}(2부~, {c:theodora} 동석) 대화 상대가 모두 {c:theodora}에 있다. {c:cai} 6/1·{item:청동 도끼} 2보다 조건은 조금 어렵지만 대화 손실이 없다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "nezha",
+      "route": "theodora",
+      "fame": 6,
+      "sup": 2,
+      "items": [
+        "모래 벌레 고기 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": false,
+      "reason": "네 루트 중 가장 쉬움. {c:theodora}와의 C(1부·둘 다 합류)와 {c:dadao} C·B(1부)를 같은 루트에서 본다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "zarcone",
+      "route": "dietrich",
+      "fame": 7,
+      "sup": 3,
+      "items": [],
+      "gold": 10,
+      "prerequisite": "교섭에서 '거절'을 반복해 10G까지 낮춘 뒤 지급",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "대화 상대 {c:gaitz}·{c:simon}·{c:halvin}이 모두 {c:dietrich}에 있어 한 루트에서 세 대화를 다 볼 수 있다({c:theodora}는 {c:halvin}뿐). 세 쌍 모두 3부에서도 열린다. 2026-12-01 사용자 결정: 지원 대화용 영입은 대화 상대가 가장 많이 모이는 루트 한 곳(조건은 {c:theodora} 4/1이 더 쉽다).",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "benditz",
+      "route": "dietrich",
+      "fame": 7,
+      "sup": 2,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "6장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "{c:dietrich} 명성7·지원2. {c:theodora}는 지원1이지만 명성8이라 늦다. 한정 대화({c:ludia}–{c:benditz})는 3부에서도 볼 수 있다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "dadao",
+      "route": "theodora",
+      "fame": 5,
+      "sup": 2,
+      "items": [
+        "{item:코샬루 가아} 2"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "{c:leda}(5/2)와 조건이 같고 먼저 진행. {c:nezha}와 1부 C·B를 함께 본다. {c:esmeralda} C는 {c:dietrich} 전용이라 별도 판단 필요.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "peppe",
+      "route": "cai",
+      "fame": 9,
+      "sup": 1,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:bertrand} 외전 클리어",
+      "deadline": {
+        "chapter": "10장 외전 9/17~9/25",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": false,
+      "reason": "{c:theodora} 7/2가 조금 쉽지만 1·2부 한정 대화 상대({c:ultand}·{c:ninae}·{c:mu}) 중 {c:cai}에 둘({c:ultand}·{c:ninae}), {c:theodora}에는 하나({c:ninae})만 있다. 대화 우선이면 {c:cai}, 조건 우선이면 {c:theodora}.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "diego",
+      "route": "leda",
+      "fame": 8,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:orchel} 외전 '{c:orchel}의 미련' 클리어",
+      "deadline": {
+        "chapter": "11장 외전 10/18~10/27",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": false,
+      "reason": "{c:leda}: 1부 한정 {c:diego}–{c:sha-lan} C는 {c:sha-lan}이 {c:leda}·{c:dietrich}에만 있어 {c:leda}에서 본다. {c:orchel} 외전을 11장에 끝내 12장 장 다시 하기 뒤에도 남는다. {c:theodora}(지원2)에서도 영입해 {c:diego}–{c:seteth} C를 본다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "simon",
+      "route": "dietrich",
+      "fame": 7,
+      "sup": 3,
+      "items": [],
+      "gold": 500,
+      "prerequisite": "500G 지급 후 '뒤' 선택",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": false,
+      "reason": "{c:leda} 6/3이 조금 쉽지만 1부 한정 대화 상대 {c:mikaela}·{c:ursula}·{c:fianna}·{c:talimun}(외전)이 {c:dietrich}에 모여 있다. {c:leda}에는 {c:fianna}만 있다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "kiroc",
+      "route": "leda",
+      "fame": 4,
+      "sup": 1,
+      "items": [
+        "{item:성수} 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "5장~(5/4쯤 등장)",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "{c:dietrich}(4/1·{item:성수}3)와 같고 먼저 진행. 1·2부 한정 {c:esmeralda} C 상대가 {c:leda}에 있다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "yang-jie",
+      "route": "dietrich",
+      "fame": 0,
+      "sup": 0,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "영입 튜토리얼로 자동 합류",
+      "deadline": {
+        "chapter": "4장",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "{c:dietrich} 재육성 때 자동. {c:loretta} C·B(1부 한정)는 {c:dietrich}에 {c:loretta}가 없어 별도 판단.",
+      "sources": [
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957"
+      ]
+    },
+    {
+      "character": "goliath",
+      "route": "dietrich",
+      "fame": 6,
+      "sup": 3,
+      "items": [
+        "{item:거대 고기} 3"
+      ],
+      "gold": 0,
+      "prerequisite": "",
+      "deadline": {
+        "chapter": "4장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "가장 쉬움. {c:jester} A(1·2부 한정)를 {c:dietrich}에서 함께 본다.",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "majide",
+      "route": "theodora",
+      "fame": 8,
+      "sup": 3,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "스카우트 3회: '필요하다'×2 → '진심으로 필요하다'",
+      "deadline": {
+        "chapter": "5장~",
+        "dates": "1부 12장 종료 전"
+      },
+      "role": "수집·육성 안 함",
+      "avoid": true,
+      "reason": "{c:cai}에는 대화 상대가 없다. {c:theodora}에서 {c:nezha}–{c:majide} C를 볼 수 있다({c:orchel}–{c:majide}는 3부만). 2026-12-01 사용자 결정: 지원 대화용 영입은 대화 상대가 가장 많이 모이는 루트 한 곳(조건은 {c:cai} 5/2가 더 쉽다).",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957",
+        "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+        "https://annasnotebook.net/en/mechanics/support-conditions/"
+      ]
+    },
+    {
+      "character": "eshmel",
+      "route": "part3",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "3부 주인공",
+      "deadline": {
+        "chapter": "공통",
+        "dates": ""
+      },
+      "role": "본대",
+      "avoid": false,
+      "reason": "별도 합류: 공통",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "hong-hua",
+      "route": "part3",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "3부 프롤로그 뒤 자동 합류",
+      "deadline": {
+        "chapter": "공통",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: 공통",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "troy",
+      "route": "part3",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "3부 프롤로그 뒤 자동 합류",
+      "deadline": {
+        "chapter": "공통",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: 공통",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "bertrand",
+      "route": "theodora",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "1부 {c:bertrand} 외전 클리어 → 3부 1구간 정식 합류",
+      "deadline": {
+        "chapter": "{c:theodora} 11장 9/17~9/25({c:peppe} 조건과 공유)",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:theodora} 11장 9/17~9/25({c:peppe} 조건과 공유)",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618791"
+      ]
+    },
+    {
+      "character": "talimun",
+      "route": "dietrich",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "1부 {c:talimun} 외전 클리어 → 3부 1구간 정식 합류",
+      "deadline": {
+        "chapter": "{c:dietrich} 9장({c:ursula} 조건과 공유). {c:theodora} 11장도 가능",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:dietrich} 9장({c:ursula} 조건과 공유). {c:theodora} 11장도 가능",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618791"
+      ]
+    },
+    {
+      "character": "anatolia",
+      "route": "leda",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "1부 {c:anatolia} 외전 클리어 → 3부 1구간 정식 합류",
+      "deadline": {
+        "chapter": "{c:leda} 10장 10/5~10/17({c:sha-lan} 조건과 공유)",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:leda} 10장 10/5~10/17({c:sha-lan} 조건과 공유)",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618791"
+      ]
+    },
+    {
+      "character": "orchel",
+      "route": "leda",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "1부 {c:orchel} 외전 클리어 → 3부 1구간 정식 합류",
+      "deadline": {
+        "chapter": "{c:leda} 11장 10/18~10/27({c:diego} 조건과 공유)",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:leda} 11장 10/18~10/27({c:diego} 조건과 공유)",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624240",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618791"
+      ]
+    },
+    {
+      "character": "creek",
+      "route": "leda",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "1부 9장 '죽은 여동생의 장신구' 완료 → 2부 2장에서 격파해 영입 → 3부에서 다시 대화",
+      "deadline": {
+        "chapter": "{c:leda} 또는 {c:dietrich}(한 루트면 충분) · {c:leda} 우선",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:leda} 또는 {c:dietrich}(한 루트면 충분) · {c:leda} 우선",
+      "sources": [
+        "https://www.siliconera.com/can-you-recruit-creek-in-fire-emblem-fortunes-weave/",
+        "https://raiderking.com/fire-emblem-fortunes-weave-how-to-recruit-nathan-and-creek/",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "nathan",
+      "route": "leda",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "2부 3장에서 {c:creek}으로 막타 → 영입 → 3부에서 다시 대화",
+      "deadline": {
+        "chapter": "{c:creek}과 같은 루트",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: {c:creek}과 같은 루트",
+      "sources": [
+        "https://www.siliconera.com/can-you-recruit-creek-in-fire-emblem-fortunes-weave/",
+        "https://raiderking.com/fire-emblem-fortunes-weave-how-to-recruit-nathan-and-creek/",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "aswan",
+      "route": "theodora",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "2부 3장 게스트로 생존 → 3부 5구간 자동 합류",
+      "deadline": {
+        "chapter": "로컬은 {c:theodora} 2부 3장. Game8은 {c:cai}/{c:leda} 루트 필요 가능성 표기 · 미확인",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: 로컬은 {c:theodora} 2부 3장. Game8은 {c:cai}/{c:leda} 루트 필요 가능성 표기 · 미확인",
+      "sources": [
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "tahonia",
+      "route": "theodora",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "{c:aswan}과 같음",
+      "deadline": {
+        "chapter": "{c:aswan}과 같음 · 미확인",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": true,
+      "reason": "별도 합류: {c:aswan}과 같음 · 미확인",
+      "sources": [
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+      ]
+    },
+    {
+      "character": "centurio",
+      "route": "part3",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "3부 2구간 의뢰 '{c:centurio} 구출' 완료 → 다그시온에서 대화",
+      "deadline": {
+        "chapter": "3부 · {c:cai}가 3부에 있어야 할 수 있음({c:cai} 1부+2부 필요)",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": true,
+      "reason": "별도 합류: 3부 · {c:cai}가 3부에 있어야 할 수 있음({c:cai} 1부+2부 필요)",
+      "sources": [
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838",
+        "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough"
+      ]
+    },
+    {
+      "name": "클라프카",
+      "route": "part3",
+      "fame": null,
+      "sup": null,
+      "items": [],
+      "gold": 0,
+      "prerequisite": "3부 5구간 게스트(마하두전)로 생존 → 6구간 자동 합류",
+      "deadline": {
+        "chapter": "3부 · {c:theodora} 루트 관련 가능성(Game8) · 미확인. 로컬 도감에 없음",
+        "dates": ""
+      },
+      "role": "수집",
+      "avoid": false,
+      "reason": "별도 합류: 3부 · {c:theodora} 루트 관련 가능성(Game8) · 미확인. 로컬 도감에 없음",
+      "sources": [
+        "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618791"
+      ]
+    }
+  ],
+  "byRoute": {
+    "theodora": [
+      "theodora",
+      "bonaventure",
+      "tobias",
+      "lysander",
+      "lilian",
+      "sofia",
+      "noctula",
+      "ninae",
+      "dante",
+      "alexandra",
+      "sirocco",
+      "ursula",
+      "loretta",
+      "ludia",
+      "nuzzuo",
+      "nydine",
+      "dadao",
+      "nezha",
+      "ultand",
+      "tialla",
+      "seteth",
+      "diego",
+      "fianna",
+      "halvin",
+      "jasmine",
+      "buccar",
+      "majide"
+    ],
+    "leda": [
+      "leda",
+      "sirocco",
+      "mu",
+      "olympia",
+      "buccar",
+      "guzran",
+      "catania",
+      "fianna",
+      "esmeralda",
+      "sofia",
+      "inyoni",
+      "halvin",
+      "nuzzuo",
+      "alexandra",
+      "kiroc",
+      "sha-lan",
+      "diego",
+      "ultand",
+      "jester",
+      "goliath",
+      "loretta"
+    ],
+    "dietrich": [
+      "dietrich",
+      "fabio",
+      "esmeralda",
+      "mikaela",
+      "yang-jie",
+      "io",
+      "ultand",
+      "fianna",
+      "ursula",
+      "ninae",
+      "dante",
+      "alexandra",
+      "catania",
+      "sofia",
+      "gaitz",
+      "jester",
+      "goliath",
+      "benditz",
+      "peter",
+      "dadao",
+      "lilian",
+      "ludia",
+      "noctula",
+      "halvin",
+      "lysander",
+      "simon",
+      "zarcone",
+      "mu",
+      "nuzzuo"
+    ],
+    "cai": [
+      "cai",
+      "tialla",
+      "peter",
+      "ultand",
+      "guzran",
+      "mikaela",
+      "ninae",
+      "nuzzuo",
+      "seteth",
+      "loretta",
+      "alexandra",
+      "io",
+      "noctula",
+      "goliath",
+      "esmeralda",
+      "mu",
+      "yang-jie",
+      "peppe"
+    ]
+  },
+  "cards": {
+    "date": "2026-11-15",
+    "note": "그 루트 카드가 없던 영입 동료(지원 대화·던전 회복·융합용 사본). scripts/add-recruit-only-cards-20261115.mjs가 만든다.",
+    "list": [
+      {
+        "route": "theodora",
+        "character": "nydine",
+        "chapter": "7장",
+        "pairs": [
+          [
+            "dante",
+            "nydine"
+          ],
+          [
+            "lilian",
+            "nydine"
+          ]
+        ],
+        "pairs3": [
+          [
+            "bonaventure",
+            "nydine"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "dadao",
+        "chapter": "7장",
+        "pairs": [
+          [
+            "buccar",
+            "dadao"
+          ],
+          [
+            "nezha",
+            "dadao"
+          ]
+        ],
+        "pairs3": [
+          [
+            "seteth",
+            "dadao"
+          ],
+          [
+            "dadao",
+            "inyoni"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "nezha",
+        "chapter": "8장",
+        "pairs": [
+          [
+            "ultand",
+            "nezha"
+          ],
+          [
+            "theodora",
+            "nezha"
+          ],
+          [
+            "nezha",
+            "dadao"
+          ],
+          [
+            "nezha",
+            "halvin"
+          ]
+        ],
+        "pairs3": [
+          [
+            "fabio",
+            "nezha"
+          ],
+          [
+            "sha-lan",
+            "nezha"
+          ],
+          [
+            "nezha",
+            "majide"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "ultand",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "ultand",
+            "orchel"
+          ],
+          [
+            "ultand",
+            "nezha"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ultand",
+            "goliath"
+          ],
+          [
+            "ultand",
+            "tobias"
+          ]
+        ],
+        "note": "던전 반복 상시 회복(네 루트)"
+      },
+      {
+        "route": "theodora",
+        "character": "halvin",
+        "chapter": "10장",
+        "pairs": [
+          [
+            "diego",
+            "halvin"
+          ],
+          [
+            "bonaventure",
+            "halvin"
+          ],
+          [
+            "nezha",
+            "halvin"
+          ]
+        ],
+        "pairs3": [
+          [
+            "fabio",
+            "halvin"
+          ],
+          [
+            "halvin",
+            "zarcone"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "buccar",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "ludia",
+            "buccar"
+          ],
+          [
+            "buccar",
+            "dadao"
+          ]
+        ],
+        "pairs3": [
+          [
+            "jester",
+            "buccar"
+          ],
+          [
+            "dietrich",
+            "buccar"
+          ],
+          [
+            "buccar",
+            "olympia"
+          ],
+          [
+            "buccar",
+            "jasmine"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "seteth",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "dante",
+            "seteth"
+          ],
+          [
+            "diego",
+            "seteth"
+          ],
+          [
+            "seteth",
+            "ludia"
+          ]
+        ],
+        "pairs3": [
+          [
+            "dietrich",
+            "seteth"
+          ],
+          [
+            "seteth",
+            "dadao"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "fianna",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "lysander",
+            "fianna"
+          ],
+          [
+            "ludia",
+            "fianna"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "theodora",
+        "character": "jasmine",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "ursula",
+            "jasmine"
+          ]
+        ],
+        "pairs3": [
+          [
+            "buccar",
+            "jasmine"
+          ],
+          [
+            "olympia",
+            "jasmine"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "majide",
+        "chapter": "11장",
+        "pairs": [],
+        "pairs3": [
+          [
+            "nezha",
+            "majide"
+          ],
+          [
+            "orchel",
+            "majide"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "diego",
+        "chapter": "12장",
+        "pairs": [
+          [
+            "diego",
+            "seteth"
+          ],
+          [
+            "diego",
+            "halvin"
+          ]
+        ],
+        "pairs3": [
+          [
+            "esmeralda",
+            "diego"
+          ],
+          [
+            "diego",
+            "ninae"
+          ],
+          [
+            "diego",
+            "theodora"
+          ],
+          [
+            "diego",
+            "lilian"
+          ],
+          [
+            "diego",
+            "io"
+          ],
+          [
+            "diego",
+            "nuzzuo"
+          ]
+        ]
+      },
+      {
+        "route": "theodora",
+        "character": "tialla",
+        "chapter": "12장",
+        "pairs": [
+          [
+            "tialla",
+            "bonaventure"
+          ],
+          [
+            "tialla",
+            "talimun"
+          ],
+          [
+            "tialla",
+            "ludia"
+          ]
+        ],
+        "pairs3": [
+          [
+            "tialla",
+            "theodora"
+          ],
+          [
+            "tialla",
+            "creek"
+          ]
+        ]
+      },
+      {
+        "route": "leda",
+        "character": "kiroc",
+        "chapter": "6장",
+        "pairs": [
+          [
+            "esmeralda",
+            "kiroc"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "leda",
+        "character": "loretta",
+        "chapter": "7장",
+        "pairs": [
+          [
+            "goliath",
+            "loretta"
+          ],
+          [
+            "loretta",
+            "sha-lan"
+          ]
+        ],
+        "pairs3": [],
+        "note": "능력 융합(검·속도 + {class:charioteer} 힘·기술) + {c:cai} {c:loretta}–{c:seteth} A"
+      },
+      {
+        "route": "leda",
+        "character": "jester",
+        "chapter": "10장",
+        "pairs": [
+          [
+            "jester",
+            "goliath"
+          ],
+          [
+            "jester",
+            "leda"
+          ],
+          [
+            "jester",
+            "halvin"
+          ]
+        ],
+        "pairs3": [
+          [
+            "jester",
+            "buccar"
+          ]
+        ]
+      },
+      {
+        "route": "leda",
+        "character": "goliath",
+        "chapter": "10장",
+        "pairs": [
+          [
+            "jester",
+            "goliath"
+          ],
+          [
+            "goliath",
+            "loretta"
+          ],
+          [
+            "goliath",
+            "olympia"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ultand",
+            "goliath"
+          ]
+        ]
+      },
+      {
+        "route": "leda",
+        "character": "ultand",
+        "chapter": "10장",
+        "pairs": [],
+        "pairs3": [
+          [
+            "ultand",
+            "goliath"
+          ],
+          [
+            "ultand",
+            "tobias"
+          ]
+        ],
+        "note": "던전 반복 상시 회복(네 루트)"
+      },
+      {
+        "route": "leda",
+        "character": "diego",
+        "chapter": "12장",
+        "pairs": [
+          [
+            "diego",
+            "sha-lan"
+          ]
+        ],
+        "pairs3": [
+          [
+            "esmeralda",
+            "diego"
+          ],
+          [
+            "diego",
+            "ninae"
+          ],
+          [
+            "diego",
+            "theodora"
+          ],
+          [
+            "diego",
+            "lilian"
+          ],
+          [
+            "diego",
+            "io"
+          ],
+          [
+            "diego",
+            "nuzzuo"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "yang-jie",
+        "chapter": "4장",
+        "pairs": [],
+        "pairs3": [
+          [
+            "anatolia",
+            "yang-jie"
+          ],
+          [
+            "sha-lan",
+            "yang-jie"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "simon",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "mikaela",
+            "simon"
+          ],
+          [
+            "lilian",
+            "simon"
+          ],
+          [
+            "talimun",
+            "simon"
+          ],
+          [
+            "ursula",
+            "simon"
+          ],
+          [
+            "simon",
+            "fianna"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ninae",
+            "simon"
+          ],
+          [
+            "theodora",
+            "simon"
+          ],
+          [
+            "ludia",
+            "simon"
+          ],
+          [
+            "simon",
+            "zarcone"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "zarcone",
+        "chapter": "9장",
+        "pairs": [],
+        "pairs3": [
+          [
+            "gaitz",
+            "zarcone"
+          ],
+          [
+            "simon",
+            "zarcone"
+          ],
+          [
+            "halvin",
+            "zarcone"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "goliath",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "gaitz",
+            "goliath"
+          ],
+          [
+            "goliath",
+            "dante"
+          ],
+          [
+            "goliath",
+            "noctula"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ultand",
+            "goliath"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "benditz",
+        "chapter": "9장",
+        "pairs": [],
+        "pairs3": [
+          [
+            "ludia",
+            "benditz"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "lysander",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "esmeralda",
+            "lysander"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ninae",
+            "lysander"
+          ],
+          [
+            "lysander",
+            "bonaventure"
+          ],
+          [
+            "lysander",
+            "tobias"
+          ],
+          [
+            "lysander",
+            "catania"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "noctula",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "jester",
+            "noctula"
+          ],
+          [
+            "goliath",
+            "noctula"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "dietrich",
+        "character": "mu",
+        "chapter": "10장",
+        "pairs": [
+          [
+            "peter",
+            "mu"
+          ],
+          [
+            "mikaela",
+            "mu"
+          ],
+          [
+            "lilian",
+            "mu"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "dietrich",
+        "character": "peter",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "peter",
+            "jester"
+          ],
+          [
+            "peter",
+            "ursula"
+          ],
+          [
+            "peter",
+            "mu"
+          ],
+          [
+            "peter",
+            "dadao"
+          ],
+          [
+            "peter",
+            "sofia"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "dietrich",
+        "character": "lilian",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "gaitz",
+            "lilian"
+          ],
+          [
+            "lilian",
+            "simon"
+          ],
+          [
+            "lilian",
+            "mu"
+          ]
+        ],
+        "pairs3": [
+          [
+            "diego",
+            "lilian"
+          ],
+          [
+            "lilian",
+            "talimun"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "ludia",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "gaitz",
+            "ludia"
+          ]
+        ],
+        "pairs3": [
+          [
+            "esmeralda",
+            "ludia"
+          ],
+          [
+            "ludia",
+            "simon"
+          ],
+          [
+            "ludia",
+            "benditz"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "halvin",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "dietrich",
+            "halvin"
+          ]
+        ],
+        "pairs3": [
+          [
+            "fabio",
+            "halvin"
+          ],
+          [
+            "halvin",
+            "zarcone"
+          ]
+        ]
+      },
+      {
+        "route": "dietrich",
+        "character": "dadao",
+        "chapter": "12장",
+        "pairs": [
+          [
+            "peter",
+            "dadao"
+          ],
+          [
+            "esmeralda",
+            "dadao"
+          ]
+        ],
+        "pairs3": [
+          [
+            "seteth",
+            "dadao"
+          ],
+          [
+            "dadao",
+            "inyoni"
+          ]
+        ]
+      },
+      {
+        "route": "cai",
+        "character": "yang-jie",
+        "chapter": "6장",
+        "pairs": [
+          [
+            "loretta",
+            "yang-jie"
+          ]
+        ],
+        "pairs3": [
+          [
+            "anatolia",
+            "yang-jie"
+          ],
+          [
+            "sha-lan",
+            "yang-jie"
+          ]
+        ]
+      },
+      {
+        "route": "cai",
+        "character": "esmeralda",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "cai",
+            "esmeralda"
+          ]
+        ],
+        "pairs3": [
+          [
+            "fabio",
+            "esmeralda"
+          ],
+          [
+            "esmeralda",
+            "diego"
+          ],
+          [
+            "esmeralda",
+            "ludia"
+          ]
+        ],
+        "note": "능력 융합(수비/마방)"
+      },
+      {
+        "route": "cai",
+        "character": "goliath",
+        "chapter": "9장",
+        "pairs": [
+          [
+            "cai",
+            "goliath"
+          ]
+        ],
+        "pairs3": [
+          [
+            "ultand",
+            "goliath"
+          ]
+        ]
+      },
+      {
+        "route": "cai",
+        "character": "mu",
+        "chapter": "10장",
+        "pairs": [
+          [
+            "cai",
+            "mu"
+          ],
+          [
+            "mu",
+            "guzran"
+          ],
+          [
+            "mu",
+            "peppe"
+          ]
+        ],
+        "pairs3": []
+      },
+      {
+        "route": "cai",
+        "character": "peppe",
+        "chapter": "11장",
+        "pairs": [
+          [
+            "ultand",
+            "peppe"
+          ],
+          [
+            "ninae",
+            "peppe"
+          ],
+          [
+            "mu",
+            "peppe"
+          ]
+        ],
+        "pairs3": []
+      }
+    ]
+  },
+  "gates": {
+    "reviewed": "2026-11-04",
+    "scope": "로컬 도감62명·네 루트의 모든 추가 조건",
+    "characters": [
+      {
+        "character": "theodora",
+        "routes": {
+          "theodora": {
+            "sup": "0",
+            "fame": "0",
+            "init": "noble"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "bonaventure",
+        "routes": {
+          "theodora": {
+            "sup": "0",
+            "fame": "0",
+            "init": "noble"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "tobias",
+        "routes": {
+          "theodora": {
+            "sup": "0",
+            "fame": "0",
+            "init": "noble"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "lysander",
+        "routes": {
+          "theodora": {
+            "sup": "0",
+            "fame": "0",
+            "init": "ornius-rider"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "7",
+            "init": "ornius-rider"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "6",
+            "init": "ornius-rider"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "ornius-rider"
+          }
+        },
+        "gates": [
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:철의 창} 5개. 제도 무기점에 입하될 때마다 사 모아둘 것."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:철의 창} 5개. 제도 무기점에 입하될 때마다 사 모아둘 것."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:철의 창} 5개. 제도 무기점에 입하될 때마다 사 모아둘 것."
+          }
+        ],
+        "materials": [
+          "iron-lance"
+        ]
+      },
+      {
+        "character": "lilian",
+        "routes": {
+          "theodora": {
+            "sup": "0",
+            "fame": "0",
+            "init": "hunter"
+          },
+          "leda": {
+            "sup": "2",
+            "fame": "7",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "2",
+            "fame": "8",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "8",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "leda",
+            "localCondition": "금전: 5,000골드 지급"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 5,000골드 지급"
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 5,000골드 지급"
+          }
+        ]
+      },
+      {
+        "character": "sofia",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "2",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "7",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "9",
+            "init": "diviner"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "noctula",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "3",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "1",
+            "fame": "6",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "1",
+            "fame": "4",
+            "init": "gladiator"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "zarcone",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "4",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "2",
+            "fame": "5",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 10,000골드 지급. 「거절」을 반복하면 10골드까지 값을 깎을 수 있다. 10골드에서 한 번 더 거절하면 교섭 결렬. 깎아도 능력치 하락 같은 불이익은 없으므로 10골드가 최선."
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 10,000골드 지급. 「거절」을 반복하면 10골드까지 값을 깎을 수 있다. 10골드에서 한 번 더 거절하면 교섭 결렬. 깎아도 능력치 하락 같은 불이익은 없으므로 10골드가 최선."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 10,000골드 지급. 「거절」을 반복하면 10골드까지 값을 깎을 수 있다. 10골드에서 한 번 더 거절하면 교섭 결렬. 깎아도 능력치 하락 같은 불이익은 없으므로 10골드가 최선."
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 10,000골드 지급. 「거절」을 반복하면 10골드까지 값을 깎을 수 있다. 10골드에서 한 번 더 거절하면 교섭 결렬. 깎아도 능력치 하락 같은 불이익은 없으므로 10골드가 최선."
+          }
+        ]
+      },
+      {
+        "character": "sirocco",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "5",
+            "init": "commoner"
+          },
+          "leda": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: 「시인의 비석 사본」 1개. 권장 Lv 33. 기한 있음. 명성5·지원1을 채워 본인에게 스카우트→의뢰 수락·진행 중 확인 후에만 입수. 야시로 요새 탐색→이아페토스 대동굴의 다른 출구→아트라 산맥에서 탐색하고 귀환 보고한다. 수주 전 선채집 불가. 솔리다스 주 권장 레벨이 33으로 높다. 지정 기일까지 넘기지 못하면 이 회차에서는 영입 불가."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: 「시인의 비석 사본」 1개. 권장 Lv 33. 기한 있음. 명성9·지원3을 채워 본인에게 스카우트→의뢰 수락·진행 중 확인 후에만 입수. 야시로 요새 탐색→이아페토스 대동굴의 다른 출구→아트라 산맥에서 탐색하고 귀환 보고한다. 수주 전 선채집 불가. 솔리다스 주 권장 레벨이 33으로 높다. 지정 기일까지 넘기지 못하면 이 회차에서는 영입 불가."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: 「시인의 비석 사본」 1개. 목적지 전력 확인. 기한 있음. 명성9·지원3을 채워 본인에게 스카우트→의뢰 수락 후에만 입수. {c:cai}는 5장 3/15부터 의뢰를 받고 금단의 숲(Masked Woods)의 다른 출구→Secret Altar에서 탐색한다. 아트라 산맥은 다른 루트의 목적지다. 수주 전 사본은 입수할 수 없다. 현재 의뢰 목록의 기한 안에 탐색·납품·보고해야 한다."
+          }
+        ],
+        "materials": [
+          "poet-copy"
+        ]
+      },
+      {
+        "character": "dadao",
+        "routes": {
+          "theodora": {
+            "sup": "2",
+            "fame": "5",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "2",
+            "fame": "5",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "10",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:코샬루 가아} 2마리. 제도 바로 남쪽 「코샬루 호수」 탐색. 출현 어종이 랜덤이라 여러 번 반복해야 할 수 있다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:코샬루 가아} 2마리. 제도 바로 남쪽 「코샬루 호수」 탐색. 출현 어종이 랜덤이라 여러 번 반복해야 할 수 있다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:코샬루 가아} 2마리. 제도 바로 남쪽 「코샬루 호수」 탐색. 출현 어종이 랜덤이라 여러 번 반복해야 할 수 있다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:코샬루 가아} 2마리. 제도 바로 남쪽 「코샬루 호수」 탐색. 출현 어종이 랜덤이라 여러 번 반복해야 할 수 있다."
+          }
+        ],
+        "materials": [
+          "kosharuga"
+        ]
+      },
+      {
+        "character": "nydine",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "5",
+            "init": "ornius-rider"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "ornius-rider"
+          },
+          "dietrich": {
+            "sup": "2",
+            "fame": "5",
+            "init": "ornius-rider"
+          },
+          "cai": {
+            "sup": "1",
+            "fame": "6",
+            "init": "ornius-rider"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:철의 도끼} 3개. 제도 다그시온 무기점에서 구매.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:철의 도끼} 3개. 제도 다그시온 무기점에서 구매.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:청동 도끼} 2개. 제도 다그시온 무기점에서 구매."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:청동 도끼} 2개. 제도 다그시온 무기점에서 구매."
+          }
+        ],
+        "materials": [
+          "bronze-axe",
+          "iron-axe"
+        ]
+      },
+      {
+        "character": "loretta",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "5",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "5",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:철의 검} 3개. 스토리를 진행하면 다그시온 무기점에서 3개까지 구매 가능."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:철의 검} 3개. 스토리를 진행하면 다그시온 무기점에서 3개까지 구매 가능."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:철의 검} 3개. 스토리를 진행하면 다그시온 무기점에서 3개까지 구매 가능."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:철의 검} 3개. 스토리를 진행하면 다그시온 무기점에서 3개까지 구매 가능."
+          }
+        ],
+        "materials": [
+          "iron-sword"
+        ]
+      },
+      {
+        "character": "nezha",
+        "routes": {
+          "theodora": {
+            "sup": "2",
+            "fame": "6",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "10",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "6",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: 모래 벌레 고기 3개. 벌레계 적 드롭으로도 나오지만, 남쪽 「비오의 제단」 탐색의 {item:고급 고기 상자}가 확률이 높다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: 모래 벌레 고기 3개. 벌레계 적 드롭으로도 나오지만, 남쪽 「비오의 제단」 탐색의 {item:고급 고기 상자}가 확률이 높다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: 모래 벌레 고기 3개. 벌레계 적 드롭으로도 나오지만, 남쪽 「비오의 제단」 탐색의 {item:고급 고기 상자}가 확률이 높다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: 모래 벌레 고기 3개. 벌레계 적 드롭으로도 나오지만, 남쪽 「비오의 제단」 탐색의 {item:고급 고기 상자}가 확률이 높다."
+          }
+        ],
+        "materials": [
+          "sandworm-meat"
+        ]
+      },
+      {
+        "character": "dante",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "6",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "2",
+            "fame": "8",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 8,000골드 지급"
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 8,000골드 지급"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 8,000골드 지급"
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 8,000골드 지급"
+          }
+        ]
+      },
+      {
+        "character": "ninae",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "soldier"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:반짝반짝어} 1마리. 월드맵 남쪽 「브론테스 호수」 탐색. 레어도가 높아 여러 번 탐색이 필요하다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:반짝반짝어} 1마리. 월드맵 남쪽 「브론테스 호수」 탐색. 레어도가 높아 여러 번 탐색이 필요하다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:반짝반짝어} 1마리. 월드맵 남쪽 「브론테스 호수」 탐색. 레어도가 높아 여러 번 탐색이 필요하다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:반짝반짝어} 1마리. 월드맵 남쪽 「브론테스 호수」 탐색. 레어도가 높아 여러 번 탐색이 필요하다."
+          }
+        ],
+        "materials": [
+          "paradise-fish"
+        ]
+      },
+      {
+        "character": "seteth",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "전투: 오거스 산길에서 「황혼의 흉적」 토벌. 권장 Lv 35. 기한 있음. 월드맵 남서 바시테아 주. 왕도 브레스턴 시장에서 「바시테아 지도」(100골드)를 사야 길이 열린다. {c:cai}론역을 해방했다면 승합마차로 근처까지 이동 가능. 가는 길이 처음엔 막혀 있다. 지정 기일까지 넘기면 이 회차에서는 영입 불가. 적은 전원 검 계열."
+          },
+          {
+            "route": "leda",
+            "localCondition": "전투: 오거스 산길에서 「황혼의 흉적」 토벌. 권장 Lv 35. 기한 있음. 월드맵 남서 바시테아 주. 왕도 브레스턴 시장에서 「바시테아 지도」(100골드)를 사야 길이 열린다. {c:cai}론역을 해방했다면 승합마차로 근처까지 이동 가능. 가는 길이 처음엔 막혀 있다. 지정 기일까지 넘기면 이 회차에서는 영입 불가. 적은 전원 검 계열."
+          },
+          {
+            "route": "cai",
+            "localCondition": "전투: 오거스 산길에서 「황혼의 흉적」 토벌. 권장 Lv 35. 기한 있음. 월드맵 남서 바시테아 주. 왕도 브레스턴 시장에서 「바시테아 지도」(100골드)를 사야 길이 열린다. {c:cai}론역을 해방했다면 승합마차로 근처까지 이동 가능. 가는 길이 처음엔 막혀 있다. 지정 기일까지 넘기면 이 회차에서는 영입 불가. 적은 전원 검 계열."
+          }
+        ]
+      },
+      {
+        "character": "ultand",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "6",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "5",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "0",
+            "fame": "0",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: 「{item:선물 상자}」 1개. 제도 북서 방향 「콜로이오스 요새」에서 습득."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: 「{item:선물 상자}」 1개. 제도 북서 방향 「콜로이오스 요새」에서 습득."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: 「{item:선물 상자}」 1개. 제도 북서 방향 「콜로이오스 요새」에서 습득."
+          }
+        ],
+        "materials": [
+          "gift-box"
+        ]
+      },
+      {
+        "character": "peppe",
+        "routes": {
+          "theodora": {
+            "sup": "2",
+            "fame": "7",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "1",
+            "fame": "9",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "외전 선행: {c:bertrand} 외전 클리어. 기한 있음: 기간을 놓치면 외전 자체가 사라져 영입도 불가능해진다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "외전 선행: {c:bertrand} 외전 클리어. 기한 있음: 기간을 놓치면 외전 자체가 사라져 영입도 불가능해진다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "외전 선행: {c:bertrand} 외전 클리어. 기한 있음: 기간을 놓치면 외전 자체가 사라져 영입도 불가능해진다."
+          }
+        ]
+      },
+      {
+        "character": "ludia",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "퀘스트: 서브 퀘스트 「{c:ludia}의 부탁」 클리어. 다그시온 남동 「칼리아네이라 항구」에서 어부의 이야기를 듣고 {c:ludia}에게 보고. 동아말테아역 → 페로니아역으로 이동 가능."
+          },
+          {
+            "route": "leda",
+            "localCondition": "퀘스트: 서브 퀘스트 「{c:ludia}의 부탁」 클리어. 다그시온 남동 「칼리아네이라 항구」에서 어부의 이야기를 듣고 {c:ludia}에게 보고. 동아말테아역 → 페로니아역으로 이동 가능."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "퀘스트: 서브 퀘스트 「{c:ludia}의 부탁」 클리어. 다그시온 남동 「칼리아네이라 항구」에서 어부의 이야기를 듣고 {c:ludia}에게 보고. 동아말테아역 → 페로니아역으로 이동 가능."
+          },
+          {
+            "route": "cai",
+            "localCondition": "퀘스트: 서브 퀘스트 「{c:ludia}의 부탁」 클리어. 다그시온 남동 「칼리아네이라 항구」에서 어부의 이야기를 듣고 {c:ludia}에게 보고. 동아말테아역 → 페로니아역으로 이동 가능."
+          }
+        ]
+      },
+      {
+        "character": "simon",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "6",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "7",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 500골드 지급 + 이어지는 선택지에서 「뒤(裏)」 선택. 「앞(表)」을 골라도 재도전할 수 있지만, 재도전마다 500골드가 다시 든다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 500골드 지급 + 이어지는 선택지에서 「뒤(裏)」 선택. 「앞(表)」을 골라도 재도전할 수 있지만, 재도전마다 500골드가 다시 든다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 500골드 지급 + 이어지는 선택지에서 「뒤(裏)」 선택. 「앞(表)」을 골라도 재도전할 수 있지만, 재도전마다 500골드가 다시 든다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 500골드 지급 + 이어지는 선택지에서 「뒤(裏)」 선택. 「앞(表)」을 골라도 재도전할 수 있지만, 재도전마다 500골드가 다시 든다."
+          }
+        ]
+      },
+      {
+        "character": "catania",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "7",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "1",
+            "fame": "2",
+            "init": "soldier"
+          },
+          "dietrich": {
+            "sup": "1",
+            "fame": "8",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "soldier"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "peter",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "7",
+            "init": "commoner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "commoner"
+          },
+          "cai": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: 「{item:환상의 긴지}」 1개. 맵 동쪽 「우르카역」 근처 탐색 포인트."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: 「{item:환상의 긴지}」 1개. 맵 동쪽 「우르카역」 근처 탐색 포인트."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: 「{item:환상의 긴지}」 1개. 맵 동쪽 「우르카역」 근처 탐색 포인트."
+          }
+        ],
+        "materials": [
+          "fabled-ginji"
+        ]
+      },
+      {
+        "character": "halvin",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "7",
+            "init": "hunter"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "7",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "5",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:대추야자}(데이츠) 10개. {c:cai}편 — 8장 서브 퀘스트 「털북숭이 거대한 짐승」 보상 → 재배. 그 외 루트 — 사막 「탈보스 남도」 야채 탐색 포인트. {c:cai}편에는 {item:대추야자}가 나오는 탐색 포인트가 없다. 서브 퀘스트 보상으로 1개를 받아 재배로 10개까지 늘리는 것이 유일한 방법."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:대추야자}(데이츠) 10개. {c:cai}편 — 8장 서브 퀘스트 「털북숭이 거대한 짐승」 보상 → 재배. 그 외 루트 — 사막 「탈보스 남도」 야채 탐색 포인트. {c:cai}편에는 {item:대추야자}가 나오는 탐색 포인트가 없다. 서브 퀘스트 보상으로 1개를 받아 재배로 10개까지 늘리는 것이 유일한 방법."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:대추야자}(데이츠) 10개. {c:cai}편 — 8장 서브 퀘스트 「털북숭이 거대한 짐승」 보상 → 재배. 그 외 루트 — 사막 「탈보스 남도」 야채 탐색 포인트. {c:cai}편에는 {item:대추야자}가 나오는 탐색 포인트가 없다. 서브 퀘스트 보상으로 1개를 받아 재배로 10개까지 늘리는 것이 유일한 방법."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:대추야자}(데이츠) 10개. {c:cai}편 — 8장 서브 퀘스트 「털북숭이 거대한 짐승」 보상 → 재배. 그 외 루트 — 사막 「탈보스 남도」 야채 탐색 포인트. {c:cai}편에는 {item:대추야자}가 나오는 탐색 포인트가 없다. 서브 퀘스트 보상으로 1개를 받아 재배로 10개까지 늘리는 것이 유일한 방법."
+          }
+        ],
+        "materials": [
+          "dates"
+        ]
+      },
+      {
+        "character": "diego",
+        "routes": {
+          "theodora": {
+            "sup": "2",
+            "fame": "8",
+            "init": "hunter"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "외전 선행: {c:orchel} 외전 「{c:orchel}의 미련」 클리어. 기한 있음: {c:cai}편은 10/18~10/20에 수락하고 10/21까지 끝낸다(한국어 도감·GameWith)."
+          },
+          {
+            "route": "leda",
+            "localCondition": "외전 선행: {c:orchel} 외전 「{c:orchel}의 미련」 클리어. 기한 있음: {c:cai}편은 10/18~10/20에 수락하고 10/21까지 끝낸다(한국어 도감·GameWith)."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "외전 선행: {c:orchel} 외전 「{c:orchel}의 미련」 클리어. 기한 있음: {c:cai}편은 10/18~10/20에 수락하고 10/21까지 끝낸다(한국어 도감·GameWith)."
+          },
+          {
+            "route": "cai",
+            "localCondition": "외전 선행: {c:orchel} 외전 「{c:orchel}의 미련」 클리어. 기한 있음: {c:cai}편은 10/18~10/20에 수락하고 10/21까지 끝낸다(한국어 도감·GameWith)."
+          }
+        ]
+      },
+      {
+        "character": "guzran",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "1",
+            "fame": "3",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "1",
+            "fame": "2",
+            "init": "gladiator"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "mikaela",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "6",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "0",
+            "fame": "0",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "5",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 3,000골드 지급. 아이템이나 별도 절차는 필요 없고 골드만 있으면 된다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 3,000골드 지급. 아이템이나 별도 절차는 필요 없고 골드만 있으면 된다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 3,000골드 지급. 아이템이나 별도 절차는 필요 없고 골드만 있으면 된다."
+          }
+        ]
+      },
+      {
+        "character": "buccar",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "8",
+            "init": "commoner"
+          },
+          "leda": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "외전 선행: {c:leda} 외전 클리어 ({c:leda}편 외 루트에서만 필요). 기한 있음. {c:leda}편에서는 처음부터 초기 캐릭터로 합류하므로 외전이 필요 없다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "외전 선행: {c:leda} 외전 클리어 ({c:leda}편 외 루트에서만 필요). 기한 있음. {c:leda}편에서는 처음부터 초기 캐릭터로 합류하므로 외전이 필요 없다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "외전 선행: {c:leda} 외전 클리어 ({c:leda}편 외 루트에서만 필요). 기한 있음. {c:leda}편에서는 처음부터 초기 캐릭터로 합류하므로 외전이 필요 없다."
+          }
+        ]
+      },
+      {
+        "character": "goliath",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "soldier"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "7",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:거대 고기} 3개. 남서 「비오의 제단」 탐색으로 얻는 {item:고급 고기 상자}에서 랜덤 입수. 해도 알렉토의 반달 상회에서 연옥초 10개와 교환(재고 2개)도 가능."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:거대 고기} 3개. 남서 「비오의 제단」 탐색으로 얻는 {item:고급 고기 상자}에서 랜덤 입수. 해도 알렉토의 반달 상회에서 연옥초 10개와 교환(재고 2개)도 가능."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:거대 고기} 3개. 남서 「비오의 제단」 탐색으로 얻는 {item:고급 고기 상자}에서 랜덤 입수. 해도 알렉토의 반달 상회에서 연옥초 10개와 교환(재고 2개)도 가능."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:거대 고기} 3개. 남서 「비오의 제단」 탐색으로 얻는 {item:고급 고기 상자}에서 랜덤 입수. 해도 알렉토의 반달 상회에서 연옥초 10개와 교환(재고 2개)도 가능."
+          }
+        ],
+        "materials": [
+          "giant-meat"
+        ]
+      },
+      {
+        "character": "mu",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          },
+          "leda": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "7",
+            "init": "commoner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:글루마오사} 3개. 탐색 — 거인의 언덕 / 돌아오지 않는 숲 / 뒷산길 / 오거스 산길. 구매 — 메실리나 행상인, 1개 4,000골드. 행상인은 월드맵 녹색 아이콘 칸에 있고 시점에 따라 위치가 바뀐다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:글루마오사} 3개. 탐색 — 거인의 언덕 / 돌아오지 않는 숲 / 뒷산길 / 오거스 산길. 구매 — 메실리나 행상인, 1개 4,000골드. 행상인은 월드맵 녹색 아이콘 칸에 있고 시점에 따라 위치가 바뀐다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:글루마오사} 3개. 탐색 — 거인의 언덕 / 돌아오지 않는 숲 / 뒷산길 / 오거스 산길. 구매 — 메실리나 행상인, 1개 4,000골드. 행상인은 월드맵 녹색 아이콘 칸에 있고 시점에 따라 위치가 바뀐다."
+          }
+        ],
+        "materials": [
+          "glirmosa"
+        ]
+      },
+      {
+        "character": "yang-jie",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "1",
+            "fame": "2",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "3",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "선택지: 질문 3개에 「치즈」 → 「보름달이 뜬 밤」 순으로 답하고, 셋째는 아무 답이나 통과한다(GameWith)"
+          },
+          {
+            "route": "leda",
+            "localCondition": "선택지: 질문 3개에 「치즈」 → 「보름달이 뜬 밤」 순으로 답하고, 셋째는 아무 답이나 통과한다(GameWith)"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "조건 없음: 영입 튜토리얼에서 자동 합류한다(Game8은 4장·지원1·명성2만 표기).",
+            "corrected": "20261112"
+          },
+          {
+            "route": "cai",
+            "localCondition": "선택지: 질문 3개에 「치즈」 → 「보름달이 뜬 밤」 순으로 답하고, 셋째는 아무 답이나 통과한다(GameWith)"
+          }
+        ]
+      },
+      {
+        "character": "esmeralda",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "6",
+            "init": "soldier"
+          },
+          "dietrich": {
+            "sup": "0",
+            "fame": "0",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "7",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "전투: 다마센곶에서 해수 무리 토벌. 다그시온 북쪽. 동아말테아역 → 에오히드역 이동으로 왕복 약 10턴. 해수는 Lv28로 필드 적 중에서도 높은 편이라 부대를 미리 강화해 둘 것."
+          },
+          {
+            "route": "leda",
+            "localCondition": "전투: 다마센곶에서 해수 무리 토벌. 다그시온 북쪽. 동아말테아역 → 에오히드역 이동으로 왕복 약 10턴. 해수는 Lv28로 필드 적 중에서도 높은 편이라 부대를 미리 강화해 둘 것."
+          },
+          {
+            "route": "cai",
+            "localCondition": "전투: 다마센곶에서 해수 무리 토벌. 다그시온 북쪽. 동아말테아역 → 에오히드역 이동으로 왕복 약 10턴. 해수는 Lv28로 필드 적 중에서도 높은 편이라 부대를 미리 강화해 둘 것."
+          }
+        ]
+      },
+      {
+        "character": "olympia",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "0",
+            "fame": "0",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "6",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: 「{item:비작의 물방울}」 1개. 다그시온 남동 「새벽 평원」 탐색. 동아말테아역 → 페로니아역 이동으로 왕복 약 5턴."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: 「{item:비작의 물방울}」 1개. 다그시온 남동 「새벽 평원」 탐색. 동아말테아역 → 페로니아역 이동으로 왕복 약 5턴."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: 「{item:비작의 물방울}」 1개. 다그시온 남동 「새벽 평원」 탐색. 동아말테아역 → 페로니아역 이동으로 왕복 약 5턴."
+          }
+        ],
+        "materials": [
+          "scarlet-drops",
+          "aurum-rose",
+          "azure-heart"
+        ]
+      },
+      {
+        "character": "ursula",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "7",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "선택지: 질문 3개에 모두 「예」를 선택. 외전 선행: {c:talimun} 외전 「사라진 마차의 비밀」 클리어. 기한 있음"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "선택지: 질문 3개에 모두 「예」를 선택. 외전 선행: {c:talimun} 외전 「사라진 마차의 비밀」 클리어. 기한 있음"
+          },
+          {
+            "route": "cai",
+            "localCondition": "선택지: 질문 3개에 모두 「예」를 선택. 외전 선행: {c:talimun} 외전 「사라진 마차의 비밀」 클리어. 기한 있음"
+          }
+        ]
+      },
+      {
+        "character": "jester",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "6",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "퀘스트: 전투 퀘스트 3회 클리어. 하나를 클리어해 보고하면 다음 퀘스트가 열리는 순차 구조."
+          },
+          {
+            "route": "leda",
+            "localCondition": "퀘스트: 전투 퀘스트 3회 클리어. 하나를 클리어해 보고하면 다음 퀘스트가 열리는 순차 구조."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "퀘스트: 전투 퀘스트 3회 클리어. 하나를 클리어해 보고하면 다음 퀘스트가 열리는 순차 구조."
+          },
+          {
+            "route": "cai",
+            "localCondition": "퀘스트: 전투 퀘스트 3회 클리어. 하나를 클리어해 보고하면 다음 퀘스트가 열리는 순차 구조."
+          }
+        ]
+      },
+      {
+        "character": "fianna",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "9",
+            "init": "diviner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "5",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "7",
+            "init": "diviner"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 3,000골드 지급"
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 3,000골드 지급"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 3,000골드 지급"
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 3,000골드 지급"
+          }
+        ]
+      },
+      {
+        "character": "io",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "10",
+            "init": "light-cavalry"
+          },
+          "leda": {
+            "sup": "1",
+            "fame": "6",
+            "init": "light-cavalry"
+          },
+          "dietrich": {
+            "sup": "2",
+            "fame": "3",
+            "init": "light-cavalry"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "10",
+            "init": "light-cavalry"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 기본 4,000골드 지급. 교섭 감액은 실제 화면에서 확인한다.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 1,500골드 지급. 지원·명성 조건을 채운 상태로 말을 걸면 그 자리에서 금액을 요구한다.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 800골드 지급. 지원·명성 조건을 채운 상태로 말을 걸면 그 자리에서 금액을 요구한다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 4,000골드 지급. 지원·명성 조건을 채운 상태로 말을 걸면 그 자리에서 금액을 요구한다.",
+            "corrected": "20261112"
+          }
+        ]
+      },
+      {
+        "character": "tialla",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "10",
+            "init": "commoner"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          },
+          "cai": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 3,000골드 지급. 값을 깎을 수 없다. 외전 선행: {c:cai} 외전 클리어 ({c:cai}편 외 루트에서만 필요). 기한 있음. {c:cai}편에서는 1장 「도적과의 전투」에서 자동 합류한다."
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 3,000골드 지급. 값을 깎을 수 없다. 외전 선행: {c:cai} 외전 클리어 ({c:cai}편 외 루트에서만 필요). 기한 있음. {c:cai}편에서는 1장 「도적과의 전투」에서 자동 합류한다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 3,000골드 지급. 값을 깎을 수 없다. 외전 선행: {c:cai} 외전 클리어 ({c:cai}편 외 루트에서만 필요). 기한 있음. {c:cai}편에서는 1장 「도적과의 전투」에서 자동 합류한다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "외전 선행: {c:cai} 외전 클리어 ({c:cai}편 외 루트에서만 필요). 기한 있음. {c:cai}편에서는 1장 「도적과의 전투」에서 자동 합류한다."
+          }
+        ]
+      },
+      {
+        "character": "majide",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "9",
+            "init": "gladiator"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "gladiator"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "5",
+            "init": "gladiator"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "선택지: 스카우트로 3번 말을 걸어 1·2회는 「필요하다」, 3회는 「진심으로 필요하다」 선택. 1·2회차는 스카우트 실패로 표시되지만 정상 진행이다. 포기하지 않고 3회차까지 말을 걸 것."
+          },
+          {
+            "route": "leda",
+            "localCondition": "선택지: 스카우트로 3번 말을 걸어 1·2회는 「필요하다」, 3회는 「진심으로 필요하다」 선택. 1·2회차는 스카우트 실패로 표시되지만 정상 진행이다. 포기하지 않고 3회차까지 말을 걸 것."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "선택지: 스카우트로 3번 말을 걸어 1·2회는 「필요하다」, 3회는 「진심으로 필요하다」 선택. 1·2회차는 스카우트 실패로 표시되지만 정상 진행이다. 포기하지 않고 3회차까지 말을 걸 것."
+          },
+          {
+            "route": "cai",
+            "localCondition": "선택지: 스카우트로 3번 말을 걸어 1·2회는 「필요하다」, 3회는 「진심으로 필요하다」 선택. 1·2회차는 스카우트 실패로 표시되지만 정상 진행이다. 포기하지 않고 3회차까지 말을 걸 것."
+          }
+        ]
+      },
+      {
+        "character": "benditz",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "8",
+            "init": "charioteer"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "7",
+            "init": "charioteer"
+          },
+          "dietrich": {
+            "sup": "2",
+            "fame": "7",
+            "init": "charioteer"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "9",
+            "init": "charioteer"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "kiroc",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "10",
+            "init": "hunter"
+          },
+          "leda": {
+            "sup": "1",
+            "fame": "4",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "1",
+            "fame": "4",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:성수} 8개. 제도 다그시온 도구점에서 구매.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:성수} 3개. 제도 다그시온 도구점에서 구매."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:성수} 3개. 제도 다그시온 도구점에서 구매."
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:성수} 8개. 제도 다그시온 도구점에서 구매.",
+            "corrected": "20261112"
+          }
+        ],
+        "materials": [
+          "holy-water"
+        ]
+      },
+      {
+        "character": "jasmine",
+        "routes": {
+          "theodora": {
+            "sup": "3",
+            "fame": "8",
+            "init": "soldier"
+          },
+          "leda": {
+            "sup": "2",
+            "fame": "4",
+            "init": "soldier"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "9",
+            "init": "soldier"
+          },
+          "cai": {
+            "sup": "1",
+            "fame": "8",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 5,000골드 지급. 퀘스트·서브 퀘스트로 미리 자금을 모아둘 것.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 500골드 지급. 퀘스트·서브 퀘스트로 미리 자금을 모아둘 것.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 5,000골드 지급. 퀘스트·서브 퀘스트로 미리 자금을 모아둘 것.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 2,000골드 지급. 퀘스트·서브 퀘스트로 미리 자금을 모아둘 것."
+          }
+        ]
+      },
+      {
+        "character": "alexandra",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "6",
+            "init": "wing-soldier"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "10",
+            "init": "wing-soldier"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "wing-soldier"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "7",
+            "init": "wing-soldier"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "nuzzuo",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "6",
+            "init": "hunter"
+          },
+          "leda": {
+            "sup": "3",
+            "fame": "9",
+            "init": "hunter"
+          },
+          "dietrich": {
+            "sup": "1",
+            "fame": "9",
+            "init": "hunter"
+          },
+          "cai": {
+            "sup": "2",
+            "fame": "6",
+            "init": "hunter"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "아이템: {item:철의 활} 3개. 제도 다그시온 무기점·행상인에게서 구매."
+          },
+          {
+            "route": "leda",
+            "localCondition": "아이템: {item:철의 활} 3개. 제도 다그시온 무기점·행상인에게서 구매."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "아이템: {item:철의 활} 2개. 제도 다그시온 무기점·행상인에게서 구매.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "cai",
+            "localCondition": "아이템: {item:철의 활} 3개. 제도 다그시온 무기점·행상인에게서 구매."
+          }
+        ],
+        "materials": [
+          "iron-bow"
+        ]
+      },
+      {
+        "character": "inyoni",
+        "routes": {
+          "theodora": {
+            "sup": "1",
+            "fame": "9",
+            "init": "archer"
+          },
+          "leda": {
+            "sup": "1",
+            "fame": "7",
+            "init": "archer"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "8",
+            "init": "archer"
+          },
+          "cai": {
+            "sup": "3",
+            "fame": "8",
+            "init": "archer"
+          }
+        },
+        "gates": [
+          {
+            "route": "theodora",
+            "localCondition": "금전: 4,000골드 지급. 값을 깎을 수 없다.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "leda",
+            "localCondition": "금전: 3,000골드 지급. 값을 깎을 수 없다.",
+            "corrected": "20261112"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "금전: 6,000골드 지급. 값을 깎을 수 없다."
+          },
+          {
+            "route": "cai",
+            "localCondition": "금전: 6,000골드 지급. 값을 깎을 수 없다."
+          }
+        ]
+      },
+      {
+        "character": "leda",
+        "routes": {
+          "leda": {
+            "sup": "0",
+            "fame": "0",
+            "init": "hunter"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "fabio",
+        "routes": {
+          "leda": {
+            "sup": "3",
+            "fame": "9",
+            "init": "commoner"
+          },
+          "dietrich": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          }
+        },
+        "gates": [
+          {
+            "route": "leda",
+            "localCondition": "외전 선행: {c:dietrich} 외전 클리어 + {c:leda}편 11/4 이후. 기한 있음. 스카우트 가능한 루트는 {c:leda}편뿐이고, 11/4 전에는 {c:dietrich} 진영이 탈락하지 않아 다른 조건을 다 채워도 목록에 뜨지 않는다. 아이템: 교섭에서 보여줄 아이템 1개 — 「{item:재계의 검}」 추천. {c:leda} 8장 예선전 시작 위치 근처 금색 반짝임을 직접 회수해 얻는다. 스카우트가 열리는 시점이면 대개 소지 중이다."
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "외전 선행: {c:dietrich} 외전 클리어 + {c:leda}편 11/4 이후. 기한 있음. 스카우트 가능한 루트는 {c:leda}편뿐이고, 11/4 전에는 {c:dietrich} 진영이 탈락하지 않아 다른 조건을 다 채워도 목록에 뜨지 않는다."
+          }
+        ],
+        "materials": [
+          "fabio-proof"
+        ]
+      },
+      {
+        "character": "sha-lan",
+        "routes": {
+          "leda": {
+            "sup": "3",
+            "fame": "8",
+            "init": "diviner"
+          },
+          "dietrich": {
+            "sup": "3",
+            "fame": "10",
+            "init": "diviner"
+          }
+        },
+        "gates": [
+          {
+            "route": "leda",
+            "localCondition": "선택지: 질문 3개에 「사라미스 왕국」 → 「다 미나」 → 「좌초된 대형선」 순으로 답한다. 외전 선행: {c:anatolia} 외전 클리어. 기한 있음"
+          },
+          {
+            "route": "dietrich",
+            "localCondition": "선택지: 질문 3개에 「사라미스 왕국」 → 「다 미나」 → 「좌초된 대형선」 순으로 답한다. 외전 선행: {c:anatolia} 외전 클리어. 기한 있음"
+          }
+        ]
+      },
+      {
+        "character": "dietrich",
+        "routes": {
+          "dietrich": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "gaitz",
+        "routes": {
+          "dietrich": {
+            "sup": "3",
+            "fame": "10",
+            "init": "soldier"
+          }
+        },
+        "gates": [
+          {
+            "route": "dietrich",
+            "localCondition": "외전 선행: {c:bertrand} 외전 클리어 + 12장 진입. 기한 있음: {c:dietrich}편의 {c:bertrand} 외전은 9월 17일 단 하루만 발생한다. 외전을 깨도 12장에 들어가기 전에는 스카우트 목록에 뜨지 않는다."
+          }
+        ]
+      },
+      {
+        "character": "eshmel",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "hong-hua",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "troy",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "cai",
+        "routes": {
+          "cai": {
+            "sup": "0",
+            "fame": "0",
+            "init": "commoner"
+          }
+        },
+        "gates": []
+      },
+      {
+        "character": "bertrand",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "anatolia",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "orchel",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "talimun",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "centurio",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "creek",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "nathan",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "aswan",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "character": "tahonia",
+        "routes": {},
+        "gates": []
+      },
+      {
+        "name": "클라프카",
+        "routes": {},
+        "gates": [],
+        "join": "3부 5구간 게스트로 생존 → 6구간 자동 합류(Game8·RPG Site) · {c:theodora} 2부 완료 필요(altema·한국어 도감) · 로컬 도감에 없음",
+        "sources": [
+          "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+        ]
+      }
+    ],
+    "materials": {
+      "paradise-fish": {
+        "name": "{item:반짝반짝어}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "GameWith · 일반 어종과 사용처",
+            "url": "https://gamewith.jp/fefw/577827"
+          }
+        ]
+      },
+      "poet-copy": {
+        "name": "{item:시인의 비문 사본}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith 시로코의 의뢰 · 수주 조건과 입수 순서",
+            "url": "https://gamewith.jp/fefw/577860"
+          },
+          {
+            "title": "GameWith 비문 사본 · 수주 전 입수 불가·루트별 위치",
+            "url": "https://gamewith.jp/fefw/577823"
+          },
+          {
+            "title": "Anna’s Notebook · 영어 영입 순서",
+            "url": "https://annasnotebook.net/en/recruit/by-route/"
+          }
+        ]
+      },
+      "holy-water": {
+        "name": "{item:성수}",
+        "kind": "ordinary",
+        "sources": []
+      },
+      "iron-bow": {
+        "name": "{item:철의 활}",
+        "kind": "ordinary",
+        "sources": []
+      },
+      "kosharuga": {
+        "name": "{item:코샬루 가아}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "GameWith · 일반 어종과 사용처",
+            "url": "https://gamewith.jp/fefw/577822"
+          }
+        ]
+      },
+      "bronze-axe": {
+        "name": "{item:청동 도끼}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "iron-sword": {
+        "name": "{item:철의 검}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "iron-lance": {
+        "name": "{item:철의 창}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "sandworm-meat": {
+        "name": "{item:모래벌레 고기}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "giant-meat": {
+        "name": "{item:거대 고기}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "glirmosa": {
+        "name": "{item:글루마오사}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "dates": {
+        "name": "{item:대추야자}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "GameWith · 대추야자 구입·채집·재배",
+            "url": "https://gamewith.jp/fefw/577341"
+          }
+        ]
+      },
+      "fabio-proof": {
+        "name": "{item:재계의 검}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "로컬 도감·루트별 교섭 요구품",
+            "url": "../../characters.html"
+          }
+        ]
+      },
+      "gift-box": {
+        "name": "{item:선물 상자}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith · 수주·입수·귀환 보고",
+            "url": "https://gamewith.jp/fefw/577850"
+          }
+        ]
+      },
+      "fabled-ginji": {
+        "name": "{item:환상의 긴지}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith · 수주·입수·귀환 보고",
+            "url": "https://gamewith.jp/fefw/578987"
+          }
+        ]
+      },
+      "scarlet-drops": {
+        "name": "{item:비작의 물방울}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith · 수주·입수·귀환 보고",
+            "url": "https://gamewith.jp/fefw/577867"
+          }
+        ]
+      },
+      "aurum-rose": {
+        "name": "{item:아우람 로즈}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith · 수주·입수·귀환 보고",
+            "url": "https://gamewith.jp/fefw/578553"
+          }
+        ]
+      },
+      "azure-heart": {
+        "name": "{item:푸른 심장}",
+        "kind": "quest",
+        "sources": [
+          {
+            "title": "GameWith · 수주·입수·귀환 보고",
+            "url": "https://gamewith.jp/fefw/578598"
+          }
+        ]
+      },
+      "iron-axe": {
+        "name": "{item:철의 도끼}",
+        "kind": "ordinary",
+        "sources": [
+          {
+            "title": "Game8 영입표 · 누디누 세오도라/레다",
+            "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620957"
+          }
+        ]
+      }
+    },
+    "uncertainties": [
+      "{item:아우람 로즈}의 {c:theodora}/{c:dietrich} 수주 전 판매 해금은 미확인. 안전한 수주 후 구매로 작성.",
+      "일반 물품 선확보 가능은 상점·지도·재배가 열렸을 때라는 뜻이며 확정 채집 횟수는 아님.",
+      "{c:yang-jie} 질문 세 번째 답은 아무 답이나 통과한다(GameWith). 로컬의 과일과 KeenGamer·RPG Site의 감자 모두 통과하는 답이다(2026-11-25 재조사).",
+      "{c:goliath} {item:거대 고기}는 모래그림자 요새에서 1개 확정이라는 자료가 있다(KeenGamer 단일 출처)."
+    ]
+  }
+}

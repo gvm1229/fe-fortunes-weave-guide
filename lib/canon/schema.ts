@@ -132,6 +132,13 @@ export const Build = z.object({
   charioteer: z.object({ dip: Ref, part3: Ref, card: Ref.optional(), team: Ref.optional() }).strict().optional(),
   /** 루트 명단(roster-plan rows)의 칸. */
   plan: Plan.optional(),
+  // 인물 카드(3단계, 옛 content/derived/presentation.json parity.people·content/character-copy.json routeReasons)
+  /** 인물 카드 정렬 열쇠(역할 다음 숫자 순). 카드가 있는 사본만. */
+  order: z.string().regex(/^\d+(?:-\d+)*$/).optional(),
+  /** 카드 id(person-<루트>-<slug>)의 slug가 인물 id와 다를 때만(옛 링크 #person-… 보존). */
+  cardSlug: id.optional(),
+  /** 이 루트 사본의 인물 설명(없으면 팀 정본 descriptions의 인물 설명). 손 글. */
+  description: Ref.optional(),
 }).strict();
 export const BuildFile = z.object({
   note: z.string(), route: z.enum(['theodora', 'leda', 'dietrich', 'cai']),
@@ -141,9 +148,74 @@ export const BuildFile = z.object({
   }).strict(),
   /** 카이 루트 전차병 공통 글(content/cai-charioteer.json의 인물 밖 칸). */
   charioteer: z.object({ decided: Ref, source: z.string(), reason: Ref, excluded: z.array(id), skills: z.array(z.object({ skill: id, target: z.string(), kind: z.string(), when: Ref, why: Ref }).strict()), research: z.string(), part3: Ref, weaponNote: Ref, alexandra: Ref }).strict().optional(),
+  /** 인물 탭 카드 순서(3단계). 같은 정렬 열쇠끼리는 이 순서. */
+  cards: z.array(id),
   records: z.array(Build),
 }).strict();
 export const BUILD_FILES = ['theodora', 'leda', 'dietrich', 'cai'] as const;
+
+// 팀 정본(docs/canon-restructure-plan.md 1절·3단계): content/canon/team.json. 글 칸은 참조 글.
+const Rank = z.string().regex(/^[SABCDE]\+?$/);
+const SignatureWeapon = z.object({
+  /** 물품 사전 id(사전에 없으면 name). */
+  item: z.string().optional(), name: z.string().optional(), skill: id, japanese: z.string(), kind: z.string(), rank: z.string().nullable(),
+  source: z.string(), listSource: z.string(), imageSource: z.string(), cursed: z.boolean(), restrictedTo: z.array(z.string()), icon: asset, nameSource: z.string().optional(), id: z.string(),
+  note: Ref, curse: z.number().optional(), requirements: z.unknown().optional(),
+}).strict().refine((w) => (w.item === undefined) !== (w.name === undefined), '물품 id(item)와 이름(name) 중 하나만');
+export const TeamUnit = z.object({
+  character: id, role: Ref, class: id,
+  /** 최종 병종에서 실제로 쓸 무기·마법(주력·보조). 라벨·그림은 기능 사전에서. */
+  weapons: z.array(z.object({ skill: id, priority: z.string() }).strict()),
+  female: z.boolean(), portrait: asset.optional(), presentation: Ref.optional(),
+  classReason: Ref, overviewReason: Ref, keyBadge: z.string(),
+  /** 정렬: 역할 묶음(group·groupRank) → 우선순위(priority)([U06]). */
+  group: z.string(), groupRank: z.number(), priority: z.number(), reviewUrl: z.string(),
+  strengths: z.array(id).optional(), favorite: z.boolean(), signatureWeapons: z.array(SignatureWeapon),
+  /** 교체 후보(최종 25인 밖)의 편입 검토. proposalRole은 후보 표의 역할이 단위 역할과 다를 때만. */
+  candidate: z.object({ slug: z.string(), proposalRole: Ref.optional(), join: Ref, gain: Ref, cost: Ref, decision: z.string(), replace: Ref, loss: Ref, source: z.string() }).strict().optional(),
+}).strict();
+export const TeamFile = z.object({
+  note: z.string(), date: z.string(), status: z.string(), defaultScenario: z.string(),
+  /** 최종 25인(편성안 '현재'의 순서 = final-roster final25Example 순서). */
+  final: z.array(id).length(25),
+  units: z.array(TeamUnit),
+  /** 백마술 강조(팀 인물 창·루트 편성 카드). 물품 id·등급·쓰임, note는 병종 변경 시 메모. */
+  white: z.record(id, z.object({ spells: z.array(z.object({ item: z.string(), rank: Rank, purpose: Ref }).strict()), note: Ref.optional() }).strict()),
+  scenarios: z.array(z.object({ id: z.string(), title: Ref, short: Ref, description: Ref, swaps: z.record(id, id) }).strict()),
+  trials: z.array(z.object({ id: z.string(), incoming: id, outgoing: id, label: Ref }).strict()),
+  finalClassOverrides: z.record(id, id),
+  growthGoals: z.record(id, z.object({ via: id, skill: id, rank: Rank, unlock: Ref }).strict()),
+  pendingDivineClasses: z.array(z.unknown()),
+  roleTradeoffs: z.array(z.object({ from: id, to: id, text: Ref }).strict()),
+  sortingNote: Ref, avoid: z.array(id), avoidRule: Ref,
+  roster: z.object({
+    count: z.number(), uniquePool: z.array(id), trainedCandidates: z.array(id), backup: z.array(id), minimumPrepOnly: z.array(id), notCounted: z.array(Ref),
+    stageDeployments: z.record(z.string(), z.number()), proof: Ref, classNotes: z.array(Ref), weaponMeaning: Ref, approved: Ref, appliedToPersonalGuide: z.boolean(),
+    dance: z.object({ person: id, class: id, range: z.string(), reason: Ref, healers: z.array(id), otherDancer: Ref, notRequired: Ref, sources: z.array(z.string()) }).strict(),
+  }).strict(),
+  /** 인물 설명(팀 인물 창 '역할 설명'·인물 카드 요약의 영입 이유). 루트 사본 설명은 루트판 description. 손 글. */
+  descriptions: z.record(id, Ref),
+}).strict();
+// 영입 정본(3단계): content/canon/recruits.json. 인물 사전에 없는 인물은 character 대신 name.
+const Who = { character: id.optional(), name: z.string().optional() };
+const oneWho = (x: { character?: string; name?: string }) => (x.character === undefined) !== (x.name === undefined);
+const RouteId = z.enum(['theodora', 'leda', 'dietrich', 'cai']);
+export const RecruitsFile = z.object({
+  note: z.string(), plan: z.object({ date: z.string(), version: z.number() }).strict(),
+  /** 영입 배정(한 인물 한 루트, 옛 recruit-all-plan assignments). */
+  assignments: z.array(z.object({ ...Who, route: z.enum(['theodora', 'leda', 'dietrich', 'cai', 'part3']), fame: z.number().nullable(), sup: z.number().nullable(), items: z.array(Ref), gold: z.number().nullable(), prerequisite: Ref, deadline: z.object({ chapter: Ref, dates: Ref }).strict(), role: z.string(), avoid: z.boolean(), reason: Ref, sources: z.array(z.string()) }).strict().refine(oneWho, 'character·name 중 하나')),
+  /** 루트별 영입 명단(옛 final-roster recruitByRoute, 지원 대화·융합용 중복 포함). */
+  byRoute: z.record(RouteId, z.array(id)),
+  /** 영입만 카드(그 루트 카드가 없던 영입 동료). pairs = 그 루트 1·2부 지원 대화 쌍, pairs3 = 3부 대화 쌍. */
+  cards: z.object({ date: z.string(), note: Ref, list: z.array(z.object({ route: RouteId, character: id, chapter: z.string().regex(/^\d+장$/), pairs: z.array(z.tuple([id, id])), pairs3: z.array(z.tuple([id, id])), note: Ref.optional() }).strict()) }).strict(),
+  /** 영입 조건(옛 recruitment-gates 전부). routes = 루트별 지원·명성·첫 병종(병종 id), gates = 추가 조건 글. */
+  gates: z.object({
+    reviewed: z.string(), scope: Ref,
+    characters: z.array(z.object({ ...Who, routes: z.partialRecord(RouteId, z.object({ sup: z.string(), fame: z.string(), init: id }).strict()), gates: z.array(z.object({ route: RouteId, localCondition: Ref, corrected: Ref.optional() }).strict()), materials: z.array(z.string()).optional(), join: Ref.optional(), sources: z.array(z.string()).optional() }).strict().refine(oneWho, 'character·name 중 하나')),
+    materials: z.record(z.string(), z.object({ name: Ref, kind: z.string(), sources: z.array(z.object({ title: z.string(), url: z.string() }).strict()) }).strict()),
+    uncertainties: z.array(Ref),
+  }).strict(),
+}).strict();
 
 export type Skill = z.infer<typeof Skill>;
 export type Class = z.infer<typeof Class>;
@@ -158,4 +230,7 @@ export type Build = z.infer<typeof Build>;
 export type BuildPart = z.infer<typeof BuildPart>;
 export type BuildFile = z.infer<typeof BuildFile>;
 export type BuildRouteId = (typeof BUILD_FILES)[number];
-export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile> };
+export type TeamFile = z.infer<typeof TeamFile>;
+export type TeamUnit = z.infer<typeof TeamUnit>;
+export type RecruitsFile = z.infer<typeof RecruitsFile>;
+export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile };

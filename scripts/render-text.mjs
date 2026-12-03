@@ -10,7 +10,9 @@
 //   - 1단계 전에 더함(2026-12-04, 계획 4절 1단계): 병종 문서 서랍(notes/classes/* 전부, 루트×부 9개 화면과 팀 화면에서 각각 열어 같은 글은 한 번만 적음 → class-docs.txt),
 //     팀 인물 창에서 여는 문서(최종 병종 단추 → team.sheet-docs.txt), 병종 고르기 창(인물 서랍의 '병종 고르기' 단추, 인물마다 → class-pickers.txt).
 //     루트 화면의 인물 서랍에는 문서를 여는 단추가 없다(PersonSheet에 onDoc이 없음). 병종 문서는 화면의 병종 단추가 부르는 onDoc을 React 내부에서 찾아 경로를 넣어 연다(모든 문서를 빠짐없이 보려고).
-//   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 병종 문서 밖의 참고 문서 서랍, 편성안 바꾸기 뒤의 팀 격자.
+//   - 3단계 전에 더함(2026-12-04, 계획 4절 3단계): 편성안·체험 교체·시간 경과 초상화를 바꾼 뒤의 팀 '최종 25인' 격자(→ team.scenarios.txt),
+//     팀 '루트 편성' 탭의 루트 4개 × 1·2부 전부(→ team.route-parts.txt, 전에는 처음 보이는 세오도라 1부만 team.routes.txt에 있었다).
+//   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 병종 문서 밖의 참고 문서 서랍.
 //   BROWSER_BASE_URL을 주면 그 서버를 쓰고, 없으면 out 폴더를 직접 띄운다.
 import { load } from 'cheerio';
 import { chromium } from '@playwright/test';
@@ -178,6 +180,37 @@ async function teamViews(browser, base) {
   return out;
 }
 
+/** 팀 화면 선택을 바꾼 뒤의 격자·루트 편성(3단계 전에 더함). 고른 값은 브라우저 저장소에 남으므로 새 창(새 저장소)에서 차례로 바꾼다. */
+async function teamOptions(browser, base) {
+  const page = await newPage(browser), out = { scenarios: [], 'route-parts': [] };
+  try {
+    await page.goto(`${base}/team/`); await page.locator('.unit-card').first().waitFor(); await settle(page);
+    const grid = async head => render(head, await grab(page.locator('main').first()));
+    const scenarios = page.locator('.scenario-toggles [role=radio]'), titles = await scenarios.allInnerTexts();
+    const trials = page.locator('.wide-options [aria-label="체험 교체"] button'), labels = await trials.evaluateAll(es => es.map(e => e.getAttribute('aria-label')));
+    const timeskip = page.locator('.wide-options').getByRole('button', { name: '시간 경과 후 초상화' });
+    const rows = [];
+    // 편성안마다(기본 편성안은 정적 HTML team.final.txt와 같은 화면이지만 브라우저 모양으로 함께 적는다)
+    for (let i = 0; i < titles.length; i++) { await scenarios.nth(i).click(); await settle(page); rows.push(...sub(await grid(`편성안 ${squash(titles[i])}`)), ''); }
+    // 첫 편성안에서 체험 교체 하나씩, 모두, 그리고 시간 경과 초상화
+    await scenarios.first().click(); await settle(page);
+    for (let i = 0; i < labels.length; i++) { await trials.nth(i).click(); await settle(page); rows.push(...sub(await grid(`편성안 ${squash(titles[0])} · 체험 ${labels[i]}`)), ''); await trials.nth(i).click(); await settle(page); }
+    if (labels.length > 1) { for (let i = 0; i < labels.length; i++) await trials.nth(i).click(); await settle(page); rows.push(...sub(await grid(`편성안 ${squash(titles[0])} · 체험 모두`)), ''); for (let i = 0; i < labels.length; i++) await trials.nth(i).click(); await settle(page); }
+    await timeskip.click(); await settle(page); rows.push(...sub(await grid(`편성안 ${squash(titles[0])} · 시간 경과 후 초상화`)));
+    out.scenarios = [`# 팀 · 최종 25인 · 편성안·체험 교체·시간 경과 초상화를 바꾼 뒤(편성안 ${titles.length}개 · 체험 ${labels.length}개)`, '', ...rows];
+    // 루트 편성: 루트 4개 × 1·2부
+    await page.goto(`${base}/team/?tab=routes`); await page.locator('main.team-page[data-tab="routes"] .team-routes').waitFor(); await settle(page);
+    const routeButtons = page.locator('[aria-label="편성 루트"] [role=radio]'), partButtons = page.locator('[aria-label="편성 부"] [role=radio]');
+    const routeNames = await routeButtons.allInnerTexts(), partNames = await partButtons.allInnerTexts(), parts = [];
+    for (let r = 0; r < routeNames.length; r++) for (let p = 0; p < partNames.length; p++) {
+      await routeButtons.nth(r).click(); await partButtons.nth(p).click(); await settle(page);
+      parts.push('', ...sub(render(`${squash(routeNames[r])} ${squash(partNames[p])}`, await grab(page.locator('.team-routes').first()))));
+    }
+    out['route-parts'] = [`# 팀 · 루트 편성 탭 루트 ${routeNames.length}개 × ${partNames.length}부`, ...parts];
+  } finally { await page.context().close(); }
+  return out;
+}
+
 async function main() {
   if (!existsSync(join(OUT, 'index.html'))) throw new Error(`${OUT}/index.html이 없다. 먼저 빌드한다(node scripts/release.mjs fast 또는 check).`);
   const files = new Map();
@@ -194,10 +227,11 @@ async function main() {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   try {
     // 화면 묶음을 PAGES개씩 동시에 연다. 결과는 정해진 자리에 넣으므로 순서는 실행 순서와 상관없다.
-    const scopes = SCOPES.map(() => ({})), extras = SCOPES.map(() => ({})), team = {}, jobs = [];
+    const scopes = SCOPES.map(() => ({})), extras = SCOPES.map(() => ({})), team = {}, teamExtra = {}, jobs = [];
     const addJob = fn => jobs.push(fn);
     SCOPES.forEach((s, i) => addJob(() => scopeTabs(browser, base, s, scopes[i], extras[i], addJob)));
     addJob(async () => Object.assign(team, await teamViews(browser, base)));
+    addJob(async () => Object.assign(teamExtra, await teamOptions(browser, base)));
     let next = 0, running = 0;
     await Promise.all(Array.from({ length: PAGES }, async () => {
       for (;;) {
@@ -207,7 +241,7 @@ async function main() {
     }));
     SCOPES.forEach(([r, p], i) => { const v = scopes[i]; v.sheets = v.sheets.flat(); for (const [k, lines] of Object.entries(v)) files.set(`${r}-${p}.${k}`, lines); });
     const teamDocs = team.docs; delete team.docs;
-    for (const [k, lines] of Object.entries(team)) files.set(`team.${k}`, lines);
+    for (const [k, lines] of Object.entries({ ...team, ...teamExtra })) files.set(`team.${k}`, lines);
     files.set('class-docs', variants('병종 문서 서랍(notes/classes/*)', [...SCOPES.map((s, i) => [scopeName(s), extras[i].docs]), [scopeName(['all']), teamDocs]]));
     files.set('class-pickers', variants('병종 고르기 창(인물 서랍 · 인물마다)', SCOPES.map((s, i) => [scopeName(s), extras[i].pickers.flat()])));
   } finally { await browser.close(); server?.kill(); }

@@ -73,6 +73,23 @@
       ]
     }
   },
+  "cards": [
+    "theodora",
+    "bonaventure",
+    "tobias",
+    "lilian",
+    "sofia",
+    "noctula",
+    "lysander",
+    "sirocco",
+    "loretta",
+    "ninae",
+    "dante",
+    "alexandra",
+    "ludia",
+    "ursula",
+    "nuzzuo"
+  ],
   "records": [
     {
       "character": "theodora",
@@ -315,7 +332,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:noble}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-0-0"
     },
     {
       "character": "tobias",
@@ -549,7 +567,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:noble}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "1-1-1"
     },
     {
       "character": "bonaventure",
@@ -786,7 +805,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:noble}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "1-0-2"
     },
     {
       "character": "lilian",
@@ -1036,7 +1056,8 @@
         "joinPolicy": "도감 기본 병종은 {class:hunter}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false,
         "roleReason": "초기 활·보병 전력 · 늦은 궁수 합류 전 비행 적과 원거리 마무리 담당"
-      }
+      },
+      "order": "1-2-3"
     },
     {
       "character": "sofia",
@@ -1274,7 +1295,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{skill:white_magic:C}면 {class:priest}, B·Lv35면 {class:bishop} 직접. {class:diviner} 마스터 불필요.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-2-4"
     },
     {
       "character": "noctula",
@@ -1508,7 +1530,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:gladiator}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-3-5"
     },
     {
       "character": "ninae",
@@ -1744,7 +1767,9 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "실제 가입 병종을 확인한 뒤 {skill:white_magic:C}면 {class:priest}, B·Lv35면 {class:bishop}으로 바로. {class:diviner:other} 마스터를 먼저 요구하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-6-6",
+      "cardSlug": "rine"
     },
     {
       "character": "dante",
@@ -1992,7 +2017,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "실제 가입 시 {skill:black_magic:C}면 {class:shaman}, B·Lv35면 {class:ovate} 직접. {class:diviner}의 낮은 능력 최저 보장 때문에 초급 증서를 쓰지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-6-7"
     },
     {
       "character": "alexandra",
@@ -2215,7 +2241,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:wing-soldier}으로 합류. 그대로 사용하며 초급직·다른 중급직의 능력 보완은 기본에서 제외.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-6-8"
     },
     {
       "character": "sirocco",
@@ -2437,7 +2464,9 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "물리 보완은 이미 검 B면 {class:warrior}로 바로. {class:gladiator}·{class:brigand} 시험과 마스터를 추가하지 않음. 새 무기 B·중갑 D가 필요한 {class:dreadnought:other} 우회는 기본에서 제외.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-5-9",
+      "description": "{c:leda}에서 키울 {c:sirocco}에게 힘·수비·검 기능을 보탭니다. 이 루트의 2부에서도 검 공격수로 씁니다."
     },
     {
       "character": "ursula",
@@ -2657,7 +2686,9 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "명성 9의 늦은 힘 보완은 기본 제외. 이미 검 B·Lv35라 {class:warrior}를 바로 쓸 수 있을 때만. 초급·중급 우회 생략.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-9-10",
+      "description": "{c:dietrich}에서 키울 {c:ursula}에게 HP·힘·수비와 검 기능을 보탭니다. 필요한 능력을 보완하는 추가 영입입니다."
     },
     {
       "character": "lysander",
@@ -2881,7 +2912,8 @@
         "joinPolicy": "도감의 {class:ornius-rider}에서 시작하는 이동 전력. 늦으면 현재 기병 자격을 쓰고 {class:soldier:other} 시험을 추가하지 않음.",
         "lowerMasteryRequired": false,
         "roleReason": "현재 거의 사용하지 않는 기마 예비 · 역할 공백이 생길 때 보유 자격으로 투입 · 재육성/상급 시험 강제 없음"
-      }
+      },
+      "order": "1-3-11"
     },
     {
       "character": "nuzzuo",
@@ -3045,7 +3077,8 @@
         "lowerMasteryRequired": false,
         "recruitmentMode": "conditional",
         "roleReason": "네 루트 모두 투자 없이 12장에 영입해 {item:선더 소드} 지참품만 확보"
-      }
+      },
+      "order": "2-6-13"
     },
     {
       "character": "loretta",
@@ -3274,7 +3307,9 @@
         "preparation": "검·속도판 · 검 A 아지랑이, {skill:infantry:C} 모면 · {class:rogue:other} 마스터 그림자숨기는 실제 회피 운용에 필요할 때만",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-5-14",
+      "description": "{c:cai}에서 키울 {c:loretta}에게 검 기능과 속도를 보탭니다. 아지랑이·모면을 준비하는 추가 영입입니다."
     },
     {
       "character": "ludia",
@@ -3458,7 +3493,8 @@
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false,
         "roleReason": "실전 선택 예비 · 준비된 본대가 있어14명 인원을 채우는 목적의 추가 투자 없음"
-      }
+      },
+      "order": "2-7-15"
     },
     {
       "character": "io",

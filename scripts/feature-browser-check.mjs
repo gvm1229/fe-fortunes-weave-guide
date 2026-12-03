@@ -1,8 +1,10 @@
 import { chromium } from '@playwright/test';
 import assert from 'node:assert/strict';
+import { canonRead } from './lib/canon-read.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 const base=process.env.BROWSER_BASE_URL||'http://localhost:3000';
-const raw=JSON.parse(readFileSync('content/source/react-content.json'));
+// 팀 자료(편성안·체험 교체·최종 25인)는 정본(content/canon/team.json)에서 만든 것(2026-12-04 3단계, scripts/lib/canon-read.mjs).
+const raw=canonRead('content/source/react-content.json');
 const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 const checks=[],errors=[],screens=[];
 const context=await browser.newContext({viewport:{width:1440,height:900}});

@@ -75,6 +75,23 @@
       ]
     }
   },
+  "cards": [
+    "leda",
+    "mu",
+    "sirocco",
+    "olympia",
+    "catania",
+    "guzran",
+    "esmeralda",
+    "sofia",
+    "inyoni",
+    "buccar",
+    "fianna",
+    "halvin",
+    "nuzzuo",
+    "sha-lan",
+    "alexandra"
+  ],
   "records": [
     {
       "character": "leda",
@@ -308,7 +325,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:hunter}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-0-0"
     },
     {
       "character": "mu",
@@ -544,7 +562,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "기존 격투 병종을 쓰다가 검/도끼/격투 B 중 갖춘 계통으로 {class:warrior} 직접. {class:gladiator} 마스터만 얻으려고 내려가지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-1-1"
     },
     {
       "character": "sirocco",
@@ -774,7 +793,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "초반에 마법 계통으로 직접 키울 수 있는 기준판. 실제 보유 자격을 사용하고 필요한 {class:shaman}·{class:ovate} 시험만.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-2-2"
     },
     {
       "character": "olympia",
@@ -1012,7 +1032,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "초반 자동 합류부터 회복 계통으로 자연 성장. 이미 다음 시험 조건이 되면 앞 병종 마스터를 기다리지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "1-0-3"
     },
     {
       "character": "guzran",
@@ -1230,7 +1251,9 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:gladiator}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-3-4",
+      "description": "{c:cai}에서 키울 {c:guzran}에게 검 기능과 속도를 보탭니다. {c:leda} 전투에서도 검 공격수로 씁니다."
     },
     {
       "character": "esmeralda",
@@ -1466,7 +1489,9 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "마방 보완은 {class:guardian} 성장 중 레벨이 올라야 생김. 이미 창 B면 {class:guardian} 직접, {class:armored-knight} 우회 생략.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-6-5",
+      "description": "{c:dietrich}에서 키울 {c:esmeralda}의 마방을 보완합니다. {class:guardian}으로 성장시킵니다."
     },
     {
       "character": "catania",
@@ -1725,7 +1750,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:soldier}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-2-6"
     },
     {
       "character": "fianna",
@@ -1957,7 +1983,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:diviner}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-5-7"
     },
     {
       "character": "sofia",
@@ -2161,7 +2188,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "늦은 가입 때 {skill:white_magic:B}·Lv35를 갖췄으면 {class:bishop} 직접. 초급직을 전부 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-7-8"
     },
     {
       "character": "buccar",
@@ -2295,7 +2323,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "도감 기본 병종은 {class:commoner}. 실제 가입 병종·보유 자격이 더 높으면 그곳에서 시작하고, 목표 시험의 선행 초급/중급 자격·마스터는 필수로 두지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "0-3-9"
     },
     {
       "character": "alexandra",
@@ -2469,7 +2498,8 @@
         "pathMeaning": "초반부터 직접 키울 때의 후보. 이미 가진 자격을 소급하는 필수 순서 아님.",
         "joinPolicy": "{class:wing-soldier}으로 합류. 그대로 사용하며 초급직·다른 중급직의 능력 보완은 기본에서 제외.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-10-11"
     },
     {
       "character": "inyoni",
@@ -2637,7 +2667,8 @@
         "preparation": "{skill:bow:B}→A. {c:leda}의 {class:dancer:other} 전환 뒤 활 공격을 이어받는다.",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-7-12"
     },
     {
       "character": "sha-lan",
@@ -2817,7 +2848,8 @@
         "preparation": "회복 예비 확보. {c:anatolia} 외전의 실제 인정과 문답 조건을 확인.",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-8-14"
     },
     {
       "character": "halvin",
@@ -3006,7 +3038,8 @@
         "preparation": "{skill:bow:B}·{skill:riding:D} · {c:leda}2부 {class:forest-knight} 실전 준비 · 이미 가진 상위 자격은 재시험 생략",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",
         "lowerMasteryRequired": false
-      }
+      },
+      "order": "2-7-15"
     },
     {
       "character": "nuzzuo",
@@ -3160,7 +3193,8 @@
           "schedule": "투자 없음",
           "selectionInvest": "투자 없음"
         }
-      }
+      },
+      "order": "2-6-10"
     },
     {
       "character": "io",

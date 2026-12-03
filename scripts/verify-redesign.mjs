@@ -6,6 +6,8 @@ import ts from 'typescript';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { load } from 'cheerio';
+// 팀·영입 자료(final-roster·recruit-all-plan·react-content team)는 정본에서 만든 것을 읽는다(2026-12-04 3단계, scripts/lib/canon-read.mjs).
+import { canonRead } from './lib/canon-read.mjs';
 mkdirSync('.tmp',{recursive:true});
 const source=readFileSync('components/game-text.tsx','utf8')
  .replace("import people from '@/content/data/people-display.json';",'const people='+readFileSync('content/data/people-display.json','utf8')+';')
@@ -88,16 +90,16 @@ const f25=load(renderToStaticMarkup(createElement(GameText,{text:'세오도라 �
 assert.deepEqual(f25('.named-person img').map((_,e)=>f25(e).attr('class')||'').get(),['final25-portrait',''],'최종 25인 범위만 빨간 테두리(2026-11-14 금색→빨강)');
 console.log('통과: 최종 25인 초상화 빨간 테두리');
 // 2026-12-01 [U78]: 최종 명단에서 활이 주력인 인물은 이니오니·우술라·춤 병종(무희·디 압사라스)을 빼고 모두 최종 보우 나이트다.
-{const fr=JSON.parse(readFileSync('content/data/final-roster.json','utf8')),keep=['이니오니','우술라'],dance=['무희','디 압사라스'],bad=[];let n=0;
+{const fr=canonRead('content/data/final-roster.json'),keep=['이니오니','우술라'],dance=['무희','디 압사라스'],bad=[];let n=0;
  for(const u of [...fr.final25Example,...fr.backup]){if(!u||typeof u!=='object'||keep.includes(u.name)||dance.includes(u.class))continue;
   if(u.weapons?.some(w=>w.skill==='궁술'&&w.priority==='주력')){n++;if(u.class!=='보우 나이트')bad.push(`${u.name} ${u.class}`);}}
  assert.deepEqual(bad,[],'[U78] 활 주력 인물의 최종 병종은 보우 나이트');assert.ok(n>=3,'[U78] 대상 인물 수');
- const team=JSON.parse(readFileSync('content/source/react-content.json','utf8')).team;
+ const team=canonRead('content/source/react-content.json').team;
  assert.equal(team.units['아스완'].class,'보우 나이트','[U78] 팀 화면 아스완 보우 나이트');
  for(const name of ['피터르','로레타'])assert.equal(team.proposal.finalClassOverrides[name],'보우 나이트',`[U78] 팀 화면 ${name} 최종 병종`);
  console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트 · 팀 화면 아스완·피터르·로레타`);}
 // 2026-12-01 [U81]: 지원 대화용 영입은 대화 상대가 모이는 루트 한 곳. 자코네는 디트리히에서만, 마지데는 세오도라에서만 영입한다(recruit-all-plan assignments·routeRoster·playbook 영입 묶음).
-{const plan=JSON.parse(readFileSync('content/data/recruit-all-plan.json','utf8')),pb=JSON.parse(readFileSync('content/data/playbook.json','utf8')),rr=plan.pairCoverage.routeRoster;
+{const plan=canonRead('content/data/recruit-all-plan.json'),pb=JSON.parse(readFileSync('content/data/playbook.json','utf8')),rr=plan.pairCoverage.routeRoster;
  for(const [name,route] of [['자코네','dietrich'],['마지데','theodora']]){
   assert.equal(plan.assignments.find(a=>a.name===name)?.route,route,`[U81] ${name} 배정 루트`);
   assert.deepEqual(Object.keys(rr).filter(r=>rr[r].includes(name)),[route],`[U81] ${name} routeRoster`);

@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { load } from 'cheerio';
 import { resolveDoc, guideHref, headingId } from '../lib/document-links.ts';
 import { treeText } from './readability.mjs';
+import { canonRead } from './lib/canon-read.mjs';
 
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const old=read('content/source/react-content.json'),parity=read('content/display-parity.json');
@@ -25,10 +26,13 @@ for(const [key,html] of Object.entries(old.budgets))compare(html,parity.budgets[
 for(const [key,html] of Object.entries(old.teamSections))compare(html,parity.teamSections[key].tree,'팀 '+key);
 for(const [name,unit] of Object.entries(old.team.units))compare(unit.whiteHighlightHtml||'',parity.teamWhite[name].tree,name+' 백마법');
 assert.deepEqual(parity.team,old.team,'팀 원본 전체 속성');
-assert.deepEqual(old.team.baseline,read('content/data/final-roster.json').final25Example.map(p=>p.name));
-for(const scenario of old.team.proposal.scenarios)for(const trials of [[],...old.team.proposal.trials.map(t=>[t]),old.team.proposal.trials]){
+// 팀 자료는 정본(content/canon/team.json, 2026-12-04 3단계)에서 만든 것으로 본다. 옛 원본(react-content)의 팀이 최종 명단과 같은지도 함께 본다.
+const team=canonRead('content/source/react-content.json').team;
+assert.deepEqual(old.team.baseline,canonRead('content/data/final-roster.json').final25Example.map(p=>p.name));
+assert.deepEqual(team.baseline,canonRead('content/data/final-roster.json').final25Example.map(p=>p.name));
+for(const scenario of team.proposal.scenarios)for(const trials of [[],...team.proposal.trials.map(t=>[t]),team.proposal.trials]){
   const swaps={...scenario.swaps};for(const t of trials)swaps[t.outgoing]=t.incoming;
-  const names=old.team.baseline.map(n=>swaps[n]||n);assert.equal(new Set(names).size,25);names.forEach(name=>assert.ok(old.team.units[name],name));
+  const names=team.baseline.map(n=>swaps[n]||n);assert.equal(new Set(names).size,25);names.forEach(name=>assert.ok(team.units[name],name));
 }
 const manifest=read('content/transfer-manifest.json');
 const inventory=new Set(manifest.sourceFiles.map(f=>f.source));
@@ -43,7 +47,7 @@ for(const [path,doc]of Object.entries(refs)){
   compare(body.html()||'',doc.tree,path);assert.equal(compact(treeText(derivedRefs[path].tree)),compact(treeText(doc.tree)),path+' 표시 문서');
 }
 const docs=read('content/derived/documents.json');
-for(const unit of Object.values(old.team.units)){
+for(const unit of Object.values(team.units)){
   if(unit.reviewUrl){const review=resolveDoc(unit.reviewUrl).split('#')[0];assert.ok(docs[review]||refs[review],review);}
   assert.ok(docs['notes/classes/'+unit.classSlug+'.md'],unit.classSlug);
 }

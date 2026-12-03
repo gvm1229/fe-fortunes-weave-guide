@@ -1,5 +1,4 @@
 'use client';
-import { characterReason } from '@/lib/character-summary';
 import { GameText, glueDots } from './game-text';
 import type { Tree } from '@/lib/content';
 import { Sheet,SheetContent,SheetTitle } from './ui/sheet';
@@ -110,7 +109,7 @@ function UnitSheet({name,u,out,data,classes,part,onDoc,semanticProps}:{name:stri
       <div><dt>주요 무기·마법</dt><dd>{u.signatureWeapons.map(w=><div key={w.name} className="signature"><p><img className="game-skill" src={'/'+w.icon} alt=""/><strong>{w.name}</strong> · {w.rank}{(()=>{const y=yuphasItem(w.name);return y?<> <YLink en={y.en} href={itemUrl(y.slug)}/></>:null;})()}</p><Records value={{$prose:w.note.split(/(?<=[.!?。])\s+|(?<=[.!?。])(?=[가-힣])/u)}} disclose={false}/></div>)}</dd></div>
       {data.white[name]?.tree.length>0&&(()=>{const w=whiteParts(data.white[name].tree);return <div><dt>{w.title}</dt><dd><Semantic nodes={w.body} {...semanticProps}/></dd></div>;})()}
       {u.growthGoal&&<div><dt>경유</dt><dd>{u.growthGoal.via} → {u.growthGoal.skill} {u.growthGoal.rank} · {u.growthGoal.unlock}</dd></div>}
-      <div><dt>역할 설명</dt><dd><GameText text={characterReason(name)||u.classReason} part={part} skip={skip}/></dd></div>
+      <div><dt>역할 설명</dt><dd><GameText text={u.description||u.classReason} part={part} skip={skip}/></dd></div>
       {out&&<div><dt>교체 손익</dt><dd>{data.proposal.roleTradeoffs[out+'→'+name]||u.loss}</dd></div>}
     </dl>
     {u.yuphas&&<><h3 className="y-section-title">선호 선물·음식</h3><LikedGifts profile={u.yuphas} cheap={[]}/><h3 className="y-section-title">지원</h3><SupportTable profile={u.yuphas}/></>}
