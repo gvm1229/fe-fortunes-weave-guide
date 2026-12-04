@@ -1,6 +1,6 @@
 {
   "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). regen = 정본(루트판·팀·영입·훈련·골드·인계)에서 다시 만든 옛 파일이 지금 파일과 다른 곳(scripts/canon-check.mjs가 정확히 같은지 본다). snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
-  "stage": "5단계 할 일 스테이지 3 dietrich-war(2026-12-04)",
+  "stage": "5단계 할 일 스테이지 4 cai-war(2026-12-04)",
   "regen": [
     {
       "path": "content/data/phase-goals.json#cai.카이.1.classes",
@@ -2061,98 +2061,7 @@
       "reason": "[U74] 새 디트리히 2부는 첫 보관 스킵 없이 1장부터 직접 진행하는 다시 완료다. 시작 요약 글이 레다·카이와 같은 옛 첫 보관 스킵 절차를 적어 같은 화면의 war-di-new--c61f2d01d5(\"첫 보관 스킵 없이 2부 1장부터 직접 진행\")와 어긋났다. 디트리히 2부만 따로 고침(Fable 검토 46 M1, 진행 담당 결정, 사용자가 뒤집을 수 있음). 스냅숏 바뀐 줄 1개(dietrich-2.tasks.txt)"
     }
   ],
-  "snapshot": [
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "team-war-dietrich--1 | 1부 실전 주력이 승리 담당 · 준비된 예약자1~2명씩 안전한 역할로 추가 · 빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · 2부1~4장 실제 미달에 맞춰 군행동·시험",
-      "after": "team-war-dietrich--1 | 1부 실전 주력이 승리 담당 · 준비된 예약자 1~2명씩 안전한 역할로 추가 · 빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · 2부 1~4장 실제 미달에 맞춰 군행동·시험",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-1--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급,이미Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도5 탈것 탑승",
-      "after": "army-dietrich-1--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도 5 탈것 탑승",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-1--readiness-action | 기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가35 미만이어도 상급 합격으로 기록하지 않음",
-      "after": "army-dietrich-1--readiness-action | 기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가 35 미만이어도 상급 합격으로 기록하지 않음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-1--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-dietrich-1--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-2--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-dietrich-2--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-2--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-dietrich-2--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-2--readiness-creek | 현재 루트1부 키릭 의뢰 완료를 확인하고 키릭을 격파해 실제 합류 확인 · 다음3장 네이선 막타를 맡길 전력으로 보존",
-      "after": "army-dietrich-2--readiness-creek | 현재 루트 1부 키릭 의뢰 완료를 확인하고 키릭을 격파해 실제 합류 확인 · 다음 3장 네이선 막타를 맡길 전력으로 보존",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-3--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-dietrich-3--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-3--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-dietrich-3--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-4--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급,이미Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도5 탈것 탑승",
-      "after": "army-dietrich-4--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도 5 탈것 탑승",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-4--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-dietrich-4--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-dietrich-4--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-dietrich-4--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 소피아→리네→디트리히→미카엘라→파비오→피아나→우술라→카타냐 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "sequential-dietrich-war06-preserve-20261108--3 | 성장 병과/실전 병과·공격 속도·회복·가호를 확인해6장 직접 완료 · 첫 물품 묶음이 추가 갱신되는 것으로 생각하지 않음",
-      "after": "sequential-dietrich-war06-preserve-20261108--3 | 성장 병과/실전 병과·공격 속도·회복·가호를 확인해 6장 직접 완료 · 첫 물품 묶음이 추가 갱신되는 것으로 생각하지 않음",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "finish-dietrich-war--clear | 편성·성장 병종을 확인한 새 디트리히 2부를6장까지 직접 완료한다. 키릭·네이선은 앞의2~3장 합류 순서를 따른다.",
-      "after": "finish-dietrich-war--clear | 편성·성장 병종을 확인한 새 디트리히 2부를 6장까지 직접 완료한다. 키릭·네이선은 앞의 2~3장 합류 순서를 따른다.",
-      "reason": "5단계 스테이지 3: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/dietrich-2.tasks.txt",
-      "before": "1장 첫 보관 스킵 → 재장착 후 직접 진행 → 6장 장착 자료 확인",
-      "after": "첫 보관 스킵 없이 1장부터 직접 진행 → 6장 장착 자료 확인",
-      "reason": "[U74] 새 디트리히 2부 시작 요약 글을 같은 화면 할 일 war-di-new--c61f2d01d5(\"첫 보관 스킵 없이 2부 1장부터 직접 진행\")에 맞춤(Fable 검토 46 M1, regen의 같은 줄). 체크 칸 글(task-labels.txt)은 묶음 밖 블록이라 바뀌지 않음"
-    }
-  ],
-  "snapshotBase": "391443d",
+  "snapshot": [],
+  "snapshotBase": "acd0663",
   "snapshotAdded": {}
 }
