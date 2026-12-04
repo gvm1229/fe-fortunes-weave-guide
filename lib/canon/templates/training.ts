@@ -133,18 +133,17 @@ export function trainingRows(canon: Canon, plan: Record<string, Record<string, A
 const el = (tag: string, children: TrainingTree[], attrs: Record<string, string> = {}): TrainingTree => ({ tag, attrs, children });
 /**
  * 할 일 화면의 '이번 장 · 매주 훈련 조' 표(표시 자료 트리 모양, 옛 content/derived/checklist.json과 같은 꼴).
- * faces: 얼굴 그림을 보이는 줄(training.json faces)의 사람 초상화 — 표시 자료는 그림을 묶음 얼굴 목록(portraits)으로 옮긴다.
+ * faces: 모든 줄의 사람 초상화([U92] 2026-12-05 사용자 결정: 모든 줄에 얼굴) — 표시 자료는 그림을 묶음 얼굴 목록(portraits)으로 옮긴다.
  */
 export function trainingSection(canon: Canon, plan: Record<string, Record<string, Assignment>>, route: string, ch: number) {
   const t = canon.training, tb = t.table, rows = trainingRows(canon, plan, `${route}:${ch}`);
-  const faceTypes = new Set([...((t.faces as Record<string, { from: number; types: string[] }[]>)[route] || [])].filter((f) => f.from <= ch).sort((a, b) => b.from - a.from)[0]?.types || []);
   const skillIcon = new Map(canon.skills.skills.map((s) => [s.ko, s.icon]));
   const portrait = new Map(canon.characters.characters.map((c) => [c.ko, c.portrait]));
   const faces: { src: string; name: string }[] = [];
   const person = (n: string) => el('span', [el('b', [n])]);
   const prose = (s: string) => el('p', [s], { 'data-readable-group': 'prose' });
   const body = rows.map((r) => {
-    if (faceTypes.has(r.type)) for (const n of [...r.pair, ...r.alternates]) { const src = portrait.get(n); if (src && !faces.some((f) => f.src === src)) faces.push({ src, name: n }); }
+    for (const n of [...r.pair, ...r.alternates]) { const src = portrait.get(n); if (src && !faces.some((f) => f.src === src)) faces.push({ src, name: n }); }
     const pair = el('div', [...r.pair.map(person), ...(r.teacher ? [el('small', [`${tb.teacher} ${r.teacher}`])] : [])]);
     return el('tr', [
       el('th', [el('span', [r.type]), el('div', r.skills.map((s) => el('span', [el('img', [], { alt: '', src: skillIcon.get(s) as string }), s])))]),

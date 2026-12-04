@@ -3368,7 +3368,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2529)
+## 그림 (2537)
 /assets/portraits/c06.webp | 
 /yuphas/emblems/megairas-beacon.webp | 
 /assets/portraits/pre-timeskip/large/theodora.webp | 
@@ -3727,6 +3727,8 @@ World Map↗
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c17.webp | 라이선더
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -3878,6 +3880,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c17.webp | 라이선더
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -3937,6 +3941,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c17.webp | 라이선더
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -3991,6 +3997,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c17.webp | 라이선더
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5898,7 +5906,7 @@ World Map↗
 /assets/portraits/c24.webp | 단테
 /assets/portraits/c39.webp | 알렉산드라
 /assets/portraits/c26.webp | 우술라
-## 단추 (893)
+## 단추 (901)
 할 일할 일 [할 일]
 인물인물 [인물]
 준비준비 [준비]
@@ -6091,6 +6099,8 @@ World Map↗
  [토비아스 인물 보기]
  [소피아 인물 보기]
  [보나파르트 인물 보기]
+ [세오도라 인물 보기]
+ [라이선더 인물 보기]
 루트별 지원 대화
  [6장 · 4/6 18:00 특별 시합 · 위치 화면 원본 크기 보기]
  [세오도라 인물 보기]
@@ -6141,18 +6151,24 @@ World Map↗
  [녹투라 인물 보기]
  [토비아스 인물 보기]
  [보나파르트 인물 보기]
+ [세오도라 인물 보기]
+ [라이선더 인물 보기]
  [투기장 주간 훈련 메뉴 예시. 실제 열린 훈련과 보상 목록을 확인하고 필요한 병종·무기를 먼저 챙깁니다. 원본 크기 보기]
  [릴리안 인물 보기]
  [소피아 인물 보기]
  [녹투라 인물 보기]
  [토비아스 인물 보기]
  [보나파르트 인물 보기]
+ [세오도라 인물 보기]
+ [라이선더 인물 보기]
  [투기장 주간 훈련 메뉴 예시. 실제 열린 훈련과 보상 목록을 확인하고 필요한 병종·무기를 먼저 챙깁니다. 원본 크기 보기]
  [릴리안 인물 보기]
  [소피아 인물 보기]
  [녹투라 인물 보기]
  [토비아스 인물 보기]
  [보나파르트 인물 보기]
+ [세오도라 인물 보기]
+ [라이선더 인물 보기]
  [발레리 협곡 채집 목록: 목록의 Thry Fruit가 태양 열매다. 군비증강30개와 검 교환용10개/자루를 구분한다. 원본 크기 보기]
  [다마센 곶 채집 목록: 목록의 Yuna Mei가 유나메이다.1자루에1개,2자루에2개가 필요하다. 원본 크기 보기]
  [상인 메뉴 예시. 실제 교환은 다그시온 반다르 상회의 선더 소드 재고·요구 재료를 확인한 뒤 진행한다. 원본 크기 보기]

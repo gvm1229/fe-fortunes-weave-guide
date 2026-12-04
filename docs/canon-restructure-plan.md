@@ -199,6 +199,7 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 3. **로레타 3부 묶음**(질문 4, 추천): `loretta-p3-archer`를 2구간 장의 융합 묶음·릴리안 보우 나이트 묶음 뒤로 옮긴다(ID 그대로). U40 줄에 더했다.
    - 반영(12-05, Opus): 장 파일만 옮기면 화면이 묶음 제목("3부 1구간 …")으로 장을 정해 1구간에 남았다(검사도 통과). 그래서 장 파일이 장을 정하게 바꿨다: `stageSource`가 블록마다 장 파일의 장(`chapter`)을 넘기고 `deriveChecklist`는 `block.chapter ?? chapterTitle(...)`(제목은 옛 스테이지만). `canon-chapters-check`에 화면 장·블록 순서 = 장 파일 검사와, 장 사이 옮김을 블록마다 `#chapterOf`(옛 장 → 새 장) 한 항목으로 적고 트리는 새 장 배치에 맞춘 옛 블록과 비교하는 규칙을 더했다. 코드만 바꾼 상태에서 fast 화면 바뀜 0을 확인한 뒤 `part3-plan.json`에서 `loretta-p3-archer`를 2구간 `team-p3-lilian-bow-knight-20261107` 뒤로 옮겼다(ID·글 그대로, 제목도 그대로). regen: `#groupOrder` 새 순서·`#chapterOf` 1·playbook 띄어쓰기 항목 14개 자리 번호만 바꿈. [U40] 단언은 `verify.mjs`(2구간, 융합·릴리안 묶음 뒤).
 4. **훈련 표 얼굴**(질문 2): 모든 줄에 얼굴을 보인다. `training.json` `faces`를 없앤다. U92를 더했다.
+   - 반영(12-05, Opus): `training.json` `faces`·zod 칸·`canon-training-check`의 faces 검사를 없애고 `templates/training.ts`가 모든 줄의 짝·대기 인물을 묶음 얼굴 목록(portraits)에 넣는다(기존 얼굴 줄 그대로, 새 모양 없음). 짝 계산은 그대로라 `lock`은 바뀌지 않았다. 훈련 묶음에 `people`을 적지 않는 zod 줄은 그대로(얼굴은 계산). 검사: `canon-training-check` [U92] 줄마다 짝·대기 인물 모두가 얼굴 목록에 있고 짝이 비지 않음(옛 코드로 돌리면 실패). regen 197(옛 checklist.json 얼굴 목록, 자리 번호 비교).
 
 순서: 결정 2~4를 한 배포로 먼저 낸다(할 일 하나마다 커밋) → 2부·3부 손 글 명사형 → 1부 스테이지 6~9.
 

@@ -3162,7 +3162,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2273)
+## 그림 (2301)
 /assets/portraits/c04.webp | 
 /yuphas/emblems/ribeira-winds.webp | 
 /assets/portraits/pre-timeskip/large/cai.webp | 
@@ -3471,6 +3471,7 @@ World Map↗
 /assets/portraits/c08.webp | 티아라
 /assets/portraits/c13.webp | 미카엘라
 /assets/portraits/c09.webp | 피터르
+/assets/portraits/c34.webp | 그자람
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -3515,6 +3516,7 @@ World Map↗
 /assets/portraits/c08.webp | 티아라
 /assets/portraits/c13.webp | 미카엘라
 /assets/portraits/c09.webp | 피터르
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -3556,6 +3558,7 @@ World Map↗
 /assets/portraits/c08.webp | 티아라
 /assets/portraits/c13.webp | 미카엘라
 /assets/portraits/c09.webp | 피터르
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -3711,6 +3714,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -3764,6 +3768,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -3815,6 +3820,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -3863,6 +3869,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4027,6 +4034,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c13.webp | 미카엘라
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -4081,6 +4089,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c13.webp | 미카엘라
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4129,6 +4138,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c13.webp | 미카엘라
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -4283,6 +4293,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c10.webp | 울턴드
+/assets/portraits/c34.webp | 그자람
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -4342,6 +4353,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c10.webp | 울턴드
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -4391,6 +4403,7 @@ World Map↗
 /assets/portraits/c09.webp | 피터르
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c10.webp | 울턴드
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4502,6 +4515,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -4554,6 +4568,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4684,6 +4699,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c45.webp | 로레타
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -4743,6 +4760,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c45.webp | 로레타
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4792,6 +4811,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c45.webp | 로레타
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -4841,6 +4862,8 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c45.webp | 로레타
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -4968,6 +4991,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c10.webp | 울턴드
+/assets/portraits/c45.webp | 로레타
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -5022,6 +5046,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c10.webp | 울턴드
+/assets/portraits/c45.webp | 로레타
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -5151,6 +5176,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/jurah.png | 
@@ -5204,6 +5230,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/gods/mars.png | 
@@ -5253,6 +5280,7 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c10.webp | 울턴드
 /assets/portraits/c30.webp | 리네
+/assets/portraits/c34.webp | 그자람
 /assets/gods/mars.png | 
 /assets/gods/smyrnos.png | 
 /assets/skills/sword.webp | 
@@ -5436,7 +5464,7 @@ World Map↗
 /assets/portraits/c45.webp | 로레타
 /assets/portraits/c30.webp | 리네
 /assets/portraits/c39.webp | 알렉산드라
-## 단추 (818)
+## 단추 (846)
 할 일할 일 [할 일]
 인물인물 [인물]
 준비준비 [준비]
@@ -5638,18 +5666,21 @@ World Map↗
  [티아라 인물 보기]
  [미카엘라 인물 보기]
  [피터르 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [녹투라 인물 보기]
  [카이 인물 보기]
  [티아라 인물 보기]
  [미카엘라 인물 보기]
  [피터르 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [녹투라 인물 보기]
  [카이 인물 보기]
  [티아라 인물 보기]
  [미카엘라 인물 보기]
  [피터르 인물 보기]
+ [그자람 인물 보기]
  [리네 인물 보기]
  [피터르 인물 보기]
  [그자람 인물 보기]
@@ -5715,6 +5746,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [녹투라 인물 보기]
  [세테스 인물 보기]
@@ -5724,6 +5756,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [녹투라 인물 보기]
@@ -5734,6 +5767,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [녹투라 인물 보기]
  [세테스 인물 보기]
@@ -5743,6 +5777,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [세테스 인물 보기]
 세테스
  [울턴드 인물 보기]
@@ -5828,6 +5863,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [미카엘라 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [로레타 인물 보기]
@@ -5838,6 +5874,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [미카엘라 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [로레타 인물 보기]
  [녹투라 인물 보기]
@@ -5847,6 +5884,7 @@ World Map↗
  [피터르 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [미카엘라 인물 보기]
  [피터르 인물 보기]
  [그자람 인물 보기]
  [미카엘라 인물 보기]
@@ -5924,6 +5962,7 @@ World Map↗
  [피터르 인물 보기]
  [리네 인물 보기]
  [울턴드 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [로레타 인물 보기]
  [녹투라 인물 보기]
@@ -5933,6 +5972,7 @@ World Map↗
  [피터르 인물 보기]
  [리네 인물 보기]
  [울턴드 인물 보기]
+ [그자람 인물 보기]
  [로레타 인물 보기]
  [녹투라 인물 보기]
  [티아라 인물 보기]
@@ -5941,6 +5981,7 @@ World Map↗
  [피터르 인물 보기]
  [리네 인물 보기]
  [울턴드 인물 보기]
+ [그자람 인물 보기]
  [피터르 인물 보기]
  [그자람 인물 보기]
  [미카엘라 인물 보기]
@@ -5984,6 +6025,7 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [티아라 인물 보기]
  [카이 인물 보기]
  [세테스 인물 보기]
@@ -5992,6 +6034,7 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [에스메랄다 인물 보기]
 루트별 지원 대화
  [골라이어스 인물 보기]
@@ -6042,6 +6085,8 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
+ [로레타 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세테스 인물 보기]
@@ -6052,6 +6097,8 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
+ [로레타 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세테스 인물 보기]
  [티아라 인물 보기]
@@ -6061,6 +6108,8 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
+ [로레타 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [세테스 인물 보기]
  [티아라 인물 보기]
@@ -6070,6 +6119,8 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
+ [로레타 인물 보기]
  [무우 인물 보기]
 루트별 지원 대화
  [피터르 인물 보기]
@@ -6118,6 +6169,7 @@ World Map↗
  [녹투라 인물 보기]
  [리네 인물 보기]
  [울턴드 인물 보기]
+ [로레타 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [카이 인물 보기]
  [세테스 인물 보기]
@@ -6127,6 +6179,7 @@ World Map↗
  [녹투라 인물 보기]
  [리네 인물 보기]
  [울턴드 인물 보기]
+ [로레타 인물 보기]
  [페페 인물 보기]
 루트별 지원 대화
  [알렉산드라 인물 보기]
@@ -6180,6 +6233,7 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [티아라 인물 보기]
  [카이 인물 보기]
@@ -6189,6 +6243,7 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [티아라 인물 보기]
  [카이 인물 보기]
  [세테스 인물 보기]
@@ -6197,6 +6252,7 @@ World Map↗
  [녹투라 인물 보기]
  [울턴드 인물 보기]
  [리네 인물 보기]
+ [그자람 인물 보기]
  [이오 인물 보기]
  [알렉산드라 인물 보기]
 이오

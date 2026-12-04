@@ -243,7 +243,6 @@ export const TrainingFile = z.object({
   purposeOverrides: z.array(z.object({ route: RouteId, chapters: z.array(z.number().int()), type: z.string(), purpose: Ref }).strict()),
   table: z.object({ heading: z.string(), intro: z.string(), typeColumn: z.string(), alternates: z.string(), teacher: z.string(), footer: z.string(), sourceButton: z.object({ label: z.string(), url: z.string() }).strict() }).strict(),
   /** 얼굴 그림을 보이는 종류(옛 표에서 줄마다 정해진 그대로, 장 from부터). 그림은 묶음 얼굴 목록(이 장의 인물)에 들어간다. */
-  faces: z.record(RouteId, z.array(z.object({ from: z.number().int(), types: z.array(z.string()) }).strict())),
 }).strict();
 
 // 장별 골드·구매 계획 정본(4단계): content/canon/gold.json. 목표·지출 뒤·단가×수량·축복 묶음 합계는 lib/canon/legacy-gold.ts가 계산한다.

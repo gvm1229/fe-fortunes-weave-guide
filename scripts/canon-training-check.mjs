@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { TrainingFile } from '../lib/canon/schema.ts';
-import { trainingSection, planLockText } from '../lib/canon/templates/training.ts';
+import { trainingSection, trainingRows, planLockText } from '../lib/canon/templates/training.ts';
 import { textOf } from '../lib/canon/legacy-builds.ts';
 import { weeklyTrainingFile } from '../lib/canon/legacy-training.ts';
 import { trainingPlan, chapterView } from '../lib/canon/views.ts';
@@ -33,8 +33,6 @@ export function checkTraining(canon, diffs = []) {
   for (const p of t.avoidPairs) { const lt = textOf(canon, t.limit); assert.ok(lt.includes(`${p.pair.map(id => canon.characters.characters.find(c => c.id === id).ko).join('+')} ${p.type} 조`), `${where} limit에 피할 조가 없다: ${p.pair.join('+')} ${p.type}`); }
   for (const x of [...t.avoidPairs, ...t.purposeOverrides]) assert.ok(types.has(x.type), `${where} 없는 종류: ${x.type}`);
   for (const o of t.purposeOverrides) for (const c of o.chapters) assert.ok(t.chapters.includes(c), `${where} 목적 예외의 장이 표 장 밖: ${o.route} ${c}`);
-  for (const [route, list] of Object.entries(t.faces)) { assert.ok(route in canon.builds, `${where} faces 루트 없음: ${route}`);
-    for (const f of list) { assert.ok(t.chapters.includes(f.from), `${where} faces 장 밖: ${route} ${f.from}`); for (const ty of f.types) assert.ok(types.has(ty), `${where} faces 없는 종류: ${ty}`); } }
   // 2. 종류의 기능은 기능 사전에 있다(종류별 기능은 training.json 한 곳, 4단계 Fable 검토 43 L2로 skills.json training을 뺐다)
   for (const x of t.types) for (const k of x.skills) assert.ok(canon.skills.skills.some(z => z.id === k), `${where} 기능 id 없음: ${k}`);
   // 3. 참조 글
@@ -66,6 +64,8 @@ export function checkTraining(canon, diffs = []) {
       sections++; seen.add(`${route}:${num}`);
       const v = trainingSection(canon, plan, route, num), file = `content/derived/checklist.json(${st.id} ${b.id})`;
       cmp(file, { [found[0].at]: found[0].n, portraits: b.portraits }, { [found[0].at]: v.tree, portraits: v.faces });
+      // [U92] 주간 훈련 표는 모든 줄에 인물 얼굴(2026-12-05 사용자 결정): 줄마다 짝·대기 인물 모두가 그 묶음 얼굴 목록(portraits)에 있다
+      for (const r of trainingRows(canon, plan, `${route}:${num}`)) { assert.ok(r.pair.length > 0, `[U92] ${route} ${num}장 ${r.type}: 얼굴을 보일 인물이 없다`); for (const n of [...r.pair, ...r.alternates]) assert.ok(v.faces.some(f => f.name === n), `[U92] ${route} ${num}장 ${r.type}: ${n} 얼굴 없음`); }
     } }
   // 루트 4개 × 표 장마다 적어도 한 곳(Fable 검토 43 L10)
   for (const r of Object.keys(canon.builds)) for (const c of t.chapters) assert.ok(seen.has(`${r}:${c}`), `할 일 표시 자료에 훈련 표가 없다: ${r} ${c}장`);

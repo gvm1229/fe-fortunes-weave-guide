@@ -3166,6 +3166,1266 @@
       "before": "실제 출격 스나이퍼에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
       "after": "2부는 전차병 출격이라 스나이퍼 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
       "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch05)#portraits[4]",
+      "after": {
+        "src": "assets/portraits/c06.webp",
+        "name": "세오도라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch05)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c17.webp",
+        "name": "라이선더"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c06.webp",
+        "name": "세오도라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06)#portraits[6]",
+      "after": {
+        "src": "assets/portraits/c17.webp",
+        "name": "라이선더"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06-from-0408)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c06.webp",
+        "name": "세오도라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06-from-0408)#portraits[6]",
+      "after": {
+        "src": "assets/portraits/c17.webp",
+        "name": "라이선더"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06-from-0415)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c06.webp",
+        "name": "세오도라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(theodora-plan service-theodora-ch06-from-0415)#portraits[6]",
+      "after": {
+        "src": "assets/portraits/c17.webp",
+        "name": "라이선더"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0415-2)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0415-2)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0415-2)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0415-2)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0422-3)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0422-3)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0422-3)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0422-3)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0429-4)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0429-4)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0429-4)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch05-from-0429-4)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0513-2)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0513-2)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0513-2)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0513-2)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0520-3)#portraits[5].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0520-3)#portraits[5].name",
+      "before": "버커니어",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0520-3)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch06-from-0520-3)#portraits[6].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07)#portraits[5].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07)#portraits[5].name",
+      "before": "에스메랄다",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07)#portraits[6].name",
+      "before": "무우",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0617-2)#portraits[5].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0617-2)#portraits[5].name",
+      "before": "에스메랄다",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0617-2)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0617-2)#portraits[6].name",
+      "before": "무우",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0624-3)#portraits[5].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0624-3)#portraits[5].name",
+      "before": "에스메랄다",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0624-3)#portraits[6].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch07-from-0624-3)#portraits[6].name",
+      "before": "무우",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[5].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c21.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[5].name",
+      "before": "에스메랄다",
+      "after": "무우",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[6].src",
+      "before": "assets/portraits/c18.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[6].name",
+      "before": "버커니어",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[7].src",
+      "before": "assets/portraits/c21.webp",
+      "after": "assets/portraits/c18.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(leda-plan service-leda-ch08)#portraits[7].name",
+      "before": "무우",
+      "after": "버커니어",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch05)#portraits[3]",
+      "after": {
+        "src": "assets/portraits/c12.webp",
+        "name": "에스메랄다"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch05-from-0422-2)#portraits[3]",
+      "after": {
+        "src": "assets/portraits/c12.webp",
+        "name": "에스메랄다"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch05-from-0429-3)#portraits[3]",
+      "after": {
+        "src": "assets/portraits/c12.webp",
+        "name": "에스메랄다"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0819-2)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0902-3)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0909-4)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch09-from-0916-5)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[5].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[5].name",
+      "before": "울턴드",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[6].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[6].name",
+      "before": "리네",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[8].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[8].name",
+      "before": "피아나",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[9].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch10)#portraits[9].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[5].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[5].name",
+      "before": "리네",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[6].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[6].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[7].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[7].name",
+      "before": "울턴드",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[8].src",
+      "before": "assets/portraits/c42.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[8].name",
+      "before": "소피아",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[9].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c42.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[9].name",
+      "before": "피아나",
+      "after": "소피아",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[10].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11)#portraits[10].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[5].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[5].name",
+      "before": "리네",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[6].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[6].name",
+      "before": "에스메랄다",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[7].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[7].name",
+      "before": "울턴드",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[8].src",
+      "before": "assets/portraits/c42.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[8].name",
+      "before": "소피아",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[9].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c42.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[9].name",
+      "before": "피아나",
+      "after": "소피아",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[10].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch11-from-1021-2)#portraits[10].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[5].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[5].name",
+      "before": "리네",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[6].src",
+      "before": "assets/portraits/c23.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[6].name",
+      "before": "게이츠",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c23.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "게이츠",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[8].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[8].name",
+      "before": "울턴드",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[9].src",
+      "before": "assets/portraits/c42.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[9].name",
+      "before": "소피아",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[10].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c42.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[10].name",
+      "before": "피아나",
+      "after": "소피아",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[11].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12)#portraits[11].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[5].src",
+      "before": "assets/portraits/c30.webp",
+      "after": "assets/portraits/c11.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[5].name",
+      "before": "리네",
+      "after": "파비오",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[6].src",
+      "before": "assets/portraits/c23.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[6].name",
+      "before": "게이츠",
+      "after": "리네",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[7].src",
+      "before": "assets/portraits/c12.webp",
+      "after": "assets/portraits/c23.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[7].name",
+      "before": "에스메랄다",
+      "after": "게이츠",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[8].src",
+      "before": "assets/portraits/c10.webp",
+      "after": "assets/portraits/c12.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[8].name",
+      "before": "울턴드",
+      "after": "에스메랄다",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[9].src",
+      "before": "assets/portraits/c42.webp",
+      "after": "assets/portraits/c10.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[9].name",
+      "before": "소피아",
+      "after": "울턴드",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[10].src",
+      "before": "assets/portraits/c50.webp",
+      "after": "assets/portraits/c42.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[10].name",
+      "before": "피아나",
+      "after": "소피아",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[11].src",
+      "before": "assets/portraits/c11.webp",
+      "after": "assets/portraits/c50.webp",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(dietrich-plan service-dietrich-ch12-from-1118-2)#portraits[11].name",
+      "before": "파비오",
+      "after": "피아나",
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch05)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch05-from-0318-2)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch05-from-0325-3)#portraits[5]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch06)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch06-from-0429-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch06-from-0513-3)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch06-from-0520-4)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch07)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c13.webp",
+        "name": "미카엘라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch07-from-0617-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c13.webp",
+        "name": "미카엘라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch07-from-0624-3)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c13.webp",
+        "name": "미카엘라"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch08)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch08-from-0819-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch08-calendar-extra)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch09)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch09-calendar-extra)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10)#portraits[9]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-0923-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-0923-2)#portraits[9]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-0930-3)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-0930-3)#portraits[9]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-1007-4)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch10-from-1007-4)#portraits[9]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch11)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch11-from-1021-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c45.webp",
+        "name": "로레타"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch12)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch12-from-1118-2)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan service-cai-ch12-calendar-extra)#portraits[8]",
+      "after": {
+        "src": "assets/portraits/c34.webp",
+        "name": "그자람"
+      },
+      "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
     }
   ],
   "snapshot": [
@@ -3300,6 +4560,126 @@
       "before": "2구간0/1202/10 · 2/15",
       "after": "2구간0/1252/10 · 2/15",
       "reason": "[U40] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "## 그림 (2273)",
+      "after": "## 그림 (2301)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "## 단추 (818)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": "/assets/portraits/c34.webp | 그자람",
+      "count": 19,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": "/assets/portraits/c13.webp | 미카엘라",
+      "count": 3,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": "/assets/portraits/c45.webp | 로레타",
+      "count": 6,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": "## 단추 (846)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": " [그자람 인물 보기]",
+      "count": 19,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": " [미카엘라 인물 보기]",
+      "count": 3,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "after": " [로레타 인물 보기]",
+      "count": 6,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": "## 그림 (2550)",
+      "after": "## 그림 (2553)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": "## 단추 (988)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "after": "/assets/portraits/c12.webp | 에스메랄다",
+      "count": 3,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "after": "## 단추 (991)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "after": " [에스메랄다 인물 보기]",
+      "count": 3,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "## 그림 (2529)",
+      "after": "## 그림 (2537)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "## 단추 (893)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "after": "/assets/portraits/c06.webp | 세오도라",
+      "count": 4,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "after": "/assets/portraits/c17.webp | 라이선더",
+      "count": 4,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "after": "## 단추 (901)",
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "after": " [세오도라 인물 보기]",
+      "count": 4,
+      "reason": "[U92] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "after": " [라이선더 인물 보기]",
+      "count": 4,
+      "reason": "[U92] 사용자 결정 12-05"
     }
   ],
   "snapshotBase": "f7ce93e",

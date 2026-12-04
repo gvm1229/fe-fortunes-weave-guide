@@ -3440,8 +3440,8 @@ World Map↗
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
 /assets/gods/mars.png | 
@@ -3496,8 +3496,8 @@ World Map↗
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
 /assets/gods/mars.png | 
@@ -3552,8 +3552,8 @@ World Map↗
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
 /assets/gods/mars.png | 
@@ -3608,8 +3608,8 @@ World Map↗
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
 /assets/gods/mars.png | 
@@ -3775,8 +3775,8 @@ World Map↗
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
@@ -3830,8 +3830,8 @@ World Map↗
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
@@ -3888,8 +3888,8 @@ World Map↗
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
@@ -4028,8 +4028,8 @@ World Map↗
 /assets/portraits/c07.webp | 레다
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
@@ -4093,8 +4093,8 @@ World Map↗
 /assets/portraits/c07.webp | 레다
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
@@ -4154,8 +4154,8 @@ World Map↗
 /assets/portraits/c07.webp | 레다
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c20.webp | 올림피아
-/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c21.webp | 무우
+/assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c18.webp | 버커니어
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
@@ -4320,9 +4320,9 @@ World Map↗
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c19.webp | 시로코
 /assets/portraits/c20.webp | 올림피아
+/assets/portraits/c21.webp | 무우
 /assets/portraits/c12.webp | 에스메랄다
 /assets/portraits/c18.webp | 버커니어
-/assets/portraits/c21.webp | 무우
 /assets/portraits/c50.webp | 피아나
 /assets/gods/credna.png | 
 /assets/gods/jurah.png | 
@@ -5932,32 +5932,32 @@ World Map↗
  [그자람 인물 보기]
  [카타냐 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [레다 인물 보기]
  [시로코 인물 보기]
  [그자람 인물 보기]
  [카타냐 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [레다 인물 보기]
  [시로코 인물 보기]
  [그자람 인물 보기]
  [카타냐 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [레다 인물 보기]
  [시로코 인물 보기]
  [그자람 인물 보기]
  [카타냐 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
 루트별 지원 대화
  [6장 · 신전가 남쪽 올림피아 · 위치 화면 원본 크기 보기]
  [무우 인물 보기]
@@ -6031,8 +6031,8 @@ World Map↗
  [시로코 인물 보기]
  [그자람 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [피아나 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [카타냐 인물 보기]
@@ -6040,8 +6040,8 @@ World Map↗
  [시로코 인물 보기]
  [그자람 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [피아나 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
  [카타냐 인물 보기]
@@ -6049,8 +6049,8 @@ World Map↗
  [시로코 인물 보기]
  [그자람 인물 보기]
  [올림피아 인물 보기]
- [버커니어 인물 보기]
  [무우 인물 보기]
+ [버커니어 인물 보기]
  [피아나 인물 보기]
  [키로이카 인물 보기]
 루트별 지원 대화
@@ -6109,8 +6109,8 @@ World Map↗
  [레다 인물 보기]
  [시로코 인물 보기]
  [올림피아 인물 보기]
- [에스메랄다 인물 보기]
  [무우 인물 보기]
+ [에스메랄다 인물 보기]
  [버커니어 인물 보기]
  [피아나 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
@@ -6120,8 +6120,8 @@ World Map↗
  [레다 인물 보기]
  [시로코 인물 보기]
  [올림피아 인물 보기]
- [에스메랄다 인물 보기]
  [무우 인물 보기]
+ [에스메랄다 인물 보기]
  [버커니어 인물 보기]
  [피아나 인물 보기]
  [세계지도 메뉴 예시 원본 크기 보기]
@@ -6130,8 +6130,8 @@ World Map↗
  [레다 인물 보기]
  [시로코 인물 보기]
  [올림피아 인물 보기]
- [에스메랄다 인물 보기]
  [무우 인물 보기]
+ [에스메랄다 인물 보기]
  [버커니어 인물 보기]
  [피아나 인물 보기]
  [로레타 인물 보기]
@@ -6211,9 +6211,9 @@ World Map↗
  [카타냐 인물 보기]
  [시로코 인물 보기]
  [올림피아 인물 보기]
+ [무우 인물 보기]
  [에스메랄다 인물 보기]
  [버커니어 인물 보기]
- [무우 인물 보기]
  [피아나 인물 보기]
  [금색 반짝임이 재계의 검. 적 위험 범위를 보고 회수한다. 원본 크기 보기]
  [9장 · 밤의 시로코 대화 두 번 · 위치 화면 원본 크기 보기]
