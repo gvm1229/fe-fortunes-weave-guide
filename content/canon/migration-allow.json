@@ -1,6 +1,6 @@
 {
   "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). regen = 정본(루트판·팀·영입·훈련·골드·인계)에서 다시 만든 옛 파일이 지금 파일과 다른 곳(scripts/canon-check.mjs가 정확히 같은지 본다). snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
-  "stage": "5단계 할 일 스테이지 2 theodora-war(2026-12-04)",
+  "stage": "5단계 할 일 스테이지 3 dietrich-war(2026-12-04)",
   "regen": [
     {
       "path": "content/data/phase-goals.json#cai.카이.1.classes",
@@ -1905,104 +1905,7 @@
       "reason": "5단계 스테이지 2: playbook 글을 화면 할 일 트리 글에서 다시 만듦(옛 playbook 사본은 숫자·이름 앞 띄어쓰기를 붙여 쓴 글, 띄어쓰기 밖 글자는 같음). 할 일 화면의 글(트리)은 그대로다. 이 줄의 체크 칸 aria-label은 화면이 이미 이름 뒤를 띄어 그리던 글이라 바뀌지 않는다(스냅숏 task-labels.txt 바뀐 줄 없음)"
     }
   ],
-  "snapshot": [
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "sequential-theodora-war-entry-20261108--2 | 1~5장은 군단과 실전 자격으로 전투 · 첫 스킵을 요구하지 않음 · 다음 보존용 해제는 첫6장 완료 직전",
-      "after": "sequential-theodora-war-entry-20261108--2 | 1~5장은 군단과 실전 자격으로 전투 · 첫 스킵을 요구하지 않음 · 다음 보존용 해제는 첫 6장 완료 직전",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "team-war-theodora--1 | 1부 실전 주력이 승리 담당 · 준비된 예약자1~2명씩 안전한 역할로 추가 · 빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · 2부1~4장 실제 미달에 맞춰 군행동·시험",
-      "after": "team-war-theodora--1 | 1부 실전 주력이 승리 담당 · 준비된 예약자 1~2명씩 안전한 역할로 추가 · 빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · 2부 1~4장 실제 미달에 맞춰 군행동·시험",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "team-war-theodora--2 | 토비아스·보나파르트는2부 6장 전투까지 실제 출격 전력으로 사용 · 최종 25명 미달 기능부터 훈련 · 3부 합류 즉시 예비로 두고 추가 육성 중단",
-      "after": "team-war-theodora--2 | 토비아스·보나파르트는 2부 6장 전투까지 실제 출격 전력으로 사용 · 최종 25명 미달 기능부터 훈련 · 3부 합류 즉시 예비로 두고 추가 육성 중단",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "loretta-war-theodora--20261106-shade | 추가 회피가 실제로 필요하고 로그 자격이 있을 때만 마스터 그림자숨기 검토 · 다음1회 전투 회피+10, 반복 필수 과제 아님",
-      "after": "loretta-war-theodora--20261106-shade | 추가 회피가 실제로 필요하고 로그 자격이 있을 때만 마스터 그림자숨기 검토 · 다음 1회 전투 회피+10, 반복 필수 과제 아님",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-1--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급,이미Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도5 탈것 탑승",
-      "after": "army-theodora-1--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도 5 탈것 탑승",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-1--readiness-action | 기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가35 미만이어도 상급 합격으로 기록하지 않음",
-      "after": "army-theodora-1--readiness-action | 기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가 35 미만이어도 상급 합격으로 기록하지 않음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-1--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-theodora-1--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-2--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-theodora-2--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-2--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-theodora-2--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-3--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-theodora-3--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-3--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-theodora-3--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-4--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급,이미Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도5 탈것 탑승",
-      "after": "army-theodora-4--readiness-growth | 레벨을 올리기 전 현재 자격 확인 · Lv20~34는 목표 중급, 이미 Lv35 이상·필수 기능 완료면 상급 시험부터 · 전차병 성장판은 친밀도 5 탈것 탑승",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-4--readiness-action | 실제 예약 본대가Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "after": "army-theodora-4--readiness-action | 실제 예약 본대가 Lv35 미만이고 상승 이득이 있으면 평준화 · 그렇지 않고 필요한 가호 미달이면 봉사 · 나머지는 전군 기술 훈련 · 목표 달성자는 반복 제외 · 무작위 기능 강화로 목표 등급 달성 보장 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "army-theodora-4--readiness-exams | Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "after": "army-theodora-4--readiness-exams | Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · 세오도라→소피아→토비아스→보나파르트→녹투라→릴리안→단테→리네→로레타 · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "sequential-theodora-war06-preserve-20261108--menu-fallback | 마지막 출격 준비의 변경 메뉴가 실제로 없으면 자동 보관을 가정하지 않음 · 필요한 자격은4장까지 준비하고 마지막 이용 가능한 정비에서 해제 시점 확인",
-      "after": "sequential-theodora-war06-preserve-20261108--menu-fallback | 마지막 출격 준비의 변경 메뉴가 실제로 없으면 자동 보관을 가정하지 않음 · 필요한 자격은 4장까지 준비하고 마지막 이용 가능한 정비에서 해제 시점 확인",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    },
-    {
-      "path": "content/snapshot/task-labels.txt",
-      "before": "sequential-theodora-war-reward-20261108--1 | 해당 루트2부 6장 직접 완료 직후 요창 벤데타 등 실제 완료 보상을 확인하고 보관 · 스킵으로 같은 보상을 무조건 받는다고 가정하지 않음 · 현재 파편·가호는 실제 결과만 기록",
-      "after": "sequential-theodora-war-reward-20261108--1 | 해당 루트 2부 6장 직접 완료 직후 요창 벤데타 등 실제 완료 보상을 확인하고 보관 · 스킵으로 같은 보상을 무조건 받는다고 가정하지 않음 · 현재 파편·가호는 실제 결과만 기록",
-      "reason": "5단계 스테이지 2: 체크 칸 글(= '다음 할 일' 원문)을 화면 할 일 트리 글에서 다시 만듦. 옛 playbook 사본의 붙여 쓴 숫자·이름 앞에 띄어쓰기가 생긴다(글자는 같음, regen의 같은 줄)"
-    }
-  ],
-  "snapshotBase": "662f031",
+  "snapshot": [],
+  "snapshotBase": "391443d",
   "snapshotAdded": {}
 }

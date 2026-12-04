@@ -151,7 +151,7 @@
   - 배포한 스테이지: 공통 기반과 스테이지 1 `leda-war-plan`(44), 스테이지 2 `theodora-war-plan`(45). 각 docs/fable-review-NN.md. 다음 스테이지 시작 전: `migration-allow.json`의 `snapshot`·`snapshotAdded`를 비우고 `content/canon/snapshot-added/`를 지우고 `snapshotBase`를 이 배포 커밋으로 옮긴다.
   - 옮긴 스테이지는 `content/canon/chapters/<stage>.json`만 고친다. 옛 세 파일(`playbook.json`·`content/derived/checklist.json`·`display-overrides.json`)의 그 스테이지 사본은 얼어 있고 7단계에 지운다.
   - 옮긴 스테이지의 글을 고치면 옛 사본과 달라지므로 그 줄을 `migration-allow.json` `regen`에 이유와 함께 적는다(화면 글이 바뀌면 `snapshot`에도). 인계 정본(`roster.handoff`)·훈련 표 대조는 옮긴 스테이지에서 장 정본 쪽을 본다.
-  - 스냅숏 `task-labels.txt`(체크 칸 글 = '다음 할 일' 원문)를 더했다(기준 사본 `content/canon/snapshot-added/`).
+  - 스냅숏 `task-labels.txt`(체크 칸 글 = '다음 할 일' 원문)를 더했다(스테이지 1 배포부터 커밋된 스냅숏).
   - 다음 스테이지: `dietrich-war-plan`. 순서·스테이지마다 할 일은 계획 문서 "5단계 작업 계획", 스테이지 1 결과·미룬 것은 "5단계 스테이지 1(leda-war) 결과".
   - 6번(`cai-plan`) 전에 U91 손 글 질문(계획 문서 "사용자에게 물을 것" 1)에 답을 받아야 한다. 훈련 표 얼굴 줄(`faces`)은 보류 질문.
 - 남은 단계: 5(할 일) → 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제).
