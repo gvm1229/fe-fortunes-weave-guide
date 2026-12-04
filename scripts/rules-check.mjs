@@ -166,7 +166,9 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
 // [U59] 3부 기준판은 카이판이 먼저다. 다른 루트판은 카이판에 합친다(할 일·덮어쓰기·3부 문서).
 { const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), ids = pb.groups.flatMap(g => g.actions.map(a => a.id));
   for (const id of ['p3-import-base-safety--cai-list', 'p3-import-base-safety--cai-merge', 'p3-merge--20261125-cai-base']) assert.ok(ids.includes(id), '[U59] ' + id);
-  assert.ok(ov.actions['p3-import-base-safety--compare-first'].includes('카이판을 기준판'), '[U59] 기준판 고르기 글');
+  // 화면 글: 옛 표시 대체. 옮긴 스테이지(3부, 5단계 스테이지 5)는 canonRead 대체 파일에서 빠지므로 playbook 글(plain 줄은 대체 글)
+  const shown = id => ov.actions[id] ?? pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text ?? '';
+  assert.ok(shown('p3-import-base-safety--compare-first').includes('카이판을 기준판'), '[U59] 기준판 고르기 글');
   assert.ok(readFileSync('content/notes/part3-gates-freetime.md', 'utf8').includes('카이판이 있으면 언제나 카이판을 고른다'), '[U59] 3부 문서');
   const plan = read('content/data/recruit-all-plan.json'), routes = {}; for (const x of plan.assignments) (routes[x.name] ??= new Set()).add(x.route); for (const d of plan.duplicates) for (const r of d.routes) (routes[d.name] ??= new Set()).add(r);
   const cai = Object.keys(routes).filter(n => routes[n].has('cai') && !['카이', '세오도라', '레다', '디트리히'].includes(n));

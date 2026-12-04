@@ -145,9 +145,16 @@ function blockOf(block, ctx) {
   const heading = () => { if ($k.children('h3').text() !== block.title) miss('블록 제목', $.html($k.children('h3'))); if (($k.attr('id') || '') !== (block.id || '')) miss('블록 id', block.id); };
   if (k.name === 'span' && !cls && $k.attr('id') === block.id && !$k.contents().length) return out;
   // 골드 규칙 문장·2부 골드 글은 gold.json warScreen 한 벌(Fable 검토 44 M5). 1부 규칙 문장은 그 스테이지에서 더한다.
-  if (k.name === 'p' && cls === 'gold-rule') { if (inline($, k, ctx) !== canon.gold.warScreen.rule) miss('골드 규칙 문장(gold.json warScreen.rule과 다름)', block.html); out.notes.push({ type: 'gold-rule', war: true }); return out; }
+  if (k.name === 'p' && cls === 'gold-rule') {
+    // 1부·3부 규칙 문장은 굵은 머리 + 나머지: gold.json screen lead·rule(스테이지 5)
+    const b = $k.children('b');
+    if (b.length) { const rest = $k.clone(); rest.children('b').first().remove();
+      if (b.length !== 1 || $k.contents().first()[0] !== b[0] || b.text() !== canon.gold.screen.lead || inline($, rest, ctx) !== ' ' + canon.gold.screen.rule) miss('골드 규칙 문장(gold.json screen과 다름)', block.html); out.notes.push({ type: 'gold-rule' }); return out; }
+    if (inline($, k, ctx) !== canon.gold.warScreen.rule) miss('골드 규칙 문장(gold.json warScreen.rule과 다름)', block.html); out.notes.push({ type: 'gold-rule', war: true }); return out;
+  }
   if (k.name === 'section' && cls === 'chapter-gold') {
-    if ($k.attr('data-gold-route')) miss('1부 골드', block.id);
+    // 1부·3부 장 골드: 그 스테이지 루트의 gold.json 장(금액·글은 그리는 쪽이 gold.json에서, 같은지는 아래 트리 비교가 본다)
+    if ($k.attr('data-gold-route')) { if ($k.attr('data-gold-route') !== ctx.route) miss('골드 루트', block.id); heading(); out.notes.push({ type: 'gold', chapter: +$k.attr('data-gold-chapter') }); return out; }
     heading();
     const rows = $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note = inline($, $k.children('p.gold-note'), ctx);
     if (JSON.stringify([rows, note]) !== JSON.stringify([canon.gold.warScreen.rows, canon.gold.warScreen.foot])) miss('2부 골드 글(gold.json warScreen과 다름)', block.id);

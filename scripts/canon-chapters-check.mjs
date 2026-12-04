@@ -5,7 +5,7 @@
 //   2. 옮기지 않은 스테이지: canonRead 결과 = 옛 파일(playbook 묶음·표시 대체 열쇠는 그대로, 할 일 트리는 1부 훈련 표만 정본 계산)
 //   3. 최소 수(화면이 읽는 canonRead 기준): 묶음 748·할 일 1,966·골드 블록 55·'막타 배분' 109·'지원 집중' 24
 //   4. 옛 세 경로 직접 읽기 금지(Fable 계획 검토 10): 아래 ALLOWED 밖 코드에 playbook.json·derived/checklist.json·display-overrides.json 경로 글이 없다
-//   5. 옮긴 스테이지마다: zod·참조 글(문법·id·맨이름)·ID(옛 playbook과 집합·순서·부모·inheritLegacy 같음, 새 ID 금지)·틀 이름표 집합·[U91] 틀 결과
+//   5. 옮긴 스테이지마다: zod·참조 글(문법·id·맨이름)·ID(옛 playbook과 집합·묶음 안 순서·부모·inheritLegacy 같음, 묶음 순서 바뀜은 regen, 새 ID 금지)·틀 이름표 집합·[U91] 틀 결과
 //      ·트리 대조(옛 checklist.json + 훈련 표 계산 = chapterView, 조각·빈칸까지)·블록 지도 대상
 //        트리 대조에서 빼는 것(Fable 검토 44 L7): ① 공유 안내 노드(data-shared-notice, 할 일 화면이 그리지 않음) ② 그림 수 raw·expected(옛 HTML 기준 값, canonRead도 옛 값을 둠)
 //        ③ 표시 대체 줄(plain)의 할 일 트리(화면은 트리 대신 대체 글을 그림 — 대신 새 트리 글 = 대체 글을 따로 본다) ④ 장의 notices(공유 안내 모음, 할 일 화면이 그리지 않음)
@@ -118,7 +118,12 @@ export function checkChapters(canon, diffs = []) {
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
     const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
     const idsOf = gs => gs.map(g => [g.id, ...g.actions.map(a => `${a.id}|${g.id}|${a.inheritLegacy}`)]);
-    assert.deepEqual(idsOf(made), idsOf(old), `${where}: 묶음·할 일 ID(순서·부모·inheritLegacy)가 옛 playbook과 다르다`);
+    // 묶음 순서(스테이지 5): 장 파일은 화면 순서(옛 변환이 장 제목으로 모은 순서)라 옛 playbook(옛 HTML 블록 순서)과 다를 수 있다(3부 1구간 묶음 둘이 옛 HTML에서는 2구간 뒤).
+    // 화면은 장마다 묶음을 나눠 보이므로('다음 할 일'·장 진행 수는 장 안 순서) 그 밖의 순서 바뀜은 regen에 옛·새 순서 전부를 정확히 적어야 통과한다. 묶음 안 할 일 순서·부모·inheritLegacy는 그대로 엄격히 본다.
+    const order = gs => gs.map(g => g.id), byId = gs => idsOf(gs).sort((a, b) => (a[0] < b[0] ? -1 : 1));
+    assert.deepEqual(byId(made), byId(old), `${where}: 묶음·할 일 ID(묶음 안 순서·부모·inheritLegacy)가 옛 playbook과 다르다`);
+    const reordered = order(made).join() !== order(old).join();
+    if (reordered) diffs.push({ path: `content/data/playbook.json(${stage})#groupOrder`, before: order(old), after: order(made) });
     for (const g of made) for (const id of [g.id, ...g.actions.map(a => a.id)]) assert.ok(baseline[id] && !baseline[id].retired, `${where}: ID 기준 목록에 없는 ID(5단계 동안 새 ID 금지): ${id}`);
     // 틀 이름표 집합·[U91] 틀 결과
     for (const ch of file.chapters) for (const g of ch.blocks) { if (g.kind !== 'group' || !g.gen) continue; gens++;
@@ -153,7 +158,8 @@ export function checkChapters(canon, diffs = []) {
     }
     // playbook 재생성(읽는 칸)
     const pick = gs => gs.map(g => ({ id: g.id, stage: g.stage, title: g.title, people: g.people, actions: g.actions.map(a => ({ id: a.id, category: a.category, text: a.text, inheritLegacy: a.inheritLegacy })), notes: g.notes.map(n => ({ category: n.category, text: n.text })) }));
-    const oldPick = pick(old).map(g => ({ ...g, title: ovRaw.groups[g.id] ?? g.title, actions: g.actions.map(a => ({ ...a, text: ovRaw.actions[a.id] ?? a.text })), notes: ovRaw.notes[g.id] ?? g.notes }));
+    // 순서 바뀜은 위 groupOrder 한 항목으로 적으므로, 칸 비교는 새 순서에 맞춘 옛 묶음과 한다(자리 밀림으로 모든 칸이 다르게 보이지 않게)
+    const oldPick = pick(reordered ? order(made).map(id => old.find(g => g.id === id)) : old).map(g => ({ ...g, title: ovRaw.groups[g.id] ?? g.title, actions: g.actions.map(a => ({ ...a, text: ovRaw.actions[a.id] ?? a.text })), notes: ovRaw.notes[g.id] ?? g.notes }));
     for (const d of deepDiff(oldPick, plain(pick(made)))) diffs.push({ path: `content/data/playbook.json(${stage})#${d.path}`, before: d.before, after: d.after });
     // action-links
     const mine = actionLinksOf(canon, stage), theirs = Object.fromEntries(Object.entries(links).filter(([, v]) => v.startsWith(`/${stageRoute(stage)}/${stagePart(stage)}/`)));
