@@ -267,6 +267,42 @@ export const GoldFile = z.object({
   }).strict(),
 }).strict();
 
+/** 할 일 장 정본(5단계, content/canon/chapters/<stage>.json). 글 칸은 참조 글(scripts/canon-chapters-check.mjs가 문법·id·맨이름을 본다). */
+export const STAGES = ['theodora-plan', 'leda-plan', 'dietrich-plan', 'cai-plan', 'theodora-war-plan', 'leda-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan'] as const;
+/** 옮긴 스테이지(장 파일이 정본). lib/canon/load.ts CHAPTER_STAGES와 같아야 한다(canon-check 비교). 여기 없는 스테이지는 옛 경로(react-content·playbook·표시 대체). */
+export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = [];
+type ElT = { tag: string; attrs?: Record<string, string>; children?: (ElT | string)[] };
+const El: z.ZodType<ElT> = z.lazy(() => z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()).optional(), children: z.array(z.union([El, z.string()])).optional() }).strict());
+const Figure = z.object({ src: asset, alt: z.string(), zoom: z.string().optional(), href: z.string().optional(), title: z.string().optional(), bare: z.literal(true).optional(), caption: z.string() }).strict();
+export const NoteBlock = z.discriminatedUnion('type', [
+  z.object({ type: z.literal('caution'), items: z.array(z.string()).min(1), category: z.string().optional() }).strict(),
+  z.object({ type: z.literal('para'), text: z.string() }).strict(),
+  z.object({ type: z.literal('list'), ordered: z.boolean().optional(), items: z.array(z.string()).min(1) }).strict(),
+  z.object({ type: z.literal('table'), head: z.array(z.string()).optional(), rows: z.array(z.array(z.string())).min(1) }).strict(),
+  z.object({ type: z.literal('image'), group: z.boolean().optional(), images: z.array(Figure).min(1) }).strict(),
+  z.object({ type: z.literal('doc'), url: z.string(), label: z.string(), aria: z.string().optional() }).strict(),
+  // 훈련 표는 자리만(표·얼굴은 정본 계산, Fable 계획 검토 보류 b: 장 파일에 훈련 얼굴 칸을 두지 않는다)
+  z.object({ type: z.literal('training') }).strict(),
+  z.object({ type: z.literal('handoff'), support: z.array(z.object({ targets: z.array(id).min(1), text: z.string() }).strict()).optional(), finish: z.boolean().optional(), war: z.boolean().optional(), bare: z.array(id).optional() }).strict(),
+  // 드문 모양만(Fable 계획 검토 12: 종류를 넓히지 않는다, 맞는 블록이 없으면 멈추고 묻는다)
+  z.object({ type: z.literal('tree'), kind: z.enum(['acquisition', 'purchase-links', 'spoiler']), nodes: z.array(z.union([El, z.string()])).min(1) }).strict(),
+]);
+const ChapterAction = z.object({ id: z.string(), inheritLegacy: z.boolean(), cat: z.string().optional(), text: z.string().optional(), line: z.string().optional(), plain: z.literal(true).optional() }).strict()
+  .refine((a) => (a.line !== undefined) !== (a.text !== undefined && a.cat !== undefined), { message: '할 일 줄은 틀 이름표(line) 하나 또는 손 글(cat·text) 하나' });
+export const ChapterGroup = z.object({
+  kind: z.literal('group'), id: z.string(), title: z.string(), displayTitle: z.string().optional(),
+  map: z.object({ href: z.string(), label: z.string() }).strict().optional(),
+  people: z.array(z.object({ c: id, card: z.literal(true).optional() }).strict()).optional(),
+  gen: z.string().optional(), args: z.record(z.string(), z.unknown()).optional(),
+  actions: z.array(ChapterAction).min(1), notes: z.array(NoteBlock), plainNotes: z.array(z.object({ category: z.string(), text: z.string() }).strict()).optional(),
+}).strict().refine((g) => !g.actions.some((a) => a.line !== undefined) || g.gen !== undefined, { message: '틀 이름표 줄이 있으면 gen이 있어야 한다' });
+export const ChapterBlock = z.object({ kind: z.literal('block'), id: z.string().optional(), title: z.string(), notes: z.array(NoteBlock) }).strict();
+export const ChapterFile = z.object({
+  stage: z.enum(STAGES), label: z.string(),
+  // 장 사건 그림은 따로 적지 않는다: 옛 변환처럼 그 장 블록의 첫 events 그림을 쓴다(lib/canon/derive.mjs). 장 제목도 옛 변환이 블록 제목에서 정한 것과 같아야 한다(chapterView가 확인).
+  chapters: z.array(z.object({ title: z.string(), blocks: z.array(z.union([ChapterGroup, ChapterBlock])) }).strict()).min(1),
+}).strict();
+
 export type Skill = z.infer<typeof Skill>;
 export type Class = z.infer<typeof Class>;
 export type LocalClass = z.infer<typeof LocalClass>;
@@ -286,4 +322,7 @@ export type RecruitsFile = z.infer<typeof RecruitsFile>;
 export type TrainingFile = z.infer<typeof TrainingFile>;
 export type GoldFile = z.infer<typeof GoldFile>;
 export type GoldChapter = z.infer<typeof GoldChapter>;
-export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile; training: TrainingFile; gold: GoldFile };
+export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile; training: TrainingFile; gold: GoldFile; chapters: Partial<Record<(typeof STAGES)[number], ChapterFile>> };
+export type ChapterFile = z.infer<typeof ChapterFile>;
+export type ChapterGroup = z.infer<typeof ChapterGroup>;
+export type NoteBlock = z.infer<typeof NoteBlock>;

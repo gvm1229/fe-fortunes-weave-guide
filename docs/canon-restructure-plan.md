@@ -297,3 +297,245 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 인물 HTML 중 지금 화면이 실제로 그리는 범위
 
 이 세 가지는 0단계와 2단계를 시작할 때 먼저 잰다.
+
+## 5단계 작업 계획 (2026-12-04, 작성 세션 Opus)
+
+### 잰 것 (지금 코드, 2026-12-04 95019fb)
+
+- 할 일 화면이 그리는 글은 `react-content.json` HTML을 `checklist-source.mjs`(`safeTree`)와 `readability.mjs`(`readableTree`)로 바꾼 트리다(`content/derived/checklist.json`, 게이트 밖에서 만든 커밋 파일). `components/tasks.tsx`가 그 트리를 `SourceMarkup` → `GameText`로 그린다.
+- `playbook.json` 글(`actions[].text`)은 체크 칸 `aria-label`, '다음 할 일', 첫 화면 수에만 쓴다. 트리 글과 다른 줄은 197개: 병종 등급 작은 글(`small` "중급직" 등)만 다름 182 · 표시 대체 9 · 실제로 다름 6.
+- 묶음 748개·할 일 1,966개(은퇴 묶음 26·은퇴 할 일 124 별도). 스테이지별:
+
+| 스테이지 | 묶음 | 할 일 | HTML 블록(묶음 밖) | 골드 | 인계 메모 dl | 표 | 대체(할 일·제목·주의) |
+|---|---|---|---|---|---|---|---|
+| theodora-plan | 153 | 443 | 180(27) | 12 | 25 | 40 | 18·4·1 |
+| leda-plan | 152 | 364 | 179(27) | 12 | 27 | 48 | 15·2·0 |
+| dietrich-plan | 175 | 440 | 202(27) | 12 | 27 | 44 | 17·2·0 |
+| cai-plan | 141 | 336 | 168(27) | 12 | 25 | 48 | 13·1·0 |
+| theodora-war-plan | 14 | 32 | 17(3) | 0 | 0 | 0 | 8·0·0 |
+| leda-war-plan | 18 | 43 | 24(6) | 1 | 6 | 2 | 7·0·0 |
+| dietrich-war-plan | 13 | 32 | 16(3) | 0 | 0 | 0 | 7·3·0 |
+| cai-war-plan | 14 | 36 | 17(3) | 0 | 0 | 0 | 6·0·0 |
+| part3-plan | 68 | 240 | 82(14) | 6 | 0 | 36 | 9·2·1 |
+
+- 묶음 안 주의 글 종류(전체): 주의 목록 `ul.chapter-cautions` 474 · 인물 얼굴 줄 `div.task-people` 336 · 그림 `div.group-figures` 190(+`figure.step-visual` 16) · 문서 단추 `button.training-source` 184 · 인계 메모 `dl.chapter-memo` 110 · 훈련 표 81 · 무기 입수 표 `table.buying-table` 39 · 구매 링크 5 · 스포일러 단추 1. 지도 단추는 묶음 머리 `group-tools` 안에 있다.
+- 묶음 밖 블록: 장별 골드 55 · '전직 준비 점검' 55(HTML 28가지, 옛 `chapter-progression.json`에서 만든 것) · 시작 요약(`carry-summary`) 8 · 골드 규칙 문장 2가지 · 빈 블록. 장 사건 그림 29.
+- 인계 메모 110개 = '막타 배분' 줄 109(`roster.handoff.finish`·`warFinish`와 같음, canon-builds-check가 대조) + '지원 집중' 줄 24. '지원 집중'은 `starter-handoffs.json` `supportQueues`에서 왔고 아직 정본이 없다(supports.json 단계로 미룸).
+- 글 속 표식 꼴(트리 기준): 인물은 맨글 약 5,000 · 인물 링크(얼굴+이름 단추) 1,122(인계 메모 800, 묶음 얼굴 줄 `task-people` 318, 할 일 4). 병종은 칩(그림+문서 단추+등급) 298 · 맨글 41. 기능은 칩(그림+이름+등급) 1,759 · 맨글 8, 칩 중 줄인 이름("검 A") 30. 물품 굵은 글 325. 값 span: 날짜 847 · Lv 477 · 금액 562 · 명성 449 · 지원 165 · 신 봉사 수("크레르 3" 등) 750.
+- 되풀이 묶음(같은 꼴 줄이 루트×장으로 반복): 주간 봉사·훈련 `service-*` 84묶음 295줄(줄 꼴 8) · 레벨 설정 `xp-review-*` 48묶음 48줄(꼴 4, 39줄이 한 꼴) · 시험 직전 던전 `sequential-dungeon-*` 36묶음 72줄(꼴 2) · 공휴일 `holiday-*` 30묶음 60줄(꼴 2) · 달력 `calendar-*` 29묶음(28줄이 한 꼴) · 관전 `watch-*` 25묶음 50줄(꼴 24, 23줄이 두 꼴) · 군행동 `army-*` 24묶음 48줄(꼴 10, 24줄이 세 꼴, 2부 네 스테이지) · 준비도 `ready-*` 145묶음 146줄(꼴 52, 61줄이 두 꼴). 장 본 묶음(`theo-01` 등) 59묶음 329줄은 꼴 300으로 손 글이다.
+- 표시 대체 `display-overrides.json`: 할 일 100 · 묶음 제목 14 · 주의 2. 대체 줄은 트리를 버리고 글 전체를 `GameText`로 그린다(`tasks.tsx`가 이 파일을 브라우저에서 직접 읽음).
+- `playbook.json` 묶음 칸 19개(`curated`·`boonGuide`·`xpReview`·`schedule`·`prerequisites` 등)와 할 일 칸 `legacyParent` 57·`scheduledDate` 101·`explanations` 1은 화면·검사 어디에서도 읽지 않는다. 묶음 메모(`notes`) 904개 중 876개는 트리에도 보이고 28개만 안 보인다.
+- 할 일 트리·playbook·표시 대체를 직접 읽는 검사 14개: `rules-check`·`verify`·`verify-readability`·`verify-redesign`·`verify-feature-parity`·`verify-image-parity`·`verify-design-assets`·`yuphas-links-check`·`browser-check`·`header-browser-check`·`design-lead-browser-check`·`ids-check`·`canon-builds-check`·`canon-training-check`(+`canon-gold-check`는 react-content HTML).
+- `content/action-links.json`(2,779개)은 한 번 쓴 `transfer.mjs`가 HTML의 id로 만든 파일이다.
+- `checklist-display-names.json`은 일회용 `scripts/yuphas/match.mjs`만 읽는다(1단계에서 5단계로 미룬 결정: 정본에 넣지 않고 7단계에 지움).
+
+### 방향 — 같은 트리를 만든다
+
+- 화면 부품은 바꾸지 않는다. 새 경로가 지금과 **같은 모양의 자료**(`Chapter[]`·`Group[]`, 트리 포함)를 만들고 `Tasks`가 그대로 그린다. 4단계 훈련 표(`withTraining`이 트리를 갈아 끼움)와 같은 방식이다.
+- 그래서 디자인이 바뀌지 않고, "옛 트리 = 새 트리"를 노드 단위로 바로 비교할 수 있다(스냅숏보다 빠르고 정확).
+- 계획 3절의 `RichText`·`ActionLine`·`NoteBlocks`는 5단계에서 만들지 않는다. `GameText`의 이름 추측을 걷어 내면 그림이 붙는 자리가 바뀌므로, 옛 파일을 지우는 7단계에서 따로 정한다(P07 다른 점).
+
+### 정본 모양 `content/canon/chapters/<stage>.json`
+
+```json
+{
+  "stage": "leda-war-plan",
+  "chapters": [
+    { "title": "1장", "event": { "src": "assets/events/…", "alt": "…" },
+      "blocks": [
+        { "kind": "group", "id": "army-leda-1", "title": "{c:leda} 2부 1장 · …", "people": ["leda", "mu"],
+          "actions": [ { "id": "army-leda-1--1", "cat": "준비", "text": "…", "inheritLegacy": false } ],
+          "notes": [ { "type": "caution", "items": ["…"] } ] },
+        { "kind": "group", "id": "xp-review-cai-3", "gen": "xp-review", "args": { "chapter": 3, "level": 20 },
+          "actions": [ { "id": "xp-review-cai-3--abc", "line": "off", "inheritLegacy": true },
+                       { "id": "xp-review-cai-3--def", "cat": "확인", "text": "틀에 안 맞는 손 글 줄", "inheritLegacy": false } ] },
+        { "kind": "block", "id": "gold-war", "title": "2부 · 네 루트 공통 골드", "notes": [ { "type": "gold", "war": true } ] }
+      ] }
+  ]
+}
+```
+
+- 장·블록·할 일 순서는 파일 순서 그대로다. 장 제목을 글에서 찾는 정규식(`chapterTitle`)은 새 경로에서 쓰지 않는다.
+- 할 일 `id`·`inheritLegacy`는 지금 값을 그대로 복사한다. 틀 묶음은 줄마다 `{"id", "line"}`을 적는다. `line`은 틀이 줄마다 내는 고정 이름표(예: `enter`·`off`)다. 검사는 틀이 낸 이름표 집합과 적힌 이름표 집합이 같은지 본다(줄 순서에 id를 묶지 않음, Fable 계획 검토 1).
+- 섞인 묶음을 허용한다: 틀에 맞지 않는 줄은 같은 묶음 안에 `{"id", "cat", "text"}`로 적는다. 그리는 순서는 `actions[]` 순서다.
+- 표시 대체는 본문에 합친다: 대체 글이 그 줄의 `text`가 되고 `"plain": true`(묶음 제목은 `"plainTitle": true`, 주의는 `"plainNotes": true`)로 지금처럼 글 전체를 `GameText`로 그린다.
+- 옮기는 칸은 **실제로 읽는 칸만**이다(Fable 계획 검토 13): 묶음 `id`·`stage`(context-rail이 읽음)·`title`·할 일 `id`·`category`·`text`·`inheritLegacy`·묶음 메모 `notes`(`category`·`text`, 검사가 읽음). 묶음 `people`(모두 빈 배열)·`figures`·`spoiler`·`referenceLinks`는 타입에만 있고 아무도 읽지 않는다. 이것과 playbook 칸 19개·`legacyParent`·`scheduledDate`·`explanations`는 옮기지 않는다(7단계에 옛 파일과 함께 사라짐). 은퇴 묶음·할 일은 7단계까지 `playbook.json`에 둔다.
+- 묶음 메모(playbook `notes`, `category`+`text`)는 보이는 블록에서 만든다. 블록 종류 ↔ `category` 표를 `lib/canon/legacy-chapters.ts`에 한 벌 두고, 장 파일 블록에 `category`를 적는다(옛 메모와 다른 블록만). 화면에 안 보이던 메모 28개는 블록으로 만들지 않고 `regen`에 하나씩 이유("화면에 안 보이던 메모")와 적는다(Fable 계획 검토 8).
+- 옮긴 스테이지는 장 파일만 고친다. 옛 세 파일(`playbook.json`·`content/derived/checklist.json`·`display-overrides.json`)의 그 스테이지 사본은 7단계까지 남지만 고치지 않는다(Fable 계획 검토 10, HANDOFF에도 적음).
+- 스테이지 등록: `lib/canon/load.ts`의 `CHAPTER_STAGES`(옮긴 스테이지 목록)와 `schema.ts` 목록이 같아야 한다(canon-check 비교). 목록에 없는 스테이지는 옛 경로 그대로.
+
+### 참조 글 더하기 (`lib/canon/refs.ts`)
+
+- 값 `{date:4/6}`(트리의 날짜 span). 신 봉사 수는 봉사 틀이 만들고, 손 글에 나오면 맨글로 둔다(스냅숏이 같으면).
+- 꼴 표식 `|`: 트리 안 기본 꼴은 인물=맨글, 병종=칩(등급 작은 글은 `classes.json` 등급), 기능=칩, 물품=굵은 글, 값=span이다. 옛 트리가 기본과 다를 때만 `{c:mu|link}`(얼굴+이름 단추), `{class:rogue|plain}`, `{skill:sword:A|short}`("검 A"), `{item:x|plain}`를 적는다. 바꾸는 사람(이전 스크립트)이 가장 적은 표식을 고른다. 꼴을 하나로 맞출지는 7단계에서 묻는다.
+- `plain`인 줄의 참조는 모두 맨글로 푼다(지금 대체 줄과 같음).
+- 맨글(`plainText`)은 지금 playbook 글과 같다: 병종 등급 작은 글은 넣지 않는다.
+
+### 블록 종류
+
+| 블록 | 모양 | 그리는 것(지금 HTML 꼴) |
+|---|---|---|
+| `caution` | `items[]` 참조 글 | `ul.chapter-cautions` |
+| `list`·`para` | `items[]`·`text`, `ordered` | 일반 목록·문단 |
+| `table` | `head[]`, `rows[][]` 참조 글 | 일반 표(골드·훈련 밖) |
+| `image` | `src`·`alt`·`caption`·`source`(출처 주소) | `figure.step-visual`(여러 장이면 `group-figures`로 묶음) |
+| `map` | `href` | 묶음 머리의 '지도 열기'(화면은 U65 규칙으로 yuphastemple 주소를 고름, 그대로) |
+| `doc` | `url`·`label` | 문서 단추 `button.training-source` |
+| `gold` | `route`+`chapter` 또는 `war:true` | `gold.json` 계산(`templates/gold.ts`) |
+| `training` | (없음) | 1부 훈련 표(`trainingView`, 얼굴 줄도 지금처럼 `training.json` `faces`) |
+| `handoff` | `route`, `war`, `support[]` | 인계 메모 dl: '막타 배분' = `roster.handoff.finish`/`warFinish`(인물은 링크 꼴), '지원 집중' = `support[]` 참조 글(정본 자리가 생기는 지원 단계에서 옮김) |
+| `progression` | `chapter`(+틀 인자) | '전직 준비 점검'. 틀 조건문이 3개를 넘으면 `para`·`table`로 두되, 병종·시험 글은 `{exam:}`·`{build:}` 계산 참조로 적어 낡은 참조 검사가 닿게 한다(Fable 계획 검토 14) |
+| `carry` | `route`, `part` | 시작 요약. `roster.handoff`에서 만든 트리가 옛 트리와 같을 때만, 아니면 `list`·`para` |
+| `tree` | `kind`(정해진 값만: `acquisition`·`purchase-links`·`spoiler`), `nodes`(글 조각은 참조 글) | 드문 모양만: 무기 입수 표 39·구매 링크 5·스포일러 1. 수를 세어 결과에 적고 6단계(재료)에서 줄인다 |
+
+- 맞는 블록이 없으면 멈추고 묻는다. `tree`의 `kind`를 넓히거나 다른 블록에 억지로 넣지 않는다(Fable 계획 검토 12).
+
+- 계획의 `exam` 블록은 할 일 화면에 쓸 곳이 없다(시험 조건 글은 할 일 줄 안의 병종 칩뿐). 6단계로 넘긴다.
+- 묶음 얼굴(`portraits`)과 얼굴 줄(`task-people`, 이름은 링크 꼴)은 묶음의 `people`에서 만든다. 훈련 묶음은 지금처럼 `trainingView`가 얼굴을 정한다.
+- `faces` 질문(보류): 훈련 얼굴은 `lib/canon/templates/training.ts`의 `faces` 조건 한 곳에서만 정하므로, 사용자가 정하면 그 한 줄만 바꾼다. 장 파일에는 훈련 얼굴을 적지 않는다(zod가 `training` 블록의 다른 칸과 훈련 묶음의 `people`을 막음).
+- 공유 안내('증서 수량은 준비 슬롯', 할 일 화면에서는 그리지 않음)는 장 파일에 적지 않는다. 트리 비교에서 `data-shared-notice` 노드는 뺀다.
+
+### 틀 (`lib/canon/templates/tasks.ts`, 묶음 하나에 함수 하나)
+
+| 틀 | 덮는 묶음 | 줄(이름표) | 주의 글 |
+|---|---|---|---|
+| `service` | 주간 봉사·훈련 84묶음 | 295줄 중 꼴 8개(조건문 3개 안이면 전부, 아니면 많은 꼴만), 이름표 `training`·`temple` | 안 냄(손 글 블록) |
+| `xp-review` | 레벨 설정 48묶음 | 45줄(꼴 2) `off`, 나머지 3줄은 같은 묶음의 손 글 줄 | 안 냄 |
+| `exam-dungeon` | 시험 직전 던전 36묶음 | 72줄 `check`·`dungeon` | 안 냄 |
+| `holiday` | 공휴일 30묶음 | 60줄 `return`·`attend` | 안 냄 |
+| `calendar` | 달력 28묶음 | 28줄 `open`(이야기 점프 1묶음은 손 글) | 안 냄 |
+| `watch` | 관전 23묶음 | 많은 두 꼴만 `return`·`watch`, 나머지 손 글 줄 | 안 냄 |
+| `army` | 군행동 24묶음(2부) | 많은 세 꼴 24줄 `plan`, 나머지 손 글 줄 | 안 냄 |
+| `ready` | 준비도 61묶음 | 많은 두 꼴 `deadline`·`start`. 인자는 적어 두고, 루트판 계산 참조(`{build:…}`·`{exam:…}`)는 값이 같을 때만 | 안 냄 |
+
+- 틀은 할 일 줄과 묶음 제목만 만든다. 주의 글은 틀 묶음에서도 손 글 블록(`notes`)으로 두고 바꾸지 않는다(질문 1이 열려 있는 동안 손 글은 그대로, Fable 계획 검토 4). 그래서 바뀜 어림에서 주의 223줄을 뺐다.
+- 틀은 "틀 이름 + 인자 + 정본" → 트리 조각과 줄마다 이름표를 낸다(이름·값은 위 참조 꼴로). 화면·검사·이전 스크립트가 같은 함수를 쓴다.
+- 틀 함수는 그 틀을 처음 쓰는 스테이지에서 만든다(군행동은 1번, 1부 틀은 6번). 결과는 옛 트리 대조로만 확인되기 때문이다. 기반에는 틀 등록부(이름 → 함수, 이름표 목록)만 둔다.
+- 이전 스크립트는 묶음 하나를 틀로 만든 결과의 **뜻·숫자**가 옛 줄과 같을 때만 `gen`으로 적는다. 다르면 참조 글로 둔다.
+- [U91]: 틀 문장은 두괄식 명사형으로 끝낸다. 그래서 틀로 옮긴 줄 중 "~한다"로 끝나던 줄은 표현이 바뀐다(결정 3, 허용 목록). 틀 결과는 `canon-builds-check`와 같은 방식(모든 갈래를 자리표시 값으로)으로 본다.
+- 뜻·숫자 지키기(Fable 계획 검토 3): `canon-chapters-check`가 이유가 [U91]인 허용 목록 항목마다 전·후 줄의 참조 묶음(인물·병종·기능+등급·물품)과 숫자 묶음이 같은지 본다(순서 무관, 개수까지). 이전 스크립트는 "옛 꼴 → 새 꼴 · 줄 수" 표를 내고, Fable은 그 꼴 약 20개와 표본 줄을 본다.
+
+### 공통 기반 (첫 스테이지 커밋 전에 따로 커밋)
+
+1. `lib/canon/readable.ts`로 `readableTree`·`treeText`를 옮긴다(`scripts/readability.mjs`는 다시 내보내기만). 서버의 새 경로가 derive와 같은 변환을 쓰게 한다.
+2. `lib/canon/schema.ts` `ChapterFile`(zod)·`CHAPTER_STAGES`, `load.ts`가 장 파일을 읽음.
+3. `lib/canon/tree.ts`: 참조 글 → 트리(꼴 표식 포함), 블록 → 트리(`safeTree` 단계 모양). 그 뒤 `readableTree(disclose)`를 derive와 똑같이 건다.
+4. `lib/canon/templates/tasks.ts`(틀 등록부와 이름표, 틀 함수는 그 틀을 처음 쓰는 스테이지에서), `templates/gold.ts`(할 일 골드 블록 트리), 인계 메모 트리(`tasks.ts`). 골드·인계 트리는 지금 저장 HTML 55곳·110곳과 같은지 기반 단계에서 바로 검사한다.
+5. `lib/canon/views.ts` `chapterView(stage)` → `{ chapters, groups }`(지금 `chaptersForRoute`·`groupsFor`와 같은 모양, 1부는 `withTraining`까지).
+6. `lib/content.ts`: `CHAPTER_STAGES`에 있으면 `chapterView`, 없으면 옛 경로.
+7. `components/tasks.tsx`: `display-overrides.json` 직접 읽기를 빼고 `a.plain`·`g.plainTitle`·`b.plainNotes` 칸을 읽는다(옛 경로는 `groupsFor`가 대체 파일에서 그 칸을 채움). 화면 변화 0, 브라우저 묶음에서 대체 파일이 빠진다.
+8. `lib/canon/legacy-chapters.ts`: 장 파일 → 옛 모양(playbook 묶음, 할 일 트리, 표시 대체, action-links). `scripts/lib/canon-read.mjs` OWNED에 `content/data/playbook.json`·`content/derived/checklist.json`(옮긴 스테이지만, 그림 수 `raw`·`expected`는 옛 파일 값 유지)·`content/display-overrides.json`(옮긴 스테이지 열쇠 뺌)을 더한다.
+9. 위 검사 14개를 `canonRead`로 옮긴다. assert는 지우거나 약하게 하지 않고 `[Uxx]` 표식을 그대로 둔다(rules-check [U16]·[U22]·[U39]·[U65]·[U86]·[U90] 등, verify [U16]·[U21]·[U23]·[U31]·[U41], header-browser-check [U24]·[U43], yuphas-links-check [U65], verify-redesign [U78]). `ids-check`의 `currentIds`도 옮긴 스테이지는 장 파일에서 id·부모·`inheritLegacy`를 읽는다.
+10. 한 번 쓰는 이전 스크립트 `scripts/archive/make-chapters-20261204.mjs <stage>`: react-content 블록·playbook·표시 대체 → 장 파일. 이름 찾기, 틀 맞추기, 꼴 표식 고르기, 결과 보고(틀 줄 수·`tree` 블록 수·표식 수·트리 같음). 장 파일을 손으로 고친 뒤에는 다시 돌리지 않는다(덮어씀).
+
+- 기반만으로는 옮긴 스테이지가 0이라 새 경로가 화면에서 한 번도 돌지 않는다. 그래서 따로 배포하지 않고 첫 스테이지와 **한 배포·커밋 둘**(기반 / 스테이지)로 낸다. 다만 기반 커밋만으로 전체 `check`를 한 번 통과시키고 시간·해시를 결과에 적은 뒤 스테이지 커밋을 얹는다(Fable 계획 검토 9). 기반 커밋의 스냅숏은 바뀐 줄 0이다.
+- 이전 스크립트는 `scripts/archive/`에 두므로 관문 해시 밖이다(한 번 쓰는 도구). 장 파일(`content/canon/chapters/`)과 새 검사(`scripts/canon-chapters-check.mjs`)는 관문 해시 안이다(`release.mjs` HASHED의 `content`·`scripts`, 기반 단계에서 확인).
+
+### 새 검사 `scripts/canon-chapters-check.mjs` (canon-check가 부름)
+
+- **자기 비교 금지**(Fable 계획 검토 2): 아래 2·3·4·6의 옛 쪽은 `readFileSync`로 옛 파일을 직접 읽는다. `canonRead`는 옮긴 스테이지를 장 파일에서 만들어 돌려주므로, 그것끼리 비교하면 늘 통과하기 때문이다.
+
+1. 모양(zod)·참조 id·맨이름 금지(`checkRefText` 재사용)·꼴 표식은 정해진 값만. 장 파일에 훈련 얼굴 칸이 없다.
+2. ID: 옮긴 스테이지의 묶음·할 일 id 집합과 순서가 옛 playbook과 같고, 부모 = 묶음, `inheritLegacy`가 같다. 틀 묶음은 틀 이름표 집합 = 적힌 이름표 집합. 모두 ID 기준 목록에 있고, 5단계 동안은 **새 ID가 하나라도 있으면 실패**한다(Fable 계획 검토 11).
+3. **트리 대조**: `chapterView(stage)`와 옛 `content/derived/checklist.json`(훈련 표는 `withTraining` 뒤)을 장 제목·사건 그림·블록 순서·id·머리·얼굴·할 일 트리·주의 트리까지 노드 단위로 비교한다. 글 조각 나눔과 빈칸까지 정확히 같아야 하고, 빼는 노드는 `data-shared-notice` 하나뿐이다. 블록마다 지도 대상(`blockMapTarget`, 공유 안내 글까지 읽음)도 옛·새가 같아야 한다(Fable 계획 검토 7). 다른 곳은 `migration-allow.json` `regen`과 정확히 같아야 한다.
+4. playbook 재생성: 읽는 칸만 비교, 다른 곳은 `regen`. 대체 줄은 playbook 글이 원래 화면에 안 보이던 것이라 이유 "표시 대체 합침"으로 적는다.
+5. 대체 줄(Fable 계획 검토 6): `plain` 줄은 `displayText(text)` = 옛 대체 글의 `displayText`. `plain`·`plainTitle`·`plainNotes`의 id 집합 = 옛 대체 파일의 그 스테이지 열쇠 집합(정확히).
+6. 골드 블록 금액 = `gold.json` 계산(지금 canon-gold-check 4번을 새 경로 트리로도 돈다, 블록 55곳·값 190개 이상 유지). 인계 메모 '막타 배분' = `finish`/`warFinish`(canon-builds-check 비교를 새 경로 트리로, 109곳 유지).
+7. `action-links.json` = 장 파일(+옛 스테이지 HTML id)로 만든 표, 정확히 같음.
+8. [U91] 할 일 틀 결과 전부(자리표시 값)와 [U91] 허용 항목의 참조·숫자 묶음 같음(위 틀 절). `tree` 블록 수와 꼴 표식 수를 결과 줄에 찍는다(줄어드는지 보려고).
+9. 훈련 `lock`(4단계)은 그대로 통과해야 한다.
+10. 옮기지 않은 스테이지는 `canonRead` 결과 = 옛 파일 그대로(정확히). 옮긴 검사 14개에는 최소 수(묶음 748·할 일 1,966·골드 55·인계 109 등)를 둔다(Fable 계획 검토 2).
+11. 옛 세 경로 직접 읽기 금지(Fable 계획 검토 10): `scripts`·`lib`·`components`·`app`에서 `playbook.json`·`derived/checklist.json`·`display-overrides.json` 경로 글은 허용 파일(`lib/content.ts` 옛 경로, `lib/canon/legacy-chapters.ts`, `scripts/lib/canon-read.mjs`, `scripts/canon-chapters-check.mjs`, `scripts/derive-checklist.mjs`, `scripts/ids-check.mjs`, `scripts/archive/`)에만 있어야 한다.
+12. 망가뜨리기 시험(Fable 계획 검토 2): 첫 스테이지에서 id 하나 바꾸기·줄 하나 빼기·맨이름 하나 넣기가 각각 실패하는지 한 번 돌려 결과에 적는다.
+- `ids-check`는 옮긴 스테이지의 옛 playbook 묶음을 건너뛰고 장 파일에서 읽되, `check-ids.json`·`allTaskIds` 대조는 그대로 둔다.
+
+### 스테이지 순서 (배포 하나에 스테이지 하나)
+
+1. `leda-war-plan`(시범): 18묶음·43줄로 작은데 2부 골드 표(유일)·인계 메모 6(지원 집중 포함)·군행동 틀·그림·지도 4·표 2·대체 7·묶음 밖 블록 6을 다 가진다. 기반 + 이 스테이지.
+2. `theodora-war-plan` 3. `dietrich-war-plan`(묶음 제목 대체 3) 4. `cai-war-plan`.
+5. `part3-plan`: 틀 묶음이 없고 골드 6(U78 줄 포함)·표 36·점검 6. 참조 글·`tree` 블록 확인.
+6. `cai-plan`: 1부 중 가장 작다(141묶음·336줄). 1부 틀(봉사·레벨·던전·공휴일·달력·관전·준비도)·훈련 블록·1부 골드 12·인계 25가 처음 나온다.
+7. `leda-plan` 8. `theodora-plan` 9. `dietrich-plan`(가장 큼).
+
+- 하나씩 배포를 지킨다. 2~4번 2부 스테이지는 작고 모양이 같아 묶을 수는 있지만, 배포마다 `--live` 확인과 되돌리기 범위가 작아지는 이점이 더 크다.
+
+### 스테이지마다 할 일
+
+1. 시작 전 정리: 앞 배포 커밋으로 `snapshotBase`를 옮기고 `snapshot`을 비운다(`regen`은 7단계까지).
+2. `node scripts/archive/make-chapters-20261204.mjs <stage>` → 보고 확인 → `CHAPTER_STAGES`에 더함.
+3. `node scripts/release.mjs fast`(트리 대조·ID·참조·스냅숏·tsc). 트리 대조가 다르면 장 파일·꼴 표식을 고쳐 같게 하거나, 일부러 바꾼 것만 `regen`에 이유와 적는다.
+4. 화면 글이 바뀌면 `node scripts/render-text.mjs --out .tmp/fast-preview/out`로 `content/snapshot/`을 새로 쓰고 diff를 `migration-allow.json` `snapshot`에 이유와 함께 적는다.
+5. `node scripts/ids-check.mjs`(기준 목록은 더하기만, 새 ID는 `canon-chapters-check`가 막음).
+6. Fable 검토(P12): 장 파일 모양, 틀, 허용 목록, 옮긴 U 검사, `tree` 블록 목록.
+7. `node scripts/release.mjs check` → `node scripts/ids-check.mjs --live`(실제 진행 기록 열쇠가 모두 있음) → 커밋(사용자 작성자, 공동 작성자 줄 없음) → `node scripts/release.mjs deploy`.
+8. 이 문서에 "5단계 <stage> 결과"를 짧게 적고 HANDOFF §6을 갱신한다.
+
+### 화면에 보일 바뀜 어림
+
+- 2부 네 스테이지·3부: 0줄 목표. 군행동 줄은 이미 명사형이고 3부에는 틀 묶음이 없다. 실제로 다른 playbook 글 6줄은 트리 글이 이기므로 '다음 할 일'에 걸릴 때만 보인다.
+- 1부 네 스테이지: 틀로 옮긴 줄 중 "~한다"로 끝나는 할 일 424줄(세오도라 89·레다 108·디트리히 111·카이 116)이 [U91]로 표현이 바뀐다. 뜻·숫자는 그대로다(검사함). 틀 묶음의 주의 글은 손 글이라 바꾸지 않는다.
+- 손 글(틀 밖 할 일 약 950줄이 "~한다"로 끝남)은 바꾸지 않는다. 아래 질문 1이 정해질 때까지.
+
+### 위험과 대비
+
+| 위험 | 대비 |
+|---|---|
+| ID가 바뀜 | id를 복사만 함, 틀도 id를 줄마다 적음, 검사 2·`ids-check`·`--live`, 스테이지 하나씩 |
+| 트리가 몰래 달라짐(그림·단추 하나) | 노드 단위 트리 대조 + 스냅숏, 꼴 표식으로 옛 꼴 보존 |
+| `GameText`가 글 조각 경계에 따라 다르게 추측(값 span을 맨글로 바꿀 때) | 값은 span 꼴을 기본으로, 맨글로 바꾸는 것은 스냅숏이 같을 때만 |
+| 검사 14개가 옛 파일을 읽어 새 화면과 어긋남 | 기반 단계에서 모두 `canonRead`로, assert·[Uxx] 그대로 |
+| 틀이 복잡해짐 | 묶음 하나에 함수 하나, 조건문 3개 넘으면 참조 글 |
+| '지원 집중' 정본이 없음 | `handoff.support[]`에 참조 글로 두고 지원 단계에서 옮김(그 전까지 `starter-handoffs` `supportQueues`와 대조) |
+| `tree` 블록이 쌓임 | 종류 3개(입수 표·구매 링크·스포일러)만 허용, 수를 결과에 찍음 |
+| 대체 파일을 두 곳이 읽음 | 옮긴 스테이지 열쇠는 `canonRead`에서 빼고, 파일 자체는 7단계에 지움 |
+
+### 사용자에게 물을 것 (추천 표시, P04)
+
+1. **U91 손 글 예외**: U91 줄은 "손 글은 5단계까지 예외"라고 적혀 있다. 5단계에서 손 글을 모두 명사형으로 바꾸면 할 일 약 950줄과 주의 글 대부분이 바뀐다.
+   - 1~5번 스테이지(2부·3부, 바뀐 줄 0 목표)는 이 답과 상관없이 안전하다. 6번(`cai-plan`)부터는 한 화면에 명사형 틀 줄과 "~한다" 손 글 줄이 섞이므로 **6번 전에 답을 받아야 한다**(Fable 계획 검토 5).
+   - (추천) 손 글은 그대로 두고 U91 줄의 "5단계까지"를 "사용자가 정할 때까지"로 고친다. 1부 화면에서 틀 줄(명사형)과 손 글 줄("~한다")이 섞여 보인다.
+   - 손 글도 5단계에서 명사형으로 바꾼다. 섞임은 없지만 스테이지마다 수백 줄 허용 목록이 생긴다.
+   - 사용자 답 전에는 U91 줄을 고치지 않는다(P08).
+2. (보류 중, 결정하지 않음) 훈련 표 `faces`를 없애고 모든 줄에 얼굴을 보일지. 지금 동작을 유지하고, 정해지면 `templates/training.ts` 한 줄만 바꾼다.
+
+### 계획 문서와 다른 점 (P07)
+
+- "할 일 글은 세 벌" 중 화면 글은 HTML 트리 한 벌이다. playbook 글은 `aria-label`·'다음 할 일'·첫 화면 수에만 쓰인다.
+- 인계 메모는 '막타 배분' 109 + '지원 집중' 24(dl 110개)다. '지원 집중'은 정본이 아직 없다.
+- 할 일 화면 묶음 밖에 '전직 준비 점검' 55와 시작 요약 8이 있다(계획에 없음).
+- 3절 범용 부품은 5단계에서 만들지 않는다(같은 트리를 만들어 지금 부품이 그림). `exam` 블록은 6단계로.
+- 참조 문법에 `{date:}`와 꼴 표식 `|link`·`|plain`·`|short`가 필요하다.
+
+### Fable 계획 검토 반영 (2026-12-04)
+
+1. 높음 · 틀 id가 줄 순서에만 묶임 → 줄 이름표 `line`과 이름표 집합 비교, 섞인 묶음 허용(정본 모양 절).
+2. 높음 · 자기 비교 → 옛 쪽은 `readFileSync`만, 안 옮긴 스테이지 `canonRead` = 옛 파일, 최소 수, 망가뜨리기 시험(검사 절 머리·10·12).
+3. 높음 · [U91] 바뀜의 뜻·숫자 → 참조·숫자 묶음 비교, 꼴 표와 표본을 Fable이 봄(틀 절, 검사 8).
+4. 중간 · 틀 묶음 주의 글 → 틀은 주의 글을 내지 않음, 어림에서 223줄 뺌(틀 표, 바뀜 어림).
+5. 중간 · 질문 1과 섞여 보임 → 6번 전에 답 필요, 선택지에 섞임 적음, 답 전 U91 줄 고치지 않음(질문 절).
+6. 중간 · 대체 줄 비교 → `displayText` 비교와 id 집합 정확히 같음(검사 5).
+7. 중간 · 트리 비교 정규화 → 조각·빈칸까지 같음, 빼는 노드는 공유 안내 하나, 블록 지도 대상 비교(검사 3).
+8. 중간 · 안 보이던 메모 28개와 `category` → `regen`에 하나씩, 블록 ↔ `category` 표(정본 모양 절).
+9. 중간 · 기반만 검증 약함 → 기반 커밋만으로 전체 `check` 한 번, 시간·해시 기록(공통 기반 절).
+10. 중간 · 옛 파일 사본 → 직접 읽기 금지 검사, "옮긴 스테이지는 장 파일만 고침"(정본 모양 절, 검사 11).
+11. 낮음 · 새 ID 0이 목표뿐 → 새 ID면 실패, `ids-check`는 옮긴 스테이지 옛 묶음을 건너뛰고 `check-ids`·`allTaskIds` 대조 유지(검사 2).
+12. 낮음 · 맞는 블록이 없을 때 → 멈추고 묻기, `tree`에 `kind` 열거(블록 절).
+13. 낮음 · 칸 고르는 기준 둘 → 실제로 읽는 칸만(정본 모양 절).
+14. 낮음 · 점검 `para`의 낡은 참조, 관문 해시 → 계산 참조 사용, 해시 포함 확인(블록 표, 공통 기반 절).
+- 보류(b) `faces`: zod가 장 파일의 훈련 얼굴 칸을 막는다.
+
+## 5단계 공통 기반 결과 (2026-12-04, 커밋 전)
+
+- 옮긴 스테이지는 아직 0개다(`CHAPTER_STAGES`·`CHAPTER_FILES` 빈 목록). 화면 글 스냅숏은 바뀐 줄 0, `migration-allow.json` snapshot은 빈 채로 둔다.
+- 새로 만든 것:
+  - `lib/canon/derive.mjs`: 옛 할 일 변환(`safeTree`·`deriveChecklist`·`readableTree`·공유 안내 모으기)을 옮겼다. 알고리즘은 그대로다. `scripts/checklist-source.mjs`·`readability.mjs`는 다시 내보내기만 하고, `derive-checklist.mjs`는 `deriveStages`를 쓴다. react-content + playbook을 넣은 결과가 커밋된 `content/derived/checklist.json`과 같다(0.85초, canon-chapters-check 1번).
+  - `lib/canon/chapter-html.ts`: 장 정본 → 옛 꼴 HTML. 새 경로는 이 HTML을 같은 변환에 넣는다(트리를 직접 만들지 않음). 그래서 얼굴 줄 뽑기·사건 그림·장 나누기·그림 수가 옛 변환 그대로다. cheerio는 빌드(정적 내보내기) 때만 쓴다.
+  - `lib/canon/legacy-chapters.ts`(옛 react-content·playbook·표시 대체·action-links 모양, 블록 ↔ category 표), `lib/canon/templates/tasks.ts`(틀 등록부·이름표, 틀 함수는 아직 0개), `views.ts` `chapterView`, `schema.ts` `ChapterFile`·`CHAPTER_FILES`, `load.ts` `CHAPTER_STAGES`, `scripts/canon-chapters-check.mjs`, 한 번 쓰는 `scripts/archive/make-chapters-20261204.mjs`(지금은 `--dry-run`만).
+  - 참조 문법: `{date:}`·`{n:}`·`{god:}`·`{a:주소|글}`·`{mat:slug:물품|뒤 글}`, 꼴 표식 `|link`·`|link0`·`|chip`·`|chip0`·`|read`·`|read0`(인물)·`|plain`·`|short`·`|+뒤 글`(물품)·`|bare`(신), 줄바꿈 글자 = 옛 줄 나눔. canon-check 자체 시험에 더했다.
+- 화면: `lib/content.ts`가 옮긴 스테이지면 `chapterView`, 아니면 옛 경로. `components/tasks.tsx`는 `display-overrides.json`을 읽지 않고 `a.plain`·`g.plainTitle`·`g.plainNotes`를 읽는다(옛 경로는 `groupsFor`가 채움). 대체 주의 2곳은 `displayText`를 거쳐도 글이 같음을 확인했다.
+- 검사 14개: 화면 쪽 10개(`rules-check`·`verify`·`verify-redesign`·`verify-feature-parity`·`verify-design-assets`·`yuphas-links-check`·`browser-check`·`header-browser-check`·`design-lead-browser-check`·`ids-check`)는 `canonRead`(ids-check는 장 정본)로 옮겼고 assert·[Uxx]는 그대로다. 옛 쪽 대조 4개(`canon-builds-check` 저장 인계 메모, `canon-training-check` 저장 훈련 표, `verify-readability`, `verify-image-parity`)는 Fable 계획 검토 2에 따라 옛 파일을 그대로 읽는다(직접 읽기 허용 목록에 이유와 함께).
+- `rules-check` [U01]은 옛 표시 자료 파일 글 대신 화면이 읽는 `canonText`를 본다(옮기지 않은 스테이지는 같은 글).
+- 이전 스크립트 시험(`--dry-run`, 묶음 블록만): 748묶음 중 734개가 옛 트리·그림 수까지 같다. 2부 네 스테이지와 3부는 127묶음 전부 같다. 1부 남은 14개: 모르는 표식 6(이미지 없는 기능 칩 2·선물 표식 1·겹친 물품 굵은 글 1·용어 단추 1·이름 없는 물품 1)과 인계 메모 얼굴 그림 수 8(같은 인물이 한 메모에서 얼굴 있게·없게 섞임, `bare`를 자리마다로 바꿔야 함). 그 스테이지에서 고친다.
+- 계획과 다른 점(P07): 지도는 블록이 아니라 묶음 칸 `map`이다(머리 안 자리가 정해져 있음). 장 사건 그림은 따로 적지 않는다(옛 변환이 블록의 첫 events 그림을 씀). 장 제목은 옛 변환이 블록 제목에서 정한 것과 같아야 한다(`chapterView`가 확인). 인계 '막타 배분'은 루트판 글에 옛 메모처럼 "한글 바로 뒤 숫자 앞 한 칸"을 넣어 그린다(루트판 글은 붙여 씀, 2부 레다 메모로 확인).
+- 첫 스테이지에서 할 것: 묶음 밖 블록 종류(`gold`·`progression`·`carry`, 2부 공통 골드 표 글은 `gold.json` 글과 달라 따로 정해야 함), 군행동 틀, 이전 스크립트 쓰기 열기, 망가뜨리기 시험 기록.
+- 관문 해시: 장 파일(`content/canon/chapters/`)과 `scripts/canon-chapters-check.mjs`는 `release.mjs` HASHED(`content`·`scripts`) 안이다. 이전 스크립트는 `scripts/archive`라 IGNORED(해시 밖)다.

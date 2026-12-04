@@ -73,7 +73,7 @@ console.log('통과: 다른 낱말 속 인물·병종 이름은 배지로 만들
 // 2026-12-01 [U79]: 팀 화면 시험 조건의 기능(백마술 C, 격투술 S 등)은 그림 배지로 보인다.
 {const t=readFileSync('components/team.tsx','utf8'),line=t.split('\n').find(l=>l.includes('<dt>시험 조건</dt>'));assert.ok(line&&/<p><GameText text=\{\[e\.tier.*withSkills/.test(line),'[U79] 시험 조건 기능 배지');console.log('통과: [U79] 시험 조건 기능 배지');}
 // 2026-11-30: 할 일 글의 영입 물품 단추는 그 루트에서 쓰는 물품이어야 한다(세오도라 6장의 재계의 검이 파비오 물품으로 이어졌던 문제).
-{const mats=JSON.parse(readFileSync('content/data/recruit-materials.json','utf8')),list=JSON.parse(readFileSync('content/derived/checklist.json','utf8'));const bad=[];
+{const mats=JSON.parse(readFileSync('content/data/recruit-materials.json','utf8')),list=canonRead('content/derived/checklist.json');const bad=[];
  const walk=(n,route,where)=>{if(Array.isArray(n))return n.forEach(x=>walk(x,route,where));if(!n||typeof n!=='object')return;const id=n.attrs?.['data-recruit-material'];if(id&&mats[id]?.routeDetails?.[route]?.relevant===false)bad.push(`${where} ${mats[id].name}`);for(const v of Object.values(n))if(v&&typeof v==='object')walk(v,route,where);};
  for(const st of list.stages)walk(st.chapters,st.id.split('-')[0],st.id);
  assert.deepEqual(bad,[],'루트에 맞지 않는 영입 물품 단추');console.log('통과: 할 일의 영입 물품 단추는 모두 그 루트의 물품');}
@@ -99,7 +99,7 @@ console.log('통과: 최종 25인 초상화 빨간 테두리');
  for(const name of ['피터르','로레타'])assert.equal(team.proposal.finalClassOverrides[name],'보우 나이트',`[U78] 팀 화면 ${name} 최종 병종`);
  console.log(`통과: [U78] 활 주력 인물 ${n}명 모두 최종 보우 나이트 · 팀 화면 아스완·피터르·로레타`);}
 // 2026-12-01 [U81]: 지원 대화용 영입은 대화 상대가 모이는 루트 한 곳. 자코네는 디트리히에서만, 마지데는 세오도라에서만 영입한다(recruit-all-plan assignments·routeRoster·playbook 영입 묶음).
-{const plan=canonRead('content/data/recruit-all-plan.json'),pb=JSON.parse(readFileSync('content/data/playbook.json','utf8')),rr=plan.pairCoverage.routeRoster;
+{const plan=canonRead('content/data/recruit-all-plan.json'),pb=canonRead('content/data/playbook.json'),rr=plan.pairCoverage.routeRoster;
  for(const [name,route] of [['자코네','dietrich'],['마지데','theodora']]){
   assert.equal(plan.assignments.find(a=>a.name===name)?.route,route,`[U81] ${name} 배정 루트`);
   assert.deepEqual(Object.keys(rr).filter(r=>rr[r].includes(name)),[route],`[U81] ${name} routeRoster`);

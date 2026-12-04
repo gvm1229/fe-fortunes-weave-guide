@@ -13,7 +13,8 @@
 //   7. 팀·영입 정본(content/canon/team.json·recruits.json, 3단계): scripts/canon-team-check.mjs — 모양·id·참조·맨이름·낡은 참조·융합 기준판·[U91] 팀 틀·옛 파일·화면 읽기 재생성 다른 줄
 //   8. 훈련 정본(content/canon/training.json, 4단계): scripts/canon-training-check.mjs — 모양·id·기능 사전 training과 같은 묶음·참조 글·weekly-training.json 전부와 할 일 훈련 표 재생성 다른 줄
 //   9. 골드 정본(content/canon/gold.json, 4단계): scripts/canon-gold-check.mjs — 모양·인물 id·참조 글·chapter-gold.json·purchase-plan.json 전부와 표시 자료 records 재생성 다른 줄
-//   10. 허용 목록(scripts/lib/migration-allow.mjs): 재생성 다른 줄 전부 = regen, 스냅숏 바뀐 줄 = snapshot(새 스냅숏 파일은 snapshotAdded 사본과 비교), 빠짐·남음 모두 실패
+//   10. 할 일 장 정본(content/canon/chapters, 5단계): scripts/canon-chapters-check.mjs — 등록·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·최소 수·옛 파일 직접 읽기 금지, 옮긴 스테이지는 모양·참조·ID·틀·트리 대조·대체·재생성·action-links, [U91] 허용 항목 뜻·숫자
+//   11. 허용 목록(scripts/lib/migration-allow.mjs): 재생성 다른 줄 전부 = regen, 스냅숏 바뀐 줄 = snapshot(새 스냅숏 파일은 snapshotAdded 사본과 비교), 빠짐·남음 모두 실패
 // release.mjs가 먼저 돌린 뒤 verify.mjs를 부를 때는 CANON_CHECK_DONE=1을 넘겨 같은 검사를 두 번 돌리지 않는다.
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -26,6 +27,7 @@ import { checkBuilds } from './canon-builds-check.mjs';
 import { checkTeam } from './canon-team-check.mjs';
 import { checkTraining } from './canon-training-check.mjs';
 import { checkGold } from './canon-gold-check.mjs';
+import { checkChapters } from './canon-chapters-check.mjs';
 import { checkAllow } from './lib/migration-allow.mjs';
 
 if (process.env.CANON_CHECK_DONE === '1') console.log('건너뜀: 정본 사전 검사는 release.mjs 첫 단계에서 이미 돌았다(CANON_CHECK_DONE=1)');
@@ -88,6 +90,9 @@ else {
   assert.equal(plainText(sample, canon), '에스메랄다 홀리 랜서 시험: 창술 A · 태양 열매 ×3 · 1,000G · 명성 6 · Lv20 · 레다 지원 3 {그대로}');
   assert.deepEqual(missingRefs(parseRefs('{c:nobody} {class:nothing} {skill:sword} {item:없는 물품}'), canon), ['person:nobody', 'class:nothing', 'item:없는 물품']);
   for (const bad of ['{c:}', '{skill:sword:Z}', '{gold:1,000}', '{x:1}', '{c:leda', 'a } b', '{support:leda:B}', '{support:leda:4}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
+  // 5단계 값·꼴 표식: 날짜·숫자 표식·신·링크·재료 단추, 꼴 표식은 정해진 값만
+  assert.equal(plainText(parseRefs('{date:4/6} {n:Lv20~34} {god:칼라:1} {a:https://example.com/x|그림 출처} {mat:iron-sword:철의 검| 3개} {item:선더 소드|+ 2자루} {c:leda|link0} {skill:sword:A|short}'), canon), '4/6 Lv20~34 칼라 1 그림 출처 철의 검 3개 선더 소드 2자루 레다 검술 A');
+  for (const bad of ['{c:leda|x}', '{class:sentinel|link}', '{date:4-6}', '{gold:10|plain}', '{item:선더 소드|+}', '{a:https://x}', '{mat:iron-sword}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
   // 계산 참조(2단계): 시험 기능 글과 루트판 병종
   assert.equal(plainText(parseRefs('{exam:charioteer} / {build:theodora/theodora:3.final} / {build:theodora/theodora:1.first}'), canon), '기마술 D · 궁술 C / 홀리 랜서 / 병사');
   assert.throws(() => plainText(parseRefs('{build:theodora/theodora:2.unknown}'), canon), /루트판 칸 없음/);
@@ -104,7 +109,9 @@ else {
   const training = checkTraining(canon, diffs);
   // 9. 골드 정본(4단계): scripts/canon-gold-check.mjs
   const gold = checkGold(canon, diffs);
-  // 10. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)
+  // 10. 할 일 장 정본(5단계): scripts/canon-chapters-check.mjs
+  const chapters = checkChapters(canon, diffs);
+  // 11. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)
   const allowed = checkAllow(diffs);
-  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·4개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds.summary} · ${team.summary} · ${training.summary} · ${gold.summary} · ${allowed} (${process.uptime().toFixed(1)}초)`);
+  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·4개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds.summary} · ${team.summary} · ${training.summary} · ${gold.summary} · ${chapters.summary} · ${allowed} (${process.uptime().toFixed(1)}초)`);
 }

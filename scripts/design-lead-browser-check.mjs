@@ -1,3 +1,4 @@
+import { canonRead } from './lib/canon-read.mjs';
 import { chromium } from '@playwright/test';
 import { mkdirSync, writeFileSync, copyFileSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -9,7 +10,7 @@ const staging='.tmp/design-lead-screens',destination='docs/screens/design-lead';
 mkdirSync(staging,{recursive:true});mkdirSync(destination,{recursive:true});
 const rows=[],interactions=[],errors=[],screens=[];
 const expectedSources={portraits:0,skills:0,gods:0,classes:0,guides:0,locations:0};
-for(const c of JSON.parse(readFileSync('content/derived/checklist.json')).stages.find(s=>s.id==='theodora-plan').chapters)for(const b of c.blocks)for(const k in expectedSources)expectedSources[k]+=b.expected[k];
+for(const c of canonRead('content/derived/checklist.json').stages.find(s=>s.id==='theodora-plan').chapters)for(const b of c.blocks)for(const k in expectedSources)expectedSources[k]+=b.expected[k];
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 
 async function ready(page){
@@ -96,7 +97,7 @@ async function measure(page,scene){
   return row;
 }
 
-const fixture=(()=>{const st=JSON.parse(readFileSync('content/derived/checklist.json')).stages.find(s=>s.id==='theodora-plan'),pb=JSON.parse(readFileSync('content/data/playbook.json')),checks={};for(const c of st.chapters.slice(0,st.chapters.findIndex(c=>c.title==='7장')))for(const b of c.blocks)for(const a of pb.groups.find(g=>g.id===b.id)?.actions||[])checks[a.id]=true;return JSON.stringify({schemaVersion:1,revision:1,checks});})();
+const fixture=(()=>{const st=canonRead('content/derived/checklist.json').stages.find(s=>s.id==='theodora-plan'),pb=canonRead('content/data/playbook.json'),checks={};for(const c of st.chapters.slice(0,st.chapters.findIndex(c=>c.title==='7장')))for(const b of c.blocks)for(const a of pb.groups.find(g=>g.id===b.id)?.actions||[])checks[a.id]=true;return JSON.stringify({schemaVersion:1,revision:1,checks});})();
 try{
   for(const [width,height]of [[1440,900],[375,812]])for(const theme of ['dark']){
     const context=await browser.newContext({viewport:{width,height},colorScheme:theme});

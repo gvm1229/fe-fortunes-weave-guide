@@ -8,6 +8,8 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { CHAPTER_STAGES, loadCanon } from '../lib/canon/load.ts';
+import { playbookGroups } from '../lib/canon/legacy-chapters.ts';
 const BASELINE = 'content/canon/ids-baseline.json', LIVE = 'https://fe-fortunes-weave-guide-megi.netlify.app';
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 
@@ -15,7 +17,10 @@ const read = p => JSON.parse(readFileSync(p, 'utf8'));
 export function currentIds() {
   const pb = read('content/data/playbook.json'), ids = read('content/check-ids.json'), rc = read('content/source/react-content.json');
   const map = new Map(), put = (id, v) => { assert.ok(!map.has(id), `playbook에 같은 ID가 두 번: ${id}`); map.set(id, v); };
-  for (const g of pb.groups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: false }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: false }); }
+  // 5단계: 옮긴 스테이지의 묶음·할 일 id·부모·inheritLegacy는 장 정본에서 읽고 옛 playbook 묶음은 건너뛴다(check-ids.json·allTaskIds 대조는 그대로, Fable 계획 검토 11)
+  const canon = CHAPTER_STAGES.length ? loadCanon() : undefined;
+  const groups = [...pb.groups.filter(g => !CHAPTER_STAGES.includes(g.stage)), ...CHAPTER_STAGES.flatMap(st => playbookGroups(canon, st))];
+  for (const g of groups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: false }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: false }); }
   for (const g of pb.retiredGroups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: true }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: true }); }
   for (const a of pb.retiredActions) put(a.id, { kind: 'action', parent: a.parentTask, inheritLegacy: a.inheritLegacy, retired: true });
   assert.equal(new Set(ids).size, ids.length, 'content/check-ids.json에 같은 ID가 두 번');

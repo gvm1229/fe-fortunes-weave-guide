@@ -1,24 +1,13 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
-import { deriveChecklist } from './checklist-source.mjs';
-import { readableTree, readableRecord, treeText } from './readability.mjs';
+import { deriveStages, collectNotices } from '../lib/canon/derive.mjs';
+import { readableTree, readableRecord } from './readability.mjs';
 import { deriveMarkdown } from './markdown-presentation.mjs';
 const source=readFileSync(resolve(process.argv[2]||'content/source/react-content.json'));
 const old=JSON.parse(source),playbook=JSON.parse(readFileSync('content/data/playbook.json','utf8'));
 mkdirSync('content/derived',{recursive:true});
-const stages=deriveChecklist(old,playbook);
-function collectNotices(nodes,notices){for(const n of nodes){if(typeof n==='string')continue;
-  if((n.tag==='p'||n.attrs['data-sentence-list'])&&treeText(n.children).includes('증서 수량은 준비 슬롯')){
-    const key=treeText(n.children).replace(/\s/g,'');notices.set(key,{...n,attrs:{...n.attrs}});n.attrs['data-shared-notice']='true';
-  }else collectNotices(n.children,notices);
-}}
-for(const stage of stages){const notices=new Map();for(const chapter of stage.chapters)for(const block of chapter.blocks){
-  block.heading=readableTree(block.heading);
-  block.notes=readableTree(block.notes,{disclose:true});
-  block.actions=Object.fromEntries(Object.entries(block.actions).map(([id,nodes])=>[id,readableTree(nodes,{disclose:true})]));
-  collectNotices(block.notes,notices);
-}stage.chapters[0].notices=[...notices.values()];}
+const stages=deriveStages(old,playbook);
 writeFileSync('content/derived/checklist.json',JSON.stringify({sourceSha256:createHash('sha256').update(source).digest('hex'),stages}));
 const parity=JSON.parse(readFileSync('content/display-parity.json','utf8'));
 function transform(value){

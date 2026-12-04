@@ -3,15 +3,24 @@
 //   값: {gold:1000} · {renown:6} · {lv:20} · {support:id:3} 지원(그 인물과의 지원 단계 1~3, 자료가 쓰는 '지원 1·2·3')
 //   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)에서 푼다. build 칸: first·final(그 부 경로의 첫·마지막 병종)·next(다음 병종). exam: 시험 기능(필수 · 선택).
 //   글자 { } 자체는 {{ }}로 적는다.
+//   5단계(할 일, 2026-12-04): 옛 할 일 HTML 표식을 같은 꼴로 다시 만들기 위한 것.
+//     값 {date:4/6} 날짜 · {n:글} 그 밖의 숫자 표식(글 그대로) · {god:칼라:1} 신 봉사 수 · {a:주소|글} 바깥 링크 · {mat:slug:물품 id|뒤 글} 영입 재료 단추
+//     꼴 표식(이름 뒤 |): 인물 |link·|link0(얼굴 없는 링크)·|chip·|chip0·|read·|read0 · 병종 |plain · 기능 |short·|plain · 물품 |plain·|+뒤 글(굵은 글 안 뒤 글) · 신 |bare
+//     줄바꿈 글자(\n)는 옛 줄 나눔(br)이다.
 // 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
 import type { Canon } from './schema';
 
 export type RefToken =
   | { t: 'text'; text: string }
-  | { t: 'person'; id: string }
-  | { t: 'class'; id: string; other?: true }
-  | { t: 'skill'; id: string; rank?: string }
-  | { t: 'item'; id: string; count?: number }
+  | { t: 'person'; id: string; form?: string }
+  | { t: 'class'; id: string; other?: true; form?: string }
+  | { t: 'skill'; id: string; rank?: string; form?: string }
+  | { t: 'item'; id: string; count?: number; form?: string }
+  | { t: 'date'; text: string }
+  | { t: 'num'; text: string }
+  | { t: 'god'; name: string; n?: string; form?: string }
+  | { t: 'link'; url: string; label: string }
+  | { t: 'mat'; slug: string; item: string; suffix: string }
   | { t: 'gold'; n: number }
   | { t: 'renown'; n: number }
   | { t: 'lv'; n: number }
@@ -21,16 +30,32 @@ export type RefToken =
 
 const RANK = /^[SABCDE]\+?$/, NUM = /^\d+$/, SUPPORT = /^[1-3]$/;
 /** 참조 하나({ } 안 글)를 토큰으로. 모양이 틀리면 던진다. */
-function one(body: string, where: string): RefToken {
+/** 꼴 표식(5단계): 종류마다 받는 값. 물품의 +뒤 글은 따로 본다. */
+export const FORMS: Record<string, readonly string[]> = { person: ['link', 'link0', 'chip', 'chip0', 'read', 'read0'], class: ['plain'], skill: ['short', 'plain'], item: ['plain'], god: ['bare'] };
+function one(full: string, where: string): RefToken {
+  const need = (ok: boolean) => { if (!ok) throw new Error(`참조 모양이 틀렸다: {${full}} (${where})`); };
+  const head = full.slice(0, full.indexOf(':') + 1);
+  // 글 그대로인 값(콜론·막대가 글 안에 올 수 있다)
+  if (head === 'n:') { need(full.length > 2); return { t: 'num', text: full.slice(2) }; }
+  if (head === 'a:') { const bar = full.indexOf('|'); need(bar > 2 && bar < full.length - 1); return { t: 'link', url: full.slice(2, bar), label: full.slice(bar + 1) }; }
+  if (head === 'mat:') { const bar = full.indexOf('|'), [slug, item] = (bar < 0 ? full.slice(4) : full.slice(4, bar)).split(':'); need(!!slug && !!item); return { t: 'mat', slug, item, suffix: bar < 0 ? '' : full.slice(bar + 1) }; }
+  const bar = full.indexOf('|'), body = bar < 0 ? full : full.slice(0, bar), form = bar < 0 ? undefined : full.slice(bar + 1);
   const [kind, ...args] = body.split(':');
-  const need = (ok: boolean) => { if (!ok) throw new Error(`참조 모양이 틀렸다: {${body}} (${where})`); };
+  const withForm = <T extends RefToken>(tok: T, type: string): T => {
+    if (form === undefined) return tok;
+    need(FORMS[type]?.includes(form) || (type === 'item' && form.startsWith('+') && form.length > 1));
+    return { ...tok, form };
+  };
+  if (kind === 'date') { need(args.length === 1 && /^\d{1,2}\/\d{1,2}$/.test(args[0]) && form === undefined); return { t: 'date', text: args[0] }; }
+  if (kind === 'god') { need(args.length >= 1 && args.length <= 2 && !!args[0]); return withForm({ t: 'god', name: args[0], ...(args[1] !== undefined ? { n: args[1] } : {}) }, 'god'); }
+  if (form !== undefined && !['c', 'class', 'skill', 'item'].includes(kind)) need(false);
   const num = (s?: string) => { need(!!s && NUM.test(s)); return Number(s); };
   switch (kind) {
-    case 'c': need(args.length === 1 && !!args[0]); return { t: 'person', id: args[0] };
+    case 'c': need(args.length === 1 && !!args[0]); return withForm({ t: 'person', id: args[0] }, 'person');
     // {class:id:other}: 이 인물 경로에 없는 병종을 일부러 가리킴(낡은 참조 검사 예외, 2단계).
-    case 'class': need(!!args[0] && (args.length === 1 || (args.length === 2 && args[1] === 'other'))); return { t: 'class', id: args[0], ...(args[1] ? { other: true as const } : {}) };
-    case 'skill': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || RANK.test(args[1]))); return { t: 'skill', id: args[0], ...(args[1] ? { rank: args[1] } : {}) };
-    case 'item': need(args.length >= 1 && args.length <= 2 && !!args[0]); return { t: 'item', id: args[0], ...(args[1] !== undefined ? { count: num(args[1]) } : {}) };
+    case 'class': need(!!args[0] && (args.length === 1 || (args.length === 2 && args[1] === 'other'))); return withForm({ t: 'class', id: args[0], ...(args[1] ? { other: true as const } : {}) }, 'class');
+    case 'skill': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || RANK.test(args[1]))); return withForm({ t: 'skill', id: args[0], ...(args[1] ? { rank: args[1] } : {}) }, 'skill');
+    case 'item': need(args.length >= 1 && args.length <= 2 && !!args[0]); return withForm({ t: 'item', id: args[0], ...(args[1] !== undefined ? { count: num(args[1]) } : {}) }, 'item');
     case 'gold': case 'renown': case 'lv': need(args.length === 1); return { t: kind, n: num(args[0]) };
     case 'support': need(args.length >= 1 && args.length <= 2 && !!args[0] && (args[1] === undefined || SUPPORT.test(args[1]))); return { t: 'support', id: args[0], ...(args[1] ? { rank: args[1] } : {}) };
     case 'build': { need(args.length === 2); const [route, character] = args[0].split('/'), [part, field] = args[1].split('.'); need(!!route && !!character && /^[123]$/.test(part) && !!field); return { t: 'build', route, character, part, field }; }
@@ -64,6 +89,7 @@ export function missingRefs(tokens: RefToken[], canon: Canon): string[] {
     else if ((k.t === 'class' || k.t === 'exam') && !has.class.has(k.id)) bad.push(`${k.t}:${k.id}`);
     else if (k.t === 'skill' && !has.skill.has(k.id)) bad.push(`skill:${k.id}`);
     else if (k.t === 'item' && !has.item.has(k.id)) bad.push(`item:${k.id}`);
+    else if (k.t === 'mat' && !has.item.has(k.item)) bad.push(`mat:${k.item}`);
     else if (k.t === 'build') { if (!(BUILD_ROUTES as readonly string[]).includes(k.route)) bad.push(`build-route:${k.route}`); if (!has.person.has(k.character)) bad.push(`build-person:${k.character}`); }
   }
   return bad;
@@ -94,7 +120,11 @@ export function plainText(tokens: RefToken[], canon: Canon): string {
       case 'person': return name(find(canon.characters.characters, k.id));
       case 'class': return name(find(canon.classes.classes, k.id));
       case 'skill': return find(canon.skills.skills, k.id).ko + (k.rank ? ` ${k.rank}` : '');
-      case 'item': return name(find(canon.items.items, k.id)) + (k.count !== undefined ? ` ×${k.count}` : '');
+      case 'item': return name(find(canon.items.items, k.id)) + (k.count !== undefined ? ` ×${k.count}` : '') + (k.form?.startsWith('+') ? k.form.slice(1) : '');
+      case 'date': case 'num': return k.text;
+      case 'god': return k.n !== undefined ? `${k.name} ${k.n}` : k.name;
+      case 'link': return k.label;
+      case 'mat': return name(find(canon.items.items, k.item)) + k.suffix;
       case 'gold': return `${k.n.toLocaleString('en-US')}G`;
       case 'renown': return `명성 ${k.n}`;
       case 'lv': return `Lv${k.n}`;

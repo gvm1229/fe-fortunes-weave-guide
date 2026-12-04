@@ -26,8 +26,8 @@ import './verify-character-copy.mjs';
 import './verify-character-data.mjs';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const manifest=read('content/transfer-manifest.json');
-const playbook=read('content/data/playbook.json');
-const overrides=read('content/display-overrides.json');
+const playbook=canonRead('content/data/playbook.json');
+const overrides=canonRead('content/display-overrides.json');
 for(const id of Object.keys(overrides.actions))assert.ok(playbook.groups.some(g=>g.actions.some(a=>a.id===id)),`없는 수정 ID ${id}`);
 const parity=read('content/display-parity.json');
 const ids=read('content/check-ids.json');
@@ -69,7 +69,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  assert.ok(cat.boons.length>=13&&new Set(cat.boons.map(b=>b.id)).size===cat.boons.length,'축복 ID 중복');
  for(const b of cat.boons){assert.ok(b.name&&b.original&&b.tiers.length>0,b.id);for(const t of b.tiers)assert.ok(t.effect&&Number.isInteger(t.price)&&t.price>0,b.id+' 단계');}
  for(const g of cat.gods)assert.ok(g.name&&Number.isInteger(g.max)&&g.max>0,g.name);
- const allActs=new Map(read('content/data/playbook.json').groups.flatMap(g=>g.actions.map(a=>[a.id,a.text]))),boonGroup=read('content/data/playbook.json').groups.find(g=>g.id==='prep-boons');
+ const allActs=new Map(canonRead('content/data/playbook.json').groups.flatMap(g=>g.actions.map(a=>[a.id,a.text]))),boonGroup=canonRead('content/data/playbook.json').groups.find(g=>g.id==='prep-boons');
  for(const a of boonGroup.actions.filter(a=>/파편에 산다/.test(a.text)))assert.ok(Object.hasOwn(cat.steps,a.id),a.id+' 축복 연결 없음');
  for(const [id,[b,t]] of Object.entries(cat.steps)){const boon=cat.boons.find(x=>x.id===b);assert.ok(allActs.has(id),id+' 체크 없음');assert.ok(boon&&boon.tiers[t-1],id);assert.ok(new RegExp('(?<![0-9])'+boon.tiers[t-1].price+'파편').test(allActs.get(id).replace(/[,\s]/g,'')),id+' 가격');}
  assert.ok(Object.keys(cat.steps).length>=35,'후속 루트 축복 구매 연결');for(const id of cat.conditionalSteps)assert.ok(Object.hasOwn(cat.steps,id),id+' 조건부 연결');
@@ -90,7 +90,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  const run=readFileSync('scripts/run.mjs','utf8');assert.ok(!run.includes("cpSync('content/theodora-progress-import.json'")&&run.includes("rmSync('public/reference-data/checklist.json'"),'run.mjs가 체크 기록을 공개함');}
 // 2026-11-14 전원 영입 필수 · 1부 연회 반복 필수(docs/fable-plan-recruit-feast.md 3판 C.2).
 {
-  const ov=read('content/display-overrides.json'),plan=canonRead('content/data/recruit-all-plan.json'),checklist=read('content/derived/checklist.json');
+  const ov=canonRead('content/display-overrides.json'),plan=canonRead('content/data/recruit-all-plan.json'),checklist=canonRead('content/derived/checklist.json');
   const shown=(g,a)=>Object.hasOwn(ov.actions,a.id)?ov.actions[a.id]:a.text, title=g=>Object.hasOwn(ov.groups,g.id)?ov.groups[g.id]:g.title;
   const banned=['선택 영입','영입을 생략','추가 영입하기로 골랐으면','우리가 확인하지 않았다','식당 식사를 반복'];
   for(const g of playbook.groups){for(const w of banned){assert.ok(!title(g).includes(w),g.id+' 제목 '+w);for(const a of g.actions){assert.ok(!shown(g,a).includes(w),a.id+' '+w);assert.ok(!a.category.includes(w),a.id+' 칩 '+w);}}}
@@ -144,7 +144,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
 }
 // 장 묶음에는 그 장의 할 일만(2026-11-14 사용자 지시). 제목이 "현재 9장", "레다 2부 3장", "3부 2구간"처럼 장으로 시작하면 그 장에 있어야 한다.
 {const {chapterTitle}=await import('./checklist-source.mjs');for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
-for(const st of read('content/derived/checklist.json').stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
+for(const st of canonRead('content/derived/checklist.json').stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
 // 2026-11-15: 그 루트 카드가 없던 영입 동료(처음 13명 18장 + 다른 루트 주 카드가 있는 18장 = 36장)에 싼 선물이 있고, 할 일 목록에서 그 루트에 영입한다.
 {const cards=canonRead('content/data/recruit-only-cards.json').cards,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
  const have=new Set(read('content/source/react-content.json').people.map(p=>p.route+':'+p.name));for(const c of cards){assert.ok(!have.has(c.route+':'+c.name),'카드 중복 '+c.name);const g=gifts.people[c.name];assert.ok(g?.cheap?.length===6&&g.cheap.every(id=>gifts.items[id]&&gifts.items[id].cost<=500),c.name+' 싼 선물 6개');}}

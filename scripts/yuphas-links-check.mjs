@@ -2,6 +2,7 @@
 //   node scripts/yuphas-links-check.mjs            — 네트워크 없이: 슬러그 형식, 우리 글의 이름이 모두 이름표에 있는지, 인물 자료의 이름 연결
 //   node scripts/yuphas-links-check.mjs --network  — 위에 더해 링크 주소를 하나씩(0.3초 간격) 열어 응답 200인지 확인
 // 슬러그 규칙은 yuphastemple의 data/app.js(itemSlug·createSlug)와 data/map.js(urlSlug)를 그대로 옮겼다(docs/yuphas-integration-research.md §1.3).
+import { canonRead } from './lib/canon-read.mjs';
 import { readFileSync } from 'node:fs';
 
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -78,7 +79,7 @@ console.log(`yuphas 이름표: ${all.length}개 · 링크 ${all.filter((r) => r.
   for (const [ko, [en, slug, routes]] of Object.entries(links.places || {})) { if (!Array.isArray(routes) || !routes.length) fail(`장소 ${ko}: 지도 루트 없음`); if (T.places[ko]?.slug !== slug || T.places[ko]?.en !== en) fail(`장소 ${ko}: 정본과 다른 이름·슬러그`); }
   const { mapTarget } = await import('../lib/map-target.ts');
   const places = Object.entries(links.places).map(([ko, [en, slug, routes]]) => ({ ko, en, slug, routes })), items = Object.entries(links.items).map(([ko, [en, slug]]) => ({ ko, en, slug }));
-  const d = read('content/derived/checklist.json'), txt = (n) => typeof n === 'string' ? n : (n.children || []).map(txt).join(''), has = (n) => typeof n !== 'string' && (n.attrs?.['data-map-link'] || (n.children || []).some(has));
+  const d = canonRead('content/derived/checklist.json'), txt = (n) => typeof n === 'string' ? n : (n.children || []).map(txt).join(''), has = (n) => typeof n !== 'string' && (n.attrs?.['data-map-link'] || (n.children || []).some(has));
   const tiers = { place: 0, item: 0, route: 0 };
   for (const st of d.stages) for (const ch of st.chapters) for (const b of ch.blocks) { const n = b.notes.filter(has).length; if (n) tiers[mapTarget([...b.heading, ...Object.values(b.actions).flat(), ...b.notes].map(txt).join(' '), st.id.split('-')[0], places, items).tier] += n; }
   if (!tiers.place || !tiers.item) fail(`[U65] 지도 단추 장소·검색 0개 ${JSON.stringify(tiers)}`);

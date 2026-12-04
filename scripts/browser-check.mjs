@@ -1,3 +1,4 @@
+import { canonRead } from './lib/canon-read.mjs';
 import { readFileSync, mkdirSync, writeFileSync, copyFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { chromium } from '@playwright/test';
@@ -10,7 +11,7 @@ const screenshots = 'docs/screens';
 const staging = '.tmp/design-screens';
 mkdirSync(screenshots, { recursive:true });
 mkdirSync(staging, { recursive:true });
-const derived = JSON.parse(readFileSync('content/derived/checklist.json'));
+const derived = canonRead('content/derived/checklist.json');
 const routeNames = {theodora:'세오도라',leda:'레다',dietrich:'디트리히',cai:'카이',part3:'3부'};
 const sizes = [[1440,900],[1920,1080],[375,812],[768,1024]];
 const results = [], parity = [], functionality = [], errors = [], failures = [], recoveries = [];

@@ -1,6 +1,7 @@
 // 2026-11-14 사용자 지시 검사: 사이트에 체크 기록 없음(새 브라우저 0개), 고정 머리의 완료 숨기기,
 // 사용자 규칙: [U12] 첫 미완료로 이동은 고정 머리 안 · [U24] 최종 25인 얼굴 빨간 테두리 · [U25] 새 브라우저 빈 기록·개인 파일 404 · [U26] 인물 카드 싼 선물 · [U27] 완료 숨기기는 고정 머리, 맨 위로 단추 · [U29] 바닥 게임 날짜.
 // 맨 위로 버튼, 인물 카드 선물 칸, 최종 25인 빨간 테두리(어두운 화면만, 2026-11-27).
+import { canonRead } from './lib/canon-read.mjs';
 import { chromium } from '@playwright/test';
 import { resolve } from 'node:path';
 import { readFileSync } from 'node:fs';
@@ -44,7 +45,7 @@ try {
     n++; await ctx.close();
   }
   // 바닥 게임 날짜(2026-11-14): 새 브라우저(시작 전, 날짜 없음)는 숨김. 7장 앞까지 체크한 기록이면 7장 첫 날짜, 2부는 숨김. 맨 위로 버튼은 바닥 위.
-  {const st=JSON.parse(readFileSync('content/derived/checklist.json','utf8')).stages.find(s=>s.id==='theodora-plan'),pb=JSON.parse(readFileSync('content/data/playbook.json','utf8')),checks={};
+  {const st=canonRead('content/derived/checklist.json').stages.find(s=>s.id==='theodora-plan'),pb=canonRead('content/data/playbook.json'),checks={};
    for(const c of st.chapters.slice(0,st.chapters.findIndex(c=>c.title==='7장')))for(const b of c.blocks)for(const a of pb.groups.find(g=>g.id===b.id)?.actions||[])checks[a.id]=true;
    for(const [w,h] of [[390,844],[1440,900]]){const ctx=await browser.newContext({viewport:{width:w,height:h}});const p=await ctx.newPage();
     await p.goto(base+'/theodora/1/');await p.locator('.route-head').waitFor();await p.waitForTimeout(500);assert.equal(await p.locator('.date-odometer').count(),0,'새 브라우저는 바닥 날짜 없음');

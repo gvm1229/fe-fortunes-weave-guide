@@ -9,7 +9,17 @@ import * as LT from '../../lib/canon/legacy-team.ts';
 import { weeklyTrainingFile } from '../../lib/canon/legacy-training.ts';
 import { chapterGoldFile, purchasePlanFile } from '../../lib/canon/legacy-gold.ts';
 import { readableRecord } from '../../lib/canon/readable.ts';
-import { trainingPlan, withTraining } from '../../lib/canon/views.ts';
+import { trainingPlan, withTraining, chapterView } from '../../lib/canon/views.ts';
+import { CHAPTER_STAGES } from '../../lib/canon/load.ts';
+import { playbookGroups } from '../../lib/canon/legacy-chapters.ts';
+
+/** 5단계: 옮긴 스테이지는 장 정본에서 만든다. 옮기지 않은 스테이지는 옛 파일 그대로(scripts/canon-chapters-check.mjs가 정확히 같은지 본다). */
+const moved = st => CHAPTER_STAGES.includes(st);
+function movedGroups(old, c) {
+  const out = [], done = new Set();
+  for (const g of old.groups) { if (!moved(g.stage)) { out.push(g); continue; } if (done.has(g.stage)) continue; done.add(g.stage); out.push(...playbookGroups(c, g.stage)); }
+  return out;
+}
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const plain = v => JSON.parse(JSON.stringify(v));
@@ -42,7 +52,13 @@ const OWNED = {
   // 표시 자료: 팀(team·teamWhite)과 인물 목록(parity.people의 id·역할·묶음·정렬 열쇠, 트리는 옛 그대로)
   // 4단계: 주간 훈련(content/canon/training.json + 계산)과 할 일 화면의 1부 훈련 표(화면은 lib/canon/views.ts withTraining으로 바꿔 그린다)
   'content/data/weekly-training.json': (old, c) => weeklyTrainingFile(c, trainingPlan(c)),
-  'content/derived/checklist.json': (old, c) => ({ ...old, stages: old.stages.map(st => { const route = st.id.match(/^(theodora|leda|dietrich|cai)-plan$/)?.[1]; return route ? { ...st, chapters: withTraining(route, st.chapters, c) } : st; }) }),
+  // 5단계: 옮긴 스테이지는 장 정본(chapterView). 그림 수 raw·expected는 옛 HTML 기준이라 옛 파일 값을 둔다(7단계에 정리)
+  'content/derived/checklist.json': (old, c) => ({ ...old, stages: old.stages.map(st => {
+    if (moved(st.id)) { const before = new Map(st.chapters.flatMap(ch => ch.blocks).map(b => [b.id, b])); return { ...st, chapters: chapterView(st.id, c).chapters.map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, raw: before.get(b.id)?.raw, expected: before.get(b.id)?.expected })) })) }; }
+    const route = st.id.match(/^(theodora|leda|dietrich|cai)-plan$/)?.[1]; return route ? { ...st, chapters: withTraining(route, st.chapters, c) } : st; }) }),
+  // 5단계: 할 일 묶음(playbook groups)과 표시 대체. 옮긴 스테이지 묶음은 장 정본, 대체 열쇠는 뺀다(장 파일 plain 칸으로 합침)
+  'content/data/playbook.json': (old, c) => ({ ...old, groups: movedGroups(old, c) }),
+  'content/display-overrides.json': (old, c) => { const ids = new Set(read('content/data/playbook.json').groups.filter(g => moved(g.stage)).flatMap(g => [g.id, ...g.actions.map(a => a.id)])); const keep = o => Object.fromEntries(Object.entries(o).filter(([k]) => !ids.has(k))); return { ...old, actions: keep(old.actions), groups: keep(old.groups), notes: keep(old.notes) }; },
   // 4단계: 장별 골드·구매 계획(content/canon/gold.json)
   'content/data/chapter-gold.json': (old, c) => chapterGoldFile(c),
   'content/data/purchase-plan.json': (old, c) => purchasePlanFile(c),

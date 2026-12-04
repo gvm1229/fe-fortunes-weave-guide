@@ -1,0 +1,146 @@
+// 할 일 장 정본 검사(docs/canon-restructure-plan.md 5단계 계획 '새 검사', 2026-12-04 공통 기반). scripts/canon-check.mjs가 부른다.
+// 자기 비교 금지(Fable 계획 검토 2): 옛 쪽은 readFileSync로 옛 파일을 직접 읽는다(canonRead는 옮긴 스테이지를 장 파일에서 만들므로 그것끼리 비교하면 늘 통과).
+//   0. 등록: schema.ts CHAPTER_FILES = load.ts CHAPTER_STAGES
+//   1. 옛 쪽이 지금 것인지: react-content.json + playbook.json을 옛 변환(lib/canon/derive.mjs)에 넣은 결과 = 커밋된 content/derived/checklist.json(정확히)
+//   2. 옮기지 않은 스테이지: canonRead 결과 = 옛 파일(playbook 묶음·표시 대체 열쇠는 그대로, 할 일 트리는 1부 훈련 표만 정본 계산)
+//   3. 최소 수(화면이 읽는 canonRead 기준): 묶음 748·할 일 1,966·골드 블록 55·'막타 배분' 109·'지원 집중' 24
+//   4. 옛 세 경로 직접 읽기 금지(Fable 계획 검토 10): 아래 ALLOWED 밖 코드에 playbook.json·derived/checklist.json·display-overrides.json 경로 글이 없다
+//   5. 옮긴 스테이지마다: zod·참조 글(문법·id·맨이름)·ID(옛 playbook과 집합·순서·부모·inheritLegacy 같음, 새 ID 금지)·틀 이름표 집합·[U91] 틀 결과
+//      ·트리 대조(옛 checklist.json + 훈련 표 계산 = chapterView, 조각·빈칸까지, 공유 안내 노드만 뺌, 그림 수 raw·expected 제외)·블록 지도 대상
+//      ·표시 대체(plain 줄 displayText = 옛 대체 글, id 집합 정확히)·playbook 재생성(읽는 칸, 다른 곳은 diffs → regen)·action-links 정확히
+//   6. [U91] 허용 항목(이유에 [U91])의 전·후 줄은 참조 묶음(인물·병종·기능+등급·물품)과 숫자 묶음이 같다(Fable 계획 검토 3)
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { ChapterFile, CHAPTER_FILES } from '../lib/canon/schema.ts';
+import { CHAPTER_STAGES } from '../lib/canon/load.ts';
+import { deriveStages, treeText } from '../lib/canon/derive.mjs';
+import { withTraining, chapterView } from '../lib/canon/views.ts';
+import { playbookGroups, overridesOf, actionLinksOf, stageRoute, stagePart } from '../lib/canon/legacy-chapters.ts';
+import { TASK_TEMPLATES, groupLines } from '../lib/canon/templates/tasks.ts';
+import { displayText } from '../lib/display.ts';
+import { mapTarget } from '../lib/map-target.ts';
+import { bareNames } from '../lib/canon/names.ts';
+import { deepDiff } from '../lib/canon/diff.ts';
+import { canonRead } from './lib/canon-read.mjs';
+import { checkRefText, nounOnly } from './canon-builds-check.mjs';
+
+const read = p => JSON.parse(readFileSync(p, 'utf8'));
+const plain = v => JSON.parse(JSON.stringify(v));
+/** 옛 세 경로를 글로 적어도 되는 파일(옛 쪽 대조·한 번 쓰는 도구·변환 자체). 이유와 함께. */
+export const ALLOWED = {
+  'lib/content.ts': '옛 경로(옮기지 않은 스테이지 화면)',
+  'lib/canon/legacy-chapters.ts': '장 정본 → 옛 모양',
+  'lib/canon/derive.mjs': '옛 변환 설명 주석',
+  'scripts/lib/canon-read.mjs': '옛 파일 + 정본 칸 합치기',
+  'scripts/canon-chapters-check.mjs': '옛 쪽 대조(이 검사)',
+  'scripts/canon-builds-check.mjs': '옛 쪽 대조(저장 인계 메모 = 정본, 4단계)',
+  'scripts/canon-training-check.mjs': '옛 쪽 대조(저장 훈련 표 = 정본 계산, 4단계)',
+  'scripts/verify-readability.mjs': '옛 쪽 대조(react-content → 옛 표시 자료)',
+  'scripts/verify-image-parity.mjs': '옛 쪽 대조(react-content 그림 수 → 옛 표시 자료)',
+  'scripts/derive-checklist.mjs': '옛 표시 자료 만들기(게이트 밖)',
+  'scripts/ids-check.mjs': '옮기지 않은 스테이지 ID(옮긴 스테이지는 장 정본)',
+  'scripts/transfer.mjs': '처음 옮길 때 한 번 쓴 도구(게이트 밖)',
+  'scripts/add-recruit-only-cards-20261115.mjs': '한 번 쓴 도구(게이트 밖)',
+  'scripts/yuphas/reference-docs.mjs': '한 번 쓰는 yuphastemple 도구(게이트 밖)',
+};
+const LEGACY_PATH = /(?<!canonRead\(|canonText\()['"](?:@\/)?(?:content\/)?(?:data\/playbook(?:\.json)?|derived\/checklist(?:\.json)?|display-overrides\.json)['"]/;
+
+/** 트리 비교용: 공유 안내 노드만 뺀다(할 일 화면이 그리지 않음, Fable 계획 검토 7). 그림 수 raw·expected는 옛 HTML 기준이라 뺀다. */
+const dropShared = nodes => nodes.filter(n => typeof n === 'string' || !n.attrs['data-shared-notice']).map(n => typeof n === 'string' ? n : { ...n, children: dropShared(n.children) });
+const comparable = chapters => chapters.map(ch => ({ title: ch.title, event: ch.event, blocks: ch.blocks.map(({ raw, expected, ...b }) => ({ ...b, notes: dropShared(b.notes) })) }));
+/** 글 속 참조 묶음과 숫자 묶음([U91] 바뀜 확인). 맨글이면 이름을 이름 사전으로 찾는다. */
+function meaning(text, canon) {
+  const refs = bareNames(text, canon).map(h => h.ref).sort();
+  const nums = (text.match(/\d[\d,]*/g) || []).map(n => n.replace(/,/g, '')).sort();
+  return JSON.stringify({ refs, nums });
+}
+
+export function checkChapters(canon, diffs = []) {
+  const before = diffs.length;
+  // 0. 등록
+  assert.deepEqual([...CHAPTER_FILES], [...CHAPTER_STAGES], 'schema.ts CHAPTER_FILES와 load.ts CHAPTER_STAGES가 다르다');
+  // 1. 옛 쪽이 지금 것인지
+  const rc = read('content/source/react-content.json'), pbRaw = read('content/data/playbook.json'), ckRaw = read('content/derived/checklist.json'), ovRaw = read('content/display-overrides.json');
+  assert.ok(JSON.stringify(deriveStages(rc, pbRaw)) === JSON.stringify(ckRaw.stages), 'content/derived/checklist.json이 react-content.json·playbook.json을 옛 변환에 넣은 결과와 다르다(node scripts/derive-checklist.mjs로 다시 만들고 차이를 확인한다)');
+  // 2. 옮기지 않은 스테이지: canonRead = 옛 파일
+  const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), ck = canonRead('content/derived/checklist.json');
+  const stay = g => !CHAPTER_STAGES.includes(g.stage);
+  assert.deepStrictEqual(plain(pb.groups.filter(stay)), pbRaw.groups.filter(stay), 'canonRead playbook의 옮기지 않은 스테이지 묶음이 옛 파일과 다르다');
+  assert.deepStrictEqual({ ...pb, groups: undefined }, { ...pbRaw, groups: undefined }, 'canonRead playbook의 묶음 밖 칸이 옛 파일과 다르다');
+  const movedIds = new Set(pbRaw.groups.filter(g => !stay(g)).flatMap(g => [g.id, ...g.actions.map(a => a.id)]));
+  for (const k of ['actions', 'groups', 'notes']) assert.deepStrictEqual(ov[k], Object.fromEntries(Object.entries(ovRaw[k]).filter(([id]) => !movedIds.has(id))), `canonRead display-overrides ${k}가 옛 파일(옮긴 스테이지 열쇠 뺌)과 다르다`);
+  for (const st of ckRaw.stages) {
+    if (CHAPTER_STAGES.includes(st.id)) continue;
+    const want = stagePart(st.id) === '1' && st.id !== 'part3-plan' ? withTraining(stageRoute(st.id), st.chapters, canon) : st.chapters;
+    assert.deepStrictEqual(plain(ck.stages.find(s => s.id === st.id).chapters), plain(want), `canonRead checklist ${st.id}가 옛 파일(+1부 훈련 표 계산)과 다르다`);
+  }
+  // 3. 최소 수(화면이 읽는 것)
+  const groups = pb.groups.length, actions = pb.groups.reduce((s, g) => s + g.actions.length, 0);
+  let gold = 0, finish = 0, support = 0;
+  const rows = nodes => { for (const n of nodes) { if (typeof n === 'string') continue; const kids = n.children.filter(x => typeof x !== 'string');
+    if (n.tag === 'tr' && kids[0]?.tag === 'th') { const t = treeText(kids[0].children); if (t === '막타 배분') finish++; if (t === '지원 집중') support++; }
+    rows(n.children); } };
+  for (const st of ck.stages) for (const ch of st.chapters) for (const b of ch.blocks) { if (/^gold-/.test(b.id)) gold++; rows(b.notes); }
+  assert.ok(groups >= 748 && actions >= 1966 && gold >= 55 && finish >= 109 && support >= 24, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
+  // 4. 옛 세 경로 직접 읽기 금지
+  const files = [], walk = p => { const s = statSync(p); if (s.isDirectory()) { if (p.replaceAll('\\', '/') === 'scripts/archive') return; for (const e of readdirSync(p)) walk(join(p, e)); } else if (/\.(?:mjs|ts|tsx)$/.test(p)) files.push(p.replaceAll('\\', '/')); };
+  for (const d of ['app', 'components', 'lib', 'scripts']) walk(d);
+  const direct = files.filter(f => !ALLOWED[f] && LEGACY_PATH.test(readFileSync(f, 'utf8')));
+  assert.deepEqual(direct, [], `옛 할 일 파일(playbook·derived/checklist·display-overrides)을 직접 읽는다(scripts/lib/canon-read.mjs canonRead로 읽는다):\n${direct.join('\n')}`);
+  // 5. 옮긴 스테이지
+  const baseline = read('content/canon/ids-baseline.json').ids, links = read('content/action-links.json');
+  let lines = 0, refs = 0, gens = 0;
+  for (const stage of CHAPTER_STAGES) {
+    const file = canon.chapters[stage], where = `content/canon/chapters/${stage}.json`;
+    const r = ChapterFile.safeParse(file);
+    assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
+    assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
+    // 참조 글(글 칸 전부. 열쇠·주소·id 칸은 뺀다)
+    const SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'c', 'targets', 'bare', 'category', 'label', 'tag', 'attrs', 'displayTitle', 'plainNotes']);
+    const walkText = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walkText(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walkText(x, `${at}.${k}`); } else if (typeof v === 'string') refs += checkRefText(canon, where, at, v).refs; };
+    walkText(file.chapters, 'chapters');
+    // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
+    const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
+    const idsOf = gs => gs.map(g => [g.id, ...g.actions.map(a => `${a.id}|${g.id}|${a.inheritLegacy}`)]);
+    assert.deepEqual(idsOf(made), idsOf(old), `${where}: 묶음·할 일 ID(순서·부모·inheritLegacy)가 옛 playbook과 다르다`);
+    for (const g of made) for (const id of [g.id, ...g.actions.map(a => a.id)]) assert.ok(baseline[id] && !baseline[id].retired, `${where}: ID 기준 목록에 없는 ID(5단계 동안 새 ID 금지): ${id}`);
+    // 틀 이름표 집합·[U91] 틀 결과
+    for (const ch of file.chapters) for (const g of ch.blocks) { if (g.kind !== 'group' || !g.gen) continue; gens++;
+      const t = TASK_TEMPLATES[g.gen]; assert.ok(t, `${where} ${g.id}: 없는 틀 ${g.gen}`);
+      const { labels, title } = groupLines(g, canon), written = g.actions.filter(a => a.line !== undefined).map(a => a.line);
+      assert.deepEqual([...written].sort(), [...labels].sort(), `${where} ${g.id}: 틀 ${g.gen} 이름표 집합(${labels})과 적힌 이름표(${written})가 다르다`);
+      for (const l of t.make(g.args || {}, canon).lines) nounOnly(l.text, `${where} ${g.id} ${l.line}`); if (title) nounOnly(title, `${where} ${g.id} 제목`); }
+    // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
+    const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
+    const view = chapterView(stage, canon), plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));
+    const strip = chs => comparable(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, actions: Object.fromEntries(Object.entries(b.actions).filter(([id]) => !plainIds.has(id))) })) }));
+    for (const d of deepDiff(strip(plain(oldCh)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });
+    // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음)
+    const yl = read('content/data/yuphas-links.json'), places = Object.entries(yl.places).map(([ko, [en, slug, routes]]) => ({ ko, en, slug, routes })), items = Object.entries(yl.items).map(([ko, r]) => ({ ko, en: r[0], slug: r[1] }));
+    const target = b => JSON.stringify(mapTarget([...b.heading, ...Object.values(b.actions).flat(), ...b.notes].map(n => treeText([n])).join(' '), stageRoute(stage), places, items));
+    const newBlocks = new Map(view.chapters.flatMap(ch => ch.blocks).map(b => [b.id, b]));
+    for (const b of oldCh.flatMap(ch => ch.blocks)) if (newBlocks.has(b.id)) assert.equal(target(newBlocks.get(b.id)), target(b), `${where} ${b.id}: 지도 대상이 옛 트리와 다르다`);
+    // 표시 대체: plain 줄 displayText = 옛 대체 글, id 집합 정확히(Fable 계획 검토 6)
+    const ovNew = overridesOf(canon, stage), oldIds = new Set(old.flatMap(g => [g.id, ...g.actions.map(a => a.id)]));
+    for (const k of ['actions', 'groups', 'notes']) {
+      const want = Object.fromEntries(Object.entries(ovRaw[k]).filter(([id]) => oldIds.has(id)));
+      assert.deepEqual(Object.keys(ovNew[k]).sort(), Object.keys(want).sort(), `${where}: 표시 대체 ${k} id 집합이 옛 대체 파일과 다르다`);
+      for (const [id, v] of Object.entries(want)) assert.deepEqual(k === 'notes' ? ovNew[k][id] : displayText(ovNew[k][id]), k === 'notes' ? v : displayText(v), `${where}: 표시 대체 ${k} ${id}가 옛 대체 글과 다르다`);
+    }
+    // playbook 재생성(읽는 칸)
+    const pick = gs => gs.map(g => ({ id: g.id, stage: g.stage, title: g.title, actions: g.actions.map(a => ({ id: a.id, category: a.category, text: a.text, inheritLegacy: a.inheritLegacy })), notes: g.notes.map(n => ({ category: n.category, text: n.text })) }));
+    const oldPick = pick(old).map(g => ({ ...g, title: ovRaw.groups[g.id] ?? g.title, actions: g.actions.map(a => ({ ...a, text: ovRaw.actions[a.id] ?? a.text })), notes: ovRaw.notes[g.id] ?? g.notes }));
+    for (const d of deepDiff(oldPick, plain(pick(made)))) diffs.push({ path: `content/data/playbook.json(${stage})#${d.path}`, before: d.before, after: d.after });
+    // action-links
+    const mine = actionLinksOf(canon, stage), theirs = Object.fromEntries(Object.entries(links).filter(([, v]) => v.startsWith(`/${stageRoute(stage)}/${stagePart(stage)}/`)));
+    assert.deepEqual(mine, theirs, `${where}: action-links(장 정본으로 만든 것)이 content/action-links.json과 다르다`);
+    lines += made.reduce((s, g) => s + g.actions.length, 0);
+  }
+  // 6. [U91] 허용 항목의 뜻·숫자
+  const allow = read('content/canon/migration-allow.json');
+  let u91 = 0;
+  for (const e of allow.snapshot) { if (!/\[U91\]/.test(e.reason || '') || e.before == null || e.after == null) continue; u91++;
+    assert.equal(meaning(e.after, canon), meaning(e.before, canon), `[U91] 허용 항목의 참조·숫자 묶음이 다르다(뜻·숫자는 그대로여야 한다): ${e.path} ${JSON.stringify(e.before)} → ${JSON.stringify(e.after)}`); }
+  return { summary: `할 일 장 정본 ${CHAPTER_STAGES.length}개 스테이지(할 일 ${lines}줄·틀 묶음 ${gens}·참조 ${refs})·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·화면 자료 묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support}·직접 읽기 금지 파일 ${files.length}개 확인·[U91] 허용 ${u91}·재생성 다른 줄 ${diffs.length - before}개` };
+}

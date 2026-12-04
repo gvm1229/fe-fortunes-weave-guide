@@ -15,6 +15,9 @@ import { readable, readableRecord } from './readable.ts';
 import { chapterGoldFile, purchasePlanFile } from './legacy-gold.ts';
 import { classKo, goalWhen, skillKo } from './templates/path.ts';
 import { weeklyModel, trainingSection } from './templates/training.ts';
+import { stageSource, stageRoute, stagePart } from './legacy-chapters.ts';
+import { deriveStages } from './derive.mjs';
+import { displayText } from '../display.ts';
 import { personSummary, personDetail, charioteerSkills, charioteerGoal, charioteerPart2Goal, dipWithExams, joinFromTasks, recruitOnlyReason, type Exam, type PersonData, type Summary, type DetailPair, type SkillGoal } from './templates/person.ts';
 
 /** 표시 자료 트리(lib/content.ts Tree와 같은 모양). */
@@ -213,3 +216,20 @@ export const goldView = perCanon((canon) => ({
   gold: readableRecord(chapterGoldFile(canon)) as { routes: Record<string, unknown>; war: unknown; part3: unknown },
   purchases: readableRecord(purchasePlanFile(canon)) as { routes: Record<string, unknown>; rules: unknown },
 }));
+
+/**
+ * 할 일 화면 자료(5단계): 장 정본(content/canon/chapters/<stage>.json)에서 옛 꼴 HTML을 만들고 옛 경로와 같은 변환(lib/canon/derive.mjs)을 건다.
+ * 결과는 lib/content.ts의 옛 경로(chaptersForRoute·groupsFor)와 같은 모양이라 화면 부품이 그대로 그린다. 1부는 훈련 표를 정본 계산으로(withTraining).
+ * 장 제목은 옛 변환이 블록 제목에서 정한 것과 장 파일의 장 제목이 같아야 한다(다르면 던짐).
+ */
+export function chapterView(stage: string, canon: Canon = loadCanon(), root: string = process.cwd()) {
+  const src = stageSource(canon, stage, root);
+  const [st] = deriveStages({ stages: [src.stage] }, { groups: src.groups }) as { id: string; chapters: DerivedChapter[] }[];
+  const file = canon.chapters[stage as keyof Canon['chapters']]!;
+  const want = file.chapters.map((c) => c.title), got = st.chapters.map((c) => c.title);
+  if (want.join('|') !== got.join('|')) throw new Error(`${stage}: 장 파일의 장 제목(${want.join(',')})이 블록 제목으로 정한 장(${got.join(',')})과 다르다`);
+  const route = stageRoute(stage), chapters = stagePart(stage) === '1' ? withTraining(route, st.chapters, canon) : st.chapters;
+  const groups = src.groups.map((g) => ({ ...g, title: displayText(g.title), notes: g.notes.map((n) => ({ ...n, text: displayText(n.text) })), actions: g.actions.map((a) => ({ ...a, text: displayText(a.text) })) }));
+  return { chapters, groups };
+}
+type DerivedChapter = { title: string; event: { src: string; alt: string } | null; blocks: { id: string; group: boolean; title: string; heading: Tree[]; portraits: { src: string; name: string }[]; actions: Record<string, Tree[]>; notes: Tree[] }[]; notices?: Tree[] };

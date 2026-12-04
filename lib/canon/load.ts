@@ -8,6 +8,8 @@ import type { Canon, Character, Class, Item, Skill } from './schema';
 const FILES = ['skills', 'classes', 'items', 'characters'] as const;
 /** 루트판 content/canon/builds/<루트>.json(2단계). schema.ts BUILD_FILES와 같다(canon-check가 비교). */
 export const BUILD_ROUTE_FILES = ['theodora', 'leda', 'dietrich', 'cai'] as const;
+/** 옮긴 할 일 스테이지(5단계, content/canon/chapters/<stage>.json). schema.ts CHAPTER_FILES와 같다(canon-check가 비교). 스테이지를 옮길 때 둘 다 더한다. */
+export const CHAPTER_STAGES: readonly string[] = [];
 let cache: { root: string; canon: Canon } | undefined;
 /** 정본 네 파일과 루트판·팀·영입. */
 export function loadCanon(root: string = process.cwd()): Canon {
@@ -21,6 +23,8 @@ export function loadCanon(root: string = process.cwd()): Canon {
   canon.training = read('training');
   // 장별 골드·구매 계획 정본(4단계)
   canon.gold = read('gold');
+  // 할 일 장 정본(5단계): 옮긴 스테이지만
+  canon.chapters = Object.fromEntries(CHAPTER_STAGES.map((st) => [st, read('chapters/' + st)])) as Canon['chapters'];
   cache = { root, canon };
   return canon;
 }
