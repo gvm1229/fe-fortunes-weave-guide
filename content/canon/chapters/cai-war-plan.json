@@ -1,0 +1,577 @@
+{
+  "stage": "cai-war-plan",
+  "label": "카이2부",
+  "chapters": [
+    {
+      "title": "시작 전",
+      "blocks": [
+        {
+          "kind": "block",
+          "title": "2부 · 실전과 보충 육성",
+          "notes": [
+            {
+              "type": "carry",
+              "intro": "네 루트의 1부 완료 뒤 진행 · \n1부 주력 유지 · \n부족한 기능과 레벨은 1~4장 군행동과 이야기 전투로 보충 · \n1장 첫 보관 스킵 → 재장착 후 직접 진행 → 6장 장착 자료 확인",
+              "core": [
+                "cai",
+                "tialla",
+                "peter",
+                "guzran",
+                "mikaela",
+                "ultand",
+                "loretta"
+              ],
+              "docs": [
+                {
+                  "url": "notes/sequential-routes-apply-review.html",
+                  "label": "루트별 육성·중단 기준"
+                },
+                {
+                  "url": "notes/theodora-first-war-preservation.html",
+                  "label": "첫 완료·군단/탈것 보존"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "block",
+          "title": "",
+          "notes": [
+            {
+              "type": "gold-rule",
+              "war": true
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "cai-part2-first-transfer",
+          "title": "{c:cai} 2부 시작 · 첫 보관 반입",
+          "people": [
+            {
+              "c": "io",
+              "card": true
+            },
+            {
+              "c": "alexandra",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "cai-06--c3b17b4c1a",
+              "inheritLegacy": false,
+              "cat": "행동",
+              "text": "{c:cai} 2부 1장 준비 화면으로 들어간다."
+            },
+            {
+              "id": "cai-06--c3b17b4c1a-s2",
+              "inheritLegacy": false,
+              "cat": "행동",
+              "text": "전원의 탈것을 해제한다."
+            },
+            {
+              "id": "cai-06--c3b17b4c1a-s3",
+              "inheritLegacy": false,
+              "cat": "행동",
+              "text": "마구간에 보관된 탈것을 확인한다."
+            },
+            {
+              "id": "cai-part2-first-transfer--inventory",
+              "inheritLegacy": false,
+              "cat": "첫 반입 직전",
+              "text": "{c:cai} 전용 무기·{item:선더 소드}·회복 도구와 수송대를 확인한다. 이 첫 스킵이 일반 물품 반입 묶음을 정하는 시점이다."
+            },
+            {
+              "id": "cai-06--c3b17b4c1a-s4",
+              "inheritLegacy": false,
+              "cat": "행동",
+              "text": "{c:cai} 2부를 처음 스킵해 보관 물품을 반입한다."
+            },
+            {
+              "id": "cai-06--6d3dd9bd44",
+              "inheritLegacy": true,
+              "cat": "끝내기 전",
+              "text": "첫 물품 묶음과 나중 탑승 자료는 다른 기록이다."
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "cai-part2-restart",
+          "title": "첫 반입 뒤 · {c:cai} 2부를 다시 시작",
+          "actions": [
+            {
+              "id": "cai-06--faa3ba2f05",
+              "inheritLegacy": true,
+              "cat": "행동",
+              "text": "다시 2부 1장부터 시작해 원래 기병·{class:wing-soldier}·탈것을 장착한다. 다음 {c:cai} 2부 실제 주력·준비된 예약자 육성 절차로 이어 간다."
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "team-cai-war",
+          "title": "{c:cai} 2부 · 물리 성장과 {c:tialla} 춤 준비",
+          "people": [
+            {
+              "c": "cai",
+              "card": true
+            },
+            {
+              "c": "tialla",
+              "card": true
+            },
+            {
+              "c": "peter",
+              "card": true
+            },
+            {
+              "c": "guzran",
+              "card": true
+            },
+            {
+              "c": "mikaela",
+              "card": true
+            },
+            {
+              "c": "ultand",
+              "card": true
+            },
+            {
+              "c": "seteth",
+              "card": true
+            },
+            {
+              "c": "noctula",
+              "card": true
+            },
+            {
+              "c": "alexandra",
+              "card": true
+            },
+            {
+              "c": "loretta",
+              "card": true
+            },
+            {
+              "c": "ninae",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "team-cai-war--1",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "1부 실전 주력이 승리 담당 · \n준비된 예약자 1~2명씩 안전한 역할로 추가 · \n빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · \n2부 1~4장 실제 미달에 맞춰 군행동·시험"
+            },
+            {
+              "id": "team-cai-war--2",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "{c:tialla}는 {class:bishop|plain}으로 회복하면서 {skill:bow:B}를 준비한다. {class:dancer} 전환은 3부 자격 이전 뒤이며 현재 {item:리브로|plain}를 먼저 잃지 않는다."
+            },
+            {
+              "id": "team-cai-war--3",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "{c:cai}판 {c:mikaela}는 한혈마·{class:charioteer} 성장 자료를 유지한다. 도끼·격투 기능은 옛 {c:dietrich} 완료 자료({class:warrior})에서 합쳐 받고, {c:dietrich} 재진행판은 {class:ranger}로 속도·기술·마방을 맡는다."
+            },
+            {
+              "id": "team-cai-war--20261106-healing",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "{c:tialla}·{c:ninae} {class:bishop}의 {item:리브로|plain}를 원격 회복으로 유지 · {c:ultand}는 인접 회복·{item:엔젤|plain} · {c:ninae}는 두 번째 힐러 실전용이며 세 번째 스탯 작업은 없음"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "loretta-war-cai",
+          "title": "{c:cai} 2부 출격 전 · {class:charioteer} 성장과 활 명중 분리",
+          "people": [
+            {
+              "c": "loretta",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "loretta-war-cai--20261106-growth",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "출격 전 {c:loretta}의 {class:charioteer}·친밀도 5 탈것 확인 · 성장판 수치가 {c:theodora}판보다 충분하면 추가 성장 반복 중단"
+            },
+            {
+              "id": "loretta-war-cai--20261106-sniper",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "{skill:bow:B}·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 {class:sniper} 선택, {class:charioteer} 자격을 버리지 않음"
+            },
+            {
+              "id": "loretta-war-cai--20261106-marksman",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "실제 출격 {class:sniper}에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음"
+            },
+            {
+              "id": "loretta-war-cai--20261106-rash",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "{skill:bow:A} 난사 습득 확인 · 적별 전투 예측의 명중·반격 확인 후 사용, 난사라는 이유만으로 안전한 공격으로 취급하지 않음"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/loretta-archer-build.html",
+              "label": "명중·회피 따라하기"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "추가 유료 훈련으로 전원 마스터 강제 금지 · {c:loretta}가 실제 출격할 전투와 필요한 명중 부족분만 보완"
+              ],
+              "category": "반복 중단"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-cai-1",
+          "title": "{c:cai} 2부 1장 · 실제 미달에 맞춘 군행동",
+          "actions": [
+            {
+              "id": "army-cai-1--readiness-growth",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "레벨을 올리기 전 현재 자격 확인 · {n:Lv20~34}는 목표 중급, 이미 {lv:35} 이상·필수 기능 완료면 상급 시험부터 · {class:charioteer} 성장판은 친밀도 5 탈것 탑승"
+            },
+            {
+              "id": "army-cai-1--readiness-action",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가 35 미만이어도 상급 합격으로 기록하지 않음"
+            },
+            {
+              "id": "army-cai-1--readiness-exams",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · {c:tialla}→{c:ninae}→{c:ultand}→{c:loretta}→{c:seteth}→{c:cai}→{c:noctula}→{c:peter}→{c:guzran}→{c:mikaela} · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
+              "plain": true
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-cai-2",
+          "title": "{c:cai} 2부 2장 · 실제 미달에 맞춘 군행동",
+          "actions": [
+            {
+              "id": "army-cai-2--readiness-action",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "실제 예약 본대가 {lv:35} 미만이고 상승 이득이 있으면 평준화 · \n그렇지 않고 필요한 가호 미달이면 봉사 · \n나머지는 전군 기술 훈련 · \n목표 달성자는 반복 제외 · \n무작위 기능 강화로 목표 등급 달성 보장 없음"
+            },
+            {
+              "id": "army-cai-2--readiness-exams",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · {c:tialla}→{c:ninae}→{c:ultand}→{c:loretta}→{c:seteth}→{c:cai}→{c:noctula}→{c:peter}→{c:guzran}→{c:mikaela} · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
+              "plain": true
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-cai-3",
+          "title": "{c:cai} 2부 3장 · 실제 미달에 맞춘 군행동",
+          "actions": [
+            {
+              "id": "army-cai-3--readiness-action",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "실제 예약 본대가 {lv:35} 미만이고 상승 이득이 있으면 평준화 · \n그렇지 않고 필요한 가호 미달이면 봉사 · \n나머지는 전군 기술 훈련 · \n목표 달성자는 반복 제외 · \n무작위 기능 강화로 목표 등급 달성 보장 없음"
+            },
+            {
+              "id": "army-cai-3--readiness-exams",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · {c:tialla}→{c:ninae}→{c:ultand}→{c:loretta}→{c:seteth}→{c:cai}→{c:noctula}→{c:peter}→{c:guzran}→{c:mikaela} · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
+              "plain": true
+            },
+            {
+              "id": "army-cai-3--readiness-guests",
+              "inheritLegacy": false,
+              "cat": "객원 생존",
+              "text": "{c:aswan}·{c:tahonia}는 불길 구간에서 본대 뒤에 배치 · 캐주얼이어도 수집 합류 조건의 게스트 생존을 유지 · 지양 인물의 별도 전투 육성을 뜻하지 않음"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-cai-4",
+          "title": "{c:cai} 2부 4장 · 실제 미달에 맞춘 군행동",
+          "actions": [
+            {
+              "id": "army-cai-4--readiness-growth",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "레벨을 올리기 전 현재 자격 확인 · {n:Lv20~34}는 목표 중급, 이미 {lv:35} 이상·필수 기능 완료면 상급 시험부터 · {class:charioteer} 성장판은 친밀도 5 탈것 탑승"
+            },
+            {
+              "id": "army-cai-4--readiness-action",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "실제 예약 본대가 {lv:35} 미만이고 상승 이득이 있으면 평준화 · \n그렇지 않고 필요한 가호 미달이면 봉사 · \n나머지는 전군 기술 훈련 · \n목표 달성자는 반복 제외 · \n무작위 기능 강화로 목표 등급 달성 보장 없음"
+            },
+            {
+              "id": "army-cai-4--readiness-exams",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "Lv35 이상·필수 기능·시험100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대5장 배분 · {c:tialla}→{c:ninae}→{c:ultand}→{c:loretta}→{c:seteth}→{c:cai}→{c:noctula}→{c:peter}→{c:guzran}→{c:mikaela} · 이미 합격/조건 미달이면 다음 후보 · 인원 채우기용 시험 없음",
+              "plain": true
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-cai-5",
+          "title": "{c:cai} 2부 5장 · 준비한 전력으로 전투",
+          "gen": "army",
+          "args": {
+            "chapter": 5
+          },
+          "actions": [],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행"
+              ],
+              "category": "군행동"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "sequential-cai-war06-preserve-20261108",
+          "title": "{c:cai} 2부 6장 · 첫 보관 뒤 장착 자료 확인",
+          "people": [
+            {
+              "c": "io",
+              "card": true
+            },
+            {
+              "c": "alexandra",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "sequential-cai-war06-preserve-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "첫 보관 스킵의 일반 물품/특별 탈것 보관 확인을 끝낸 상태인지 확인 · 아직 첫 완료 전이면 직접 완료로 넘어가지 않고 1장 보관 절차부터 확인"
+            },
+            {
+              "id": "sequential-cai-war06-preserve-20261108--2",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "이번 직접 완료는 장착 자료 등록 · {c:io}/{c:alexandra}와 실제 채택할 인물의 의도한 탈것 장착 확인 · 이미 공용 반입한 것을 또 해제해 중복 보관하려고 하지 않음"
+            },
+            {
+              "id": "sequential-cai-war06-preserve-20261108--3",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "성장 병과/실전 병과·공격 속도·회복·가호를 확인해 6장 직접 완료 · 첫 물품 묶음이 추가 갱신되는 것으로 생각하지 않음"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/theodora-first-war-preservation.html",
+              "label": "첫 완료 보존·재등록 근거"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "army-cai-6",
+          "title": "{c:cai} 2부 6장 · 준비한 전력으로 전투",
+          "gen": "army",
+          "args": {
+            "chapter": 6
+          },
+          "actions": [],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행"
+              ],
+              "category": "군행동"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "support-talks-cai-part2-20261112",
+          "title": "2부 완료 전 · 같은 루트 1·2부 한정 {em:지원 대화}",
+          "actions": [
+            {
+              "id": "support-talks-cai-part2-20261112--feast",
+              "inheritLegacy": false,
+              "cat": "지원 확인",
+              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:cai} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "plain": true
+            },
+            {
+              "id": "support-talks-cai-part2-20261112--inn",
+              "inheritLegacy": false,
+              "cat": "여관 대화",
+              "text": "2부를 끝내기 전에 여관에서 {c:cai} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.",
+              "plain": true
+            },
+            {
+              "id": "support-talks-cai-part2-20261112--order",
+              "inheritLegacy": false,
+              "cat": "순서 잠금",
+              "text": "{c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B → {c:tialla}·{c:peter} A → {c:tialla}·{c:ultand} B 순서로 본다(Game8 확인). {c:tialla}·{c:ultand} B를 이미 먼저 봤다면 {c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B로 잇는다. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 본다."
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/support-pairs-by-route.html",
+              "label": "루트별 지원 대화"
+            },
+            {
+              "type": "doc",
+              "url": "notes/recruit-all-review.html",
+              "label": "전원 영입 검토"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "finish-cai-war-20261108",
+          "title": "{c:cai} 2부 6장 · 직접 완료",
+          "actions": [
+            {
+              "id": "team-cai-war--direct-clear",
+              "inheritLegacy": false,
+              "cat": "직접 완료",
+              "text": "편성·성장 병종·기능 준비를 확인한 {c:cai} 2부를 6장까지 직접 완료하고, 각 인물의 완료 자료를 등록한다."
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "sequential-cai-war-reward-20261108",
+          "title": "{c:cai} 2부 직접 완료 뒤 · 보상·다음 단계 준비",
+          "actions": [
+            {
+              "id": "sequential-cai-war-reward-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "해당 루트 2부 6장 직접 완료 직후 {item:요창 벤데타} 등 실제 완료 보상을 확인하고 보관 · \n스킵으로 같은 보상을 무조건 받는다고 가정하지 않음 · \n현재 파편·가호는 실제 결과만 기록"
+            },
+            {
+              "id": "sequential-cai-war-reward-20261108--2",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "3부에 들어가기 전 실제 가호·구매 축복과 잔액을 확인한다."
+            },
+            {
+              "id": "sequential-cai-war-reward-20261108--check-part3-entry",
+              "inheritLegacy": false,
+              "cat": "다음 단계",
+              "text": "{c:cai} 2부 직접 완료와 장착 자료를 확인하고 3부 진입 준비를 점검한다."
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "block",
+          "title": "",
+          "notes": []
+        }
+      ]
+    }
+  ]
+}

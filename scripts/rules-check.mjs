@@ -93,6 +93,8 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   assert.ok(!JSON.stringify(read('content/data/weekly-training.json')).includes('누조'), '[U42] 주간 훈련에 누조');
   // 2026-12-04 사용자 결정: 카이 루트 1·2부 우선 전력(루트판 part1Core·part2Core)에 누조를 넣지 않는다(카드는 영입만 · 육성 없음).
   { const roster = JSON.parse(readFileSync('content/canon/builds/cai.json', 'utf8')).roster; for (const k of ['part1Core', 'part2Core']) assert.ok(!roster[k].includes('nuzzuo'), `[U42] 카이 ${k}에 누조`); }
+  // 2부 군행동 상급 증서 순서(루트판 roster.armyExamQueue, 네 루트)에도 누조를 넣지 않는다(투자 없음, 화면 카이 2부 증서 줄과 같음, 5단계 스테이지 4).
+  for (const r of ['theodora', 'leda', 'dietrich', 'cai']) assert.ok(!(JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')).roster.armyExamQueue || []).includes('nuzzuo'), `[U42] ${r} 군행동 상급 증서 순서에 누조`);
   // 누조는 출격 인계 명단(주력·교대·추가 칸, 네 루트)과 구매 계획 사용자(골드 정본)에도 넣지 않는다(Fable 검토 43 M1·M2).
   for (const r of ['theodora', 'leda', 'dietrich', 'cai']) { const h = JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')).roster.handoff; for (const [k, list] of [['core', handoffCore(JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')))], ['bridge', h.bridge], ['extraSlots', h.extraSlots]]) assert.ok(!list.includes('nuzzuo'), `[U42] ${r} 인계 ${k}에 누조`); assert.ok(!h.text.includes('{c:nuzzuo}'), `[U42] ${r} 인계 글에 누조`); }
   for (const [r, list] of Object.entries(JSON.parse(readFileSync('content/canon/gold.json', 'utf8')).purchases.routes)) for (const x of list) assert.ok(!x.users.includes('nuzzuo'), `[U42] 구매 계획 사용자에 누조 없음: ${r} ${x.weapon}`);
