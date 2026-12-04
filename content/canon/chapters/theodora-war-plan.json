@@ -1,0 +1,595 @@
+{
+  "stage": "theodora-war-plan",
+  "label": "세오도라2부",
+  "chapters": [
+    {
+      "title": "시작 전",
+      "blocks": [
+        {
+          "kind": "block",
+          "title": "2부 · 실전과 보충 육성",
+          "notes": [
+            {
+              "type": "carry",
+              "intro": "네 루트의 1부 완료 뒤 진행 · \n1부 주력 유지 · \n부족한 기능과 레벨은 1~4장 군행동과 이야기 전투로 보충 · \n6장 첫 완료 전 군단/특별 탈것 보관 → 완료 후 재장착 자료 등록",
+              "core": [
+                "theodora",
+                "bonaventure",
+                "tobias",
+                "noctula",
+                "lilian",
+                "sofia"
+              ],
+              "docs": [
+                {
+                  "url": "notes/sequential-routes-apply-review.html",
+                  "label": "루트별 육성·중단 기준"
+                },
+                {
+                  "url": "notes/theodora-first-war-preservation.html",
+                  "label": "첫 완료·군단/탈것 보존"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "block",
+          "title": "",
+          "notes": [
+            {
+              "type": "gold-rule",
+              "war": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "sequential-theodora-war-entry-20261108",
+          "title": "{c:theodora} 2부 1장 · 처음부터 직접 진행",
+          "people": [
+            {
+              "c": "theodora",
+              "card": true
+            },
+            {
+              "c": "bonaventure",
+              "card": true
+            },
+            {
+              "c": "tobias",
+              "card": true
+            },
+            {
+              "c": "noctula",
+              "card": true
+            },
+            {
+              "c": "lilian",
+              "card": true
+            },
+            {
+              "c": "sofia",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "sequential-theodora-war-entry-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "네 루트의 1부 완료 자료를 확인한다. {c:theodora} 1부에서 준비한 물품·고유 무기·{c:alexandra}의 보관 자격을 확인하고 새 2부 1장을 시작한다.",
+              "plain": true
+            },
+            {
+              "id": "sequential-theodora-war-entry-20261108--2",
+              "inheritLegacy": false,
+              "cat": "실행",
+              "text": "1~5장은 군단과 실전 자격으로 전투 · 첫 스킵을 요구하지 않음 · 다음 보존용 해제는 첫 6장 완료 직전"
+            },
+            {
+              "id": "sequential-theodora-war-entry-20261108--3",
+              "inheritLegacy": false,
+              "cat": "실행",
+              "text": "2부4장까지 {c:alexandra} 비탑승 중급 자격 준비 · 이미 가진 자격이면 추가 시험 없음 · {c:alexandra} 상급 합격 보류",
+              "plain": true
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/theodora-first-war-preservation.html",
+              "label": "첫 직접 완료·군단/탈것 보존"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "team-war-theodora",
+          "title": "{c:theodora} 2부 · 실제 출격 인물만 확대 육성",
+          "people": [
+            {
+              "c": "theodora",
+              "card": true
+            },
+            {
+              "c": "tobias",
+              "card": true
+            },
+            {
+              "c": "bonaventure",
+              "card": true
+            },
+            {
+              "c": "lilian",
+              "card": true
+            },
+            {
+              "c": "sofia",
+              "card": true
+            },
+            {
+              "c": "noctula",
+              "card": true
+            },
+            {
+              "c": "ninae",
+              "card": true
+            },
+            {
+              "c": "dante",
+              "card": true
+            },
+            {
+              "c": "alexandra",
+              "card": true
+            },
+            {
+              "c": "ursula",
+              "card": true
+            },
+            {
+              "c": "lysander",
+              "card": true
+            },
+            {
+              "c": "sirocco",
+              "card": true
+            },
+            {
+              "c": "loretta",
+              "card": true
+            },
+            {
+              "c": "ludia",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "team-war-theodora--1",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "1부 실전 주력이 승리 담당 · \n준비된 예약자 1~2명씩 안전한 역할로 추가 · \n빈칸을 채우려고 전원 같은 레벨/상급을 강제하지 않음 · \n2부 1~4장 실제 미달에 맞춰 군행동·시험"
+            },
+            {
+              "id": "team-war-theodora--2",
+              "inheritLegacy": false,
+              "cat": "준비",
+              "text": "{c:tobias}·{c:bonaventure}는 2부 6장 전투까지 실제 출격 전력으로 사용 · 최종 25명 미달 기능부터 훈련 · 3부 합류 즉시 예비로 두고 추가 육성 중단"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "loretta-war-theodora",
+          "title": "{c:theodora} 2부 출격 전 · {c:loretta} 검·회피판",
+          "people": [
+            {
+              "c": "loretta",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "loretta-war-theodora--20261106-sword",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "실제 출격한다면 {skill:sword:A|short} 아지랑이까지 준비 · 이미 달성한 기능은 반복 훈련 생략"
+            },
+            {
+              "id": "loretta-war-theodora--20261106-shade",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "추가 회피가 실제로 필요하고 {class:rogue} 자격이 있을 때만 마스터 그림자숨기 검토 · 다음 1회 전투 회피+10, 반복 필수 과제 아님"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/loretta-archer-build.html",
+              "label": "명중·회피 따라하기"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "army-theodora-1",
+          "title": "{c:theodora} 2부 1장 · 실제 미달에 맞춘 군행동",
+          "gen": "army",
+          "args": {
+            "chapter": 1
+          },
+          "actions": [
+            {
+              "id": "army-theodora-1--readiness-growth",
+              "inheritLegacy": false,
+              "line": "growth"
+            },
+            {
+              "id": "army-theodora-1--readiness-action",
+              "inheritLegacy": false,
+              "line": "action"
+            },
+            {
+              "id": "army-theodora-1--readiness-exams",
+              "inheritLegacy": false,
+              "line": "exams"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-theodora-2",
+          "title": "{c:theodora} 2부 2장 · 실제 미달에 맞춘 군행동",
+          "gen": "army",
+          "args": {
+            "chapter": 2
+          },
+          "actions": [
+            {
+              "id": "army-theodora-2--readiness-action",
+              "inheritLegacy": false,
+              "line": "action"
+            },
+            {
+              "id": "army-theodora-2--readiness-exams",
+              "inheritLegacy": false,
+              "line": "exams"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-theodora-3",
+          "title": "{c:theodora} 2부 3장 · 실제 미달에 맞춘 군행동",
+          "gen": "army",
+          "args": {
+            "chapter": 3
+          },
+          "actions": [
+            {
+              "id": "army-theodora-3--readiness-action",
+              "inheritLegacy": false,
+              "line": "action"
+            },
+            {
+              "id": "army-theodora-3--readiness-exams",
+              "inheritLegacy": false,
+              "line": "exams"
+            },
+            {
+              "id": "army-theodora-3--readiness-guests",
+              "inheritLegacy": false,
+              "cat": "객원 생존",
+              "text": "{c:aswan}·{c:tahonia}는 불길 구간에서 본대 뒤에 배치 · 캐주얼이어도 수집 합류 조건의 게스트 생존을 유지 · 지양 인물의 별도 전투 육성을 뜻하지 않음"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-theodora-4",
+          "title": "{c:theodora} 2부 4장 · 실제 미달에 맞춘 군행동",
+          "gen": "army",
+          "args": {
+            "chapter": 4
+          },
+          "actions": [
+            {
+              "id": "army-theodora-4--readiness-growth",
+              "inheritLegacy": false,
+              "line": "growth"
+            },
+            {
+              "id": "army-theodora-4--readiness-action",
+              "inheritLegacy": false,
+              "line": "action"
+            },
+            {
+              "id": "army-theodora-4--readiness-exams",
+              "inheritLegacy": false,
+              "line": "exams"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "army-theodora-5",
+          "title": "{c:theodora} 2부 5장 · 준비한 전력으로 전투",
+          "gen": "army",
+          "args": {
+            "chapter": 5
+          },
+          "actions": [],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행"
+              ],
+              "category": "군행동"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장",
+      "blocks": [
+        {
+          "kind": "group",
+          "id": "sequential-theodora-war06-preserve-20261108",
+          "title": "{c:theodora} 2부 6장 출격 전 · 첫 반입 보관",
+          "people": [
+            {
+              "c": "alexandra",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "sequential-theodora-war06-preserve-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "첫 완료 전 보존 상태 확인 · 마지막 출격 준비에서 {c:alexandra}를 비탑승 중급으로 변경 · 상급 자동 배정 가능성을 피하도록 {c:alexandra} 상급 합격 보류",
+              "plain": true
+            },
+            {
+              "id": "sequential-theodora-war06-preserve-20261108--2",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "전원 군단 배정을 해제하고 군단 목록 확인 · 마지막 전투까지 다시 장착하지 않음"
+            },
+            {
+              "id": "sequential-theodora-war06-preserve-20261108--3",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "해제 후 수비·공격 속도·이동·회복 도구와 가호 재확인 · 보존 때문에 일반 무기/방패/회복 도구를 창고로 치우지 않음 · 해제 상태로 마지막 전투 승리 준비"
+            },
+            {
+              "id": "sequential-theodora-war06-preserve-20261108--menu-fallback",
+              "inheritLegacy": false,
+              "cat": "보존",
+              "text": "마지막 출격 준비의 변경 메뉴가 실제로 없으면 자동 보관을 가정하지 않음 · \n필요한 자격은 4장까지 준비하고 마지막 이용 가능한 정비에서 해제 시점 확인 · \n원문 검증과 사용자 저장 미실측 구별"
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/theodora-first-war-preservation.html",
+              "label": "첫 완료 보존·재등록 근거"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "army-theodora-6",
+          "title": "{c:theodora} 2부 6장 · 준비한 전력으로 전투",
+          "gen": "army",
+          "args": {
+            "chapter": 6
+          },
+          "actions": [],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/army-readiness-review.html",
+              "label": "평준화·증서 근거"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "5~6장은 군행동·훈련·시험 시설 없음 · 준비는 4장까지 마치고 현재 전력으로 전투 진행"
+              ],
+              "category": "군행동"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "support-talks-theodora-part2-20261112",
+          "title": "2부 완료 전 · 같은 루트 1·2부 한정 {em:지원 대화}",
+          "actions": [
+            {
+              "id": "support-talks-theodora-part2-20261112--feast",
+              "inheritLegacy": false,
+              "cat": "지원 확인",
+              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:theodora} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "plain": true
+            },
+            {
+              "id": "support-talks-theodora-part2-20261112--inn",
+              "inheritLegacy": false,
+              "cat": "여관 대화",
+              "text": "2부를 끝내기 전에 여관에서 {c:theodora} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.",
+              "plain": true
+            },
+            {
+              "id": "support-talks-theodora-part2-20261112--order",
+              "inheritLegacy": false,
+              "cat": "순서 잠금",
+              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 본다. 두 {c:theodora} B 중 하나라도 먼저 보면 {c:lysander}·{c:lilian} C·B가 막힌다({c:theodora}·{c:lilian} B는 Game8, 둘 다는 Anna's Notebook 초안). {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열린다. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저 보고 {c:bonaventure}·{c:lilian} A는 그 뒤에 본다. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤(이 둘과 두 {c:theodora} B 조건은 Anna's Notebook 초안, 미검증). 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 본다."
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/support-pairs-by-route.html",
+              "label": "루트별 지원 대화"
+            },
+            {
+              "type": "doc",
+              "url": "notes/recruit-all-review.html",
+              "label": "전원 영입 검토"
+            }
+          ]
+        },
+        {
+          "kind": "group",
+          "id": "finish-theodora-war",
+          "title": "{c:theodora} 2부 6장 · 직접 육성과 완료 자료",
+          "actions": [
+            {
+              "id": "theodora-first-manual-clear-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "군단·전용 탈것 보관 상태로 {c:theodora}2부6장을 직접 완료 · 전쟁편 스킵이 열렸는지·완료 자료·고유 보상 확인",
+              "plain": true
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "sequential-theodora-war-reward-20261108",
+          "title": "{c:theodora} 2부 직접 완료 뒤 · 보상·다음 단계 준비",
+          "actions": [
+            {
+              "id": "sequential-theodora-war-reward-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "해당 루트 2부 6장 직접 완료 직후 {item:요창 벤데타} 등 실제 완료 보상을 확인하고 보관 · \n스킵으로 같은 보상을 무조건 받는다고 가정하지 않음 · \n현재 파편·가호는 실제 결과만 기록"
+            },
+            {
+              "id": "sequential-theodora-war-reward-20261108--2",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액을 확인한다.",
+              "plain": true
+            }
+          ],
+          "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "sequential-theodora-register-20261108",
+          "title": "첫 {c:theodora} 완료 뒤 · 장착 자료 별도 등록",
+          "people": [
+            {
+              "c": "alexandra",
+              "card": true
+            }
+          ],
+          "actions": [
+            {
+              "id": "sequential-theodora-register-20261108--1",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "2부 스킵이 열린 상태를 확인한 뒤 {c:theodora}2부1장을 다시 시작 · {c:alexandra}를 {class:wing-soldier|plain}으로 변경해 전용 탈것 장착 확인",
+              "plain": true
+            },
+            {
+              "id": "sequential-theodora-register-20261108--2",
+              "inheritLegacy": false,
+              "cat": "실행",
+              "text": "3부에서 선택할 인물의 군단을 장착 · 실제 완료 자료의 장착품만 갱신하며 첫 일반 물품 묶음은 그대로 보존"
+            },
+            {
+              "id": "sequential-theodora-register-20261108--3",
+              "inheritLegacy": false,
+              "cat": "확인",
+              "text": "새 장착 상태를 저장하고 방첨탑에서 같은 {c:theodora} 2부를 스킵해 자료 갱신 · 첫 직접 완주를 대체하는 스킵이 아님 · 인물 능력은 같은 루트의 유리한 기록 보존 여부 확인"
+            },
+            {
+              "id": "sequential-theodora-register-20261108--start-leda-war",
+              "inheritLegacy": false,
+              "cat": "다음 단계",
+              "text": "{c:theodora}의 직접 완료와 장착 자료 등록을 마치고 {c:leda} 2부 1장으로 간다."
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/theodora-first-war-preservation.html",
+              "label": "보관과 재등록 차이"
+            }
+          ]
+        },
+        {
+          "kind": "block",
+          "title": "",
+          "notes": []
+        }
+      ]
+    }
+  ]
+}

@@ -565,3 +565,14 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - L10 상급 증서 순서는 루트판 `roster.armyExamQueue`(네 루트, 옛 `army-actions.json` examQueue와 같음을 이전 스크립트가 봄). 군행동 묶음 인자는 `chapter`만. `army-actions.json`은 7단계 지울 목록에 더함.
   - L11 문서 단추 `label`도 참조 글 검사(지도 `map`만 뺌). L12 `chapterView`는 정본 한 벌·스테이지마다 한 번만 만든다(perCanon). L13 HANDOFF §6 첫 항목 갱신.
   - 이전 스크립트도 새 모양(`gold-rule`·`gold`·`heads`·`{em:}`·루트판 순서)에 맞췄다. 장 파일은 손으로 고쳤으므로 다시 돌리지 않는다(`--dry-run`은 18+6 블록 같음).
+
+## 5단계 스테이지 2(theodora-war) 결과 (2026-12-04, 커밋 전)
+
+- 시작 전 정리는 44e8ca8(허용 목록 `snapshot` 비움, `snapshotBase` 662f031).
+- 옮긴 것: `content/canon/chapters/theodora-war-plan.json`(이전 스크립트가 씀, 장 7개). 묶음 14·할 일 32줄(틀 줄 10·손 글 22, 그중 표시 대체 `plain` 8)·묶음 밖 블록 3(빈 자리표시·시작 요약 `carry`·골드 규칙 `gold-rule`)·`tree` 블록 0. 이전 스크립트 `--dry-run`에서 17블록 모두 같음. `CHAPTER_STAGES`·`CHAPTER_FILES` = `['leda-war-plan', 'theodora-war-plan']`.
+- 스테이지 1 기계를 그대로 썼다: `army` 틀 4묶음(1~4장, 상급 증서 순서는 루트판 `roster.armyExamQueue` = 옛 `examQueue`), `gold-rule`은 `gold.json` `warScreen.rule`. 이 스테이지에는 2부 골드 표·점검(`progression`)·인계 메모가 없다. 시작 요약 글은 세오도라 2부만 다른 글(6장 첫 완료 전 보관)이라 파일에 그대로 두고, 레다·디트리히·카이 공통 글 검사는 건드리지 않았다.
+- 고친 것: 참조 맨글(`plainText`)이 기능 `|short`를 무시해 "검 A" 칩을 "검술 A"로 냈다(`lib/canon/refs.ts`). 화면 칩 글(`chapter-html.ts`)과 같게 줄인 이름을 낸다. canon-check 자체 시험의 기대 글도 "검 A"로 고쳤다. 이 스테이지 로레타 줄(`loretta-war-theodora--20261106-sword`)이 처음 쓴 곳이다.
+- 화면에 보일 바뀜: 할 일 화면 스냅숏 바뀐 줄 0. 체크 칸 글 `task-labels.txt` 16줄이 띄어쓰기만 바뀜(허용 목록 `snapshot`).
+- `regen` +31: 모두 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 할 일 글 17개(16개는 체크 칸 aria-label·'다음 할 일'이 띄어쓰기만 바뀜, `sequential-theodora-register-20261108--3`은 체크 칸 글이 이미 띄어 써 있어 안 바뀜), 묶음 제목 12개·묶음 메모 2개(화면에 그리지 않음).
+- '실제로 다름' 줄: 이 스테이지에는 없다(계획의 6줄 중 남은 5줄은 세오도라·레다 1부). 사용자 규칙과 어긋나는 글도 찾지 못했다(융합·파편 글 확인).
+- `node scripts/release.mjs fast` 통과(129.8초).

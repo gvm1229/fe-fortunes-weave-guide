@@ -91,7 +91,7 @@ else {
   assert.deepEqual(missingRefs(parseRefs('{c:nobody} {class:nothing} {skill:sword} {item:없는 물품}'), canon), ['person:nobody', 'class:nothing', 'item:없는 물품']);
   for (const bad of ['{c:}', '{skill:sword:Z}', '{gold:1,000}', '{x:1}', '{c:leda', 'a } b', '{support:leda:B}', '{support:leda:4}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
   // 5단계 값·꼴 표식: 날짜·숫자 표식·신·링크·재료 단추, 꼴 표식은 정해진 값만
-  assert.equal(plainText(parseRefs('{date:4/6} {n:Lv20~34} {god:칼라:1} {a:https://example.com/x|그림 출처} {mat:iron-sword:철의 검| 3개} {item:선더 소드|+ 2자루} {c:leda|link0} {skill:sword:A|short}'), canon), '4/6 Lv20~34 칼라 1 그림 출처 철의 검 3개 선더 소드 2자루 레다 검술 A');
+  assert.equal(plainText(parseRefs('{date:4/6} {n:Lv20~34} {god:칼라:1} {a:https://example.com/x|그림 출처} {mat:iron-sword:철의 검| 3개} {item:선더 소드|+ 2자루} {c:leda|link0} {skill:sword:A|short}'), canon), '4/6 Lv20~34 칼라 1 그림 출처 철의 검 3개 선더 소드 2자루 레다 검 A');
   for (const bad of ['{c:leda|x}', '{class:sentinel|link}', '{date:4-6}', '{gold:10|plain}', '{item:선더 소드|+}', '{a:https://x}', '{mat:iron-sword}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
   // 계산 참조(2단계): 시험 기능 글과 루트판 병종
   assert.equal(plainText(parseRefs('{exam:charioteer} / {build:theodora/theodora:3.final} / {build:theodora/theodora:1.first}'), canon), '기마술 D · 궁술 C / 홀리 랜서 / 병사');

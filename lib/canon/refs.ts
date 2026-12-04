@@ -122,7 +122,7 @@ export function plainText(tokens: RefToken[], canon: Canon): string {
       case 'text': return k.text;
       case 'person': return name(find(canon.characters.characters, k.id));
       case 'class': return name(find(canon.classes.classes, k.id));
-      case 'skill': return find(canon.skills.skills, k.id).ko + (k.rank ? ` ${k.rank}` : '');
+      case 'skill': { const s = find(canon.skills.skills, k.id); return (k.form === 'short' ? s.short || s.ko : s.ko) + (k.rank ? ` ${k.rank}` : ''); }
       case 'item': return name(find(canon.items.items, k.id)) + (k.count !== undefined ? ` ×${k.count}` : '') + (k.form?.startsWith('+') ? k.form.slice(1) : '');
       case 'date': case 'num': case 'em': return k.text;
       case 'god': return k.n !== undefined ? `${k.name} ${k.n}` : k.name;
