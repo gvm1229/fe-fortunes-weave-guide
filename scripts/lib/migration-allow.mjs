@@ -30,7 +30,16 @@ export function checkAllow(diffs) {
     for (const e of allow.snapshot) { assert.ok(typeof e.reason === 'string' && e.reason.length > 5, `허용 목록 이유 없음: ${e.path}`); for (const [side, v] of [['-', e.before], ['+', e.after]]) if (v != null) { const k = `${e.path}\u0000${side}\u0000${v}`; allowed.set(k, (allowed.get(k) || 0) + (e.count || 1)); } }
     const changedAll = new Map();
     const count = text => { const m = new Map(); for (const l of text.split(/\r?\n/)) m.set(l, (m.get(l) || 0) + 1); return m; };
-    const files = new Set([...readdirSync('content/snapshot').filter(f => f.endsWith('.txt')).map(f => `content/snapshot/${f}`), ...allow.snapshot.map(e => e.path), ...Object.keys(added)]);
+    // 기준 커밋에 있던 스냅숏 파일도 넣는다: 파일을 지워도 조용히 통과하지 않게(Fable 검토 42 L3).
+    const baseList = spawnSync('git', ['ls-tree', '--name-only', base, 'content/snapshot/'], { encoding: 'utf8' });
+    assert.equal(baseList.status, 0, `snapshotBase(${base})의 스냅숏 파일 목록을 읽지 못했다`);
+    const baseFiles = baseList.stdout.split(/\r?\n/).filter(p => p.endsWith('.txt'));
+    // snapshotAdded 사본은 content/canon/snapshot-added/<같은 파일 이름>이고, 그 폴더에는 사본만 있다(Fable 검토 42 L2).
+    const ADDED = 'content/canon/snapshot-added/';
+    for (const [path, a] of Object.entries(added)) assert.equal(a.base, ADDED + path.split('/').at(-1), `snapshotAdded 기준 사본 경로는 ${ADDED}<파일 이름>: ${path}`);
+    const addedFiles = existsSync(ADDED) ? readdirSync(ADDED).sort() : [];
+    assert.deepEqual(addedFiles, Object.values(added).map(a => a.base.slice(ADDED.length)).sort(), `${ADDED} 폴더의 파일이 migration-allow.json snapshotAdded 사본과 다르다(남은 사본을 지우거나 목록에 적는다)`);
+    const files = new Set([...baseFiles, ...readdirSync('content/snapshot').filter(f => f.endsWith('.txt')).map(f => `content/snapshot/${f}`), ...allow.snapshot.map(e => e.path), ...Object.keys(added)]);
     for (const path of files) {
       const old = spawnSync('git', ['show', `${base}:${path}`], { encoding: 'utf8', maxBuffer: 1 << 28 });
       let beforeText = old.status === 0 ? old.stdout : '';

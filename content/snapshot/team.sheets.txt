@@ -1016,7 +1016,7 @@ A
 C
 리브로
 B
-매직 실드
+배리어
 A
 역할 설명
 창으로 앞줄을 지키고, 백마술과 군단으로 동료를 돕습니다.
@@ -1214,7 +1214,7 @@ Theodora · Supports
 홀리 랜서
 엔젤 C
 리브로 B
-매직 실드 A
+배리어 A
 ### 링크 (35)
 https://yuphastemple.com/theodora/ | Theodora ↗
 https://yuphastemple.com/?item=mahadus-spear | Mahadu's Spear ↗

@@ -842,6 +842,118 @@
         "영입만 · 육성 없음(선더 소드 지참품용)"
       ],
       "reason": "카이 루트 누조 카드: 옛 표시 자료 HTML이 2단계 전 글(투자 없이 12장 영입·궁술 목표)이었다. 루트판(정본) 편성 이유·목표 글과 인물 카드에 이미 보이는 글로 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#team.units.세오도라.whiteHighlightHtml",
+      "before": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"ward\" title=\"마법 대응\">매직 실드 <b>A</b></button></div></div>",
+      "after": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"barrier\" title=\"마법 대응\">배리어 <b>A</b></button></div></div>",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#team.units.오르헬.whiteHighlightHtml",
+      "before": "<div class=\"important-white\" data-white-person=\"오르헬\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"fortify\" title=\"범위 회복\">리저브 <b>S</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"starlight\" title=\"명마 특효 · 3칸 공격\">스타라이트 <b>B</b></button></div></div>",
+      "after": "<div class=\"important-white\" data-white-person=\"오르헬\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>D</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"fortify\" title=\"범위 회복\">리저브 <b>S</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"starlight\" title=\"명마 특효 · 3칸 공격\">스타라이트 <b>E</b></button></div></div>",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#teamWhite.세오도라.tree[0].children[1].children[2].attrs.data-spell-jump",
+      "before": "ward",
+      "after": "barrier",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#teamWhite.세오도라.tree[0].children[1].children[2].children[0]",
+      "before": "매직 실드 ",
+      "after": "배리어 ",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#teamWhite.오르헬.tree[0].children[1].children[0].children[1].children",
+      "before": [
+        "C"
+      ],
+      "after": [
+        "D"
+      ],
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/display-parity.json#teamWhite.오르헬.tree[0].children[1].children[3].children[1].children",
+      "before": [
+        "B"
+      ],
+      "after": [
+        "E"
+      ],
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/source/react-content.json#team.units.세오도라.whiteHighlightHtml",
+      "before": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"ward\" title=\"마법 대응\">매직 실드 <b>A</b></button></div></div>",
+      "after": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"barrier\" title=\"마법 대응\">배리어 <b>A</b></button></div></div>",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/source/react-content.json#team.units.오르헬.whiteHighlightHtml",
+      "before": "<div class=\"important-white\" data-white-person=\"오르헬\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"fortify\" title=\"범위 회복\">리저브 <b>S</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"starlight\" title=\"명마 특효 · 3칸 공격\">스타라이트 <b>B</b></button></div></div>",
+      "after": "<div class=\"important-white\" data-white-person=\"오르헬\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>D</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"fortify\" title=\"범위 회복\">리저브 <b>S</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"starlight\" title=\"명마 특효 · 3칸 공격\">스타라이트 <b>E</b></button></div></div>",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/derived/presentation.json#parity.teamWhite.세오도라.tree[0].children[1].children[2].attrs.data-spell-jump",
+      "before": "ward",
+      "after": "barrier",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/derived/presentation.json#parity.teamWhite.세오도라.tree[0].children[1].children[2].children[0]",
+      "before": "매직 실드 ",
+      "after": "배리어 ",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/derived/presentation.json#parity.teamWhite.오르헬.tree[0].children[1].children[0].children[1].children",
+      "before": [
+        "C"
+      ],
+      "after": [
+        "D"
+      ],
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/derived/presentation.json#parity.teamWhite.오르헬.tree[0].children[1].children[3].children[1].children",
+      "before": [
+        "B"
+      ],
+      "after": [
+        "E"
+      ],
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#theodora.parts.1.units[0].white.spells[2].id",
+      "before": "ward",
+      "after": "barrier",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#theodora.parts.1.units[0].white.spells[2].name",
+      "before": "매직 실드",
+      "after": "배리어",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#theodora.parts.2.units[0].white.spells[2].id",
+      "before": "ward",
+      "after": "barrier",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#theodora.parts.2.units[0].white.spells[2].name",
+      "before": "매직 실드",
+      "after": "배리어",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
     }
   ],
   "snapshot": [
@@ -938,9 +1050,9 @@
     },
     {
       "path": "content/snapshot/team.route-parts.txt",
-      "after": "매직 실드",
+      "after": "배리어",
       "count": 2,
-      "reason": "3단계 루트 편성 카드(routeRosterView): 디트리히 루트 울턴드(드래군) 카드에 다른 카드와 같은 규칙의 백마술 칸(백마술 · 병종 변경 시 · 엔젤 C · 이머지스 B · 매직 실드 A · 현재 병종에서는 사용 불가)과 글·단추 수 머리. regen lib/team.ts routeParts#dietrich.parts.*.units[5].white와 같은 바뀜"
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
     },
     {
       "path": "content/snapshot/team.route-parts.txt",
@@ -973,9 +1085,9 @@
     },
     {
       "path": "content/snapshot/team.route-parts.txt",
-      "after": "매직 실드 A",
+      "after": "배리어 A",
       "count": 2,
-      "reason": "3단계 루트 편성 카드(routeRosterView): 디트리히 루트 울턴드(드래군) 카드에 다른 카드와 같은 규칙의 백마술 칸(백마술 · 병종 변경 시 · 엔젤 C · 이머지스 B · 매직 실드 A · 현재 병종에서는 사용 불가)과 글·단추 수 머리. regen lib/team.ts routeParts#dietrich.parts.*.units[5].white와 같은 바뀜"
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
     },
     {
       "path": "content/snapshot/team.route-parts.txt",
@@ -1055,6 +1167,46 @@
       "after": "지참품용)",
       "count": 2,
       "reason": "3단계 루트 편성 카드(routeRosterView): 카이 루트 누조 카드의 이유·목표를 루트판(정본) 글로(옛 HTML의 2단계 전 글 대신, 인물 카드와 같은 글). 글 속 선더 소드 물품 배지·영어 단추가 함께 바뀜. regen lib/team.ts routeParts#cai.parts.*.units[*].reason·goal과 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.routes.txt",
+      "before": "매직 실드",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.routes.txt",
+      "before": "매직 실드 A",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.routes.txt",
+      "after": "배리어",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.routes.txt",
+      "after": "배리어 A",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.sheets.txt",
+      "before": "매직 실드",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.sheets.txt",
+      "before": "매직 실드 A",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.sheets.txt",
+      "after": "배리어",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
+    },
+    {
+      "path": "content/snapshot/team.sheets.txt",
+      "after": "배리어 A",
+      "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple)가 확인한 세오도라 백마술 A 배리어, 오르헬 엔젤 D·스타라이트 E를 팀 화면에도 반영(커밋 2699ff3은 team-white-highlights.json만 고침)"
     }
   ],
   "snapshotBase": "5abcec1",
