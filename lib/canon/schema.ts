@@ -15,8 +15,6 @@ export const Skill = z.object({
   id, ko: z.string(), en: z.string(), koStatus: KoStatus, short: z.string().optional(), aliases: z.array(z.string()).optional(), icon: asset,
   game8: z.object({ slug: z.string(), ja: z.string(), url: z.string() }).strict(),
   yuphasIcons: z.object({ plain: sitePath, boon: sitePath, bane: sitePath, flat: sitePath.optional() }).strict(),
-  /** 주간 훈련 종류(weekly-training.json types)에서 이 기능을 올리는 종류. */
-  training: z.array(z.string()),
 }).strict();
 export const SkillsFile = z.object({ note: z.string(), skills: z.array(Skill) }).strict();
 
@@ -146,10 +144,10 @@ export const BuildFile = z.object({
     summaries: z.record(z.string(), Ref), part1Core: z.array(id), part2Core: z.array(id), part2Development: z.array(id), capacities: z.record(z.string(), z.unknown()),
     plan: z.object({ name: z.string(), count: Ref, support: Ref, omit: Ref, rows: z.array(id) }).strict(),
     /**
-     * 1부 출격 인계(4단계, 옛 starter-handoffs.json 루트·장 칸): 주력·교대·추가 칸·던전/2부 명단, 루트 인계 글, 장마다 막타 배분 글(finish), 2부 인계 글.
+     * 1부 출격 인계(4단계, 옛 starter-handoffs.json 루트·장 칸): 교대·추가 칸·던전/2부 명단(주력은 명단 요약 summaries['1'] 맨 앞 인물들, lib/canon/legacy-builds.ts handoffCore), 루트 인계 글, 장마다 막타 배분 글(finish), 2부 인계 글.
      * checks = 1~12장 출격 예산 체크 id(그대로 적음, 장 첫 묶음 = id에서 '--deployment-budget'을 뗀 것). 장마다 교대·투자 글은 명단 요약 summaries['1'], 정원은 capacities['1'].
      */
-    handoff: z.object({ core: z.array(id), bridge: z.array(id), extraSlots: z.array(id), dungeonAndPart2: z.array(id), text: Ref, finish: Ref, part2: Ref, checks: z.array(z.string().regex(/--deployment-budget$/)).length(12) }).strict(),
+    handoff: z.object({ bridge: z.array(id), extraSlots: z.array(id), dungeonAndPart2: z.array(id), text: Ref, finish: Ref, part2: Ref, /** 2부 군행동 장의 막타 배분 글(그 루트 2부 화면에 메모가 있을 때만, 레다). */ warFinish: Ref.optional(), checks: z.array(z.string().regex(/--deployment-budget$/)).length(12) }).strict(),
   }).strict(),
   /** 카이 루트 전차병 공통 글(content/cai-charioteer.json의 인물 밖 칸). */
   charioteer: z.object({ decided: Ref, source: z.string(), reason: Ref, excluded: z.array(id), skills: z.array(z.object({ skill: id, target: z.string(), kind: z.string(), when: Ref, why: Ref }).strict()), research: z.string(), part3: Ref, weaponNote: Ref, alexandra: Ref }).strict().optional(),
@@ -225,27 +223,30 @@ export const RecruitsFile = z.object({
 // 주간 훈련 정본(4단계): content/canon/training.json. 규칙과 손으로 정한 예외만(짝·대기 명단은 lib/canon/templates/training.ts가 계산).
 const TrainingType = z.object({ name: z.string(), skills: z.array(id) }).strict();
 export const TrainingFile = z.object({
-  note: z.string(), reviewed: z.string(), source: z.string(), rule: z.string(),
+  note: z.string(), reviewed: z.string(), source: z.string(),
+  /** 규칙 한 줄 = ruleLead + pairRule + ruleTail(옛 weekly-training.json rule). pairRule은 할 일 훈련 표 머리에도 쓴다. */
+  ruleLead: z.string(), pairRule: z.string(), ruleTail: z.string(),
   /** 종류 순서와 종류마다 표에 보이는 기능 순서(기능 사전 training과 같은 묶음, canon-check가 본다). */
   types: z.array(TrainingType),
   /** 표를 내는 1부 장(루트 4개 모두). */
   chapters: z.array(z.number().int()),
-  /** 짝에서 빼는 인물(지양 명단 밖, 영입만): 누조. */
-  exclude: z.array(id),
   /** 함께 앉히지 않는 조. */
   avoidPairs: z.array(z.object({ type: z.string(), pair: z.tuple([id, id]) }).strict()),
   purpose: Ref, limit: Ref,
+  /** 장마다 짝·스승·대기 명단 계산의 잠금(sha256, 정렬한 JSON). 글을 고쳐 짝이 바뀌면 canon-check가 실패한다(바꾼 뜻이 맞으면 새 값으로). */
+  lock: z.string().regex(/^[0-9a-f]{64}$/),
   /** 그 루트·장·종류만 다른 목적 글(손 글). */
   purposeOverrides: z.array(z.object({ route: RouteId, chapters: z.array(z.number().int()), type: z.string(), purpose: Ref }).strict()),
-  table: z.object({ heading: z.string(), intro: z.string(), typeColumn: z.string(), pairColumn: z.string(), alternates: z.string(), teacher: z.string(), footer: z.string(), sourceButton: z.object({ label: z.string(), url: z.string() }).strict() }).strict(),
+  table: z.object({ heading: z.string(), intro: z.string(), typeColumn: z.string(), alternates: z.string(), teacher: z.string(), footer: z.string(), sourceButton: z.object({ label: z.string(), url: z.string() }).strict() }).strict(),
   /** 얼굴 그림을 보이는 종류(옛 표에서 줄마다 정해진 그대로, 장 from부터). 그림은 묶음 얼굴 목록(이 장의 인물)에 들어간다. */
   faces: z.record(RouteId, z.array(z.object({ from: z.number().int(), types: z.array(z.string()) }).strict())),
 }).strict();
 
 // 장별 골드·구매 계획 정본(4단계): content/canon/gold.json. 목표·지출 뒤·단가×수량·축복 묶음 합계는 lib/canon/legacy-gold.ts가 계산한다.
-const GoldItem = z.object({ label: Ref, amount: z.number().optional(), kind: z.enum(['due', 'buffer', 'carry']), note: Ref, unit: z.number().optional(), count: z.number().optional() }).strict()
-  .refine((i) => (i.amount === undefined) === (i.unit !== undefined && i.count !== undefined), '금액(amount)과 단가·수량(unit·count) 중 하나만');
-const GoldChapter = z.object({ chapter: z.number().int(), anchor: z.string().optional(), items: z.array(GoldItem), extras: z.array(z.object({ label: Ref, amount: z.number(), note: Ref }).strict()), notes: z.array(Ref) }).strict();
+const Gold = z.number().int().nonnegative();
+const GoldItem = z.object({ label: Ref, amount: Gold.optional(), kind: z.enum(['due', 'buffer', 'carry']), note: Ref, unit: Gold.optional(), count: z.number().int().positive().optional() }).strict()
+  .refine((i) => (i.amount !== undefined && i.unit === undefined && i.count === undefined) || (i.amount === undefined && i.unit !== undefined && i.count !== undefined), '금액(amount) 하나 또는 단가·수량(unit·count) 둘 중 한 가지만');
+const GoldChapter = z.object({ chapter: z.number().int(), anchor: z.string().optional(), items: z.array(GoldItem), extras: z.array(z.object({ label: Ref, amount: Gold, note: Ref }).strict()), notes: z.array(Ref) }).strict();
 const Boon = z.object({ name: z.string(), price: z.number(), taskId: z.string(), reason: Ref }).strict();
 export const GoldFile = z.object({
   note: z.string(), reviewed: z.string(), mode: z.string(), unit: z.string(), meaning: Ref, rule: Ref,

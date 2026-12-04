@@ -5,8 +5,9 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { weeklyModel } from '../lib/canon/templates/training.ts';
 import { loadCanon } from '../lib/canon/load.ts';
+import { handoffCore } from '../lib/canon/legacy-builds.ts';
 import { canonRead, canonText } from './lib/canon-read.mjs';
-import { routeRosterView } from '../lib/canon/views.ts';
+import { routeRosterView, trainingView } from '../lib/canon/views.ts';
 import { spaced } from '../lib/canon/templates/team.ts';
 // 루트판이 맡은 옛 파일(phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons)은 루트판에서 만든 자료를 읽는다(2026-12-04 2단계, scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
 const read = f => canonRead(f);
@@ -90,6 +91,9 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   assert.ok(!JSON.stringify(read('content/data/weekly-training.json')).includes('누조'), '[U42] 주간 훈련에 누조');
   // 2026-12-04 사용자 결정: 카이 루트 1·2부 우선 전력(루트판 part1Core·part2Core)에 누조를 넣지 않는다(카드는 영입만 · 육성 없음).
   { const roster = JSON.parse(readFileSync('content/canon/builds/cai.json', 'utf8')).roster; for (const k of ['part1Core', 'part2Core']) assert.ok(!roster[k].includes('nuzzuo'), `[U42] 카이 ${k}에 누조`); }
+  // 누조는 출격 인계 명단(주력·교대·추가 칸, 네 루트)과 구매 계획 사용자(골드 정본)에도 넣지 않는다(Fable 검토 43 M1·M2).
+  for (const r of ['theodora', 'leda', 'dietrich', 'cai']) { const h = JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')).roster.handoff; for (const [k, list] of [['core', handoffCore(JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')))], ['bridge', h.bridge], ['extraSlots', h.extraSlots]]) assert.ok(!list.includes('nuzzuo'), `[U42] ${r} 인계 ${k}에 누조`); assert.ok(!h.text.includes('{c:nuzzuo}'), `[U42] ${r} 인계 글에 누조`); }
+  for (const [r, list] of Object.entries(JSON.parse(readFileSync('content/canon/gold.json', 'utf8')).purchases.routes)) for (const x of list) assert.ok(!x.users.includes('nuzzuo'), `[U42] 구매 계획 사용자에 누조 없음: ${r} ${x.weapon}`);
   // 화면에 나가는 자료(파생 표시·문서)에도 카이 누조를 전력으로 적지 않는다. 카드 화면은 rules-browser-check.mjs.
   for (const n of ['presentation', 'documents', 'checklist']) assert.ok(!readFileSync(`content/derived/${n}.json`, 'utf8').includes('카이의 실제 활 전력'), `[U42] ${n}: 카이 누조를 전력으로 적음`); }
 
@@ -319,6 +323,8 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   assert.deepEqual([...pair('dietrich:9', '기마·비행')].sort(), ['우술라', '울턴드'].sort(), '[U86] 디트리히 9장 기마·비행');
   for (let c = 5; c <= 12; c++) assert.ok(pair(`leda:${c}`, '마법병').includes('무우'), `[U86] 레다 ${c}장 마법병 무우(백마술 C)`);
   // [U86] 할 일 화면의 1부 훈련 표(content/derived/checklist.json에 정본 계산을 넣은 것 = 화면이 그리는 lib/canon/views.ts withTraining) 모든 줄이 주간 훈련 자료와 같다(짝·대기 명단).
+  //   여기서는 정본 계산끼리 비교한다(화면 표 틀 = 계산 줄). 저장된 옛 표·weekly-training.json과 계산의 실제 비교는 7단계까지 canon-check 재생성 검사(scripts/canon-training-check.mjs)가,
+  //   계산 결과 자체의 독립 기대값은 training.json lock(sha256)이 맡는다(Fable 검토 43 L11·M4).
   { const text = n => typeof n === 'string' ? n : n.children.map(text).join(''), els = n => typeof n === 'string' ? [] : n.children.filter(c => typeof c !== 'string');
     const types = new Set(Object.values(wt).flatMap(es => es.map(e => e.type))), seen = new Set();
     for (const st of read('content/derived/checklist.json').stages.filter(s => /^(theodora|leda|dietrich|cai)-plan$/.test(s.id))) { const route = st.id.split('-')[0];
@@ -332,6 +338,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   //   남는 자리는 다른 미달자가 없을 때만 스승(teacher, 그 기능을 첫 병종·지금 병종 모두 실제로 쓰고 목표 등급이 같거나 높음) 또는 저절로 오르는 미달자.
   //   같은 마감끼리는 앉은 횟수가 적은 사람부터 돌아가며 앉는다. 1명·빈 칸은 앉을 사람이 정말 없을 때만. 대기 명단은 그 종류 목표가 있는 사람만.
   const rs0 = read('content/data/roster-selection.json').routes, avoid0 = new Set([...read('content/data/final-roster.json').avoidDefault, '누조']);
+  // 아래 짝 = 계산 비교도 정본끼리다(위 주석). 독립 기대값은 training.json lock과 아래 규칙 검사들.
   const model = weeklyModel(loadCanon()), wplan = model.plan();
   for (const [k, es] of Object.entries(wt)) for (const e of es) {
     const a = wplan[k][e.type], by = Object.fromEntries(a.learners.map(l => [l.n, l])), [route, c] = k.split(':'), ch = +c;
@@ -350,9 +357,11 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
       const need = [...model.examNeeds(route, n).map(x => ({ skill: x.skill, dl: x.deadline, why: x.exam + ' 시험' })), ...model.goalsOf(route, n).filter(g => g.kind === '시험 필수' && !/충족/.test(g.when)).map(g => ({ skill: g.skill, dl: model.deadline(route, n, g.skill), why: '시험 필수' }))];
       for (const x of need) { const rows = Object.entries(wt).filter(([k]) => k.startsWith(route + ':') && +k.split(':')[1] <= x.dl).flatMap(([, es]) => es.filter(e => e.skills.includes(x.skill)));
         assert.ok(rows.some(e => e.pair.includes(n)), `[U86] ${route} ${n} ${x.skill}(${x.why}): ${x.dl}장까지 훈련 짝에 없음`); } } }
-  // 할 일 화면 훈련 표의 머리 글은 규칙과 같다.
+  // 할 일 화면 훈련 표의 머리 글은 규칙과 같다(화면이 그리는 정본 계산 표 lib/canon/views.ts trainingView를 본다, Fable 검토 43 L12).
   assert.ok(read('content/data/weekly-training.json').rule.startsWith('이번 주 메뉴에 열린 종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자'), '[U86] 주간 훈련 규칙 글');
-  assert.ok(!JSON.stringify(rc.stages).includes('추천 2명 · 다음 후보'), '[U86] 훈련 표 머리 옛 글');
+  { const flat = n => typeof n === 'string' ? n : n.children.map(flat).join(''), canon = loadCanon();
+    for (const route of ['theodora', 'leda', 'dietrich', 'cai']) for (const ch of canon.training.chapters) { const head = flat(trainingView(route, ch, canon).tree.children[2].children[0]);
+      assert.equal(head, '훈련·기능종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자', `[U86] ${route} ${ch}장 훈련 표 머리 글`); assert.ok(!head.includes('추천 2명 · 다음 후보'), '[U86] 훈련 표 머리 옛 글'); } }
   // [U87] 3부 최종 병종의 시험 조건은 1·2부에 미리.
   for (const p of ['1', '2']) { assert.ok(has('theodora', '단테', p, '기마술', 'D'), '[U87] 단테 세오도라판 기마술 D ' + p); assert.ok(has('leda', '카타냐', p, '비행술', 'C'), '[U87] 카타냐 레다판 비행술 C ' + p); assert.ok(has('cai', '티아라', p, '궁술', 'B'), '[U87] 티아라 카이판 궁술 B ' + p); assert.ok(has('leda', '무우', p, '백마술', 'C'), '[U87] 무우 레다판 백마술 C ' + p); }
   assert.ok(has('theodora', '세오도라', '1', '기마술', 'D'), '[U87] 세오도라 1부 기마술 D');

@@ -1,13 +1,8 @@
 // 원본 자료는 수정하지 않고 표시용 문장·표·접기 구조만 만든다.
-export const spaceAmounts = text => text
-  .replace(/(\d[\d,]*G)(?=[가-힣A-Za-z+])/g, '$1 ')
-  .replace(/([.!?。])(?=[가-힣])/g, '$1 ')
-  .replace(/([가-힣][.!?。])(?=\d)/g, '$1 ')
-  .replace(/(명성|지원)(?=\d)/g, '$1 ');
+// 금액 띄어쓰기·문장 나누기·표시 자료 records 규칙은 lib/canon/readable.ts 한 벌을 쓴다(2026-12-04 4단계 Fable 검토 43 L14).
+import { spaceAmounts, sentences, readableRecord } from '../lib/canon/readable.ts';
+export { spaceAmounts, sentences, readableRecord };
 
-export function sentences(text) {
-  return text.split(/(?<=[.!?。])\s+|(?<=[.!?。])(?=[가-힣])|(?<=[가-힣][.!?。])(?=\d)/u).filter(s => s.trim());
-}
 export function treeText(nodes) {
   return nodes.map(n => typeof n === 'string' ? n : n.attrs['data-editorial'] ? '' : treeText(n.children)).join('');
 }
@@ -110,24 +105,3 @@ export function readableTree(nodes, {disclose = false} = {}) {
   return disclose && treeText(result).trim() ? [node('section',result,{'data-readable-group':'true'})] : result;
 }
 
-export function readableRecord(value) {
-  if (typeof value === 'string') {
-    const text = spaceAmounts(value), parts = sentences(text);
-    return parts.length > 1 || text.length > 100 ? {$prose:parts} : text;
-  }
-  if (Array.isArray(value)) {
-    const result=value.map(readableRecord);
-    if(value.length&&value.every(v=>v&&typeof v==='object'&&'chapter' in v&&Array.isArray(v.items))){
-      const counts=new Map();for(const v of result)for(const note of v.notes||[])counts.set(JSON.stringify(note),(counts.get(JSON.stringify(note))||0)+1);
-      const shared=new Map();for(const v of result)v.$notes=(v.notes||[]).filter(note=>{const key=JSON.stringify(note);if(counts.get(key)>1){shared.set(key,note);return false;}return true;});
-      result[0].$sharedNotes=[...shared.values()];
-    }
-    return result;
-  }
-  if (value && typeof value === 'object') {
-    const result=Object.fromEntries(Object.entries(value).map(([k,v]) => [k,readableRecord(v)]));
-    if('chapter' in value&&Array.isArray(value.items)&&Array.isArray(value.extras))result.$goldRows=[...value.items.map(v=>({...v,optional:false})),...value.extras.map(v=>({...v,optional:true}))].map(row=>({...readableRecord(row),conditionTags:[...new Set((row.label+' '+(row.note||'')).match(/(?:명성|지원)\s*\d+|\d{1,2}\/\d{1,2}/g)||[])]}));
-    return result;
-  }
-  return value;
-}

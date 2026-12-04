@@ -2959,8 +2959,7 @@
           "priority": "now",
           "target": "1자루",
           "users": [
-            "peter",
-            "nuzzuo"
+            "peter"
           ],
           "condition": "{skill:bow}C 담당에게1. {class:charioteer}3명 모두에게 같은 활을 각각 살 필요 없음."
         },

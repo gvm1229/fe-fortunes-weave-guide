@@ -1,6 +1,8 @@
 // 정본 사전 검사가 가장 먼저 돈다(docs/canon-restructure-plan.md 1단계). release.mjs가 먼저 돌렸으면 CANON_CHECK_DONE=1로 건너뛴다.
 import './canon-check.mjs';
 import { canonRead } from './lib/canon-read.mjs';
+import { loadCanon } from '../lib/canon/load.ts';
+import { trainingView } from '../lib/canon/views.ts';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 // 사용자 규칙(docs/user-rules.md) 중 이 파일이 검사하는 것: [U16] 장 묶음은 그 장 할 일만(장 제목 검사) · [U21] 12장 연회 반복·외전 반복 없음 · [U23] 이오는 탈것 보존 루트만(이오 없음) · [U25] 사이트에 개인 진행 없음 · [U26] 영입만 카드 싼 선물 6개 · [U29] 바닥 날짜 계산 · [U31] 같은 말 되풀이 · [U32] 지원 대화 인물 거르기. 나머지 자료 규칙은 rules-check.mjs.
 import { createHash } from 'node:crypto';
@@ -131,9 +133,9 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   const io=/(?<!콜로)이오(?!니|스)/;
   for(const g of playbook.groups.filter(g=>/^(theodora|leda)(-war)?-plan$/.test(g.stage))){assert.ok(!io.test(title(g)),g.id+' 제목 이오');for(const a of g.actions)assert.ok(!io.test(shown(g,a)),a.id+' 이오');}
   for(const st of checklist.stages.filter(s=>/^(theodora|leda)(-war)?-plan$/.test(s.id)))for(const c of st.chapters)for(const b of c.blocks)assert.ok(!io.test(flat(b.notes)),`${st.id} ${b.id} 주의·골드 글 이오`);
-  // 누조는 카이 훈련 후보가 아니다(영입만).
-  for(const st of ['cai-plan','cai-war-plan'])for(const b of read('content/source/react-content.json').stages.find(s=>s.id===st).blocks)assert.ok(!/<span class="training-person">(?:<img[^>]*\/>)?<b>누조<\/b>/.test(b.html),`${st} ${b.id} 누조 훈련 후보`);
-  // 골드 표: 항목 합 = 목표, 목표 − 이번 장 지출 = 지출 뒤.
+  // 누조는 카이 훈련 후보가 아니다(영입만). 화면이 그리는 정본 계산 표(lib/canon/views.ts trainingView)를 본다(Fable 검토 43 L12).
+  {const canon=loadCanon(),flatT=n=>typeof n==='string'?n:n.children.map(flatT).join('');for(const ch of canon.training.chapters)assert.ok(!flatT(trainingView('cai',ch,canon).tree).includes('누조'),`카이 ${ch}장 훈련 표 누조 훈련 후보`);}
+  // 골드 표: 항목 합 = 목표, 목표 − 이번 장 지출 = 지출 뒤. 정본 계산끼리의 확인이다. 옛 chapter-gold.json·할 일 저장 골드 블록과 계산의 실제 비교는 7단계까지 canon-check(scripts/canon-gold-check.mjs)가 맡는다(Fable 검토 43 L11).
   for(const [r,chs] of Object.entries(canonRead('content/data/chapter-gold.json').routes))for(const ch of chs){assert.equal(ch.items.reduce((s,i)=>s+i.amount,0),ch.target,`${r} ${ch.chapter}장 골드 합`);assert.equal(ch.target-ch.items.filter(i=>i.kind==='due').reduce((s,i)=>s+i.amount,0),ch.afterScheduledSpend,`${r} ${ch.chapter}장 지출 뒤`);}
   // 은퇴한 행동 ID도 체크 ID 목록에 남는다(체크 기록 보존).
   for(const a of [...playbook.retiredActions,...playbook.retiredGroups.flatMap(g=>g.actions)])assert.ok(ids.includes(a.id),'은퇴 ID 보존 '+a.id);

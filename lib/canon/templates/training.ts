@@ -20,6 +20,7 @@ import { textOf, phaseGoalsRoutes, trainingPrioritiesRoutes, unitReadinessRoutes
 import { yuphasClassesFile, classDetailsFile } from '../legacy.ts';
 import { finalRosterFile } from '../legacy-team.ts';
 import { skillKo } from './path.ts';
+import { commaSpace } from './team.ts';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Any = Record<string, any>;
@@ -30,12 +31,10 @@ export type Learner = { n: string; g: Goal; tier: number; dl: number; key: numbe
 export type TrainingSlot = { type: string; skills: string[] };
 export type Assignment = { pair: string[]; teacher?: string; alternates: string[]; learners: Learner[] };
 
-const W: Record<string, string> = { sword: '검술', spear: '창술', axe: '도끼술', bow: '궁술', gauntlet: '격투술', black_magic: '흑마술', white_magic: '백마술' };
-const M: Record<string, string> = { infantry: '보병술', armor: '중갑술', riding: '기마술', flying: '비행술' };
 const KIND: Record<string, number> = { '시험 필수': 0, '함께 준비': 1, '실전 추천': 2, '주력': 3, '보조': 4 };
 const RANKS = 'EDCBAS';
 export const rank = (t: string) => RANKS.indexOf(String(t).replace(/.*→\s*/, '').trim()[0]);
-const same = (s: string) => (s === '중장술' ? '중갑술' : s), chOf = (t?: string) => +((t || '').match(/(\d+)장/)?.[1] || 12);
+const chOf = (t?: string) => +((t || '').match(/(\d+)장/)?.[1] || 12);
 const cmp = (a: number[], b: number[]) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
 const ko = (canon: Canon, id: string) => { const c = canon.characters.characters.find((x) => x.id === id); if (!c) throw new Error(`없는 인물 id: ${id}`); return c.ko; };
 const plain = <T>(v: T): T => JSON.parse(JSON.stringify(v));
@@ -51,10 +50,14 @@ export function weeklyModel(canon: Canon) {
   const tp: Any = plain(trainingPrioritiesRoutes(canon)), pg: Any = plain(phaseGoalsRoutes(canon)), ur: Any = plain(unitReadinessRoutes(canon)), rs: Any = plain(rosterSelectionParts(canon).routes);
   const caiFile: Any = plain(caiCharioteerFile(canon)), yc: Any = yuphasClassesFile(canon).classes, cd: Any = classDetailsFile(canon).classes, cai: Any = caiFile.people;
   const wt = trainingSlots(canon), t: TrainingFile = canon.training;
-  const avoid = new Set([...finalRosterFile(canon).avoidDefault, ...t.exclude.map((id) => ko(canon, id))]);
+  // 지양 명단(팀 정본). 누조 같은 영입만 인물은 루트판 1부 역할 '수집'이라 아래 usable에서 빠진다.
+  const avoid = new Set(finalRosterFile(canon).avoidDefault);
+  // 기능 이름: 병종의 무기·이동 id = 기능 사전 id(ko), 별칭(중장술 → 중갑술)도 기능 사전에서.
+  const skillName = new Map(canon.skills.skills.map((k) => [k.id, k.ko])), alias = new Map(canon.skills.skills.flatMap((k) => (k.aliases || []).map((a) => [a, k.ko] as [string, string])));
+  const same = (s: string) => alias.get(s) ?? s;
   const avoidPairs = t.avoidPairs.map((p) => ({ type: p.type, key: p.pair.map((id) => ko(canon, id)).sort().join() }));
   const byKo: Any = Object.fromEntries(Object.values(yc).map((c: any) => [c.ko, c]));
-  const uses = (cls: string, s: string) => { const c = byKo[cls]; return !!c && [...c.weapons.map((w: string) => W[w]), ...c.moves.map((m: string) => M[m])].includes(same(s)); };
+  const uses = (cls: string, s: string) => { const c = byKo[cls]; return !!c && [...c.weapons, ...c.moves].map((w: string) => skillName.get(w)).includes(same(s)); };
   const charioteer = (r: string, n: string) => r === 'cai' && !!cai[n]?.['1']?.classes;
   const path = (r: string, n: string): string[] => (charioteer(r, n) && cai[n]['1'].classes) || pg[r]?.[n]?.['1']?.classes || [];
   const midClass = (r: string, n: string): string => { const P = path(r, n), m = ur[r]?.[n]?.middleClass; return P.includes(m) ? m : P.find((c) => cd[c]?.tier === '중급직') || (P.at(-1) as string); };
@@ -128,8 +131,6 @@ export function trainingRows(canon: Canon, plan: Record<string, Record<string, A
 }
 
 const el = (tag: string, children: TrainingTree[], attrs: Record<string, string> = {}): TrainingTree => ({ tag, attrs, children });
-/** 할 일 화면 글의 쉼표 띄어쓰기(scripts/readability.mjs readableTree가 표시 자료에 하던 것과 같음). */
-const commaSpace = (s: string) => s.replace(/,(?=[가-힣])/g, ', ');
 /**
  * 할 일 화면의 '이번 장 · 매주 훈련 조' 표(표시 자료 트리 모양, 옛 content/derived/checklist.json과 같은 꼴).
  * faces: 얼굴 그림을 보이는 줄(training.json faces)의 사람 초상화 — 표시 자료는 그림을 묶음 얼굴 목록(portraits)으로 옮긴다.
@@ -152,8 +153,16 @@ export function trainingSection(canon: Canon, plan: Record<string, Record<string
   });
   const tree = el('section', [
     el('h4', [tb.heading]), prose(tb.intro),
-    el('table', [el('thead', [el('tr', [el('th', [tb.typeColumn]), el('th', [tb.pairColumn])])]), el('tbody', body)]),
+    el('table', [el('thead', [el('tr', [el('th', [tb.typeColumn]), el('th', [t.pairRule])])]), el('tbody', body)]),
     prose(tb.footer), el('button', [tb.sourceButton.label], { 'data-reference-url': tb.sourceButton.url }),
   ]);
   return { tree, faces };
+}
+
+/** 주간 훈련 규칙 한 줄(옛 weekly-training.json rule): 앞말 + 짝 규칙(표 머리와 같은 글) + 뒷말. */
+export const trainingRule = (t: TrainingFile) => [`${t.ruleLead} ${t.pairRule}`, t.ruleTail].join(' · ');
+/** 계산 잠금용 글: 장 열쇠·종류 순서로 정렬한 짝·스승·대기 명단 JSON(training.json lock = 이 글의 sha256). */
+export function planLockText(plan: Record<string, Record<string, Assignment>>): string {
+  const keys = Object.keys(plan).sort((a, b) => a.split(':')[0].localeCompare(b.split(':')[0]) || +a.split(':')[1] - +b.split(':')[1]);
+  return JSON.stringify(keys.map((k) => [k, Object.entries(plan[k]).map(([type, a]) => [type, a.pair, a.teacher ?? null, a.alternates])]));
 }

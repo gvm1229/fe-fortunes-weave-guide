@@ -1,4 +1,4 @@
-// 표시용 문장 나누기(scripts/readability.mjs의 spaceAmounts·sentences·readableRecord 글 부분과 같은 규칙). 옛 표시 자료(content/derived/presentation.json
+// 표시용 문장 나누기(scripts/readability.mjs가 이 파일의 spaceAmounts·sentences·readableRecord를 가져다 쓴다, 4단계부터 한 벌). 옛 표시 자료(content/derived/presentation.json
 // records)가 하던 일을 화면 자료(lib/canon/views.ts)가 정본에서 바로 한다. 가져오기 없는 순수 함수.
 export type Prose = { $prose: string[] };
 export type Readable = string | Prose | number | boolean | null | undefined | Readable[] | { [k: string]: Readable };

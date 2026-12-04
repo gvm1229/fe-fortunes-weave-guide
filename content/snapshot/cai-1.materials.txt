@@ -1,5 +1,5 @@
 # cai 1부 · 재료와 구매 탭
-## 글 (932)
+## 글 (931)
 재료와 구매
 재료와 위치
 반짝반짝어
@@ -178,7 +178,6 @@ now
 1자루
 사용자
 피터르
-누조
 조건
 궁술
 C
@@ -932,7 +931,7 @@ Cleansing Blade
 비숍
 상급은2부 지급 증서 우선
 지출 뒤 여유 9,500G
-## 그림 (153)
+## 그림 (152)
 /yuphas/icons/items/fish_rare-v2.png | 
 /yuphas/icons/items/quest_item.png | 
 /yuphas/icons/items/bow.webp | 
@@ -960,7 +959,6 @@ Cleansing Blade
 /assets/portraits/c44.webp | 
 /yuphas/icons/items/bow.webp | 
 /assets/portraits/c09.webp | 
-/assets/portraits/c57.webp | 
 /assets/skills/bow.webp | 
 /assets/classes/charioteer.webp | 
 /yuphas/icons/items/bow.webp | 

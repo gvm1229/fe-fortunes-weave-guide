@@ -17,11 +17,7 @@
     "plain": "/yuphas/icons/skills/sword.png",
     "boon": "/yuphas/icons/skills/sword_boon.png",
     "bane": "/yuphas/icons/skills/sword_bane.png"
-   },
-   "training": [
-    "보병",
-    "전투병"
-   ]
+   }
   },
   {
    "id": "spear",
@@ -39,11 +35,7 @@
     "plain": "/yuphas/icons/skills/spear.png",
     "boon": "/yuphas/icons/skills/spear_boon.png",
     "bane": "/yuphas/icons/skills/spear_bane.png"
-   },
-   "training": [
-    "중갑병",
-    "기마·비행"
-   ]
+   }
   },
   {
    "id": "axe",
@@ -61,11 +53,7 @@
     "plain": "/yuphas/icons/skills/axe.png",
     "boon": "/yuphas/icons/skills/axe_boon.png",
     "bane": "/yuphas/icons/skills/axe_bane.png"
-   },
-   "training": [
-    "전투병",
-    "중갑병"
-   ]
+   }
   },
   {
    "id": "bow",
@@ -83,10 +71,7 @@
     "plain": "/yuphas/icons/skills/bow.png",
     "boon": "/yuphas/icons/skills/bow_boon.png",
     "bane": "/yuphas/icons/skills/bow_bane.png"
-   },
-   "training": [
-    "보병"
-   ]
+   }
   },
   {
    "id": "gauntlet",
@@ -104,10 +89,7 @@
     "plain": "/yuphas/icons/skills/gauntlet.png",
     "boon": "/yuphas/icons/skills/gauntlet_boon.png",
     "bane": "/yuphas/icons/skills/gauntlet_bane.png"
-   },
-   "training": [
-    "전투병"
-   ]
+   }
   },
   {
    "id": "black_magic",
@@ -124,10 +106,7 @@
     "plain": "/yuphas/icons/skills/black_magic.png",
     "boon": "/yuphas/icons/skills/black_magic_boon.png",
     "bane": "/yuphas/icons/skills/black_magic_bane.png"
-   },
-   "training": [
-    "마법병"
-   ]
+   }
   },
   {
    "id": "white_magic",
@@ -144,10 +123,7 @@
     "plain": "/yuphas/icons/skills/white_magic.png",
     "boon": "/yuphas/icons/skills/white_magic_boon.png",
     "bane": "/yuphas/icons/skills/white_magic_bane.png"
-   },
-   "training": [
-    "마법병"
-   ]
+   }
   },
   {
    "id": "authority",
@@ -165,12 +141,7 @@
     "plain": "/yuphas/icons/skills/authority.png",
     "boon": "/yuphas/icons/skills/authority_boon.png",
     "bane": "/yuphas/icons/skills/authority_bane.png"
-   },
-   "training": [
-    "중갑병",
-    "마법병",
-    "기마·비행"
-   ]
+   }
   },
   {
    "id": "infantry",
@@ -189,10 +160,7 @@
     "boon": "/yuphas/icons/skills/infantry_boon.png",
     "bane": "/yuphas/icons/skills/infantry_bane.png",
     "flat": "/yuphas/icons/skills/infantry-flat.png"
-   },
-   "training": [
-    "보병"
-   ]
+   }
   },
   {
    "id": "armor",
@@ -214,10 +182,7 @@
     "boon": "/yuphas/icons/skills/armor_boon.png",
     "bane": "/yuphas/icons/skills/armor_bane.png",
     "flat": "/yuphas/icons/skills/armor-flat.png"
-   },
-   "training": [
-    "중갑병"
-   ]
+   }
   },
   {
    "id": "riding",
@@ -236,10 +201,7 @@
     "boon": "/yuphas/icons/skills/riding_boon.png",
     "bane": "/yuphas/icons/skills/riding_bane.png",
     "flat": "/yuphas/icons/skills/riding-flat.png"
-   },
-   "training": [
-    "기마·비행"
-   ]
+   }
   },
   {
    "id": "flying",
@@ -258,10 +220,7 @@
     "boon": "/yuphas/icons/skills/flying_boon.png",
     "bane": "/yuphas/icons/skills/flying_bane.png",
     "flat": "/yuphas/icons/skills/flying-flat.png"
-   },
-   "training": [
-    "기마·비행"
-   ]
+   }
   }
  ]
 }

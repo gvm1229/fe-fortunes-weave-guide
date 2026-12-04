@@ -1,5 +1,5 @@
 {
-  "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). regen = 정본(루트판·팀·영입)에서 다시 만든 옛 파일이 지금 파일과 다른 곳(scripts/canon-check.mjs가 정확히 같은지 본다). snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
+  "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). regen = 정본(루트판·팀·영입·훈련·골드·인계)에서 다시 만든 옛 파일이 지금 파일과 다른 곳(scripts/canon-check.mjs가 정확히 같은지 본다). snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
   "stage": "4단계 훈련·골드·인계(2026-12-04)",
   "regen": [
     {
@@ -1408,6 +1408,77 @@
         ]
       },
       "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.누조.usage",
+      "before": "나타 대신 활·속도 전력과 늦은 선더 소드",
+      "after": "선더 소드 지참품 확보(12장 영입) · 경험치·시험 투자 없음",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 루트판 누조 사본의 쓰임·1·2부 쓰임·투자 글을 영입만 상태(12장 영입·투자 없음)로 맞춘다(다른 세 루트 누조 사본과 같은 글). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.누조.investmentByPhase.1",
+      "before": "권장6장 실제 합류 뒤 · 현재 자격·기능 확인 · 추가 칸·역할 교대 · 현재 주력은 실제 출격 성장 유지 · 교대 대상은 중급/필수 기능 준비 뒤 반복 중단",
+      "after": "12장 영입 뒤 · 현재 자격·기능 확인 · 보존·수집 · 보존 상태·자료 확보 뒤 추가 전투 육성/시험 없음",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 루트판 누조 사본의 쓰임·1·2부 쓰임·투자 글을 영입만 상태(12장 영입·투자 없음)로 맞춘다(다른 세 루트 누조 사본과 같은 글). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.누조.investmentByPhase.2",
+      "before": "2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+      "after": "2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음 · 보존/선택 예비는 실제 출격할 때만 재개",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 루트판 누조 사본의 쓰임·1·2부 쓰임·투자 글을 영입만 상태(12장 영입·투자 없음)로 맞춘다(다른 세 루트 누조 사본과 같은 글). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.누조.usageByPhase.1",
+      "before": "추가 칸·역할 교대 · 실제 합류 뒤 역할 수행 가능 여부 확인 · 이야기 전투 주력 강제 교체 없음 · 시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성",
+      "after": "합류 자격·지참품/탈것 보존 · 이야기/던전 추가 경험치 배분 제외 · 보관에 필요한 자격만 별도 확인",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 루트판 누조 사본의 쓰임·1·2부 쓰임·투자 글을 영입만 상태(12장 영입·투자 없음)로 맞춘다(다른 세 루트 누조 사본과 같은 글). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.누조.usageByPhase.2",
+      "before": "2부 실전 주력 · 현재 주력으로 승리하며 역할이 준비된 때 투입 · 2부1장 준비 · 전직·성장 설정 후 군행동 · 필수 기능·시험은4장까지 · 실제 출격자는6장 전투까지 사용 · 정원 채우기용 반복 육성 없음",
+      "after": "보유 자격의 예비/보존 · 추가 시험·훈련 강제 없음 · 2부 진입 뒤 보존 자격·장착품 확인 · 추가 성장 투자 없음 · 보존/선택 예비는 실제 출격할 때만 재개",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 루트판 누조 사본의 쓰임·1·2부 쓰임·투자 글을 영입만 상태(12장 영입·투자 없음)로 맞춘다(다른 세 루트 누조 사본과 같은 글). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/starter-handoffs.json#routes.cai.handoff",
+      "before": "초기 동료와 실제 합류한 전차병 대상 우선 · 녹투라는 빈 역할 대체 · 세테스/누조/알렉산드라는 맵 역할에 맞춰 교대하고 같은 레벨 강제 없음",
+      "after": "초기 동료와 실제 합류한 전차병 대상 우선 · 녹투라는 빈 역할 대체 · 세테스/알렉산드라는 맵 역할에 맞춰 교대하고 같은 레벨 강제 없음",
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 1부 출격 인계의 추가 칸·인계 글에서 누조를 뺀다(영입만·투자 없음, 12-04 카이 우선 전력 제외 결정). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/starter-handoffs.json#routes.cai.extraSlots",
+      "before": [
+        "세테스",
+        "누조",
+        "알렉산드라"
+      ],
+      "after": [
+        "세테스",
+        "알렉산드라"
+      ],
+      "reason": "Fable 검토 43 M2(2026-12-04): 카이 1부 출격 인계의 추가 칸·인계 글에서 누조를 뺀다(영입만·투자 없음, 12-04 카이 우선 전력 제외 결정). 화면이 읽지 않는 옛 파일 칸"
+    },
+    {
+      "path": "content/data/purchase-plan.json#routes.cai[2].users",
+      "before": [
+        "피터르",
+        "누조"
+      ],
+      "after": [
+        "피터르"
+      ],
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 구매 계획 롱 보우 사용자에서 누조를 뺀다(U42 누조 투자 없음·12-04 카이 우선 전력 제외 결정과 모순). 목표 수량 1자루·금액은 사용자 수와 무관해 그대로(화면 글 바뀜)"
+    },
+    {
+      "path": "content/derived/presentation.json#records['purchase-plan'].routes.cai[2].users",
+      "before": [
+        "피터르",
+        "누조"
+      ],
+      "after": [
+        "피터르"
+      ],
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 구매 계획 롱 보우 사용자에서 누조를 뺀다(U42 누조 투자 없음·12-04 카이 우선 전력 제외 결정과 모순). 목표 수량 1자루·금액은 사용자 수와 무관해 그대로(화면 글 바뀜)"
     }
   ],
   "snapshot": [
@@ -1610,6 +1681,150 @@
       "path": "content/snapshot/team.route-parts.txt",
       "after": "### 그림 (62)",
       "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "before": "## 글 (932)",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "before": "누조",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "before": "## 그림 (153)",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "before": "/assets/portraits/c57.webp | ",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "after": "## 글 (931)",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/cai-1.materials.txt",
+      "after": "## 그림 (152)",
+      "reason": "Fable 검토 43 M1(2026-12-04): 카이 1부 재료와 구매 탭 구매 계획 롱 보우 사용자에서 누조(초상화 포함)를 뺀다. 글·그림 개수 머리가 함께 줄어든다. regen purchase-plan.json#routes.cai[2].users와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "## 글 (1216)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "## 그림 (734)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "## 단추 (250)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "## 글 (1219)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "활 인물 보우 나이트최상급직 2단계 시험(1명당) +8,000G마스터 아치최상급직 뒤 보우 나이트최상급직로 바꾸는 피터르·로레타·릴리안은 1명당 최상급 증서가 1장 더 든다(1장 8,000G, 3명이면 24,000G).",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "1구간의 6회분 적립은 전원 총액이 아니라 우선 확보액이라 이 증서는 따로 센다.",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "마스터 아치최상급직를 건너뛰면 필요 없다.",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "## 그림 (744)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/loretta.png | ",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/classes/bow-adept.webp | ",
+      "count": 2,
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/classes/bow-knight.webp | ",
+      "count": 2,
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/peter.png | ",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/lilian.png | ",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/peter.png | 피터르",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/loretta.png | 로레타",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "/assets/portraits/post-timeskip/lilian.png | 릴리안",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "## 단추 (257)",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": " [로레타 인물 보기]",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]",
+      "count": 2,
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": "보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]",
+      "count": 2,
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": " [피터르 인물 보기]",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "after": " [릴리안 인물 보기]",
+      "reason": "U78(2026-12-01 사용자 결정) 줄이 할 일 골드 블록에 빠져 있던 것: 3부 3구간 할 일 골드 블록(react-content.json gold-part3-03)에 골드 정본·재료 탭에 이미 있는 '활 인물 보우 나이트 2단계 시험(1명당) +8,000G' 추가 비용 줄을 더한다(병종 배지·인물 얼굴 포함, 이 장의 인물에 피터르·로레타·릴리안이 더해짐). 글·그림·단추 개수 머리가 함께 바뀜"
     }
   ],
   "snapshotBase": "4d55e9e",

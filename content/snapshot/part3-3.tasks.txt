@@ -1,6 +1,6 @@
 # part3 3부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (1216)
+## 글 (1219)
 첫 화면팀 25인
 3부
 할 일할 일인물인물준비준비재료와 구매재료
@@ -802,6 +802,9 @@ World Map↗
 5,000G
 추천 잔액 하한. 시설 이용료의 확정 총액이 아니다.
 해당할 때만 추가
+활 인물 보우 나이트최상급직 2단계 시험(1명당) +8,000G마스터 아치최상급직 뒤 보우 나이트최상급직로 바꾸는 피터르·로레타·릴리안은 1명당 최상급 증서가 1장 더 든다(1장 8,000G, 3명이면 24,000G).
+1구간의 6회분 적립은 전원 총액이 아니라 우선 확보액이라 이 증서는 따로 센다.
+마스터 아치최상급직를 건너뛰면 필요 없다.
 최상급 시험 1회가 더 필요하면 +8,000G이미 합격·증서를 보유한 인원은 제외. 전용 아이템으로 바로 신장직을 고르면 중간 시험을 강제하지 않는다.
 용도
 금액
@@ -1217,7 +1220,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (734)
+## 그림 (744)
 /assets/portraits/post-timeskip/large/cai.png | 
 /yuphas/emblems/ribeira-winds.webp | 
 /assets/portraits/post-timeskip/large/cai.png | 
@@ -1665,7 +1668,17 @@ World Map↗
 /assets/portraits/post-timeskip/ursula.png | 
 /assets/portraits/post-timeskip/peter.png | 
 /assets/events/p3-03-fortuna.png | 3구간 · 포트나 연속 장면의 시작 · 위치 화면
+/assets/portraits/post-timeskip/peter.png | 피터르
+/assets/portraits/post-timeskip/loretta.png | 로레타
+/assets/portraits/post-timeskip/lilian.png | 릴리안
 /yuphas/icons/items/sword.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/portraits/post-timeskip/peter.png | 
+/assets/portraits/post-timeskip/loretta.png | 
+/assets/portraits/post-timeskip/lilian.png | 
+/assets/classes/bow-adept.webp | 
 /yuphas/icons/items/sword.webp | 
 /yuphas/icons/items/building_materials.png | 
 /assets/portraits/post-timeskip/tialla.png | 
@@ -1952,7 +1965,7 @@ World Map↗
 /assets/portraits/post-timeskip/catania.png | 
 /assets/portraits/c01.webp | 이스마르 초상화
 /assets/portraits/c01.webp | 
-## 단추 (250)
+## 단추 (257)
 할 일할 일 [할 일]
 인물인물 [인물]
 준비준비 [준비]
@@ -2080,6 +2093,13 @@ World Map↗
  [피터르 인물 보기]
 융합·부대 준비표
  [3구간 · 포트나 연속 장면의 시작 · 위치 화면 원본 크기 보기]
+ [피터르 인물 보기]
+ [로레타 인물 보기]
+ [릴리안 인물 보기]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
 무희 [무희 시험 조건, 병과 스킬, 마스터 보상]
 시험·레벨 기준
 3부 구간별 문·자유행동

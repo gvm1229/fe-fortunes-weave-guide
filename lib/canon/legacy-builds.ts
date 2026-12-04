@@ -140,13 +140,19 @@ export function starterParts(canon: Canon) {
  * 계산 칸: 루트 이름(진영장), after = 명단 요약 summaries['1'], source = capacities['1'].source, 장마다 정원(12장은 chapter12Slots)·교대 글(after)·장 첫 묶음(체크 id에서).
  * 루트 전체 규칙(rules)·근거(evidence)·지원 순서(supportQueues)는 아직 옛 파일에만 있다.
  */
+/** 1부 출격 주력: 명단 요약 summaries['1']의 맨 앞 인물 참조들(" 우선" 앞, '·'로 이음). */
+export function handoffCore(f: Canon['builds'][keyof Canon['builds']]): string[] {
+  const ids: string[] = [];
+  for (const t of parseRefs(f.roster.summaries['1'])) { if (t.t === 'person') ids.push(t.id); else if (!(t.t === 'text' && t.text === '·')) break; }
+  return ids;
+}
 export function starterHandoffParts(canon: Canon) {
   const starters = starterParts(canon) as Record<string, { starter: string[]; automatic: Record<string, number> }>;
   const T = (s: string) => textOf(canon, s), K = (ids: string[]) => ids.map((id) => ko(canon, id));
   const out = { routes: {} as Record<string, unknown>, chapters: {} as Record<string, unknown> };
   for (const f of routes(canon)) {
     const h = f.roster.handoff, cap = f.roster.capacities['1'] as { planningSlots: number; chapter12Slots: number; source: string }, after = T(f.roster.summaries['1']);
-    out.routes[f.route] = { name: ko(canon, f.route), ...starters[f.route], core: K(h.core), bridge: K(h.bridge), handoff: T(h.text), after, part2: T(h.part2), source: cap.source, extraSlots: K(h.extraSlots), dungeonAndPart2: K(h.dungeonAndPart2) };
+    out.routes[f.route] = { name: ko(canon, f.route), ...starters[f.route], core: K(handoffCore(f)), bridge: K(h.bridge), handoff: T(h.text), after, part2: T(h.part2), source: cap.source, extraSlots: K(h.extraSlots), dungeonAndPart2: K(h.dungeonAndPart2) };
     h.checks.forEach((checkId, i) => { const chapter = i + 1;
       out.chapters[`${f.route}:${chapter}`] = { route: f.route, chapter, anchor: checkId.replace(/--deployment-budget$/, ''), planningSlots: chapter === 12 ? cap.chapter12Slots : cap.planningSlots, actualWindowFirst: true, finish: T(h.finish), handoff: after, checkId }; });
   }

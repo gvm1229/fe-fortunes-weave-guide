@@ -73,14 +73,6 @@
       ]
     },
     "handoff": {
-      "core": [
-        "theodora",
-        "bonaventure",
-        "tobias",
-        "noctula",
-        "lilian",
-        "sofia"
-      ],
       "bridge": [
         "lysander",
         "sirocco",

@@ -26,7 +26,9 @@ export const partCount = (n: number) => `${n}명 후보`;
 export const introTitle = (routeKo: string) => `${routeKo} · 완성 편성`;
 
 /** 손 글의 화면 띄어쓰기(옛 편성 카드 글과 같게): 한글 바로 뒤 숫자, 쉼표 바로 뒤 한글 앞에 한 칸. 백마법 → 백마술. */
-export const spaced = (text: string) => text.replace(/([가-힣])(?=\d)/g, '$1 ').replace(/,(?=[가-힣])/g, ', ').replaceAll('백마법', '백마술');
+/** 쉼표 바로 뒤 한글 앞에 한 칸(옛 표시 자료 HTML 글의 띄어쓰기). 훈련 표(templates/training.ts)도 쓴다. */
+export const commaSpace = (text: string) => text.replace(/,(?=[가-힣])/g, ', ');
+export const spaced = (text: string) => commaSpace(text.replace(/([가-힣])(?=\d)/g, '$1 ')).replaceAll('백마법', '백마술');
 /** 문장이 셋 이상이면 문장마다 한 줄(옛 표시 자료의 문장 목록 규칙과 같음). */
 export const lines = (text: string) => { const parts = text.split(/(?<=[.!?])\s+/).filter((s) => s.trim()); return parts.length > 2 ? parts : [text]; };
 

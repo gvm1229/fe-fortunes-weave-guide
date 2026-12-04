@@ -77,7 +77,11 @@ export function checkBuilds(canon, diffs = []) {
     for (const id of f.roster.plan.rows) assert.ok(seen.has(id), `${where} 명단 줄 인물에 사본이 없다: ${id}`);
     // 1부 출격 인계(4단계): 명단 인물 id, 장 체크 id는 ID 기준 목록에 있는 것만(ID는 계산하지 않고 적은 그대로)
     const h = f.roster.handoff;
-    for (const id of [...h.core, ...h.bridge, ...h.extraSlots, ...h.dungeonAndPart2]) assert.ok(has.c.has(id), `${where} 인계 명단 인물 id 없음: ${id}`);
+    for (const id of [...h.bridge, ...h.extraSlots, ...h.dungeonAndPart2]) assert.ok(has.c.has(id), `${where} 인계 명단 인물 id 없음: ${id}`);
+    // 주력(명단 요약 맨 앞 인물, 계산)은 비어 있지 않고 교대·추가 칸과 겹치지 않는다(Fable 검토 43 L6)
+    const core = L.handoffCore(f);
+    assert.ok(core.length >= 3, `${where} 명단 요약 summaries['1'] 맨 앞에서 주력 인물을 읽지 못했다`);
+    for (const id of [...h.bridge, ...h.extraSlots]) assert.ok(!core.includes(id), `${where} 인계 교대·추가 칸 인물이 주력과 겹친다: ${id}`);
     for (const id of h.checks) assert.ok(baselineIds.has(id), `${where} 인계 장 체크 id가 ID 기준 목록(content/canon/ids-baseline.json)에 없다: ${id}`);
     // 2. 참조 · 3. 낡은 참조 · 4. 맨이름
     const check = (at, text, allowed) => { const c = checkRefText(canon, where, at, text, allowed); refs += c.refs; others += c.others; };
@@ -124,5 +128,28 @@ export function checkBuilds(canon, diffs = []) {
   // starter-handoffs: 루트·장 칸 전부(4단계, 루트 전체 규칙·근거·지원 순서는 아직 옛 파일만)
   const sh = read('content/data/starter-handoffs.json');
   cmp('content/data/starter-handoffs.json', { routes: sh.routes, chapters: sh.chapters }, L.starterHandoffParts(canon));
-  return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
+  // 7. 할 일 저장 글 = 인계 정본(4단계, 5단계에서 할 일 블록이 정본을 그릴 때까지, Fable 검토 43 M3·L16)
+  //   할 일 표시 자료(content/derived/checklist.json)의 '막타 배분' 메모 = roster.handoff.finish(2부 군행동은 warFinish). 띄어쓰기와 병종 등급 작은 글(small)은 빼고 비교한다.
+  //   playbook.json 묶음 메모: '막타 배분' = finish(2부 warFinish), '교대·투자' = 명단 요약 summaries['1'](장마다 교대 글).
+  //   장 체크 id(handoff.checks[i])의 묶음은 그 루트 1부 i+1장 묶음이다.
+  const flat = (n, skipSmall) => typeof n === 'string' ? n : n.tag === 'small' && skipSmall ? '' : n.children.map(x => flat(x, skipSmall)).join('');
+  const squash = t => t.replace(/\s+/g, '');
+  const memoOf = (route, war) => { const h = canon.builds[route].roster.handoff, t = war ? h.warFinish : h.finish; return t === undefined ? undefined : L.textOf(canon, t); };
+  let memos = 0, notes = 0;
+  for (const st of read('content/derived/checklist.json').stages) { const m = st.id.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
+    const route = m[1], war = !!m[2], h = canon.builds[route].roster.handoff;
+    for (const ch of st.chapters) {
+      for (const b of ch.blocks) { const walk = nodes => { for (const n of nodes) { if (typeof n === 'string') continue; const kids = n.children.filter(x => typeof x !== 'string');
+        if (n.tag === 'tr' && kids[0]?.tag === 'th' && /^(막타 배분|교대·투자)$/.test(flat(kids[0]))) { const want = flat(kids[0]) === '막타 배분' ? memoOf(route, war) : undefined;
+          assert.ok(want !== undefined, `할 일 저장 메모 '${flat(kids[0])}'에 맞는 인계 정본 글이 없다: ${st.id} ${ch.title} ${b.id}`);
+          assert.equal(squash(flat(kids[1], true)), squash(want), `할 일 저장 메모 '막타 배분'이 인계 정본(${route} ${war ? 'warFinish' : 'finish'})과 다르다: ${st.id} ${ch.title} ${b.id}`); memos++; continue; }
+        walk(n.children); } }; walk(b.notes); }
+      if (!war) { const num = +(ch.title.match(/^(\d+)장$/)?.[1] || 0), checkId = h.checks[num - 1];
+        if (num) assert.ok(ch.blocks.some(b => b.id === checkId.replace(/--deployment-budget$/, '')), `${route} 인계 장 체크 id ${checkId}의 묶음이 1부 ${ch.title}에 없다`); }
+    } }
+  for (const g of read('content/data/playbook.json').groups) { const m = g.stage.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
+    for (const n of g.notes) { if (n.category === '막타 배분') { const want = memoOf(m[1], !!m[2]); assert.equal(n.text, want, `playbook.json ${g.id} '막타 배분'이 인계 정본과 다르다`); notes++; }
+      if (n.category === '교대·투자') { assert.ok(!m[2], `playbook.json ${g.id} 2부 '교대·투자'에 맞는 정본 글이 없다`); assert.equal(n.text, L.textOf(canon, canon.builds[m[1]].roster.summaries['1']), `playbook.json ${g.id} '교대·투자'가 명단 요약 summaries['1']과 다르다`); notes++; } } }
+  assert.ok(memos >= 100 && notes >= 150, `할 일 인계 메모 비교 수가 너무 적다(표시 ${memos}·playbook ${notes})`);
+  return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·할 일 인계 메모 ${memos}+${notes}곳 = 정본·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
 }

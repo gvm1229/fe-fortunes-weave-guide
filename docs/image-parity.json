@@ -2414,26 +2414,26 @@
       "part": "3",
       "chapter": "3구간",
       "old": {
-        "portraits": 7,
+        "portraits": 10,
         "skills": 5,
         "gods": 0,
-        "classes": 1,
+        "classes": 5,
         "guides": 3,
         "locations": 5
       },
       "expected": {
-        "portraits": 7,
+        "portraits": 10,
         "skills": 5,
         "gods": 0,
-        "classes": 1,
+        "classes": 5,
         "guides": 3,
         "locations": 5
       },
       "rendered": {
-        "portraits": 7,
+        "portraits": 10,
         "skills": 5,
         "gods": 0,
-        "classes": 1,
+        "classes": 5,
         "guides": 3,
         "locations": 5
       }
