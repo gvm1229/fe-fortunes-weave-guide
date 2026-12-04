@@ -260,7 +260,8 @@ export const GoldFile = z.object({
   starts: z.record(z.string(), z.string()), groupBudget: z.record(z.string(), z.string()), warAnchor: z.string(),
   /** 할 일 화면 2부 골드 글(5단계, Fable 검토 44 M5: 네 루트 공통 글 한 벌): 골드 규칙 문장, 2부 표 줄마다 작은 글(war 장 순서), 표 아래 글. */
   warScreen: z.object({ rule: Ref, rows: z.array(Ref).min(1), foot: Ref }).strict(),
-  /** 할 일 화면 1부·3부 골드 글(5단계 스테이지 5, 다섯 스테이지 공통 한 벌): 골드 규칙 문장(굵은 머리 lead + 나머지 rule), 장 골드 블록 끝 공유 안내(notice, 할 일 화면은 그리지 않고 준비 화면이 모음). */
+  /** 할 일 화면 1부·3부 골드 글(5단계 스테이지 5, 다섯 스테이지 공통 한 벌): 골드 규칙 문장(굵은 머리 lead + 나머지 rule), 장 골드 블록 끝 공유 안내(notice, 할 일 화면은 그리지 않고 준비 화면이 모음).
+   *  rule의 줄 나눔 앞 빈칸(". \n")은 옛 HTML의 "빼세요. <br>" 글 조각과 같게 하려고 둔다(빼면 할 일 트리 대조가 다르다, Fable 검토 48 L5). */
   screen: z.object({ lead: Ref, rule: Ref, notice: Ref }).strict(),
   sources: z.record(z.string(), z.union([z.string(), z.array(z.string())])), assumptions: z.array(Ref),
   purchases: z.object({

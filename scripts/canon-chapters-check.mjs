@@ -63,6 +63,15 @@ function meaning(text, canon) {
   return JSON.stringify({ refs, nums });
 }
 
+/** 장 안 묶음 순서(Fable 검토 48 M1): 장마다 옛 playbook 순서를 그 장 묶음만 남긴 것 = 장 파일 순서. 다른 장 제목 목록을 돌려준다.
+ *  '다음 할 일'(components/tasks.tsx)·장 진행 수(lib/checklist.ts chapterGroups)는 playbook 순서를 장으로 걸러 쓰므로 장 안 순서가 바뀌면 화면 동작이 바뀐다(스냅숏은 진행 0만 봄).
+ *  장 사이 옮김(3부 1구간 묶음 둘, 1부 세오도라·디트리히·카이에도 있음)은 이 검사를 통과하고 regen #groupOrder로만 허락한다. 1부 스테이지도 이 함수를 그대로 쓴다. */
+export function chapterOrderMismatch(file, oldGroups) {
+  const oldOrder = oldGroups.map(g => g.id);
+  return file.chapters.filter(ch => { const mine = ch.blocks.filter(b => b.kind === 'group').map(b => b.id), set = new Set(mine);
+    return oldOrder.filter(id => set.has(id)).join() !== mine.join(); }).map(ch => ch.title);
+}
+
 export function checkChapters(canon, diffs = []) {
   const before = diffs.length;
   // 0. 등록
@@ -115,13 +124,17 @@ export function checkChapters(canon, diffs = []) {
     // 문서 단추 label은 참조 글로 그리므로 검사한다(Fable 검토 44 L11: 지도 칸 map만 뺌). 신 이름은 신 그림 목록에 있어야 한다(L3).
     const walkText = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walkText(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walkText(x, `${at}.${k}`); } else if (typeof v === 'string') { refs += checkRefText(canon, where, at, v).refs; for (const k of parseRefs(v, `${where} ${at}`)) if (k.t === 'god') assert.ok(GODS.has(k.name), `${where} ${at}: 신 그림 목록(assets/gods/manifest.json)에 없는 신: {god:${k.name}}`); } };
     walkText(file.chapters, 'chapters');
+    // 골드 갈래 = 스테이지(Fable 검토 48 L3): war(2부 공통 표·규칙)는 2부 스테이지에만, chapter·war 없는 규칙(1부·3부, 그 스테이지 루트의 gold.json)은 1부·3부 스테이지에만
+    for (const ch of file.chapters) for (const b of ch.blocks) if (b.kind === 'block') for (const n of b.notes) if (n.type === 'gold' || n.type === 'gold-rule')
+      assert.equal(n.war === true, stagePart(stage) === '2', `${where} ${b.id || b.title}: 골드 블록 갈래(${n.war ? 'war' : '1부·3부'})가 스테이지(${stagePart(stage)}부)와 맞지 않다`);
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
     const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
     const idsOf = gs => gs.map(g => [g.id, ...g.actions.map(a => `${a.id}|${g.id}|${a.inheritLegacy}`)]);
     // 묶음 순서(스테이지 5): 장 파일은 화면 순서(옛 변환이 장 제목으로 모은 순서)라 옛 playbook(옛 HTML 블록 순서)과 다를 수 있다(3부 1구간 묶음 둘이 옛 HTML에서는 2구간 뒤).
-    // 화면은 장마다 묶음을 나눠 보이므로('다음 할 일'·장 진행 수는 장 안 순서) 그 밖의 순서 바뀜은 regen에 옛·새 순서 전부를 정확히 적어야 통과한다. 묶음 안 할 일 순서·부모·inheritLegacy는 그대로 엄격히 본다.
+    // 장 안 순서는 무조건 같아야 한다(chapterOrderMismatch, Fable 검토 48 M1). 장 사이 옮김만 regen에 옛·새 순서 전부(#groupOrder)를 정확히 적어 허락한다. 묶음 안 할 일 순서·부모·inheritLegacy는 그대로 엄격히 본다.
     const order = gs => gs.map(g => g.id), byId = gs => idsOf(gs).sort((a, b) => (a[0] < b[0] ? -1 : 1));
     assert.deepEqual(byId(made), byId(old), `${where}: 묶음·할 일 ID(묶음 안 순서·부모·inheritLegacy)가 옛 playbook과 다르다`);
+    assert.deepEqual(chapterOrderMismatch(file, old), [], `${where}: 장 안 묶음 순서가 옛 playbook(그 장 묶음만)과 다르다('다음 할 일'·장 진행 수가 장 안 순서를 따른다)`);
     const reordered = order(made).join() !== order(old).join();
     if (reordered) diffs.push({ path: `content/data/playbook.json(${stage})#groupOrder`, before: order(old), after: order(made) });
     for (const g of made) for (const id of [g.id, ...g.actions.map(a => a.id)]) assert.ok(baseline[id] && !baseline[id].retired, `${where}: ID 기준 목록에 없는 ID(5단계 동안 새 ID 금지): ${id}`);
