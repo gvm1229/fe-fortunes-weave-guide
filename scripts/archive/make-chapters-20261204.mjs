@@ -1,15 +1,18 @@
 // 할 일 장 정본 이전 스크립트(docs/canon-restructure-plan.md 5단계 계획 공통 기반 10, 2026-12-04). 한 번 쓰는 도구(관문 해시 밖).
 //   node scripts/archive/make-chapters-20261204.mjs --dry-run [stage…]   — 쓰지 않고 바꿀 수 있는 비율만 보고(옛 HTML → 장 정본 → 옛 꼴 HTML → 옛 변환 트리가 같은지 블록마다)
 //   node scripts/archive/make-chapters-20261204.mjs <stage>              — content/canon/chapters/<stage>.json을 쓴다(모든 블록이 같을 때만). 손으로 고친 뒤에는 다시 돌리지 않는다(덮어씀).
+//   --samples: 다른 블록의 앞뒤 글을 찍는다.
 // 바꾸는 것: react-content.json 그 스테이지 블록 HTML + playbook.json 묶음 + display-overrides.json(plain 칸으로 합침).
 // 글 속 표식은 참조 글로(lib/canon/refs.ts), 맨글 이름은 같은 글자를 내는 참조로(인물 {c:id}, 병종·기능·물품 |plain). 모르는 표식·블록은 멈추고 보고한다(Fable 계획 검토 12).
-// 틀(gen)은 아직 붙이지 않는다: 틀 함수는 그 틀을 처음 쓰는 스테이지에서 더하고, 그때 이 스크립트에 맞추기를 더한다.
-import { readFileSync } from 'node:fs';
+// 틀(gen): 틀 줄이 낸 참조 글·분류가 옛 줄과 글자까지 같을 때만 그 줄을 {id, line}으로 적는다. 틀의 줄이 하나라도 안 맞으면 그 묶음은 손 글 그대로(군행동 틀은 스테이지 1, 2026-12-04).
+// 묶음 밖 블록: 빈 블록·빈 자리표시(span id)·골드 규칙 문장(para)·2부 공통 골드(gold war)·장별 성장 점검(progression)·시작 요약(carry). 1부 골드(루트·장)는 그 스테이지에서 더한다.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { load } from 'cheerio';
 import { loadCanon } from '../../lib/canon/load.ts';
 import { bareNames } from '../../lib/canon/names.ts';
-import { deriveStages } from '../../lib/canon/derive.mjs';
-import { groupHtml } from '../../lib/canon/chapter-html.ts';
+import { deriveStages, chapterTitle } from '../../lib/canon/derive.mjs';
+import { groupHtml, blockHtml } from '../../lib/canon/chapter-html.ts';
+import { TASK_TEMPLATES } from '../../lib/canon/templates/tasks.ts';
 import { htmlCtx } from '../../lib/canon/legacy-chapters.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -130,28 +133,106 @@ function sameBlock(stage, oldB, newHtml, isGroup, plainIds = new Set(), training
   return strip(a) === strip(b) && (training || JSON.stringify(a.raw) === JSON.stringify(b.raw)) ? true : { old: strip(a), now: strip(b), raw: [a.raw, b.raw] };
 }
 
+const army = read('content/data/army-actions.json');
+/** 묶음 밖 블록 HTML → 장 파일 블록. */
+function blockOf(block, ctx) {
+  const out = { kind: 'block', ...(block.id ? { id: block.id } : {}), title: textRefs(block.title), notes: [] };
+  if (!block.html) return out;
+  const $ = load(block.html, null, false), top = $.root().children().toArray();
+  if (top.length !== 1) miss('블록 여러 개', block.html);
+  const k = top[0], $k = $(k), cls = ($k.attr('class') || '').split(' ')[0];
+  const docs = () => $k.children('button.training-source').toArray().map(b => { if ($(b).attr('aria-label') || $(b).children().length) miss('문서 단추', $.html(b)); return { url: $(b).attr('data-reference-url'), label: $(b).text() }; });
+  const heading = () => { if ($k.children('h3').text() !== block.title) miss('블록 제목', $.html($k.children('h3'))); if (($k.attr('id') || '') !== (block.id || '')) miss('블록 id', block.id); };
+  if (k.name === 'span' && !cls && $k.attr('id') === block.id && !$k.contents().length) return out;
+  if (k.name === 'p' && cls === 'gold-rule') { out.notes.push({ type: 'para', text: inline($, k, ctx) }); return out; }
+  if (k.name === 'section' && cls === 'chapter-gold') {
+    if ($k.attr('data-gold-route')) miss('1부 골드', block.id);
+    heading();
+    out.notes.push({ type: 'gold', war: true, rows: $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note: inline($, $k.children('p.gold-note'), ctx) });
+    return out;
+  }
+  if (k.name === 'section' && cls === 'chapter-progression') {
+    heading();
+    out.notes.push({ type: 'progression', rows: $k.find('tbody tr').toArray().map(tr => ({ head: inline($, $(tr).children('th'), ctx), text: inline($, $(tr).children('td'), ctx) })), docs: docs() });
+    return out;
+  }
+  if (k.name === 'section' && cls === 'carry-summary') {
+    heading();
+    const core = $k.children('div.training-pair').first().children('span').toArray().map(sp => byKo(canon.characters.characters, $(sp).children('b').text())?.id || miss('시작 요약 인물', $.html(sp)));
+    out.notes.push({ type: 'carry', intro: inline($, $k.children('p').first(), ctx), core, docs: docs() });
+    return out;
+  }
+  miss(`묶음 밖 블록 ${k.name}.${cls}`, block.html);
+}
+/** 틀 맞추기: 그 묶음 이름에 맞는 틀과 인자. 없으면 undefined. */
+function templateFor(g) {
+  const m = g.id.match(/^army-(theodora|leda|dietrich|cai)-(\d)$/);
+  if (m) { const chapter = +m[2], queue = army.routes[m[1]].examQueue.map(ko => byKo(canon.characters.characters, ko)?.id || miss('군행동 시험 순서 인물', ko)); return { gen: 'army', args: chapter <= 4 ? { chapter, queue } : { chapter } }; }
+}
+/** 묶음 메모(playbook notes) 분류·순서를 옛 묶음에 맞춘다: 주의 줄의 분류(기본 '주의'와 다르면 category, 줄마다 다르면 배열),
+ *  인계 메모 블록의 자리(HTML에서는 늘 할 일 목록 앞에 그려지므로 notes 안 자리는 메모 순서만 정한다). 맞출 수 없으면 멈춘다. */
+function matchNotes(cg, g) {
+  const memo = new Set(['막타 배분', '지원 집중']), old = g.notes, rest = old.filter(n => !memo.has(n.category));
+  const cautions = cg.notes.filter(n => n.type === 'caution'), items = cautions.flatMap(n => n.items);
+  if (Object.hasOwn(ov.notes, g.id)) return cg;
+  if (rest.length !== items.length) miss('메모 수', `${g.id} 옛 ${rest.length} · 주의 줄 ${items.length}`);
+  let k = 0;
+  for (const b of cautions) { const cats = b.items.map(() => rest[k++].category); if (cats.some(c => c !== '주의')) b.category = cats.every(c => c === cats[0]) ? cats[0] : cats; }
+  const first = old.findIndex(n => memo.has(n.category)), before = first < 0 ? 0 : old.slice(0, first).length, h = cg.notes.find(n => n.type === 'handoff');
+  if (h && before) { if (before !== items.length) miss('인계 메모 자리', g.id); cg.notes = [...cg.notes.filter(n => n !== h), h]; }
+  return cg;
+}
+function applyTemplate(cg) {
+  const t = templateFor(cg);
+  if (!t) return { cg, lines: 0 };
+  const made = TASK_TEMPLATES[t.gen].make(t.args, canon).lines, used = new Set();
+  const actions = cg.actions.map(a => { const l = !a.plain && made.find(l => !used.has(l.line) && l.cat === a.cat && l.text === a.text); if (!l) return a; used.add(l.line); return { id: a.id, inheritLegacy: a.inheritLegacy, line: l.line }; });
+  if (used.size !== made.length) return { cg, lines: 0, unmatched: made.filter(l => !used.has(l.line)).map(l => l.line) };
+  return { cg: { kind: cg.kind, id: cg.id, title: cg.title, ...(cg.displayTitle !== undefined ? { displayTitle: cg.displayTitle } : {}), ...(cg.map ? { map: cg.map } : {}), ...(cg.people ? { people: cg.people } : {}), gen: t.gen, args: t.args, actions, notes: cg.notes, ...(cg.plainNotes ? { plainNotes: cg.plainNotes } : {}) }, lines: used.size };
+}
+
 const stages = args.filter(a => !a.startsWith('--'));
 const report = {};
 for (const st of rc.stages) {
   if (stages.length && !stages.includes(st.id)) continue;
   const ctx = htmlCtx(canon, st.id), groups = new Map(pb.groups.filter(g => g.stage === st.id).map(g => [g.id, g]));
-  const r = report[st.id] = { groups: 0, same: 0, diff: 0, miss: 0, blocks: 0, missKinds: {}, samples: [] };
+  const r = report[st.id] = { groups: 0, same: 0, diff: 0, miss: 0, blocks: 0, blocksSame: 0, genGroups: 0, genLines: 0, unmatched: [], trees: 0, missKinds: {}, samples: [] };
+  const chapters = []; let title = '시작 전';
   for (const b of st.blocks) {
     const g = groups.get(b.id);
-    if (!g) { r.blocks++; continue; }
-    r.groups++;
+    title = chapterTitle(b.title, title);
+    let ch = chapters.find(c => c.title === title); if (!ch) chapters.push(ch = { title, blocks: [] });
     try {
-      const cg = groupOf(b, g, ctx);
-      const lines = cg.actions.map(a => ({ id: a.id, cat: a.cat, text: a.text, inheritLegacy: a.inheritLegacy, plain: a.plain }));
+      if (!g) {
+        r.blocks++;
+        const cb = blockOf(b, ctx), same = sameBlock(st.id, b, blockHtml(cb, ctx), false);
+        if (same === true) r.blocksSame++; else { r.diff++; if (r.samples.length < 3) r.samples.push({ id: b.id || b.title, ...same }); }
+        ch.blocks.push(cb); continue;
+      }
+      r.groups++;
+      const { cg, lines: n, unmatched } = applyTemplate(matchNotes(groupOf(b, g, ctx), g));
+      if (unmatched) r.unmatched.push(`${cg.id}: ${unmatched.join(',')}`);
+      if (n) { r.genGroups++; r.genLines += n; }
+      r.trees += cg.notes.filter(x => x.type === 'tree').length;
+      const made = cg.gen ? TASK_TEMPLATES[cg.gen].make(cg.args, canon).lines : [];
+      const lines = cg.actions.map(a => { if (a.line === undefined) return { id: a.id, cat: a.cat, text: a.text, inheritLegacy: a.inheritLegacy, plain: a.plain }; const l = made.find(x => x.line === a.line); return { id: a.id, cat: l.cat, text: l.text, inheritLegacy: a.inheritLegacy }; });
       const html = groupHtml(cg, lines, ctx), same = sameBlock(st.id, b, html, true, new Set(cg.actions.filter(a => a.plain).map(a => a.id)), cg.notes.some(n => n.type === 'training'));
       if (same === true) r.same++; else { r.diff++; if (r.samples.length < 3) r.samples.push({ id: b.id, ...same }); }
+      ch.blocks.push(cg);
     } catch (e) { if (!(e instanceof Miss)) throw e; r.miss++; const k = e.message.split(':')[0]; r.missKinds[k] = (r.missKinds[k] || 0) + 1; if (r.samples.length < 3) r.samples.push({ id: b.id, miss: e.message }); }
   }
+  r.file = { stage: st.id, label: st.label, chapters };
 }
+let failed = false;
 for (const [id, r] of Object.entries(report)) {
-  console.log(`${id}: 묶음 ${r.groups} → 같음 ${r.same} · 다름 ${r.diff} · 모르는 표식·블록 ${r.miss} ${JSON.stringify(r.missKinds)} · 묶음 밖 블록 ${r.blocks}(아직 블록 종류 없음: gold·progression·carry는 그 스테이지에서)`);
+  console.log(`${id}: 묶음 ${r.groups} → 같음 ${r.same} · 묶음 밖 블록 ${r.blocks} → 같음 ${r.blocksSame} · 다름 ${r.diff} · 모르는 표식·블록 ${r.miss} ${JSON.stringify(r.missKinds)} · 틀 묶음 ${r.genGroups}(틀 줄 ${r.genLines}) · tree 블록 ${r.trees}${r.unmatched.length ? ` · 틀 안 맞음 ${r.unmatched.join(' / ')}` : ''}`);
   if (process.argv.includes('--samples')) for (const s of r.samples) { if (s.miss) { console.log('   ', s.id, s.miss); continue; } let i = 0; while (i < s.old.length && s.old[i] === s.now[i]) i++; console.log('   ', s.id, i < s.old.length || i < s.now.length ? `
       옛: …${s.old.slice(Math.max(0, i - 120), i + 160)}
       새: …${s.now.slice(Math.max(0, i - 120), i + 160)}` : `그림 수 ${JSON.stringify(s.raw)}`); }
+  if (r.diff || r.miss) failed = true;
 }
-if (!DRY) console.log('쓰기는 묶음 밖 블록 종류(gold·progression·carry)를 더한 뒤에 연다(첫 스테이지 작업).');
+if (!DRY) {
+  if (failed) { console.error('다른 블록이나 모르는 표식이 있어 쓰지 않았다.'); process.exit(1); }
+  mkdirSync('content/canon/chapters', { recursive: true });
+  for (const [id, r] of Object.entries(report)) { writeFileSync(`content/canon/chapters/${id}.json`, JSON.stringify(r.file, null, 2) + '\n'); console.log(`썼다: content/canon/chapters/${id}.json(장 ${r.file.chapters.length}개). lib/canon/load.ts CHAPTER_STAGES와 schema.ts CHAPTER_FILES에 더한다.`); }
+}

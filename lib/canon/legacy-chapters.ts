@@ -29,7 +29,8 @@ function godImages(root: string): Record<string, string> {
   return gods.map;
 }
 export const htmlCtx = (canon: Canon, stage: string, root: string = process.cwd()): HtmlCtx => ({ canon, route: stageRoute(stage), gods: godImages(root) });
-const plainOf = (canon: Canon, text: string, where: string) => plainText(parseRefs(text, where), canon);
+// playbook 글(체크 칸 aria-label·'다음 할 일')은 줄 나눔 없이(옛 HTML aria-label처럼 br을 뺀 글)
+const plainOf = (canon: Canon, text: string, where: string) => plainText(parseRefs(text, where), canon).replace(/\n/g, '');
 
 function chapterFile(canon: Canon, stage: string): ChapterFile {
   const f = canon.chapters[stage as keyof Canon['chapters']];
@@ -43,7 +44,7 @@ function notesOf(g: ChapterGroup, canon: Canon, stage: string): { category: stri
   const out: { category: string; text: string }[] = [];
   const add = (category: string, text: string) => out.push({ category, text: plainOf(canon, text, g.id) });
   for (const b of g.notes as NoteBlock[]) {
-    if (b.type === 'caution') for (const t of b.items) add(b.category || NOTE_CATEGORY.caution, t);
+    if (b.type === 'caution') b.items.forEach((t, i) => add((Array.isArray(b.category) ? b.category[i] : b.category) || NOTE_CATEGORY.caution, t));
     if (b.type === 'handoff') {
       for (const r of b.support || []) add(NOTE_CATEGORY.support, r.text);
       if (b.finish) { const h = canon.builds[stageRoute(stage) as keyof Canon['builds']]?.roster.handoff as { finish?: string; warFinish?: string } | undefined; const t = b.war ? h?.warFinish : h?.finish; if (t !== undefined) add(NOTE_CATEGORY.finish, t); }
@@ -57,7 +58,8 @@ export function playbookGroups(canon: Canon, stage: string): LegacyGroup[] {
   return groupsOf(chapterFile(canon, stage)).map((g) => {
     const { title, lines } = groupLines(g, canon), heading = title ?? g.title;
     return {
-      id: g.id, stage, title: g.displayTitle ?? plainOf(canon, heading, g.id), people: [],
+      // people: 묶음 얼굴 줄 인물의 한국어 이름(rules-check [U90]·verify-redesign이 읽음)
+      id: g.id, stage, title: g.displayTitle ?? plainOf(canon, heading, g.id), people: (g.people || []).map((p) => canon.characters.characters.find((c) => c.id === p.c)?.ko ?? p.c),
       actions: lines.map((a) => ({ id: a.id, category: a.cat, text: plainOf(canon, a.text, `${g.id} ${a.id}`), inheritLegacy: a.inheritLegacy, ...(a.plain ? { plain: true as const } : {}) })),
       notes: g.plainNotes ?? notesOf(g, canon, stage), figures: [],
       ...(g.displayTitle !== undefined ? { plainTitle: true as const } : {}), ...(g.plainNotes ? { plainNotes: true as const } : {}),
@@ -82,7 +84,7 @@ export function overridesOf(canon: Canon, stage: string) {
   for (const g of groups) {
     if (g.displayTitle !== undefined) titles[g.id] = g.displayTitle;
     if (g.plainNotes) notes[g.id] = g.plainNotes;
-    for (const a of g.actions) if (a.plain && a.text !== undefined) actions[a.id] = a.text;
+    for (const a of g.actions) if (a.plain && a.text !== undefined) actions[a.id] = plainOf(canon, a.text, `${g.id} ${a.id}`);
   }
   return { actions, groups: titles, notes };
 }

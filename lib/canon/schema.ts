@@ -270,12 +270,14 @@ export const GoldFile = z.object({
 /** 할 일 장 정본(5단계, content/canon/chapters/<stage>.json). 글 칸은 참조 글(scripts/canon-chapters-check.mjs가 문법·id·맨이름을 본다). */
 export const STAGES = ['theodora-plan', 'leda-plan', 'dietrich-plan', 'cai-plan', 'theodora-war-plan', 'leda-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan'] as const;
 /** 옮긴 스테이지(장 파일이 정본). lib/canon/load.ts CHAPTER_STAGES와 같아야 한다(canon-check 비교). 여기 없는 스테이지는 옛 경로(react-content·playbook·표시 대체). */
-export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = [];
+export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan'];
 type ElT = { tag: string; attrs?: Record<string, string>; children?: (ElT | string)[] };
 const El: z.ZodType<ElT> = z.lazy(() => z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()).optional(), children: z.array(z.union([El, z.string()])).optional() }).strict());
 const Figure = z.object({ src: asset, alt: z.string(), zoom: z.string().optional(), href: z.string().optional(), title: z.string().optional(), bare: z.literal(true).optional(), caption: z.string() }).strict();
 export const NoteBlock = z.discriminatedUnion('type', [
-  z.object({ type: z.literal('caution'), items: z.array(z.string()).min(1), category: z.string().optional() }).strict(),
+  // category: playbook 메모 분류(기본 '주의'와 다를 때만). 줄마다 다르면 items와 같은 길이의 배열
+  z.object({ type: z.literal('caution'), items: z.array(z.string()).min(1), category: z.union([z.string(), z.array(z.string())]).optional() }).strict()
+    .refine((b) => !Array.isArray(b.category) || b.category.length === b.items.length, { message: '줄마다 분류(category 배열)는 items와 길이가 같아야 한다' }),
   z.object({ type: z.literal('para'), text: z.string() }).strict(),
   z.object({ type: z.literal('list'), ordered: z.boolean().optional(), items: z.array(z.string()).min(1) }).strict(),
   z.object({ type: z.literal('table'), head: z.array(z.string()).optional(), rows: z.array(z.array(z.string())).min(1) }).strict(),
@@ -294,9 +296,21 @@ export const ChapterGroup = z.object({
   map: z.object({ href: z.string(), label: z.string() }).strict().optional(),
   people: z.array(z.object({ c: id, card: z.literal(true).optional() }).strict()).optional(),
   gen: z.string().optional(), args: z.record(z.string(), z.unknown()).optional(),
-  actions: z.array(ChapterAction).min(1), notes: z.array(NoteBlock), plainNotes: z.array(z.object({ category: z.string(), text: z.string() }).strict()).optional(),
+  // 할 일 없는 묶음도 있다(2부 5·6장 군행동 묶음: 머리·메모·주의만)
+  actions: z.array(ChapterAction), notes: z.array(NoteBlock), plainNotes: z.array(z.object({ category: z.string(), text: z.string() }).strict()).optional(),
 }).strict().refine((g) => !g.actions.some((a) => a.line !== undefined) || g.gen !== undefined, { message: '틀 이름표 줄이 있으면 gen이 있어야 한다' });
-export const ChapterBlock = z.object({ kind: z.literal('block'), id: z.string().optional(), title: z.string(), notes: z.array(NoteBlock) }).strict();
+// 묶음 밖 블록만 쓰는 종류(5단계 스테이지 1, 2026-12-04). 감싸는 section과 h3(블록 title)·id(블록 id)는 그리는 쪽이 낸다(lib/canon/chapter-html.ts).
+const DocLink = z.object({ url: z.string(), label: z.string() }).strict();
+export const OuterNote = z.discriminatedUnion('type', [
+  // 2부 공통 골드 표: 장과 금액은 gold.json war 계산(목표), 줄마다 작은 글과 표 아래 글은 손 글(gold.json 글과 달라 화면 글을 지키려고 손 글로 둠)
+  z.object({ type: z.literal('gold'), war: z.literal(true), rows: z.array(z.string()).min(1), note: z.string() }).strict(),
+  // 장별 성장 점검 표(옛 chapter-progression.json에서 만든 글, 정본 자리가 아직 없어 손 글)
+  z.object({ type: z.literal('progression'), rows: z.array(z.object({ head: z.string(), text: z.string() }).strict()).min(1), docs: z.array(DocLink) }).strict(),
+  // 시작 요약: 이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 roster.handoff(extraSlots·dungeonAndPart2)
+  z.object({ type: z.literal('carry'), intro: z.string(), core: z.array(id).min(1), docs: z.array(DocLink) }).strict(),
+]);
+// notes가 빈 블록에 id가 있으면 빈 자리표시(span id)만 낸다(옛 2부 'war-plan' 자리).
+export const ChapterBlock = z.object({ kind: z.literal('block'), id: z.string().optional(), title: z.string(), notes: z.array(z.union([NoteBlock, OuterNote])) }).strict();
 export const ChapterFile = z.object({
   stage: z.enum(STAGES), label: z.string(),
   // 장 사건 그림은 따로 적지 않는다: 옛 변환처럼 그 장 블록의 첫 events 그림을 쓴다(lib/canon/derive.mjs). 장 제목도 옛 변환이 블록 제목에서 정한 것과 같아야 한다(chapterView가 확인).

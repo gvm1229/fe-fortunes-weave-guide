@@ -539,3 +539,16 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 계획과 다른 점(P07): 지도는 블록이 아니라 묶음 칸 `map`이다(머리 안 자리가 정해져 있음). 장 사건 그림은 따로 적지 않는다(옛 변환이 블록의 첫 events 그림을 씀). 장 제목은 옛 변환이 블록 제목에서 정한 것과 같아야 한다(`chapterView`가 확인). 인계 '막타 배분'은 루트판 글에 옛 메모처럼 "한글 바로 뒤 숫자 앞 한 칸"을 넣어 그린다(루트판 글은 붙여 씀, 2부 레다 메모로 확인).
 - 첫 스테이지에서 할 것: 묶음 밖 블록 종류(`gold`·`progression`·`carry`, 2부 공통 골드 표 글은 `gold.json` 글과 달라 따로 정해야 함), 군행동 틀, 이전 스크립트 쓰기 열기, 망가뜨리기 시험 기록.
 - 관문 해시: 장 파일(`content/canon/chapters/`)과 `scripts/canon-chapters-check.mjs`는 `release.mjs` HASHED(`content`·`scripts`) 안이다. 이전 스크립트는 `scripts/archive`라 IGNORED(해시 밖)다.
+
+## 5단계 스테이지 1(leda-war) 결과 (2026-12-04, 커밋 전)
+
+- 옮긴 것: `content/canon/chapters/leda-war-plan.json`(이전 스크립트가 씀, 장 7개). 묶음 18·할 일 43줄(틀 줄 10·손 글 33, 그중 표시 대체 `plain` 7)·묶음 밖 블록 6·`tree` 블록 0. `CHAPTER_STAGES`·`CHAPTER_FILES` = `['leda-war-plan']`.
+- 틀: `army`(`lib/canon/templates/tasks.ts`) 6묶음에 붙음(1~4장 줄 있음, 5·6장은 줄 없음). 이름표 `growth`(1·4장)·`action`·`exams`, 인자 `chapter`·`queue`(상급 증서 순서, 옛 `army-actions.json` `examQueue`에서 옮김). 틀 줄 글은 옛 줄과 글자까지 같을 때만 적었다. 객원·영입 전투 줄과 묶음 제목은 손 글.
+- 묶음 밖 블록 종류(`schema.ts` `OuterNote`, 감싸는 section·h3·id는 블록 title·id): `gold`(2부: 장·금액은 `gold.json` war 계산, 줄 작은 글·표 아래 글은 `gold.json` 글과 달라 손 글로 둠 — 화면 글 0줄 바뀜), `progression`(정본 자리가 없어 손 줄), `carry`(이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 `roster.handoff` `extraSlots`·`dungeonAndPart2`). 골드 규칙 문장은 `para`. 빈 자리표시 `war-plan`은 notes 빈 블록 + id(span id), 끝 빈 블록은 그대로.
+- 화면에 보일 바뀜: 스냅숏 바뀐 줄 **0**(`migration-allow.json` snapshot 빈 채). 트리 대조·지도 대상·표시 대체·action-links 모두 옛 것과 같다.
+- `regen` +33(모두 playbook 글, 화면이 읽지 않거나 aria-label·'다음 할 일'만): 32줄은 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음), 1줄(`halvin-leda-stop-20261107`)은 옛 playbook 글이 화면 글과 실제로 달랐다(트리 글이 이김).
+- 망가뜨리기 시험(Fable 계획 검토 2 iii, 장 파일을 바꿔 `canon-check` 한 번씩, 끝나고 되돌림 확인): id 하나 바꾸기 → 실패(ID 순서·부모 비교), 줄 하나 빼기 → 실패(최소 수 할 일 1,965), 맨이름 하나 넣기 → 실패(맨이름 `무우`). 최소 수(검토 2 ii)와 직접 읽기 금지(검토 10)는 공통 기반에 이미 있었다.
+- 기반에서 고친 것: 할 일 없는 묶음 허용(2부 5·6장 군행동), playbook `people`을 묶음 얼굴 줄에서 만듦, 재생성 비교에 `people` 더함, playbook 글은 줄 나눔(`\n`)을 뺀 글, 표시 대체 글은 맨글로, 주의 블록 `category`는 줄마다 다르면 배열, 참조 글 검사에서 그림 `alt`·문서 `aria`·틀 `args` 칸을 뺌(속성 글).
+- 이전 스크립트: 쓰기를 열었다(모든 블록이 같을 때만). 묶음 메모 분류·인계 메모 자리를 옛 playbook에 맞추고, 틀 맞추기는 글자까지 같을 때만.
+- 계획과 다른 점(P07): playbook 묶음 `people`은 빈 배열이 아니다(336묶음, rules-check [U90]이 읽음). `route`도 verify-redesign [U81]이 1부 `recruit-all-*` 묶음에서 읽으므로 1부 스테이지에서 옮겨야 한다. 계획의 `carry`는 `roster.handoff`만으로 만들 수 없다(이야기 주력 순서가 맞는 칸이 없음, 디트리히 `summaries.1`은 울턴드가 더 있음).
+- 다음 스테이지로 미룬 것: 1부 골드(`route`+`chapter`), 1부 틀, 카이 1부 시작 요약의 두 칸 빈칸(`[세테스]  [알렉산드라]`), 카이 2부 `exams` 줄(표시 대체라 손 글로 둠).

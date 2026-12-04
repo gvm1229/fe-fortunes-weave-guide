@@ -97,7 +97,7 @@ export function checkChapters(canon, diffs = []) {
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
     // 참조 글(글 칸 전부. 열쇠·주소·id 칸은 뺀다)
-    const SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'c', 'targets', 'bare', 'category', 'label', 'tag', 'attrs', 'displayTitle', 'plainNotes']);
+    const SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'alt', 'aria', 'args', 'c', 'targets', 'bare', 'category', 'label', 'tag', 'attrs', 'displayTitle', 'plainNotes']);
     const walkText = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walkText(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walkText(x, `${at}.${k}`); } else if (typeof v === 'string') refs += checkRefText(canon, where, at, v).refs; };
     walkText(file.chapters, 'chapters');
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
@@ -129,7 +129,7 @@ export function checkChapters(canon, diffs = []) {
       for (const [id, v] of Object.entries(want)) assert.deepEqual(k === 'notes' ? ovNew[k][id] : displayText(ovNew[k][id]), k === 'notes' ? v : displayText(v), `${where}: 표시 대체 ${k} ${id}가 옛 대체 글과 다르다`);
     }
     // playbook 재생성(읽는 칸)
-    const pick = gs => gs.map(g => ({ id: g.id, stage: g.stage, title: g.title, actions: g.actions.map(a => ({ id: a.id, category: a.category, text: a.text, inheritLegacy: a.inheritLegacy })), notes: g.notes.map(n => ({ category: n.category, text: n.text })) }));
+    const pick = gs => gs.map(g => ({ id: g.id, stage: g.stage, title: g.title, people: g.people, actions: g.actions.map(a => ({ id: a.id, category: a.category, text: a.text, inheritLegacy: a.inheritLegacy })), notes: g.notes.map(n => ({ category: n.category, text: n.text })) }));
     const oldPick = pick(old).map(g => ({ ...g, title: ovRaw.groups[g.id] ?? g.title, actions: g.actions.map(a => ({ ...a, text: ovRaw.actions[a.id] ?? a.text })), notes: ovRaw.notes[g.id] ?? g.notes }));
     for (const d of deepDiff(oldPick, plain(pick(made)))) diffs.push({ path: `content/data/playbook.json(${stage})#${d.path}`, before: d.before, after: d.after });
     // action-links

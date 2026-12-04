@@ -12,8 +12,26 @@ export type TaskTemplate = {
   /** 인자 → 묶음 제목(참조 글, 없으면 장 파일 title)과 줄들. */
   make: (args: Record<string, unknown>, canon: Canon) => { title?: string; lines: TaskLine[] };
 };
+/** 2부 군행동(스테이지 1, 2026-12-04): 인자 chapter(1~6), queue(상급 증서 배분 순서, 인물 id, 1~4장). 5·6장은 군행동 시설이 없어 줄이 없다.
+ *  growth = 1·4장 자격 확인 · action = 군행동 고르기(1장은 기본 평준화, 2~4장은 미달에 맞춤) · exams = 상급 증서 배분. 그 밖의 줄(객원·영입 전투)은 손 글. 묶음 제목은 장 파일 title(손 글). */
+const army: TaskTemplate = {
+  lines: ['growth', 'action', 'exams'],
+  make: (args) => {
+    const chapter = Number(args.chapter), queue = (args.queue as string[] | undefined) || [];
+    if (!Number.isInteger(chapter) || chapter < 1 || chapter > 6) throw new Error(`군행동 틀: 장 값 오류(${String(args.chapter)})`);
+    if (chapter > 4) return { lines: [] };
+    if (!queue.length) throw new Error(`군행동 틀: ${chapter}장 상급 증서 순서(queue) 없음`);
+    const lines: TaskLine[] = [];
+    if (chapter === 1 || chapter === 4) lines.push({ line: 'growth', cat: '준비', text: '레벨을 올리기 전 현재 자격 확인 · {n:Lv20~34}는 목표 중급, 이미 {lv:35} 이상·필수 기능 완료면 상급 시험부터 · {class:charioteer} 성장판은 친밀도 5 탈것 탑승' });
+    lines.push({ line: 'action', cat: '준비', text: chapter === 1
+      ? '기본 선택: 레벨 평준화 · 상승 예정 레벨을 확인하고 실행 · 상승 대상이 없으면 전군 기술 훈련 · 결과가 35 미만이어도 상급 합격으로 기록하지 않음'
+      : '실제 예약 본대가 {lv:35} 미만이고 상승 이득이 있으면 평준화 · \n그렇지 않고 필요한 가호 미달이면 봉사 · \n나머지는 전군 기술 훈련 · \n목표 달성자는 반복 제외 · \n무작위 기능 강화로 목표 등급 달성 보장 없음' });
+    lines.push({ line: 'exams', cat: '준비', text: `{lv:35} 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자격에 상급 증서 최대 5장 배분 · \n${queue.map((id) => `{c:${id}}`).join('→')} · \n이미 합격/조건 미달이면 다음 후보 · \n인원 채우기용 시험 없음` });
+    return { lines };
+  },
+};
 /** 틀 등록부. 이름 → 틀. */
-export const TASK_TEMPLATES: Record<string, TaskTemplate> = {};
+export const TASK_TEMPLATES: Record<string, TaskTemplate> = { army };
 
 /** 묶음의 할 일 줄을 푼다: 이름표 줄은 틀 결과에서, 손 글 줄은 그대로. 순서는 장 파일 actions 순서. */
 export function groupLines(g: { id: string; gen?: string; args?: Record<string, unknown>; actions: { id: string; inheritLegacy: boolean; cat?: string; text?: string; line?: string; plain?: boolean }[] }, canon: Canon) {

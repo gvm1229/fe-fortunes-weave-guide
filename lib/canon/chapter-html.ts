@@ -11,7 +11,7 @@ export type Figure = { src: string; alt: string; zoom?: string; href?: string; t
 export type SupportRow = { targets: string[]; text: string };
 export type El = { tag: string; attrs?: Record<string, string>; children?: (El | string)[] };
 export type NoteBlock =
-  | { type: 'caution'; items: string[]; category?: string }
+  | { type: 'caution'; items: string[]; category?: string | string[] }
   | { type: 'para'; text: string }
   | { type: 'list'; ordered?: boolean; items: string[] }
   | { type: 'table'; head?: string[]; rows: string[][] }
@@ -26,8 +26,14 @@ export type ChapterGroup = {
   kind: 'group'; id: string; title: string; displayTitle?: string; map?: { href: string; label: string }; people?: ChapterPerson[];
   gen?: string; args?: Record<string, unknown>; actions: ChapterAction[]; notes: NoteBlock[]; plainNotes?: { category: string; text: string }[];
 };
-/** 묶음 밖 블록(골드·점검·시작 요약 등). 주의 블록을 차례로 그린다(감싸는 꼴은 블록 종류가 낸다: gold·progression·carry는 그 블록을 처음 쓰는 스테이지에서 더함). */
-export type ChapterBlock = { kind: 'block'; id?: string; title: string; notes: NoteBlock[] };
+/** 묶음 밖 블록만 쓰는 종류(zod는 schema.ts OuterNote). 감싸는 section·h3(블록 title)·id(블록 id)는 blockHtml이 낸다. */
+export type DocLink = { url: string; label: string };
+export type OuterNote =
+  | { type: 'gold'; war: true; rows: string[]; note: string }
+  | { type: 'progression'; rows: { head: string; text: string }[]; docs: DocLink[] }
+  | { type: 'carry'; intro: string; core: string[]; docs: DocLink[] };
+/** 묶음 밖 블록(골드·점검·시작 요약 등). 주의 블록을 차례로 그린다. notes가 비고 id가 있으면 빈 자리표시(span id)만. */
+export type ChapterBlock = { kind: 'block'; id?: string; title: string; notes: (NoteBlock | OuterNote)[] };
 export type ChapterFileT = { stage: string; label: string; chapters: { title: string; blocks: (ChapterGroup | ChapterBlock)[] }[] };
 
 /** 그릴 때 필요한 것: 정본, 루트(인물 링크 주소), 신 그림 표. */
@@ -136,5 +142,33 @@ export function groupHtml(g: ChapterGroup, lines: { id: string; cat: string; tex
   return `<section class="action-group" data-group-id="${attr(g.id)}" id="${attr(g.id)}"><div class="group-heading"><h3>${inlineHtml(g.title, ctx, where)}</h3><div class="group-tools">${map}<span class="group-count" data-group-count="${attr(g.id)}">—</span></div></div>${people}${memo.map((b) => noteHtml(b, ctx, where)).join('')}<ol class="action-list">${items}</ol>${rest.map((b) => noteHtml(b, ctx, where)).join('')}</section>`;
 }
 
+const docsHtml = (docs: DocLink[], ctx: HtmlCtx, where: string) => docs.map((d) => noteHtml({ type: 'doc', url: d.url, label: d.label }, ctx, where)).join('');
+/** 묶음 밖 블록만 쓰는 종류 → 옛 꼴 HTML(감싸는 section·h3는 블록 title, id는 블록 id). */
+function outerHtml(n: OuterNote, b: ChapterBlock, ctx: HtmlCtx, where: string): string {
+  const open = (cls: string) => `<section class="${cls}"${b.id ? ` id="${attr(b.id)}"` : ''}><h3>${inlineHtml(b.title, ctx, where)}</h3>`;
+  switch (n.type) {
+    // 2부 공통 골드: 장·금액(목표)은 gold.json war 계산, 줄 글은 손 글
+    case 'gold': {
+      const war = ctx.canon.gold.chapters.war;
+      if (war.length !== n.rows.length) throw new Error(`${where}: 2부 골드 줄 수(${n.rows.length})가 gold.json war 장 수(${war.length})와 다르다`);
+      const rows = war.map((c, i) => { const target = c.items.reduce((s, it) => s + (it.amount ?? (it.unit as number) * (it.count as number)), 0); return `<tr data-gold-war-chapter="${c.chapter}"><td><b>${c.chapter}장</b><small>${inlineHtml(n.rows[i], ctx, where)}</small></td><td>${inlineHtml(`{gold:${target}}`, ctx, where)}</td></tr>`; }).join('');
+      return `${open('chapter-gold')}<table class="gold-table"><thead><tr><th>장·용도</th><th>추가 확보액</th></tr></thead><tbody>${rows}</tbody></table><p class="gold-note">${inlineHtml(n.note, ctx, where)}</p></section>`;
+    }
+    case 'progression':
+      return `${open('chapter-progression')}<table class="progression-table"><tbody>${n.rows.map((r) => `<tr><th>${inlineHtml(r.head, ctx, where)}</th><td>${inlineHtml(r.text, ctx, where)}</td></tr>`).join('')}</tbody></table>${docsHtml(n.docs, ctx, where)}</section>`;
+    // 시작 요약: 이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 roster.handoff
+    case 'carry': {
+      const h = (ctx.canon.builds as Record<string, { roster: { handoff: { extraSlots?: string[]; dungeonAndPart2?: string[] } } }>)[ctx.route]?.roster.handoff;
+      if (!h) throw new Error(`${where}: 루트판 ${ctx.route} 인계가 없다`);
+      const faces = (ids: string[]) => `<div class="training-pair">${ids.map((id) => { const c = find(ctx.canon.characters.characters, id, '인물'); return `<span class="training-person"><img alt="" height="26" loading="lazy" src="${attr(c.portrait)}" width="22"/><b>${esc(c.ko)}</b></span>`; }).join(' ')}</div>`;
+      const lane = (label: string, ids: string[]) => `<p><b>${label}</b></p>${faces(ids)}`;
+      return `${open('carry-summary sequential-summary')}<p>${inlineHtml(n.intro, ctx, where)}</p>${lane('이야기 주력 · 실제 합류 뒤', n.core)}${lane('추가 칸·역할 교대', h.extraSlots || [])}${lane('기능과 역할을 준비해 합류', h.dungeonAndPart2 || [])}${docsHtml(n.docs, ctx, where)}</section>`;
+    }
+  }
+}
 /** 묶음 밖 블록 → HTML. */
-export function blockHtml(b: ChapterBlock, ctx: HtmlCtx): string { return b.notes.map((n) => noteHtml(n, ctx, b.id || b.title)).join(''); }
+export function blockHtml(b: ChapterBlock, ctx: HtmlCtx): string {
+  const where = b.id || b.title;
+  if (!b.notes.length && b.id) return `<span id="${attr(b.id)}"></span>`;
+  return b.notes.map((n) => (n.type === 'gold' || n.type === 'progression' || n.type === 'carry' ? outerHtml(n, b, ctx, where) : noteHtml(n, ctx, where))).join('');
+}
