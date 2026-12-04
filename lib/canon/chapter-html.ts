@@ -3,7 +3,7 @@
 // class 이름 대부분은 safeTree가 버리지만, 변환이 읽는 것(.group-heading h3·.action-item·.action-text·.action-list·.group-count·a.map-button·그림 경로)은 옛 꼴 그대로 낸다.
 // 가져오기 없는 순수 함수(타입만)라 node 검사와 빌드가 함께 쓴다.
 import type { Canon } from './schema';
-import { parseRefs, plainText, resolveComputed, type RefToken } from './refs.ts';
+import { parseRefs, plainText, resolveComputed, skillName, type RefToken } from './refs.ts';
 
 /** 장 파일의 블록·묶음 모양(zod는 schema.ts ChapterFile). */
 /** bare: 크게 보기 링크 없이 그림만(옛 꼴). */
@@ -67,7 +67,7 @@ function cls(ctx: HtmlCtx, k: Extract<RefToken, { t: 'class' }>): string {
   return `<span class="class-token" data-class="${attr(ko)}"><img alt="" aria-hidden="true" height="23" loading="lazy" src="${attr(c.local.image)}" width="23"/><span class="class-label"><button aria-haspopup="dialog" aria-label="${attr(ko)} 시험 조건, 병과 스킬, 마스터 보상" class="class-name-button" data-reference-doc="true" data-reference-url="/notes/classes/${attr(c.local.slug)}.html" type="button">${esc(ko)}</button><small class="tier-badge">${esc(c.local.tier)}</small></span></span>`;
 }
 function skill(ctx: HtmlCtx, k: Extract<RefToken, { t: 'skill' }>): string {
-  const s = find(ctx.canon.skills.skills, k.id, '기능'), name = k.form === 'short' ? s.short || s.ko : s.ko;
+  const s = find(ctx.canon.skills.skills, k.id, '기능'), name = skillName(s, k.form);
   if (k.form === 'plain') return esc(name + (k.rank ? ` ${k.rank}` : ''));
   return `<span class="skill-token" data-skill-explicit="true"><img alt="" aria-hidden="true" height="19" loading="lazy" src="${attr(s.icon)}" width="19"/>${esc(name)}${k.rank ? `<b class="rank-badge">${esc(k.rank)}</b>` : ''}</span>`;
 }

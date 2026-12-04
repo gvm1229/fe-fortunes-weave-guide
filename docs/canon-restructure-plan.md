@@ -566,7 +566,7 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - L11 문서 단추 `label`도 참조 글 검사(지도 `map`만 뺌). L12 `chapterView`는 정본 한 벌·스테이지마다 한 번만 만든다(perCanon). L13 HANDOFF §6 첫 항목 갱신.
   - 이전 스크립트도 새 모양(`gold-rule`·`gold`·`heads`·`{em:}`·루트판 순서)에 맞췄다. 장 파일은 손으로 고쳤으므로 다시 돌리지 않는다(`--dry-run`은 18+6 블록 같음).
 
-## 5단계 스테이지 2(theodora-war) 결과 (2026-12-04, 커밋 전)
+## 5단계 스테이지 2(theodora-war) 결과 (2026-12-04, 커밋 32d99b3)
 
 - 시작 전 정리는 44e8ca8(허용 목록 `snapshot` 비움, `snapshotBase` 662f031).
 - 옮긴 것: `content/canon/chapters/theodora-war-plan.json`(이전 스크립트가 씀, 장 7개). 묶음 14·할 일 32줄(틀 줄 10·손 글 22, 그중 표시 대체 `plain` 8)·묶음 밖 블록 3(빈 자리표시·시작 요약 `carry`·골드 규칙 `gold-rule`)·`tree` 블록 0. 이전 스크립트 `--dry-run`에서 17블록 모두 같음. `CHAPTER_STAGES`·`CHAPTER_FILES` = `['leda-war-plan', 'theodora-war-plan']`.
