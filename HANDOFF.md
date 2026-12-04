@@ -139,7 +139,7 @@
 ### 2026-12-04 정본 재구성 진행 중 (다음 세션은 여기서 시작)
 
 - 계획과 단계별 결과: [docs/canon-restructure-plan.md](docs/canon-restructure-plan.md). 사용자 승인을 받았다.
-- 배포 완료(main 4d55e9e):
+- 배포 완료:
   - 최종 25인 검토 반영(docs/fable-review-31.md)
   - 0단계 안전망(37): 화면 글 스냅숏, ID 기준 목록, `release.mjs fast`, 브라우저 검사 동시 실행
   - 1단계 사전(40): `content/canon`의 기능·병종·인물·물품
@@ -148,7 +148,7 @@
   - 4단계 훈련·골드·인계(43): `training.json`(짝은 계산, `lock` 해시), `gold.json`, 루트판 `roster.handoff`. 결과·남은 빚은 계획 문서 "4단계 결과"
 - 사용자 결정(12-04) 반영 완료: 카이 1·2부 우선 전력(part1Core·part2Core)·인계 명단·롱 보우 사용자에서 누조를 뺐다. 카드는 "영입만 · 육성 없음" 그대로(U42 줄·[U42] 검사).
 - 5단계(할 일) 진행 중:
-  - 공통 기반(b33ccaa, 전체 `check` 통과)과 스테이지 1 `leda-war-plan`(13ee23a)을 커밋했다. Fable 검토 44(중간 5·낮음 8) 반영 중, 아직 배포 전.
+  - 공통 기반과 스테이지 1 `leda-war-plan` 배포(44, docs/fable-review-44.md). 다음 스테이지 시작 전: `migration-allow.json`의 `snapshot`·`snapshotAdded`를 비우고 `content/canon/snapshot-added/`를 지우고 `snapshotBase`를 이 배포 커밋으로 옮긴다.
   - 옮긴 스테이지는 `content/canon/chapters/<stage>.json`만 고친다. 옛 세 파일(`playbook.json`·`content/derived/checklist.json`·`display-overrides.json`)의 그 스테이지 사본은 얼어 있고 7단계에 지운다.
   - 옮긴 스테이지의 글을 고치면 옛 사본과 달라지므로 그 줄을 `migration-allow.json` `regen`에 이유와 함께 적는다(화면 글이 바뀌면 `snapshot`에도). 인계 정본(`roster.handoff`)·훈련 표 대조는 옮긴 스테이지에서 장 정본 쪽을 본다.
   - 스냅숏 `task-labels.txt`(체크 칸 글 = '다음 할 일' 원문)를 더했다(기준 사본 `content/canon/snapshot-added/`).
