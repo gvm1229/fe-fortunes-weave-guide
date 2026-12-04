@@ -1,5 +1,5 @@
 // 훈련 정본 검사(docs/canon-restructure-plan.md 4단계, 2026-12-04). scripts/canon-check.mjs가 부른다.
-//   1. 모양(zod TrainingFile)·id: 종류의 기능 id, 짝에서 빼는 인물·피할 조의 인물, 얼굴·목적 예외의 종류·장
+//   1. 모양(zod TrainingFile)·id: 피할 조의 인물, 얼굴·목적 예외의 종류·장
 //   2. 종류의 기능 id가 기능 사전에 있다 · 주의 글이 피할 조를 말한다 · 계산 잠금(lock, sha256)
 //   3. 참조 글·맨이름: purpose·limit·purposeOverrides
 //   4. 재생성 자체 검사(다른 줄은 diffs에 넣고 canon-check가 migration-allow.json regen과 정확히 비교):

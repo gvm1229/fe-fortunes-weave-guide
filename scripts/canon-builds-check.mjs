@@ -81,6 +81,8 @@ export function checkBuilds(canon, diffs = []) {
     // 주력(명단 요약 맨 앞 인물, 계산)은 비어 있지 않고 교대·추가 칸과 겹치지 않는다(Fable 검토 43 L6)
     const core = L.handoffCore(f);
     assert.ok(core.length >= 3, `${where} 명단 요약 summaries['1'] 맨 앞에서 주력 인물을 읽지 못했다`);
+    // 계산한 주력은 1부 우선 전력(part1Core) 안에 있다(Fable 재검토 N4: 명단 요약 글을 읽는 계산이 7단계 뒤에도 안전하도록)
+    for (const id of core) assert.ok(f.roster.part1Core.includes(id), `${where} 명단 요약 맨 앞 주력 인물이 1부 우선 전력(part1Core)에 없다: ${id}`);
     for (const id of [...h.bridge, ...h.extraSlots]) assert.ok(!core.includes(id), `${where} 인계 교대·추가 칸 인물이 주력과 겹친다: ${id}`);
     for (const id of h.checks) assert.ok(baselineIds.has(id), `${where} 인계 장 체크 id가 ID 기준 목록(content/canon/ids-baseline.json)에 없다: ${id}`);
     // 2. 참조 · 3. 낡은 참조 · 4. 맨이름

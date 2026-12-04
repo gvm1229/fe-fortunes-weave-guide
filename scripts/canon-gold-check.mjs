@@ -2,10 +2,10 @@
 //   1. 모양(zod GoldFile: 항목은 금액 또는 단가·수량 중 하나)·구매 계획 사용 인물 id
 //   2. 참조 글·맨이름: 글 칸 전부(아래 SKIP 밖). 축복 이름(name)은 진행 기록 열쇠와 같은 이름이라 그대로 둔다.
 //      열쇠 칸: 할 일 id는 ID 기준 목록(은퇴는 RETIRED_OK만), starts·groupBudget 값의 장, 무기 열쇠는 화면 이름 표 · 단가·수량 항목의 글 속 숫자 = unit·count
-//   4. 할 일 화면 저장 골드 블록(react-content.json .chapter-gold)의 목표·지출 뒤·항목·추가 금액 = 정본 계산(5단계까지, 정확히 같음)
 //   3. 재생성 자체 검사(칸 순서도 비교)(다른 줄은 diffs에 넣고 canon-check가 migration-allow.json regen과 정확히 비교):
 //      content/data/chapter-gold.json·purchase-plan.json 전부(목표·지출 뒤·단가×수량·축복 묶음 합계는 계산)
 //      · 표시 자료 content/derived/presentation.json records['chapter-gold']·['purchase-plan'](화면은 lib/canon/views.ts goldView로 같은 것을 만든다)
+//   4. 할 일 화면 저장 골드 블록(react-content.json .chapter-gold)의 목표·지출 뒤·항목·추가 금액 = 정본 계산(5단계까지, 정확히 같음)
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { load } from 'cheerio';
@@ -28,7 +28,7 @@ export function checkGold(canon, diffs = []) {
   assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
   const people = new Set(canon.characters.characters.map(c => c.id));
   for (const [route, list] of Object.entries(g.purchases.routes)) for (const x of list) for (const id of x.users) assert.ok(people.has(id), `${where} 구매 계획 ${route} 사용 인물 id 없음: ${id}`);
-  // 1-1. 열쇠 칸(Fable 검토 43 L8): 할 일 묶음·체크 id(starts·groupBudget 열쇠, 장 anchor, warAnchor, 축복 taskId)는 ID 기준 목록에 있고 은퇴하지 않았다(아래 RETIRED_OK만 예외),
+  // 2-0. 열쇠 칸(Fable 검토 43 L8): 할 일 묶음·체크 id(starts·groupBudget 열쇠, 장 anchor, warAnchor, 축복 taskId)는 ID 기준 목록에 있고 은퇴하지 않았다(아래 RETIRED_OK만 예외),
   //      starts·groupBudget 값은 정본에 있는 '목록:장', 구매 계획 무기 열쇠는 화면 이름 표(content/data/weapon-buy-sources.json weapons, components/records.tsx)에 있다.
   const RETIRED_OK = { 'recruit-theodora-io': 'groupBudget 열쇠. 화면·검사가 groupBudget을 읽지 않는다(옛 자료 그대로, 이오 세오도라 영입은 2026-11-14 은퇴)' };
   const baseline = read('content/canon/ids-baseline.json').ids;
@@ -41,6 +41,7 @@ export function checkGold(canon, diffs = []) {
   const walk = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walk(x, at ? `${at}.${k}` : k); } else if (typeof v === 'string') { texts++; refs += checkRefText(canon, where, at, v).refs; } };
   walk(g, '');
   assert.ok(texts >= 500 && [...strings(g)].length > texts, `골드 정본 글 칸 검사 수가 너무 적다: ${texts}`);
+  // 3. 재생성 자체 검사(아래 2-1·4는 정본 글 숫자와 할 일 저장 블록 대조)
   const cmp = (file, b, a) => { for (const d of deepDiff(b, plain(a))) diffs.push({ path: `${file}#${d.path}`, before: d.before, after: d.after }); };
   const gold = chapterGoldFile(canon), purchases = purchasePlanFile(canon), pres = read('content/derived/presentation.json');
   // 칸 순서도 같다(구매 계획은 화면 components/records.tsx가 칸 순서대로 그린다, deepDiff는 순서를 보지 않음, Fable 검토 43 L13)
@@ -52,7 +53,7 @@ export function checkGold(canon, diffs = []) {
   cmp('content/data/chapter-gold.json', read('content/data/chapter-gold.json'), gold);
   cmp('content/data/purchase-plan.json', read('content/data/purchase-plan.json'), purchases);
   cmp('content/derived/presentation.json', { "records['chapter-gold']": pres.records['chapter-gold'], "records['purchase-plan']": pres.records['purchase-plan'] }, { "records['chapter-gold']": readableRecord(gold), "records['purchase-plan']": readableRecord(purchases) });
-  // 3-1. 단가·수량 항목의 글 속 숫자 = unit·count(Fable 검토 43 L7). 수량은 글에 그대로 있어야 하고, 단가는 글에 있거나 시험 증서 값(초급 300·중급 500·상급 3,000G)이다.
+  // 2-1. 단가·수량 항목의 글 속 숫자 = unit·count(Fable 검토 43 L7). 수량은 글에 그대로 있어야 하고, 단가는 글에 있거나 시험 증서 값(초급 300·중급 500·상급 3,000G)이다.
   //      글에 단가가 없는 다른 항목은 UNIT_IN_TEXT_EXEMPT에 이유와 함께 적는다.
   const CERT = { 초급: 300, 중급: 500, 상급: 3000 }, UNIT_IN_TEXT_EXEMPT = { 'cai 7 마차 해금용 차축 부품': '부품 값 500G는 글에 없음(메가이라 시장 판매가, 옛 자료 그대로)' };
   const nums = t => [...t.matchAll(/\d[\d,]*/g)].map(m => +m[0].replace(/,/g, ''));

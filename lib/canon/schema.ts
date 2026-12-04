@@ -226,7 +226,7 @@ export const TrainingFile = z.object({
   note: z.string(), reviewed: z.string(), source: z.string(),
   /** 규칙 한 줄 = ruleLead + pairRule + ruleTail(옛 weekly-training.json rule). pairRule은 할 일 훈련 표 머리에도 쓴다. */
   ruleLead: z.string(), pairRule: z.string(), ruleTail: z.string(),
-  /** 종류 순서와 종류마다 표에 보이는 기능 순서(기능 사전 training과 같은 묶음, canon-check가 본다). */
+  /** 종류 순서와 종류마다 표에 보이는 기능 id 순서. 종류별 기능은 여기 한 곳(기능 사전에는 없다). */
   types: z.array(TrainingType),
   /** 표를 내는 1부 장(루트 4개 모두). */
   chapters: z.array(z.number().int()),
