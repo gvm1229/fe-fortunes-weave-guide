@@ -153,7 +153,7 @@ function outerHtml(n: OuterNote, b: ChapterBlock, ctx: HtmlCtx, where: string): 
       const war = ctx.canon.gold.chapters.war, screen = ctx.canon.gold.warScreen;
       if (war.length !== screen.rows.length) throw new Error(`${where}: gold.json warScreen 줄 수(${screen.rows.length})가 war 장 수(${war.length})와 다르다`);
       const rows = war.map((c, i) => { const target = c.items.reduce((s, it) => s + (it.amount ?? (it.unit as number) * (it.count as number)), 0); return `<tr data-gold-war-chapter="${c.chapter}"><td><b>${c.chapter}장</b><small>${inlineHtml(screen.rows[i], ctx, where)}</small></td><td>${inlineHtml(`{gold:${target}}`, ctx, where)}</td></tr>`; }).join('');
-      return `${open('chapter-gold')}<table class="gold-table"><thead><tr><th>장·용도</th><th>추가 확보액</th></tr></thead><tbody>${rows}</tbody></table><p class="gold-note">${inlineHtml(screen.note, ctx, where)}</p></section>`;
+      return `${open('chapter-gold')}<table class="gold-table"><thead><tr><th>장·용도</th><th>추가 확보액</th></tr></thead><tbody>${rows}</tbody></table><p class="gold-note">${inlineHtml(screen.foot, ctx, where)}</p></section>`;
     }
     case 'gold-rule': return `<p class="gold-rule">${inlineHtml(ctx.canon.gold.warScreen.rule, ctx, where)}</p>`;
     case 'progression':

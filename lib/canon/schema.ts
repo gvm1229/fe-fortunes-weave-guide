@@ -259,7 +259,7 @@ export const GoldFile = z.object({
   /** 할 일 묶음 id → 그 묶음이 시작하는 골드 장(루트:장). */
   starts: z.record(z.string(), z.string()), groupBudget: z.record(z.string(), z.string()), warAnchor: z.string(),
   /** 할 일 화면 2부 골드 글(5단계, Fable 검토 44 M5: 네 루트 공통 글 한 벌): 골드 규칙 문장, 2부 표 줄마다 작은 글(war 장 순서), 표 아래 글. */
-  warScreen: z.object({ rule: Ref, rows: z.array(Ref).min(1), note: Ref }).strict(),
+  warScreen: z.object({ rule: Ref, rows: z.array(Ref).min(1), foot: Ref }).strict(),
   sources: z.record(z.string(), z.union([z.string(), z.array(z.string())])), assumptions: z.array(Ref),
   purchases: z.object({
     version: z.number(), reviewed: z.string(), sources: z.record(z.string(), z.string()), rules: z.array(Ref), reserves: z.record(z.string(), Ref),

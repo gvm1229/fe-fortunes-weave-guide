@@ -77,7 +77,7 @@ export function checkBuilds(canon, diffs = []) {
       assert.ok(!!b.parts === !!b.join, `${where} ${b.character} parts와 join은 함께 있다`);
       if (!b.parts) assert.ok(b.plan?.path && b.plan.role && b.plan.roleReason, `${where} ${b.character} 육성 칸이 없는 명단 인물은 경로·역할·이유를 직접 가진다`);
     }
-    for (const id of [...f.roster.part1Core, ...f.roster.part2Core, ...f.roster.part2Development, ...f.roster.plan.rows, ...(f.charioteer?.excluded || [])]) assert.ok(has.c.has(id), `${where} 명단 인물 id 없음: ${id}`);
+    for (const id of [...f.roster.part1Core, ...f.roster.part2Core, ...f.roster.part2Development, ...f.roster.plan.rows, ...(f.charioteer?.excluded || []), ...(f.roster.armyExamQueue || [])]) assert.ok(has.c.has(id), `${where} 명단 인물 id 없음: ${id}`);
     for (const id of f.roster.plan.rows) assert.ok(seen.has(id), `${where} 명단 줄 인물에 사본이 없다: ${id}`);
     // 1부 출격 인계(4단계): 명단 인물 id, 장 체크 id는 ID 기준 목록에 있는 것만(ID는 계산하지 않고 적은 그대로)
     const h = f.roster.handoff;

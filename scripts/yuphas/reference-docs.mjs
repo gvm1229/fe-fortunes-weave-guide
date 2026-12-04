@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { REPO, R } from './lib.mjs';
-import { canonText } from '../lib/canon-read.mjs';
+import { canonRead, canonText } from '../lib/canon-read.mjs';
 
 const OUT = `${REPO}/docs/reference`;
 fs.mkdirSync(OUT, { recursive: true });
@@ -42,7 +42,7 @@ const head = (title, note) => `# ${title}\n\n${note}\n`;
   write('team-comparison.md', head('팀 비교 근거', '팀 화면의 넷째 탭 "비교 근거"(선택한 편성 설명·근거와 판단의 한계·확인한 원문·후보별 손익 등)를 옮겼다(2026-11-27). 팀 화면 탭은 이제 최종 25인·백마술·루트 편성 셋이다. 원본 자료: content/derived/presentation.json `parity.teamSections.details`.') + '\n' + md(sec).trim()); }
 
 // 3. 그림 출처·입수 원문 링크(할 일 묶음 아래)
-{ const c = R('content/derived/checklist.json'), rows = [];
+{ const c = canonRead('content/derived/checklist.json'), rows = [];
   const walk = (n, block) => { if (!n || typeof n !== 'object') return; if (Array.isArray(n)) { n.forEach((x) => walk(x, block)); return; }
     const id = n.id && (n.notes || n.actions || n.heading) ? n.id : block;
     if (n.tag === 'a' && /^(그림 출처|입수 원문)/.test(flat(n).trim()) && n.attrs?.href) rows.push([id, flat(n).trim(), n.attrs.href]);
