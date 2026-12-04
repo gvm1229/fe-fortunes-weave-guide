@@ -146,8 +146,10 @@ export function checkChapters(canon, diffs = []) {
     const ovNew = overridesOf(canon, stage), oldIds = new Set(old.flatMap(g => [g.id, ...g.actions.map(a => a.id)]));
     for (const k of ['actions', 'groups', 'notes']) {
       const want = Object.fromEntries(Object.entries(ovRaw[k]).filter(([id]) => oldIds.has(id)));
-      assert.deepEqual(Object.keys(ovNew[k]).sort(), Object.keys(want).sort(), `${where}: 표시 대체 ${k} id 집합이 옛 대체 파일과 다르다`);
-      for (const [id, v] of Object.entries(want)) assert.deepEqual(k === 'notes' ? ovNew[k][id] : displayText(ovNew[k][id]), k === 'notes' ? v : displayText(v), `${where}: 표시 대체 ${k} ${id}가 옛 대체 글과 다르다`);
+      // 새 대체는 금지(옛 열쇠 밖 id면 실패). 옛 대체를 틀 줄로 바꿔 없앤 id는 regen에 옛 대체 글과 함께 정확히 적어야 한다(스테이지 4 카이 2부 증서 줄, Fable 검토 47 M1).
+      assert.deepEqual(Object.keys(ovNew[k]).filter(id => !Object.hasOwn(want, id)), [], `${where}: 표시 대체 ${k}에 옛 대체 파일에 없는 id가 있다`);
+      for (const [id, v] of Object.entries(want)) if (!Object.hasOwn(ovNew[k], id)) diffs.push({ path: `content/display-overrides.json(${stage})#${k}.${id}`, before: v, after: null });
+      for (const [id, v] of Object.entries(want)) if (Object.hasOwn(ovNew[k], id)) assert.deepEqual(k === 'notes' ? ovNew[k][id] : displayText(ovNew[k][id]), k === 'notes' ? v : displayText(v), `${where}: 표시 대체 ${k} ${id}가 옛 대체 글과 다르다`);
     }
     // playbook 재생성(읽는 칸)
     const pick = gs => gs.map(g => ({ id: g.id, stage: g.stage, title: g.title, people: g.people, actions: g.actions.map(a => ({ id: a.id, category: a.category, text: a.text, inheritLegacy: a.inheritLegacy })), notes: g.notes.map(n => ({ category: n.category, text: n.text })) }));

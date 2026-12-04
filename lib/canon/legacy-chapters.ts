@@ -31,6 +31,13 @@ function godImages(root: string): Record<string, string> {
 export const htmlCtx = (canon: Canon, stage: string, root: string = process.cwd()): HtmlCtx => ({ canon, route: stageRoute(stage), gods: godImages(root) });
 // playbook 글(체크 칸 aria-label·'다음 할 일')은 줄 나눔 없이(옛 HTML aria-label처럼 br을 뺀 글)
 const plainOf = (canon: Canon, text: string, where: string) => plainText(parseRefs(text, where), canon).replace(/\n/g, '');
+// 옛 react-content 블록 title(날짜 뽑기·장 나누기·사건 그림 alt 대신 글이 읽음)은 화면 제목 글: 병종 칩은 '이름 등급'(옛 h3 글과 같음, Fable 검토 47 L3). playbook 제목(plainOf)은 등급 없이 그대로.
+const titleOf = (canon: Canon, text: string, where: string) => parseRefs(text, where).map((k) => {
+  const t = plainText([k], canon);
+  if (k.t !== 'class' || k.form === 'plain') return t;
+  const tier = canon.classes.classes.find((c) => c.id === k.id)?.local?.tier;
+  return tier ? `${t} ${tier}` : t;
+}).join('').replace(/\n/g, '');
 
 function chapterFile(canon: Canon, stage: string): ChapterFile {
   const f = canon.chapters[stage as keyof Canon['chapters']];
@@ -73,7 +80,7 @@ export function stageSource(canon: Canon, stage: string, root: string = process.
   const blocks = f.chapters.flatMap((ch) => (ch.blocks as unknown as (ChapterGroup | ChapterBlock)[]).map((b) => {
     if (b.kind === 'block') return { id: b.id, title: b.title, html: blockHtml(b, ctx) };
     const { title, lines } = groupLines(b, canon, stageRoute(stage)), heading = title ?? b.title;
-    return { id: b.id, title: plainOf(canon, heading, b.id), html: groupHtml({ ...b, title: heading }, lines, ctx) };
+    return { id: b.id, title: titleOf(canon, heading, b.id), html: groupHtml({ ...b, title: heading }, lines, ctx) };
   }));
   return { stage: { id: stage, label: f.label, blocks }, groups: playbookGroups(canon, stage) };
 }
