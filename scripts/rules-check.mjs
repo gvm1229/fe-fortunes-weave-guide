@@ -87,6 +87,8 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   const all = ['weekly-training', 'training-priorities', 'unit-readiness'].map(n => canonText(`content/data/${n}.json`)).join(' ');
   for (const n of ['토비아스', '보나파르트', '라이선더', '녹투라', '루루디아', '세테스', '게이츠', '하르빈']) assert.ok(all.includes(n), `[U42] 이야기 주력 ${n} 육성 자료 없음`);
   assert.ok(!JSON.stringify(read('content/data/weekly-training.json')).includes('누조'), '[U42] 주간 훈련에 누조');
+  // 2026-12-04 사용자 결정: 카이 루트 1·2부 우선 전력(루트판 part1Core·part2Core)에 누조를 넣지 않는다(카드는 영입만 · 육성 없음).
+  { const roster = JSON.parse(readFileSync('content/canon/builds/cai.json', 'utf8')).roster; for (const k of ['part1Core', 'part2Core']) assert.ok(!roster[k].includes('nuzzuo'), `[U42] 카이 ${k}에 누조`); }
   // 화면에 나가는 자료(파생 표시·문서)에도 카이 누조를 전력으로 적지 않는다. 카드 화면은 rules-browser-check.mjs.
   for (const n of ['presentation', 'documents', 'checklist']) assert.ok(!readFileSync(`content/derived/${n}.json`, 'utf8').includes('카이의 실제 활 전력'), `[U42] ${n}: 카이 누조를 전력으로 적음`); }
 

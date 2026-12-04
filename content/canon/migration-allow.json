@@ -812,38 +812,6 @@
       "reason": "디트리히 루트 울턴드(드래군) 카드에도 다른 루트·인물과 같은 규칙으로 백마술 칸(병종 변경 시·현재 병종에서는 사용 불가)이 보인다. 옛 표시 자료 HTML은 U90 병종 변경(천익병 → 드래군) 뒤 이 칸이 빠져 있었다(화면 글 바뀜)"
     },
     {
-      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].reason",
-      "before": "네 루트 모두 투자 없이 12장에 영입해 선더 소드 지참품만 확보",
-      "after": "선더 소드 지참품 확보(12장 영입) · 투자 없음",
-      "reason": "카이 루트 누조 카드: 옛 표시 자료 HTML이 2단계 전 글(투자 없이 12장 영입·궁술 목표)이었다. 루트판(정본) 편성 이유·목표 글과 인물 카드에 이미 보이는 글로 맞춘다(화면 글 바뀜)"
-    },
-    {
-      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].goal",
-      "before": [
-        "궁술 B · 권장 Lv35 · 명성 8"
-      ],
-      "after": [
-        "영입만 · 육성 없음(선더 소드 지참품용)"
-      ],
-      "reason": "카이 루트 누조 카드: 옛 표시 자료 HTML이 2단계 전 글(투자 없이 12장 영입·궁술 목표)이었다. 루트판(정본) 편성 이유·목표 글과 인물 카드에 이미 보이는 글로 맞춘다(화면 글 바뀜)"
-    },
-    {
-      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].reason",
-      "before": "네 루트 모두 투자 없이 12장에 영입해 선더 소드 지참품만 확보",
-      "after": "선더 소드 지참품 확보(12장 영입) · 투자 없음",
-      "reason": "카이 루트 누조 카드: 옛 표시 자료 HTML이 2단계 전 글(투자 없이 12장 영입·궁술 목표)이었다. 루트판(정본) 편성 이유·목표 글과 인물 카드에 이미 보이는 글로 맞춘다(화면 글 바뀜)"
-    },
-    {
-      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].goal",
-      "before": [
-        "힘·기술·속도 기준판에 레벨업 배분 · 궁술 A 준비"
-      ],
-      "after": [
-        "영입만 · 육성 없음(선더 소드 지참품용)"
-      ],
-      "reason": "카이 루트 누조 카드: 옛 표시 자료 HTML이 2단계 전 글(투자 없이 12장 영입·궁술 목표)이었다. 루트판(정본) 편성 이유·목표 글과 인물 카드에 이미 보이는 글로 맞춘다(화면 글 바뀜)"
-    },
-    {
       "path": "content/display-parity.json#team.units.세오도라.whiteHighlightHtml",
       "before": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"ward\" title=\"마법 대응\">매직 실드 <b>A</b></button></div></div>",
       "after": "<div class=\"important-white\" data-white-person=\"세오도라\" data-white-allowed=\"true\"><strong><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9Z\"/></svg>핵심 백마술</strong><div class=\"white-spells\"><button type=\"button\" class=\"white-spell\" data-spell-jump=\"seraphim\" title=\"명마 특효\">엔젤 <b>C</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"physic\" title=\"원거리 회복\">리브로 <b>B</b></button><button type=\"button\" class=\"white-spell\" data-spell-jump=\"barrier\" title=\"마법 대응\">배리어 <b>A</b></button></div></div>",
@@ -954,9 +922,696 @@
       "before": "매직 실드",
       "after": "배리어",
       "reason": "11-25 사실 검사 반영 누락: docs/fact-audit-2026-11-25.md(한국어 도감·yuphastemple 두 곳)가 세오도라 백마술 A = 배리어, 오르헬 엔젤 D·스타라이트 E(처음부터 가짐)로 확인했고 커밋 2699ff3이 team-white-highlights.json만 고쳤다. 화면 자료(팀 인물 창·루트 편성 카드·옛 표시 자료)도 맞춘다(화면 글 바뀜)"
+    },
+    {
+      "path": "content/data/roster-selection.json#routes.cai.part1Core",
+      "before": [
+        "카이",
+        "티아라",
+        "피터르",
+        "그자람",
+        "미카엘라",
+        "울턴드",
+        "세테스",
+        "누조",
+        "로레타"
+      ],
+      "after": [
+        "카이",
+        "티아라",
+        "피터르",
+        "그자람",
+        "미카엘라",
+        "울턴드",
+        "세테스",
+        "로레타"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 인물 카드는 그대로 영입만 · 육성 없음(선더 소드 지참품용). 정본 명단에서 다시 만든 옛 roster-selection.json 명단이 누조만 빠진다"
+    },
+    {
+      "path": "content/data/roster-selection.json#routes.cai.part2Core",
+      "before": [
+        "카이",
+        "티아라",
+        "피터르",
+        "그자람",
+        "미카엘라",
+        "울턴드",
+        "녹투라",
+        "세테스",
+        "누조",
+        "알렉산드라",
+        "로레타",
+        "리네"
+      ],
+      "after": [
+        "카이",
+        "티아라",
+        "피터르",
+        "그자람",
+        "미카엘라",
+        "울턴드",
+        "녹투라",
+        "세테스",
+        "알렉산드라",
+        "로레타",
+        "리네"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 인물 카드는 그대로 영입만 · 육성 없음(선더 소드 지참품용). 정본 명단에서 다시 만든 옛 roster-selection.json 명단이 누조만 빠진다"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.count",
+      "before": "9명 후보",
+      "after": "8명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].name",
+      "before": "누조",
+      "after": "로레타",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].portrait",
+      "before": "assets/portraits/c57.webp",
+      "after": "assets/portraits/c45.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].reason",
+      "before": "네 루트 모두 투자 없이 12장에 영입해 선더 소드 지참품만 확보",
+      "after": "병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].className",
+      "before": "스나이퍼",
+      "after": "전차병",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].classTier",
+      "before": "상급직",
+      "after": "중급직",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].classSlug",
+      "before": "sniper",
+      "after": "charioteer",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].white",
+      "after": {
+        "allowed": false,
+        "title": "백마술 · 병종 변경 시",
+        "spells": [
+          {
+            "id": "rescue",
+            "name": "레스큐",
+            "rank": "S",
+            "title": "아군 구조"
+          }
+        ],
+        "notes": [
+          "현재 병종에서는 사용 불가"
+        ]
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[7].goal",
+      "before": [
+        "궁술 B · 권장 Lv35 · 명성 8"
+      ],
+      "after": [
+        "힘·기술·수비 보완판 · 궁술 C·기마술 D 전차병, 탈것 친밀도 5 성장 권장 · 궁술 A 난사까지 훈련"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.1.units[8]",
+      "before": {
+        "name": "로레타",
+        "portrait": "assets/portraits/c45.webp",
+        "reason": "병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합",
+        "className": "전차병",
+        "classTier": "중급직",
+        "classSlug": "charioteer",
+        "weapons": [
+          {
+            "skill": "궁술",
+            "icon": "assets/skills/bow.webp"
+          }
+        ],
+        "white": {
+          "allowed": false,
+          "title": "백마술 · 병종 변경 시",
+          "spells": [
+            {
+              "id": "rescue",
+              "name": "레스큐",
+              "rank": "S",
+              "title": "아군 구조"
+            }
+          ],
+          "notes": [
+            "현재 병종에서는 사용 불가"
+          ]
+        },
+        "goal": [
+          "힘·기술·수비 보완판 · 궁술 C·기마술 D 전차병, 탈것 친밀도 5 성장 권장 · 궁술 A 난사까지 훈련"
+        ]
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.count",
+      "before": "12명 후보",
+      "after": "11명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].name",
+      "before": "누조",
+      "after": "알렉산드라",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].portrait",
+      "before": "assets/portraits/c57.webp",
+      "after": "assets/portraits/c39.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].reason",
+      "before": "네 루트 모두 투자 없이 12장에 영입해 선더 소드 지참품만 확보",
+      "after": "전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].className",
+      "before": "스나이퍼",
+      "after": "천익병",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].classTier",
+      "before": "상급직",
+      "after": "중급직",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].classSlug",
+      "before": "sniper",
+      "after": "wing-soldier",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].weapons[0].skill",
+      "before": "궁술",
+      "after": "검술",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].weapons[0].icon",
+      "before": "assets/skills/bow.webp",
+      "after": "assets/skills/sword.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].weapons[1]",
+      "after": {
+        "skill": "창술",
+        "icon": "assets/skills/lance.webp"
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[8].goal",
+      "before": [
+        "힘·기술·속도 기준판에 레벨업 배분 · 궁술 A 준비"
+      ],
+      "after": [
+        "천익병·전용 페가수스 등록"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].name",
+      "before": "알렉산드라",
+      "after": "로레타",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].portrait",
+      "before": "assets/portraits/c39.webp",
+      "after": "assets/portraits/c45.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].reason",
+      "before": "전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략",
+      "after": "병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].className",
+      "before": "천익병",
+      "after": "스나이퍼",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].classTier",
+      "before": "중급직",
+      "after": "상급직",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].classSlug",
+      "before": "wing-soldier",
+      "after": "sniper",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].weapons[0].skill",
+      "before": "검술",
+      "after": "궁술",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].weapons[0].icon",
+      "before": "assets/skills/sword.webp",
+      "after": "assets/skills/bow.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].weapons[1]",
+      "before": {
+        "skill": "창술",
+        "icon": "assets/skills/lance.webp"
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].white",
+      "after": {
+        "allowed": false,
+        "title": "백마술 · 병종 변경 시",
+        "spells": [
+          {
+            "id": "rescue",
+            "name": "레스큐",
+            "rank": "S",
+            "title": "아군 구조"
+          }
+        ],
+        "notes": [
+          "현재 병종에서는 사용 불가"
+        ]
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[9].goal",
+      "before": [
+        "천익병·전용 페가수스 등록"
+      ],
+      "after": [
+        "힘·기술·수비 보완판 · 궁술 C·기마술 D 전차병, 탈것 친밀도 5 성장 권장 · 궁술 A 난사까지 훈련"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].name",
+      "before": "로레타",
+      "after": "리네",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].portrait",
+      "before": "assets/portraits/c45.webp",
+      "after": "assets/portraits/c30.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].reason",
+      "before": "병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합",
+      "after": "티아라의 원격 회복을 분담 · 2부 계획 정원 13 중 여유 칸을 회복으로 보강",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].className",
+      "before": "스나이퍼",
+      "after": "비숍",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].classSlug",
+      "before": "sniper",
+      "after": "bishop",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].weapons[0].skill",
+      "before": "궁술",
+      "after": "도끼술",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].weapons[0].icon",
+      "before": "assets/skills/bow.webp",
+      "after": "assets/skills/axe.webp",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].weapons[1]",
+      "after": {
+        "skill": "격투술",
+        "icon": "assets/skills/brawl.webp"
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].weapons[2]",
+      "after": {
+        "skill": "흑마술",
+        "icon": "assets/skills/black-magic.webp"
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].weapons[3]",
+      "after": {
+        "skill": "백마술",
+        "icon": "assets/skills/white-magic.webp"
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.allowed",
+      "before": false,
+      "after": true,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.title",
+      "before": "백마술 · 병종 변경 시",
+      "after": "핵심 백마술",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.spells[0].id",
+      "before": "rescue",
+      "after": "physic",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.spells[0].name",
+      "before": "레스큐",
+      "after": "리브로",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.spells[0].rank",
+      "before": "S",
+      "after": "B",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.spells[0].title",
+      "before": "아군 구조",
+      "after": "원거리 회복",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].white.notes",
+      "before": [
+        "현재 병종에서는 사용 불가"
+      ],
+      "after": [],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[10].goal",
+      "before": [
+        "힘·기술·수비 보완판 · 궁술 C·기마술 D 전차병, 탈것 친밀도 5 성장 권장 · 궁술 A 난사까지 훈련"
+      ],
+      "after": [
+        "티아라와 리브로 분담 · 백마술 B·비숍 최소 준비, 전용 스탯 반복 작업 없음"
+      ],
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
+    },
+    {
+      "path": "lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)#cai.parts.2.units[11]",
+      "before": {
+        "name": "리네",
+        "portrait": "assets/portraits/c30.webp",
+        "reason": "티아라의 원격 회복을 분담 · 2부 계획 정원 13 중 여유 칸을 회복으로 보강",
+        "className": "비숍",
+        "classTier": "상급직",
+        "classSlug": "bishop",
+        "weapons": [
+          {
+            "skill": "도끼술",
+            "icon": "assets/skills/axe.webp"
+          },
+          {
+            "skill": "격투술",
+            "icon": "assets/skills/brawl.webp"
+          },
+          {
+            "skill": "흑마술",
+            "icon": "assets/skills/black-magic.webp"
+          },
+          {
+            "skill": "백마술",
+            "icon": "assets/skills/white-magic.webp"
+          }
+        ],
+        "white": {
+          "allowed": true,
+          "title": "핵심 백마술",
+          "spells": [
+            {
+              "id": "physic",
+              "name": "리브로",
+              "rank": "B",
+              "title": "원거리 회복"
+            }
+          ],
+          "notes": []
+        },
+        "goal": [
+          "티아라와 리브로 분담 · 백마술 B·비숍 최소 준비, 전용 스탯 반복 작업 없음"
+        ]
+      },
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력(roster.part1Core·part2Core)에서 뺀다. 루트 편성 카드(routeRosterView)에서 누조 카드가 빠지고 뒤 카드가 한 칸씩 앞으로 온다(후보 수 9→8·12→11). 옛 표시 자료 HTML은 누조 카드가 있던 그대로다(화면 글 바뀜)"
     }
   ],
-  "snapshot": [],
+  "snapshot": [
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "병종",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "상급직",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "병종 무기",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "목표",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "↗",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "스나이퍼",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "궁술",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "/assets/classes/sniper.webp | ",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "/assets/skills/bow.webp | ",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 그림 (61)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 단추 (25)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "9명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 링크 (6)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 링크 (7)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "선더 소드",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "Levin Sword",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "/yuphas/icons/items/sword.webp | ",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 단추 (21)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "https://yuphastemple.com/?item=levin-sword | Levin Sword ↗",
+      "count": 4,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 그림 (67)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "### 글 (224)",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "누조",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "지참품 확보(12장 영입) · 투자 없음",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "영입만 · 육성 없음(",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "지참품용)",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "/assets/portraits/c57.webp | ",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "before": "12명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 링크 (4)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "11명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 단추 (24)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 링크 (5)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 글 (208)",
+      "count": 2,
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "8명 후보",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 그림 (56)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 단추 (20)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    },
+    {
+      "path": "content/snapshot/team.route-parts.txt",
+      "after": "### 그림 (62)",
+      "reason": "2026-12-04 사용자 결정: 누조를 카이 루트 1·2부 우선 전력에서 뺀다. 팀 루트 편성 카이 1·2부에서 누조 카드(선더 소드 배지·스나이퍼·궁술·영입만 목표)가 빠지고 후보 수·글·그림·단추·링크 개수가 줄어든다. regen lib/team.ts routeParts#cai.parts.*와 roster-selection.json#routes.cai.part1Core·part2Core와 같은 바뀜"
+    }
+  ],
   "snapshotBase": "4d55e9e",
   "snapshotAdded": {}
 }

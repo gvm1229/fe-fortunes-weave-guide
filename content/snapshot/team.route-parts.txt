@@ -1764,7 +1764,7 @@ https://yuphastemple.com/?item=physic | Physic ↗
 https://yuphastemple.com/?item=recover | Recover ↗
 
 ## 카이 1부
-### 글 (224)
+### 글 (208)
 세오도라
 레다
 디트리히
@@ -1773,7 +1773,7 @@ https://yuphastemple.com/?item=recover | Recover ↗
 2부
 이 편성의 공략
 카이 1부 우선 전력
-9명 후보
+8명 후보
 이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
 카이
 티아라
@@ -1951,22 +1951,6 @@ D
 ·
 궁술
 C
-누조
-선더 소드
-Levin Sword
-↗
-지참품 확보(12장 영입) · 투자 없음
-병종
-스나이퍼
-상급직
-병종 무기
-궁술
-목표
-영입만 · 육성 없음(
-선더 소드
-Levin Sword
-↗
-지참품용)
 로레타
 병과·마스터의 활 명중 보정을 모아 난사로 적을 줄이는 궁수 · 검판의 속도와 전차병의 힘·기술을 결합
 병종
@@ -1989,7 +1973,7 @@ D
 궁술
 A
 난사까지 훈련
-### 그림 (61)
+### 그림 (56)
 /assets/portraits/c04.webp | 
 /assets/classes/charioteer.webp | 
 /assets/skills/bow.webp | 
@@ -2040,18 +2024,13 @@ A
 /assets/skills/bow.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/bow.webp | 
-/assets/portraits/c57.webp | 
-/yuphas/icons/items/sword.webp | 
-/assets/classes/sniper.webp | 
-/assets/skills/bow.webp | 
-/yuphas/icons/items/sword.webp | 
 /assets/portraits/c45.webp | 
 /assets/classes/charioteer.webp | 
 /assets/skills/bow.webp | 
 /assets/skills/bow.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/bow.webp | 
-### 단추 (21)
+### 단추 (20)
 세오도라
 레다
 디트리히
@@ -2070,19 +2049,16 @@ A
 이머지스 B
 매직 실드 A
 전차병
-스나이퍼
 전차병
 레스큐 S
-### 링크 (6)
+### 링크 (4)
 /cai/1/ | 이 편성의 공략
 https://yuphastemple.com/?item=physic | Physic ↗
 https://yuphastemple.com/?item=recover | Recover ↗
 https://yuphastemple.com/?item=assal | Assal ↗
-https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
-https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
 
 ## 카이 2부
-### 글 (224)
+### 글 (208)
 세오도라
 레다
 디트리히
@@ -2091,7 +2067,7 @@ https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
 2부
 이 편성의 공략
 카이 2부 우선 전력
-12명 후보
+11명 후보
 이야기 출격은 실제 칸에 맞춰 선택 · 추가 동료는 기능과 역할이 준비됐을 때 교대
 카이
 티아라
@@ -2237,22 +2213,6 @@ Assal
 창
 A
 준비
-누조
-선더 소드
-Levin Sword
-↗
-지참품 확보(12장 영입) · 투자 없음
-병종
-스나이퍼
-상급직
-병종 무기
-궁술
-목표
-영입만 · 육성 없음(
-선더 소드
-Levin Sword
-↗
-지참품용)
 알렉산드라
 전용 탈것으로 지형을 넘고 검·창으로 후열·고립 적 공략
 병종
@@ -2307,7 +2267,7 @@ Physic
 백마술
 B
 ·비숍 최소 준비, 전용 스탯 반복 작업 없음
-### 그림 (67)
+### 그림 (62)
 /assets/portraits/c04.webp | 
 /assets/classes/charioteer.webp | 
 /assets/skills/bow.webp | 
@@ -2352,11 +2312,6 @@ B
 /assets/classes/charioteer.webp | 
 /assets/skills/bow.webp | 
 /assets/skills/lance.webp | 
-/assets/portraits/c57.webp | 
-/yuphas/icons/items/sword.webp | 
-/assets/classes/sniper.webp | 
-/assets/skills/bow.webp | 
-/yuphas/icons/items/sword.webp | 
 /assets/portraits/c39.webp | 
 /assets/classes/wing-soldier.webp | 
 /assets/skills/sword.webp | 
@@ -2375,7 +2330,7 @@ B
 /assets/skills/white-magic.webp | 
 /yuphas/icons/items/white_magic.webp | 
 /assets/skills/white-magic.webp | 
-### 단추 (25)
+### 단추 (24)
 세오도라
 레다
 디트리히
@@ -2395,17 +2350,14 @@ B
 매직 실드 A
 전차병
 전차병
-스나이퍼
 천익병
 스나이퍼
 레스큐 S
 비숍
 리브로 B
-### 링크 (7)
+### 링크 (5)
 /cai/2/ | 이 편성의 공략
 https://yuphastemple.com/?item=physic | Physic ↗
 https://yuphastemple.com/?item=recover | Recover ↗
 https://yuphastemple.com/?item=assal | Assal ↗
-https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
-https://yuphastemple.com/?item=levin-sword | Levin Sword ↗
 https://yuphastemple.com/?item=physic | Physic ↗
