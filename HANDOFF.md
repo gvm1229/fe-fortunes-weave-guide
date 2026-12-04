@@ -145,18 +145,19 @@
   - 1단계 사전(40): `content/canon`의 기능·병종·인물·물품
   - 2단계 루트판(41): `content/canon/builds`, 인물 화면 틀, U91 명사형 규칙
   - 3단계 팀·영입(42): `team.json`·`recruits.json`, 팀 루트 편성의 HTML 뜯기 제거
-- 4단계 시작 전 정리:
+  - 4단계 훈련·골드·인계(43): `training.json`(짝은 계산, `lock` 해시), `gold.json`, 루트판 `roster.handoff`. 결과·남은 빚은 계획 문서 "4단계 결과"
+- 사용자 결정(12-04) 반영 완료: 카이 1·2부 우선 전력(part1Core·part2Core)·인계 명단·롱 보우 사용자에서 누조를 뺐다. 카드는 "영입만 · 육성 없음" 그대로(U42 줄·[U42] 검사).
+- 5단계 시작 전 정리:
   - `content/canon/migration-allow.json`의 `snapshot`·`snapshotAdded`를 비운다.
-  - `snapshotBase`를 `4d55e9e`로 옮긴다.
-  - `content/canon/snapshot-added/`를 지운다.
+  - `snapshotBase`를 4단계 배포 커밋으로 옮긴다.
   - `regen`은 7단계까지 둔다.
-- 남은 단계: 4(훈련·골드·인계) → 5(할 일, 스테이지 9개씩 나눠 배포, 배포마다 `ids-check --live`) → 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제).
+- 다음: 5단계(할 일). 스테이지 9개를 하나씩 옮겨 배포하고, 배포마다 `ids-check --live`. 할 일 화면에 아직 저장 HTML로 남은 골드 블록 55곳·인계 메모 109곳을 `gold`·`handoff` 블록으로 바꾼다(지금은 canon-gold-check·canon-builds-check가 정본과 대조). 훈련 표 얼굴 줄(`training.json` `faces`)을 없애고 모든 줄에 얼굴을 보일지 사용자에게 묻는다(추천 표시).
+- 남은 단계: 5(할 일) → 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제).
 - 작업 방식:
   - 고치는 동안은 `node scripts/release.mjs fast`를 쓴다.
   - 배포 전 한 번 `check`를 돌린다.
   - Fable 검토(P01·P03)를 거친 뒤 `deploy`한다.
   - 코드는 Opus 5.5 중간 강도가 쓰고, Fable은 검토만 한다(P12).
-- 사용자 결정(12-04): 카이 루트 누조를 "1·2부 우선 전력" 명단(builds/cai.json part1Core·part2Core)에서 뺀다. 카드는 "영입만 · 육성 없음" 그대로 둔다. 4단계와 함께 반영한다(허용 목록에 적는다).
 
 ### 2026-11-27 고침 5건(작업 폴더 claude/yuphas-design-sample, 배포 전·Fable 검토 대기)
 

@@ -1561,7 +1561,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 154,
+      "imageCount": 153,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -1672,7 +1672,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 734,
+      "imageCount": 744,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -3571,7 +3571,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 154,
+      "imageCount": 153,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -3682,7 +3682,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 734,
+      "imageCount": 744,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -5581,7 +5581,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 154,
+      "imageCount": 153,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -5692,7 +5692,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 734,
+      "imageCount": 744,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -7591,7 +7591,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 154,
+      "imageCount": 153,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -7702,7 +7702,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 734,
+      "imageCount": 744,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8451,26 +8451,26 @@
     {
       "stage": "part3-plan",
       "old": {
-        "portraits": 117,
+        "portraits": 120,
         "skills": 87,
         "gods": 0,
-        "classes": 71,
+        "classes": 75,
         "guides": 29,
         "locations": 45
       },
       "expected": {
-        "portraits": 117,
+        "portraits": 120,
         "skills": 87,
         "gods": 0,
-        "classes": 71,
+        "classes": 75,
         "guides": 29,
         "locations": 45
       },
       "actual": {
-        "portraits": 117,
+        "portraits": 120,
         "skills": 87,
         "gods": 0,
-        "classes": 71,
+        "classes": 75,
         "guides": 29,
         "locations": 45
       },
