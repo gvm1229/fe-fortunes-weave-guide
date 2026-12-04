@@ -157,6 +157,10 @@ export function checkChapters(canon, diffs = []) {
     // 장 사이로 옮긴 블록(사용자 결정 12-05 로레타 3부 묶음): 블록마다 #chapterOf 한 항목(옛 장 → 새 장)으로 적고, 트리 비교는 새 장 배치에 맞춘 옛 블록과 한다(자리 밀림으로 뒤 블록 모든 칸이 다르게 보이지 않게)
     const oldBlock = new Map(oldCh.flatMap(ch => ch.blocks.map(b => [b.id, [ch.title, b]])));
     const moved = view.chapters.flatMap(ch => ch.blocks.filter(b => oldBlock.has(b.id) && oldBlock.get(b.id)[0] !== ch.title).map(b => [b.id, oldBlock.get(b.id)[0], ch.title]));
+    // 새 장 배치에 맞춘 비교가 다른 바뀜을 숨기지 않게(Fable 검토 49 M1): 옛 블록은 모두 새 화면에 있고, 장마다 옮긴 블록을 뺀 블록 순서는 옛 순서와 같다
+    const newIds = new Set(view.chapters.flatMap(ch => ch.blocks.map(b => b.id))), movedIds = new Set(moved.map(m => m[0]));
+    assert.deepEqual([...oldBlock.keys()].filter(id => !newIds.has(id)), [], `${where}: 옛 화면 블록이 새 화면에 없다`);
+    for (const ch of view.chapters) { const o = oldCh.find(x => x.title === ch.title); assert.deepEqual(ch.blocks.map(b => b.id).filter(id => !movedIds.has(id)), (o?.blocks || []).map(b => b.id).filter(id => !movedIds.has(id)), `${where} ${ch.title}: 장 안 블록 순서(옮긴 블록 뺌)가 옛 화면과 다르다`); }
     for (const [id, from, to] of moved) diffs.push({ path: `content/derived/checklist.json(${stage})#chapterOf.${id}`, before: from, after: to });
     const oldAligned = moved.length ? view.chapters.map(ch => ({ ...oldCh.find(o => o.title === ch.title), blocks: ch.blocks.map(b => oldBlock.get(b.id)?.[1]).filter(Boolean) })) : oldCh;
     for (const d of deepDiff(strip(plain(oldAligned)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });

@@ -3078,55 +3078,6 @@
     {
       "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[0]",
       "before": "실제 출격 ",
-      "after": "2부는 ",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[0].attrs.src",
-      "before": "assets/classes/sniper.webp",
-      "after": "assets/classes/charioteer.webp",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].attrs.aria-label",
-      "before": "스나이퍼 시험 조건, 병과 스킬, 마스터 보상",
-      "after": "전차병 시험 조건, 병과 스킬, 마스터 보상",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].attrs.data-reference-url",
-      "before": "/notes/classes/sniper.html",
-      "after": "/notes/classes/charioteer.html",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].children",
-      "before": [
-        "스나이퍼"
-      ],
-      "after": [
-        "전차병"
-      ],
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[1].children",
-      "before": [
-        "상급직"
-      ],
-      "after": [
-        "중급직"
-      ],
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[2]",
-      "before": "에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
-      "after": " 출격이라 ",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[3]",
       "after": {
         "tag": "span",
         "attrs": {},
@@ -3164,12 +3115,54 @@
           }
         ]
       },
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7) (전: [U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로)"
     },
     {
-      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[4]",
-      "after": " 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[2]",
+      "before": "에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
+      "after": {
+        "tag": "span",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "img",
+            "attrs": {
+              "alt": "",
+              "src": "assets/classes/charioteer.webp"
+            },
+            "children": []
+          },
+          {
+            "tag": "span",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "button",
+                "attrs": {
+                  "aria-label": "전차병 시험 조건, 병과 스킬, 마스터 보상",
+                  "data-reference-url": "/notes/classes/charioteer.html"
+                },
+                "children": [
+                  "전차병"
+                ]
+              },
+              {
+                "tag": "small",
+                "attrs": {},
+                "children": [
+                  "중급직"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7) (전: [U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[3]",
+      "after": " 출격이라 활 명중+15 없음, 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7) (전: [U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로)"
     },
     {
       "path": "content/data/playbook.json(cai-war-plan)#[3].actions[1].text",
@@ -3180,8 +3173,8 @@
     {
       "path": "content/data/playbook.json(cai-war-plan)#[3].actions[2].text",
       "before": "실제 출격 스나이퍼에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
-      "after": "2부는 전차병 출격이라 스나이퍼 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
-      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+      "after": "스나이퍼 사격의 달인 미습득 확인(장착 칸에 넣지 않음) · 2부는 전차병 출격이라 활 명중+15 없음, 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7) (전: [U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로)"
     },
     {
       "path": "content/derived/checklist.json(theodora-plan service-theodora-ch05)#portraits[4]",
@@ -4442,6 +4435,84 @@
         "name": "그자람"
       },
       "reason": "[U92] 사용자 결정 12-05: 주간 훈련 표는 모든 줄의 인물 얼굴을 보인다(training.json faces를 없애고 모든 줄의 짝·대기 인물을 묶음 얼굴 목록에 넣음). 옛 파일은 일부 종류 줄만 얼굴. 자리 번호 비교라 끼어든 얼굴 뒤는 한 칸씩 밀려 보인다"
+    },
+    {
+      "path": "content/data/roster-plan.json#[0].rows[14].aim",
+      "before": "최종 보우 나이트(3부 1구간 뒤 마스터 아치로 스카이 헌터 먼저) · 활 명중+10과 장착한 사격의 달인+15 · 난사 명중 확보",
+      "after": "최종 보우 나이트(3부 1구간 뒤 마스터 아치로 스카이 헌터 먼저) · 활 명중+10(사격의 달인 습득 시 장착해 +15) · 난사 명중 확보",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7)"
+    },
+    {
+      "path": "content/data/roster-plan.json#[3].rows[11].aim",
+      "before": "최종 보우 나이트(3부 1구간 뒤 마스터 아치로 스카이 헌터 먼저) · 활 명중+10과 장착한 사격의 달인+15 · 난사 명중 확보",
+      "after": "최종 보우 나이트(3부 1구간 뒤 마스터 아치로 스카이 헌터 먼저) · 활 명중+10(사격의 달인 습득 시 장착해 +15) · 난사 명중 확보",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#theodora.로레타.3.steps[1].reason",
+      "before": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다.",
+      "after": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다.",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로(Fable 검토 49 M4)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#theodora.로레타.3.steps[1].compact.reason",
+      "before": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다",
+      "after": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로(Fable 검토 49 M4)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.3.steps[1].reason",
+      "before": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다.",
+      "after": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다.",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로(Fable 검토 49 M4)"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.3.steps[1].compact.reason",
+      "before": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다",
+      "after": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로(Fable 검토 49 M4)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1]",
+      "before": {
+        "tag": "span",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "img",
+            "attrs": {
+              "alt": "",
+              "src": "assets/classes/sniper.webp"
+            },
+            "children": []
+          },
+          {
+            "tag": "span",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "button",
+                "attrs": {
+                  "aria-label": "스나이퍼 시험 조건, 병과 스킬, 마스터 보상",
+                  "data-reference-url": "/notes/classes/sniper.html"
+                },
+                "children": [
+                  "스나이퍼"
+                ]
+              },
+              {
+                "tag": "small",
+                "attrs": {},
+                "children": [
+                  "상급직"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "after": " 사격의 달인 미습득 확인(장착 칸에 넣지 않음) · 2부는 ",
+      "reason": "[U13] 사용자 결정 12-05 뒷일: 로레타는 2부에 사격의 달인을 익히지 않으므로 3부 장착 글을 조건부로, 2부 -marksman 줄은 미습득 확인 행동으로(Fable 검토 49 M4·L7)"
     }
   ],
   "snapshot": [
@@ -4522,8 +4593,8 @@
     {
       "path": "content/snapshot/cai-2.tasks.txt",
       "before": "실제 출격 스나이퍼상급직에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
-      "after": "2부는 전차병중급직 출격이라 스나이퍼상급직 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
-      "reason": "[U13] 사용자 결정 12-05"
+      "after": "스나이퍼상급직 사격의 달인 미습득 확인(장착 칸에 넣지 않음) · 2부는 전차병중급직 출격이라 활 명중+15 없음, 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05 · 뒷일: 미습득 확인 행동으로(Fable 검토 49 L7)"
     },
     {
       "path": "content/snapshot/cai-2.tasks.txt",
@@ -4562,8 +4633,8 @@
     {
       "path": "content/snapshot/task-labels.txt",
       "before": "loretta-war-cai--20261106-marksman | 실제 출격 스나이퍼에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
-      "after": "loretta-war-cai--20261106-marksman | 2부는 전차병 출격이라 스나이퍼 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
-      "reason": "[U13] 사용자 결정 12-05"
+      "after": "loretta-war-cai--20261106-marksman | 스나이퍼 사격의 달인 미습득 확인(장착 칸에 넣지 않음) · 2부는 전차병 출격이라 활 명중+15 없음, 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05 · 뒷일: 미습득 확인 행동으로(Fable 검토 49 L7)"
     },
     {
       "path": "content/snapshot/part3-3.tasks.txt",
@@ -4702,6 +4773,13 @@
       "before": "3부 1구간 완료 뒤 · 로레타 명중 보강 궁수",
       "after": "3부 2구간 융합 뒤 · 로레타 명중 보강 궁수",
       "reason": "[U40][U16] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다",
+      "after": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다",
+      "count": 2,
+      "reason": "[U13] 사용자 결정 12-05 뒷일"
     }
   ],
   "snapshotBase": "f7ce93e",

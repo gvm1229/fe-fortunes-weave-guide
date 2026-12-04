@@ -3338,7 +3338,7 @@
                 "이동",
                 "활 전투"
               ],
-              "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10과 장착한 사격의 달인+15로 난사 명중을 보강한다.",
+              "reason": "기마 이동과 탈것 친밀도 스킬을 더하고 활 명중+10(사격의 달인을 습득했으면 장착해 +15)으로 난사 명중을 보강한다.",
               "skip": "칼라 신전 3구간 서브 퀘스트 전에는 {class:bow-adept} 유지 · {class:forest-knight:other} 선행 시험·마스터 불필요",
               "masterPurpose": false,
               "masterRequired": false
@@ -3347,7 +3347,7 @@
         }
       },
       "plan": {
-        "aim": "최종 {class:bow-knight}(3부 1구간 뒤 {class:bow-adept}로 스카이 헌터 먼저) · 활 명중+10과 장착한 사격의 달인+15 · 난사 명중 확보",
+        "aim": "최종 {class:bow-knight}(3부 1구간 뒤 {class:bow-adept}로 스카이 헌터 먼저) · 활 명중+10(사격의 달인 습득 시 장착해 +15) · 난사 명중 확보",
         "recruitment": "명성 5 · 지원 3 · {item:철의 검} 3개",
         "preparation": "검·속도판 · 검 A 아지랑이, {skill:infantry:C} 모면 · {class:rogue:other} 마스터 그림자숨기는 실제 회피 운용에 필요할 때만",
         "joinPolicy": "도감 기본 병종을 출발점으로 표시. 실제 합류 자격이 더 높으면 그 아래 시험·마스터를 소급하지 않음.",

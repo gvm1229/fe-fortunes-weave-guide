@@ -217,7 +217,7 @@
               "id": "loretta-war-cai--20261106-marksman",
               "inheritLegacy": false,
               "cat": "육성",
-              "text": "2부는 {class:charioteer} 출격이라 {class:sniper} 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음"
+              "text": "{class:sniper} 사격의 달인 미습득 확인(장착 칸에 넣지 않음) · 2부는 {class:charioteer} 출격이라 활 명중+15 없음, 자격 합격만으로 습득된 것으로 세지 않음"
             },
             {
               "id": "loretta-war-cai--20261106-rash",
