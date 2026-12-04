@@ -106,6 +106,9 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   // [U40] 3부 인과 융합은 지원 반복(연회)을 모두 끝낸 뒤(구간 다시 하기로 파편이 돌아오지 않는다). [U41] 울턴드는 던전 반복 네 루트 모두(위 assert).
   const order=checklist.stages.find(s=>s.id==='part3-plan').chapters.flatMap(c=>c.blocks.map(b=>b.id));
   assert.ok(order.indexOf('p3-feast-loop-20261114')>=0&&order.indexOf('p3-feast-loop-20261114')<order.indexOf('p3-merge'),'3부 연회 반복이 융합보다 먼저');
+  // [U40] 로레타 명중 보강 궁수 묶음(융합·마스터 아치 응시)은 2구간 장의 융합 묶음·릴리안 보우 나이트 묶음 뒤(2026-12-05 사용자 결정).
+  assert.equal(chapterOf('part3-plan','loretta-p3-archer'),'2구간','[U40] 로레타 3부 궁수 묶음은 2구간');
+  assert.ok(order.indexOf('p3-merge')>=0&&order.indexOf('team-p3-lilian-bow-knight-20261107')>order.indexOf('p3-merge')&&order.indexOf('loretta-p3-archer')>order.indexOf('team-p3-lilian-bow-knight-20261107'),'[U40] 로레타 3부 궁수 묶음은 융합·릴리안 보우 나이트 묶음 뒤');
   // 주의 글·골드 블록도 본다(검토 6 M2: 묶음 글만 보면 놓친다).
   const flat=t=>Array.isArray(t)?t.map(flat).join(''):typeof t==='string'?t:t?flat(t.children):'';
   for(const st of checklist.stages)for(const c of st.chapters)for(const b of c.blocks){const t=flat(b.notes)+(Object.hasOwn(ov.groups,b.id)?ov.groups[b.id]:flat(b.heading));for(const w of [...banned,'추가 영입을 고른','선택 편성할 때만','이번 영입을 생략','만찬'])assert.ok(!t.includes(w),`${st.id} ${b.id} 글에 ${w}`);}

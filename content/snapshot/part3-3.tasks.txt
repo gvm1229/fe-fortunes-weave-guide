@@ -27,7 +27,7 @@
 요창 벤데타창술A
 진행·지참·상자 보상
 2부 6장 완료 보상.
-1구간0/21
+1구간0/16
 3부 1구간 · 골드
 지출 전 권장 최소 58,000G
 아래 이번 장 지출을 마치면 53,000G 유지
@@ -109,21 +109,6 @@
 행동
 원본+최대 네 복사본(미확인).
 번역은 화면 이름 우선입니다.
-3부 1구간 완료 뒤 · 로레타 명중 보강 궁수
-0/5
-육성
-카이판(전차병중급직 물리·궁술)을 기준판으로 고른다. 세오도라 검·속도판은 필요할 때만 카이판에 합친다.
-육성
-3부 1구간 완료로 최상급 해금 뒤 궁술A·최상급 증서·시험 합격률 100%를 확인하고 로레타는 먼저 마스터 아치최상급직에 응시한다. 마스터해 스카이 헌터를 배운 뒤 3구간에서 보우 나이트최상급직로 바꾼다.
-육성
-마스터 아치최상급직는 활 명중 +15, 보우 나이트최상급직는 활 명중 +10을 확인한다. 습득한 사격의 달인을 따로 장착하면 활 명중 +15가 더해진다. 병과를 바꾸면 병과 보정은 남지 않는다.
-육성
-절호조+와 개인 스킬 유지 · HP최대일 때 공격+3·회피+10, 개인 스킬은 HP절반 이상에서 회피+10 · 공격 전 회복 필요 여부 확인
-육성
-활 전투는 보우 나이트최상급직(3구간 전에는 마스터 아치최상급직)와 미니 보우 1Mini Bow↗~2칸으로 한다. 검 회피가 필요한 전투만 보유한 소드 마스터최상급직·섀도 시커최상급직로 바꾼다. 마스터 아치최상급직에서는 아지랑이·질풍의 검Whirlwind Blade↗을 쓸 수 없다. 보우 나이트최상급직에서 아지랑이·질풍의 검을 쓸 수 있는지는 미확인이다.
-로레타우술라그자람
-명중·회피 따라하기
-검 사용 병과에서 아지랑이로 처치→질풍의 검 장착 상태 확인 · 첫 반격에는 처치 뒤 회피+20 미적용 · 전차병중급직은 회피 불가
 3부 · 반입 검부터 보고 부족분만 확보
 0/3
 기존 물품 확인
@@ -145,7 +130,7 @@ World Map↗
 남쪽 통로는 도시 골목이 아니라 니시아데스 사막 던전. 항구+2 기본 7,000G·재고 1은 로컬 기록이며 화면의 판매 진행·할인값을 확인.
 남쪽 통로 던전 위치·상자 참고.
 1부와 3부 상자 내용은 다릅니다.
-2구간0/1202/10 · 2/15
+2구간0/1252/10 · 2/15
 2구간 동료 등록 전 · 무료 기준판부터 선택
 0/3
 영입 확정 전
@@ -281,6 +266,21 @@ World Map↗
 교체 후보
 아스완을 쓰면 5구간 합류 뒤 기마술 D를 확인하고 바로 보우 나이트에 응시한다. 마스터 아치 단계는 선택이다.
 릴리안피터르로레타
+3부 1구간 완료 뒤 · 로레타 명중 보강 궁수
+0/5
+육성
+카이판(전차병중급직 물리·궁술)을 기준판으로 고른다. 세오도라 검·속도판은 필요할 때만 카이판에 합친다.
+육성
+3부 1구간 완료로 최상급 해금 뒤 궁술A·최상급 증서·시험 합격률 100%를 확인하고 로레타는 먼저 마스터 아치최상급직에 응시한다. 마스터해 스카이 헌터를 배운 뒤 3구간에서 보우 나이트최상급직로 바꾼다.
+육성
+마스터 아치최상급직는 활 명중 +15, 보우 나이트최상급직는 활 명중 +10을 확인한다. 습득한 사격의 달인을 따로 장착하면 활 명중 +15가 더해진다. 병과를 바꾸면 병과 보정은 남지 않는다.
+육성
+절호조+와 개인 스킬 유지 · HP최대일 때 공격+3·회피+10, 개인 스킬은 HP절반 이상에서 회피+10 · 공격 전 회복 필요 여부 확인
+육성
+활 전투는 보우 나이트최상급직(3구간 전에는 마스터 아치최상급직)와 미니 보우 1Mini Bow↗~2칸으로 한다. 검 회피가 필요한 전투만 보유한 소드 마스터최상급직·섀도 시커최상급직로 바꾼다. 마스터 아치최상급직에서는 아지랑이·질풍의 검Whirlwind Blade↗을 쓸 수 없다. 보우 나이트최상급직에서 아지랑이·질풍의 검을 쓸 수 있는지는 미확인이다.
+로레타우술라그자람
+명중·회피 따라하기
+검 사용 병과에서 아지랑이로 처치→질풍의 검 장착 상태 확인 · 첫 반격에는 처치 뒤 회피+20 미적용 · 전차병중급직은 회피 불가
 3부 2구간 · 골드
 지출 전 권장 최소 53,000G
 아래 이번 장 지출을 마치면 5,000G 유지
@@ -1265,34 +1265,6 @@ World Map↗
 /assets/skills/brawl.webp | 
 /assets/shopping/zalmoxis-reward.png | 입수 방법 잘목시스
 /yuphas/icons/items/axe.webp | 
-/assets/portraits/post-timeskip/loretta.png | 로레타 초상화
-/assets/portraits/post-timeskip/ursula.png | 우술라 초상화
-/assets/portraits/c34.webp | 그자람 초상화
-/assets/portraits/post-timeskip/cai.png | 
-/assets/classes/charioteer.webp | 
-/assets/skills/bow.webp | 
-/assets/portraits/post-timeskip/theodora.png | 
-/assets/skills/bow.webp | 
-/assets/portraits/post-timeskip/loretta.png | 
-/assets/classes/bow-adept.webp | 
-/assets/abilities/sky-hunter.webp | 
-/assets/classes/bow-knight.webp | 
-/assets/classes/bow-adept.webp | 
-/assets/classes/bow-knight.webp | 
-/assets/classes/bow-knight.webp | 
-/assets/classes/bow-adept.webp | 
-/yuphas/icons/items/bow.webp | 
-/assets/classes/swordmaster.webp | 
-/assets/classes/shadow-seeker.webp | 
-/assets/classes/bow-adept.webp | 
-/yuphas/icons/items/sword.webp | 
-/assets/classes/bow-knight.webp | 
-/yuphas/icons/items/sword.webp | 
-/assets/portraits/post-timeskip/loretta.png | 
-/assets/portraits/post-timeskip/ursula.png | 
-/assets/portraits/c34.webp | 
-/yuphas/icons/items/sword.webp | 
-/assets/classes/charioteer.webp | 
 /yuphas/icons/items/sword.webp | 
 /yuphas/icons/items/sword.webp | 
 /yuphas/icons/items/sword.webp | 
@@ -1477,6 +1449,34 @@ World Map↗
 /assets/portraits/post-timeskip/lilian.png | 
 /assets/portraits/post-timeskip/peter.png | 
 /assets/portraits/post-timeskip/loretta.png | 
+/assets/portraits/post-timeskip/loretta.png | 로레타 초상화
+/assets/portraits/post-timeskip/ursula.png | 우술라 초상화
+/assets/portraits/c34.webp | 그자람 초상화
+/assets/portraits/post-timeskip/cai.png | 
+/assets/classes/charioteer.webp | 
+/assets/skills/bow.webp | 
+/assets/portraits/post-timeskip/theodora.png | 
+/assets/skills/bow.webp | 
+/assets/portraits/post-timeskip/loretta.png | 
+/assets/classes/bow-adept.webp | 
+/assets/abilities/sky-hunter.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/classes/bow-adept.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/classes/bow-knight.webp | 
+/assets/classes/bow-adept.webp | 
+/yuphas/icons/items/bow.webp | 
+/assets/classes/swordmaster.webp | 
+/assets/classes/shadow-seeker.webp | 
+/assets/classes/bow-adept.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/bow-knight.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/portraits/post-timeskip/loretta.png | 
+/assets/portraits/post-timeskip/ursula.png | 
+/assets/portraits/c34.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/charioteer.webp | 
 /yuphas/icons/items/sword.webp | 
 /yuphas/icons/items/building_materials.png | 
 /assets/portraits/post-timeskip/tialla.png | 
@@ -1984,22 +1984,6 @@ World Map↗
  [세오도라 인물 보기]
 루트별 지원 대화
  [입수 방법 잘목시스 원본 크기 보기]
- [로레타 인물 보기]
- [우술라 인물 보기]
- [그자람 인물 보기]
-전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
-마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
-보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
-마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
-보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
-보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
-마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
-소드 마스터 [소드 마스터 시험 조건, 병과 스킬, 마스터 보상]
-섀도 시커 [섀도 시커 시험 조건, 병과 스킬, 마스터 보상]
-마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
-보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
-명중·회피 따라하기
-전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
  [칼리아네이라 항구 무기점 원본 크기 보기]
  [남쪽 통로 던전 위치·상자 참고.1부와3부 상자 내용은 다릅니다. 원본 크기 보기]
  [2구간 · 카이의 선택 장면 · 위치 화면 원본 크기 보기]
@@ -2050,6 +2034,22 @@ World Map↗
 마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
 보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
 포레스트 나이트 [포레스트 나이트 시험 조건, 병과 스킬, 마스터 보상]
+ [로레타 인물 보기]
+ [우술라 인물 보기]
+ [그자람 인물 보기]
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
+소드 마스터 [소드 마스터 시험 조건, 병과 스킬, 마스터 보상]
+섀도 시커 [섀도 시커 시험 조건, 병과 스킬, 마스터 보상]
+마스터 아치 [마스터 아치 시험 조건, 병과 스킬, 마스터 보상]
+보우 나이트 [보우 나이트 시험 조건, 병과 스킬, 마스터 보상]
+명중·회피 따라하기
+전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]
 무희 [무희 시험 조건, 병과 스킬, 마스터 보상]
 시험·레벨 기준
  [카이 인물 보기]
@@ -2232,8 +2232,6 @@ https://yuphastemple.com/?item=building-materials | Building Materials↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/?item=zalmoxis | Zalmoxis↗
 https://yuphastemple.com/?item=zerberus | Zerberus↗
-https://yuphastemple.com/?item=mini-bow | Mini Bow↗
-https://yuphastemple.com/?item=whirlwind-blade | Whirlwind Blade↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
 https://yuphastemple.com/map/part-3/ | World Map↗
@@ -2241,6 +2239,8 @@ https://yuphastemple.com/?item=thunderstone | Thunderstone↗
 https://yuphastemple.com/?item=warriors-soulstone | Warrior's Soulstone↗
 https://yuphastemple.com/?item=physic | Physic↗
 https://yuphastemple.com/?item=physic | Physic↗
+https://yuphastemple.com/?item=mini-bow | Mini Bow↗
+https://yuphastemple.com/?item=whirlwind-blade | Whirlwind Blade↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/?item=building-materials | Building Materials↗
 https://yuphastemple.com/map/part-3/ | World Map↗

@@ -672,68 +672,6 @@
         },
         {
           "kind": "group",
-          "id": "loretta-p3-archer",
-          "title": "3부 1구간 완료 뒤 · {c:loretta} 명중 보강 궁수",
-          "people": [
-            {
-              "c": "loretta"
-            },
-            {
-              "c": "ursula"
-            },
-            {
-              "c": "guzran"
-            }
-          ],
-          "actions": [
-            {
-              "id": "loretta-p3-archer--20261106-merge",
-              "inheritLegacy": false,
-              "cat": "육성",
-              "text": "{c:cai}판({class:charioteer} 물리·{skill:bow})을 기준판으로 고른다. {c:theodora} 검·속도판은 필요할 때만 {c:cai}판에 합친다."
-            },
-            {
-              "id": "loretta-p3-archer--20261106-exam",
-              "inheritLegacy": false,
-              "cat": "육성",
-              "text": "3부 1구간 완료로 최상급 해금 뒤 {skill:bow:A}·최상급 증서·시험 합격률 100%를 확인하고 {c:loretta}는 먼저 {class:bow-adept}에 응시한다. 마스터해 스카이 헌터를 배운 뒤 3구간에서 {class:bow-knight}로 바꾼다."
-            },
-            {
-              "id": "loretta-p3-archer--20261106-hit",
-              "inheritLegacy": false,
-              "cat": "육성",
-              "text": "{class:bow-adept}는 활 명중 +15, {class:bow-knight}는 활 명중 +10을 확인한다. 습득한 사격의 달인을 따로 장착하면 활 명중 +15가 더해진다. 병과를 바꾸면 병과 보정은 남지 않는다."
-            },
-            {
-              "id": "loretta-p3-archer--20261106-hp",
-              "inheritLegacy": false,
-              "cat": "육성",
-              "text": "절호조+와 개인 스킬 유지 · HP최대일 때 공격+3·회피+10, 개인 스킬은 HP절반 이상에서 회피+10 · 공격 전 회복 필요 여부 확인"
-            },
-            {
-              "id": "loretta-p3-archer--20261106-evade",
-              "inheritLegacy": false,
-              "cat": "육성",
-              "text": "활 전투는 {class:bow-knight}(3구간 전에는 {class:bow-adept})와 {item:미니 보우|+ 1}~2칸으로 한다. 검 회피가 필요한 전투만 보유한 {class:swordmaster}·{class:shadow-seeker}로 바꾼다. {class:bow-adept}에서는 아지랑이·{item:질풍의 검}을 쓸 수 없다. {class:bow-knight}에서 아지랑이·{item:질풍의 검}을 쓸 수 있는지는 미확인이다."
-            }
-          ],
-          "notes": [
-            {
-              "type": "doc",
-              "url": "notes/loretta-archer-build.html",
-              "label": "명중·회피 따라하기"
-            },
-            {
-              "type": "caution",
-              "items": [
-                "검 사용 병과에서 아지랑이로 처치→{item:질풍의 검} 장착 상태 확인 · 첫 반격에는 처치 뒤 회피+20 미적용 · {class:charioteer}은 회피 불가"
-              ],
-              "category": "회피 순서"
-            }
-          ]
-        },
-        {
-          "kind": "group",
           "id": "buy-part3-swords",
           "title": "3부 · 반입 검부터 보고 부족분만 확보",
           "map": {
@@ -1536,6 +1474,68 @@
             }
           ],
           "notes": []
+        },
+        {
+          "kind": "group",
+          "id": "loretta-p3-archer",
+          "title": "3부 1구간 완료 뒤 · {c:loretta} 명중 보강 궁수",
+          "people": [
+            {
+              "c": "loretta"
+            },
+            {
+              "c": "ursula"
+            },
+            {
+              "c": "guzran"
+            }
+          ],
+          "actions": [
+            {
+              "id": "loretta-p3-archer--20261106-merge",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "{c:cai}판({class:charioteer} 물리·{skill:bow})을 기준판으로 고른다. {c:theodora} 검·속도판은 필요할 때만 {c:cai}판에 합친다."
+            },
+            {
+              "id": "loretta-p3-archer--20261106-exam",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "3부 1구간 완료로 최상급 해금 뒤 {skill:bow:A}·최상급 증서·시험 합격률 100%를 확인하고 {c:loretta}는 먼저 {class:bow-adept}에 응시한다. 마스터해 스카이 헌터를 배운 뒤 3구간에서 {class:bow-knight}로 바꾼다."
+            },
+            {
+              "id": "loretta-p3-archer--20261106-hit",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "{class:bow-adept}는 활 명중 +15, {class:bow-knight}는 활 명중 +10을 확인한다. 습득한 사격의 달인을 따로 장착하면 활 명중 +15가 더해진다. 병과를 바꾸면 병과 보정은 남지 않는다."
+            },
+            {
+              "id": "loretta-p3-archer--20261106-hp",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "절호조+와 개인 스킬 유지 · HP최대일 때 공격+3·회피+10, 개인 스킬은 HP절반 이상에서 회피+10 · 공격 전 회복 필요 여부 확인"
+            },
+            {
+              "id": "loretta-p3-archer--20261106-evade",
+              "inheritLegacy": false,
+              "cat": "육성",
+              "text": "활 전투는 {class:bow-knight}(3구간 전에는 {class:bow-adept})와 {item:미니 보우|+ 1}~2칸으로 한다. 검 회피가 필요한 전투만 보유한 {class:swordmaster}·{class:shadow-seeker}로 바꾼다. {class:bow-adept}에서는 아지랑이·{item:질풍의 검}을 쓸 수 없다. {class:bow-knight}에서 아지랑이·{item:질풍의 검}을 쓸 수 있는지는 미확인이다."
+            }
+          ],
+          "notes": [
+            {
+              "type": "doc",
+              "url": "notes/loretta-archer-build.html",
+              "label": "명중·회피 따라하기"
+            },
+            {
+              "type": "caution",
+              "items": [
+                "검 사용 병과에서 아지랑이로 처치→{item:질풍의 검} 장착 상태 확인 · 첫 반격에는 처치 뒤 회피+20 미적용 · {class:charioteer}은 회피 불가"
+              ],
+              "category": "회피 순서"
+            }
+          ]
         },
         {
           "kind": "block",

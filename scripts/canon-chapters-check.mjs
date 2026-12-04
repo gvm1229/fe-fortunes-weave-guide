@@ -147,11 +147,19 @@ export function checkChapters(canon, diffs = []) {
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon), plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));
+    // 화면 장 = 장 파일 장(블록마다, 2026-12-05): 묶음 제목의 'N구간'·'N장'이 아니라 장 파일 위치가 장을 정한다(장 사이로 옮긴 묶음이 제목 때문에 옛 장에 남지 않게)
+    const fileSeq = file.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id || ''}`)), viewSeq = view.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id.startsWith(`${stage}-source-`) ? '' : b.id}`));
+    assert.deepEqual(viewSeq, fileSeq, `${where}: 화면 장·블록 순서가 장 파일과 다르다(장은 장 파일 위치가 정한다)`);
     // 표시 대체 줄: 새 트리 글 = 대체 글(맨글)
     const plainText0 = new Map(made.flatMap(g => g.actions.filter(a => a.plain).map(a => [a.id, a.text])));
     for (const ch of view.chapters) for (const blk of ch.blocks) for (const [id, nodes] of Object.entries(blk.actions)) if (plainText0.has(id)) assert.equal(treeText(nodes).replace(/\s+/g, ' ').trim(), plainText0.get(id).replace(/\s+/g, ' ').trim(), `${where} ${id}: 표시 대체 줄의 새 트리 글이 대체 글과 다르다`);
     const strip = chs => comparable(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, actions: Object.fromEntries(Object.entries(b.actions).filter(([id]) => !plainIds.has(id))) })) }));
-    for (const d of deepDiff(strip(plain(oldCh)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });
+    // 장 사이로 옮긴 블록(사용자 결정 12-05 로레타 3부 묶음): 블록마다 #chapterOf 한 항목(옛 장 → 새 장)으로 적고, 트리 비교는 새 장 배치에 맞춘 옛 블록과 한다(자리 밀림으로 뒤 블록 모든 칸이 다르게 보이지 않게)
+    const oldBlock = new Map(oldCh.flatMap(ch => ch.blocks.map(b => [b.id, [ch.title, b]])));
+    const moved = view.chapters.flatMap(ch => ch.blocks.filter(b => oldBlock.has(b.id) && oldBlock.get(b.id)[0] !== ch.title).map(b => [b.id, oldBlock.get(b.id)[0], ch.title]));
+    for (const [id, from, to] of moved) diffs.push({ path: `content/derived/checklist.json(${stage})#chapterOf.${id}`, before: from, after: to });
+    const oldAligned = moved.length ? view.chapters.map(ch => ({ ...oldCh.find(o => o.title === ch.title), blocks: ch.blocks.map(b => oldBlock.get(b.id)?.[1]).filter(Boolean) })) : oldCh;
+    for (const d of deepDiff(strip(plain(oldAligned)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });
     // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음). 지도 대상은 주의 글 안 지도 단추(data-map-link)만 쓰므로(components/tasks.tsx, yuphas-links-check와 같음)
     // 옛·새 어느 쪽이든 지도 단추가 있는 블록만 비교한다(지도 단추 없는 묶음의 표시 대체 줄 글은 화면에 닿지 않음, 스테이지 3 war-di-new).
     const yl = read('content/data/yuphas-links.json'), places = Object.entries(yl.places).map(([ko, [en, slug, routes]]) => ({ ko, en, slug, routes })), items = Object.entries(yl.items).map(([ko, r]) => ({ ko, en: r[0], slug: r[1] }));

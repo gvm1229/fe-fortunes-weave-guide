@@ -78,9 +78,10 @@ export function playbookGroups(canon: Canon, stage: string): LegacyGroup[] {
 export function stageSource(canon: Canon, stage: string, root: string = process.cwd()) {
   const f = chapterFile(canon, stage), ctx = htmlCtx(canon, stage, root);
   const blocks = f.chapters.flatMap((ch) => (ch.blocks as unknown as (ChapterGroup | ChapterBlock)[]).map((b) => {
-    if (b.kind === 'block') return { id: b.id, title: b.title, html: blockHtml(b, ctx) };
+    // chapter: 장 파일의 장(deriveChecklist가 제목 대신 이것으로 장을 정함)
+    if (b.kind === 'block') return { id: b.id, title: b.title, chapter: ch.title, html: blockHtml(b, ctx) };
     const { title, lines } = groupLines(b, canon, stageRoute(stage)), heading = title ?? b.title;
-    return { id: b.id, title: titleOf(canon, heading, b.id), html: groupHtml({ ...b, title: heading }, lines, ctx) };
+    return { id: b.id, title: titleOf(canon, heading, b.id), chapter: ch.title, html: groupHtml({ ...b, title: heading }, lines, ctx) };
   }));
   return { stage: { id: stage, label: f.label, blocks }, groups: playbookGroups(canon, stage) };
 }
