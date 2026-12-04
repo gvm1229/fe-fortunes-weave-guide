@@ -146,7 +146,7 @@ ID 지키기(가장 중요):
 - 화면 디자인은 바꾸지 않는다.
 
 마지막에 지울 것(읽는 코드가 0이 된 뒤에만):
-- 자료: `display-overrides.json`, `display-parity.json`, `content/derived/*`, 옛 `content/data/` 파일(phase-goals, training-priorities, unit-readiness, roster-selection, roster-plan, starter-handoffs, weekly-training, chapter-gold, playbook, class-details, people-display, recruit-only-cards, action-migration), `cai-charioteer.json`, `character-copy.json`, `check-ids.json`
+- 자료: `display-overrides.json`, `display-parity.json`, `content/derived/*`, 옛 `content/data/` 파일(phase-goals, training-priorities, unit-readiness, roster-selection, roster-plan, starter-handoffs, weekly-training, chapter-gold, playbook, class-details, people-display, recruit-only-cards, action-migration, army-actions — 5단계 스테이지 1에서 상급 증서 순서를 루트판 roster.armyExamQueue로 옮겨 이전 스크립트만 대조로 읽음, chapter-progression — 2부 점검 글은 장 파일), `cai-charioteer.json`, `character-copy.json`, `check-ids.json`
 - 스크립트: `derive-checklist.mjs`, `checklist-source.mjs`, 대조용 verify 스크립트들
 - 코드: `GameText`의 이름 추측과 `nameStops`
 - `react-content.json`은 질문 1에서 정한다.
@@ -540,15 +540,28 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 첫 스테이지에서 할 것: 묶음 밖 블록 종류(`gold`·`progression`·`carry`, 2부 공통 골드 표 글은 `gold.json` 글과 달라 따로 정해야 함), 군행동 틀, 이전 스크립트 쓰기 열기, 망가뜨리기 시험 기록.
 - 관문 해시: 장 파일(`content/canon/chapters/`)과 `scripts/canon-chapters-check.mjs`는 `release.mjs` HASHED(`content`·`scripts`) 안이다. 이전 스크립트는 `scripts/archive`라 IGNORED(해시 밖)다.
 
-## 5단계 스테이지 1(leda-war) 결과 (2026-12-04, 커밋 전)
+## 5단계 스테이지 1(leda-war) 결과 (2026-12-04, 13ee23a + Fable 검토 44 반영 커밋 전)
 
 - 옮긴 것: `content/canon/chapters/leda-war-plan.json`(이전 스크립트가 씀, 장 7개). 묶음 18·할 일 43줄(틀 줄 10·손 글 33, 그중 표시 대체 `plain` 7)·묶음 밖 블록 6·`tree` 블록 0. `CHAPTER_STAGES`·`CHAPTER_FILES` = `['leda-war-plan']`.
 - 틀: `army`(`lib/canon/templates/tasks.ts`) 6묶음에 붙음(1~4장 줄 있음, 5·6장은 줄 없음). 이름표 `growth`(1·4장)·`action`·`exams`, 인자 `chapter`·`queue`(상급 증서 순서, 옛 `army-actions.json` `examQueue`에서 옮김). 틀 줄 글은 옛 줄과 글자까지 같을 때만 적었다. 객원·영입 전투 줄과 묶음 제목은 손 글.
-- 묶음 밖 블록 종류(`schema.ts` `OuterNote`, 감싸는 section·h3·id는 블록 title·id): `gold`(2부: 장·금액은 `gold.json` war 계산, 줄 작은 글·표 아래 글은 `gold.json` 글과 달라 손 글로 둠 — 화면 글 0줄 바뀜), `progression`(정본 자리가 없어 손 줄), `carry`(이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 `roster.handoff` `extraSlots`·`dungeonAndPart2`). 골드 규칙 문장은 `para`. 빈 자리표시 `war-plan`은 notes 빈 블록 + id(span id), 끝 빈 블록은 그대로.
-- 화면에 보일 바뀜: 스냅숏 바뀐 줄 **0**(`migration-allow.json` snapshot 빈 채). 트리 대조·지도 대상·표시 대체·action-links 모두 옛 것과 같다.
-- `regen` +33(모두 playbook 글, 화면이 읽지 않거나 aria-label·'다음 할 일'만): 32줄은 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음), 1줄(`halvin-leda-stop-20261107`)은 옛 playbook 글이 화면 글과 실제로 달랐다(트리 글이 이김).
+- 묶음 밖 블록 종류(`schema.ts` `OuterNote`, 감싸는 section·h3·id는 블록 title·id): `gold`(2부: 장·금액은 `gold.json` war 계산, 줄 작은 글·표 아래 글은 `gold.json` war 글과 달라 화면 글 그대로 둠 — 검토 44 뒤 `gold.json` `warScreen`), `progression`(정본 자리가 없어 손 줄), `carry`(이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 `roster.handoff` `extraSlots`·`dungeonAndPart2`). 골드 규칙 문장은 `para`. 빈 자리표시 `war-plan`은 notes 빈 블록 + id(span id), 끝 빈 블록은 그대로.
+- 화면에 보일 바뀜(13ee23a): 스냅숏 바뀐 줄 0. 트리 대조·지도 대상·표시 대체·action-links 모두 옛 것과 같다.
+- `regen`(13ee23a +33): 32줄은 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 이 글은 체크 칸 aria-label과 '다음 할 일' 글이라 띄어쓰기가 바뀐다(검토 44 뒤 스냅숏 `task-labels.txt`로 보임).
 - 망가뜨리기 시험(Fable 계획 검토 2 iii, 장 파일을 바꿔 `canon-check` 한 번씩, 끝나고 되돌림 확인): id 하나 바꾸기 → 실패(ID 순서·부모 비교), 줄 하나 빼기 → 실패(최소 수 할 일 1,965), 맨이름 하나 넣기 → 실패(맨이름 `무우`). 최소 수(검토 2 ii)와 직접 읽기 금지(검토 10)는 공통 기반에 이미 있었다.
 - 기반에서 고친 것: 할 일 없는 묶음 허용(2부 5·6장 군행동), playbook `people`을 묶음 얼굴 줄에서 만듦, 재생성 비교에 `people` 더함, playbook 글은 줄 나눔(`\n`)을 뺀 글, 표시 대체 글은 맨글로, 주의 블록 `category`는 줄마다 다르면 배열, 참조 글 검사에서 그림 `alt`·문서 `aria`·틀 `args` 칸을 뺌(속성 글).
 - 이전 스크립트: 쓰기를 열었다(모든 블록이 같을 때만). 묶음 메모 분류·인계 메모 자리를 옛 playbook에 맞추고, 틀 맞추기는 글자까지 같을 때만.
 - 계획과 다른 점(P07): playbook 묶음 `people`은 빈 배열이 아니다(336묶음, rules-check [U90]이 읽음). `route`도 verify-redesign [U81]이 1부 `recruit-all-*` 묶음에서 읽으므로 1부 스테이지에서 옮겨야 한다. 계획의 `carry`는 `roster.handoff`만으로 만들 수 없다(이야기 주력 순서가 맞는 칸이 없음, 디트리히 `summaries.1`은 울턴드가 더 있음).
 - 다음 스테이지로 미룬 것: 1부 골드(`route`+`chapter`), 1부 틀, 카이 1부 시작 요약의 두 칸 빈칸(`[세테스]  [알렉산드라]`), 카이 2부 `exams` 줄(표시 대체라 손 글로 둠).
+- Fable 검토 44 반영(중간 5·낮음 8):
+  - M1 하르빈 줄: 화면 트리 글 "…최상급 시험·300파편 융합 중단 · …"이 낡은 글이었다. playbook 글은 c67a3ca(11-26, 검토 20)에서 고쳐졌으므로 장 파일 글을 "…최상급 시험 중단 · 실제 궁수 결원 때만 재개 · 융합하지 않음(최종 25명 밖)"([U60])로 고쳤다. **스냅숏 바뀐 줄 1개**(leda-2.tasks.txt, 허용 목록 이유 [U60]). 다른 '실제로 다름' 5줄은 다른 스테이지다(`git log -S`): 세오도라 1부 `ready-theodora-{loretta,sirocco,dante,ninae}--readiness-start`는 트리 글 "투사·검술C 확인…"이 da50383(11-27)로 playbook(8831283, 11-15)보다 새것, 레다 1부 `team-leda-halvin-material--2`는 트리 글(영어 이름 뺌, b4e6a86 11-15)이 playbook(fdd622c 11-13)보다 새것. 그 스테이지에서 새 쪽을 쓴다.
+  - M2 스냅숏에 체크 칸 글(aria-label = '다음 할 일' 원문)을 더함: `content/snapshot/task-labels.txt`(render-text). 기준 사본은 810f88a 코드를 따로 빌드해 같은 규칙으로 뽑아 `content/canon/snapshot-added/`에 두고 `snapshotAdded`에 이유를 적었다. 레다 2부 체크 칸 글 **17줄이 띄어쓰기만 바뀜**(허용 목록 `snapshot`, regen의 같은 줄).
+  - M3 맨이름 구멍: `{n:}`은 숫자가 있어야 하고 숫자 없는 강조는 새 `{em:}`(장 파일 `{n:명성}`·`{n:지원 대화}` → `{em:}`). `{n:}`·`{em:}` 글·링크 글·재료 단추 뒤 글도 맨이름 검사, `{god:}`은 신 그림 목록에 있어야 함. canon-check 자체 시험에 더함.
+  - M4 canon-builds-check(인계 메모)·canon-training-check(훈련 표)는 옮긴 스테이지에서 장 정본 쪽(chapterView·playbookGroups)을 본다(최소 수 그대로). 옮긴 스테이지 글을 고치면 옛 사본과 다른 줄을 `regen`에 이유와 적는다(HANDOFF에도 적음). 레다 warFinish를 바꾸면 이제 regen 항목만 요구한다(확인함).
+  - M5 공통 블록 한 벌: 2부 골드 규칙 문장·골드 표 줄 글·표 아래 글은 `gold.json` `warScreen`(블록 `gold-rule`·`gold`는 칸 없음), 점검 표는 같은 글의 장을 `heads`로 묶어 한 번만 적음. 시작 요약 글은 세오도라 2부만 달라 레다·디트리히·카이 2부 파일끼리 같아야 한다는 검사를 더함(시작 요약 이야기 주력 인물은 디트리히가 `handoffCore`와 달라 파일에 둠).
+  - L6 zod: 틀 줄은 이름표만(cat·text·plain 금지), 손 글은 cat·text 둘 다, `gen`은 틀 등록부 이름만, 훈련 묶음에 `people` 금지(자체 시험 5개).
+  - L7 트리 대조에서 빼는 것 4가지를 검사 머리에 적고, 표시 대체 줄은 새 트리 글 = 대체 글을 따로 본다.
+  - L8 직접 읽기 검사: 따옴표·백틱 안 어디든, path.join('derived', 'checklist…')도 잡는다(canonRead·canonText 호출 글만 뺌, 자체 시험). `scripts/yuphas/reference-docs.mjs`는 canonText로 읽는다.
+  - L9 [U91]: 틀마다 `branches`(군행동 1~6장) × 루트판 4개를 모두 돈다. 이유가 [U91]인 허용 항목은 전·후가 둘 다 있어야 한다.
+  - L10 상급 증서 순서는 루트판 `roster.armyExamQueue`(네 루트, 옛 `army-actions.json` examQueue와 같음을 이전 스크립트가 봄). 군행동 묶음 인자는 `chapter`만. `army-actions.json`은 7단계 지울 목록에 더함.
+  - L11 문서 단추 `label`도 참조 글 검사(지도 `map`만 뺌). L12 `chapterView`는 정본 한 벌·스테이지마다 한 번만 만든다(perCanon). L13 HANDOFF §6 첫 항목 갱신.
+  - 이전 스크립트도 새 모양(`gold-rule`·`gold`·`heads`·`{em:}`·루트판 순서)에 맞췄다. 장 파일은 손으로 고쳤으므로 다시 돌리지 않는다(`--dry-run`은 18+6 블록 같음).

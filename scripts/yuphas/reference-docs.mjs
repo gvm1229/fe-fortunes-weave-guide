@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { REPO, R } from './lib.mjs';
+import { canonText } from '../lib/canon-read.mjs';
 
 const OUT = `${REPO}/docs/reference`;
 fs.mkdirSync(OUT, { recursive: true });
@@ -52,9 +53,10 @@ const head = (title, note) => `# ${title}\n\n${note}\n`;
   write('image-sources.md', text); }
 
 // 4. 확인 꼬리말(화면에는 "미확인" 한 낱말)
-{ const files = ['content/derived/checklist.json', 'content/display-overrides.json', 'content/data/playbook.json'], seen = new Set(), rows = [];
+// 옛 할 일 세 파일은 canonText로 읽는다(옮긴 스테이지는 장 정본에서 만든 것, Fable 검토 44 L8)
+{ const texts = [['content/derived/checklist.json', canonText('content/derived/checklist.json')], ['content/display-overrides.json', canonText('content/display-overrides.json')], ['content/data/playbook.json', canonText('content/data/playbook.json')]], seen = new Set(), rows = [];
   const re = /[^"。.]*(?:한 곳에서만 확인|출처 한 곳|단일 출처|Anna's Notebook 초안, 미검증|확인되지 않았다)[^"。.]*[.。]?/g;
-  for (const f of files) for (const m of fs.readFileSync(`${REPO}/${f}`, 'utf8').matchAll(re)) { const s = m[0].trim(); if (!seen.has(s)) { seen.add(s); rows.push([f, s]); } }
+  for (const [f, body] of texts) for (const m of body.matchAll(re)) { const s = m[0].trim(); if (!seen.has(s)) { seen.add(s); rows.push([f, s]); } }
   let text = head('확인되지 않은 내용(원문 꼬리말)', '할 일 글의 확인 꼬리말("원래 공략 한 곳에서만 확인됐다", "(단일 출처)", "Anna\'s Notebook 초안, 미검증", "확인되지 않았다")은 화면에서 한 낱말 "미확인"으로 줄였다(2026-11-27, lib/display.ts `verificationTail`). 자료의 원문은 그대로이며 아래가 그 문장 전부다.');
   text += '\n| 파일 | 원문 |\n|---|---|\n' + rows.map((r) => `| ${r[0]} | ${r[1].replace(/\|/g, '/')} |`).join('\n');
   write('unverified.md', text); }

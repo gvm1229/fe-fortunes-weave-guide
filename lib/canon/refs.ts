@@ -4,7 +4,7 @@
 //   계산 참조: {build:dietrich/esmeralda:1.final} · {exam:class-id} — 루트판(2단계)에서 푼다. build 칸: first·final(그 부 경로의 첫·마지막 병종)·next(다음 병종). exam: 시험 기능(필수 · 선택).
 //   글자 { } 자체는 {{ }}로 적는다.
 //   5단계(할 일, 2026-12-04): 옛 할 일 HTML 표식을 같은 꼴로 다시 만들기 위한 것.
-//     값 {date:4/6} 날짜 · {n:글} 그 밖의 숫자 표식(글 그대로) · {god:칼라:1} 신 봉사 수 · {a:주소|글} 바깥 링크 · {mat:slug:물품 id|뒤 글} 영입 재료 단추
+//     값 {date:4/6} 날짜 · {n:글} 그 밖의 숫자 표식(글 그대로, 숫자가 있어야 함) · {em:글} 숫자 없는 같은 꼴 강조 · {god:칼라:1} 신 봉사 수 · {a:주소|글} 바깥 링크 · {mat:slug:물품 id|뒤 글} 영입 재료 단추
 //     꼴 표식(이름 뒤 |): 인물 |link·|link0(얼굴 없는 링크)·|chip·|chip0·|read·|read0 · 병종 |plain · 기능 |short·|plain · 물품 |plain·|+뒤 글(굵은 글 안 뒤 글) · 신 |bare
 //     줄바꿈 글자(\n)는 옛 줄 나눔(br)이다.
 // 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
@@ -18,6 +18,7 @@ export type RefToken =
   | { t: 'item'; id: string; count?: number; form?: string }
   | { t: 'date'; text: string }
   | { t: 'num'; text: string }
+  | { t: 'em'; text: string }
   | { t: 'god'; name: string; n?: string; form?: string }
   | { t: 'link'; url: string; label: string }
   | { t: 'mat'; slug: string; item: string; suffix: string }
@@ -36,7 +37,9 @@ function one(full: string, where: string): RefToken {
   const need = (ok: boolean) => { if (!ok) throw new Error(`참조 모양이 틀렸다: {${full}} (${where})`); };
   const head = full.slice(0, full.indexOf(':') + 1);
   // 글 그대로인 값(콜론·막대가 글 안에 올 수 있다)
-  if (head === 'n:') { need(full.length > 2); return { t: 'num', text: full.slice(2) }; }
+  // {n:}은 숫자가 든 값만, 숫자 없는 강조(옛 number-token 꼴의 "명성" 등)는 {em:}(Fable 검토 44 L3)
+  if (head === 'n:') { need(/\d/.test(full.slice(2))); return { t: 'num', text: full.slice(2) }; }
+  if (head === 'em:') { need(full.length > 3 && !/\d/.test(full.slice(3))); return { t: 'em', text: full.slice(3) }; }
   if (head === 'a:') { const bar = full.indexOf('|'); need(bar > 2 && bar < full.length - 1); return { t: 'link', url: full.slice(2, bar), label: full.slice(bar + 1) }; }
   if (head === 'mat:') { const bar = full.indexOf('|'), [slug, item] = (bar < 0 ? full.slice(4) : full.slice(4, bar)).split(':'); need(!!slug && !!item); return { t: 'mat', slug, item, suffix: bar < 0 ? '' : full.slice(bar + 1) }; }
   const bar = full.indexOf('|'), body = bar < 0 ? full : full.slice(0, bar), form = bar < 0 ? undefined : full.slice(bar + 1);
@@ -121,7 +124,7 @@ export function plainText(tokens: RefToken[], canon: Canon): string {
       case 'class': return name(find(canon.classes.classes, k.id));
       case 'skill': return find(canon.skills.skills, k.id).ko + (k.rank ? ` ${k.rank}` : '');
       case 'item': return name(find(canon.items.items, k.id)) + (k.count !== undefined ? ` ×${k.count}` : '') + (k.form?.startsWith('+') ? k.form.slice(1) : '');
-      case 'date': case 'num': return k.text;
+      case 'date': case 'num': case 'em': return k.text;
       case 'god': return k.n !== undefined ? `${k.name} ${k.n}` : k.name;
       case 'link': return k.label;
       case 'mat': return name(find(canon.items.items, k.item)) + k.suffix;

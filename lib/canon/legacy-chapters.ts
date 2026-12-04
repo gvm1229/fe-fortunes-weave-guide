@@ -56,7 +56,7 @@ function notesOf(g: ChapterGroup, canon: Canon, stage: string): { category: stri
 /** 옛 playbook 묶음 모양(화면 groupsFor·검사가 읽는 칸만, Fable 계획 검토 13). 표시 대체 줄은 plain 표시와 대체 글. */
 export function playbookGroups(canon: Canon, stage: string): LegacyGroup[] {
   return groupsOf(chapterFile(canon, stage)).map((g) => {
-    const { title, lines } = groupLines(g, canon), heading = title ?? g.title;
+    const { title, lines } = groupLines(g, canon, stageRoute(stage)), heading = title ?? g.title;
     return {
       // people: 묶음 얼굴 줄 인물의 한국어 이름(rules-check [U90]·verify-redesign이 읽음)
       id: g.id, stage, title: g.displayTitle ?? plainOf(canon, heading, g.id), people: (g.people || []).map((p) => canon.characters.characters.find((c) => c.id === p.c)?.ko ?? p.c),
@@ -72,7 +72,7 @@ export function stageSource(canon: Canon, stage: string, root: string = process.
   const f = chapterFile(canon, stage), ctx = htmlCtx(canon, stage, root);
   const blocks = f.chapters.flatMap((ch) => (ch.blocks as unknown as (ChapterGroup | ChapterBlock)[]).map((b) => {
     if (b.kind === 'block') return { id: b.id, title: b.title, html: blockHtml(b, ctx) };
-    const { title, lines } = groupLines(b, canon), heading = title ?? b.title;
+    const { title, lines } = groupLines(b, canon, stageRoute(stage)), heading = title ?? b.title;
     return { id: b.id, title: plainOf(canon, heading, b.id), html: groupHtml({ ...b, title: heading }, lines, ctx) };
   }));
   return { stage: { id: stage, label: f.label, blocks }, groups: playbookGroups(canon, stage) };

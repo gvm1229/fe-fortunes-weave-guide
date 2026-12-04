@@ -13,7 +13,7 @@ import { bareNames } from '../../lib/canon/names.ts';
 import { deriveStages, chapterTitle } from '../../lib/canon/derive.mjs';
 import { groupHtml, blockHtml } from '../../lib/canon/chapter-html.ts';
 import { TASK_TEMPLATES } from '../../lib/canon/templates/tasks.ts';
-import { htmlCtx } from '../../lib/canon/legacy-chapters.ts';
+import { htmlCtx, stageRoute } from '../../lib/canon/legacy-chapters.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const args = process.argv.slice(2), DRY = args.includes('--dry-run');
@@ -47,7 +47,7 @@ function inline($, el, ctx) {
       else if (/^Lv\d+$/.test(text)) out += `{lv:${text.slice(2)}}`;
       else if (/^명성 \d+$/.test(text)) out += `{renown:${text.slice(3)}}`;
       else if (/^[\d,]+G$/.test(text) && Number(text.slice(0, -1).replace(/,/g, '')).toLocaleString('en-US') + 'G' === text) out += `{gold:${text.slice(0, -1).replace(/,/g, '')}}`;
-      else { if (/[{}|]/.test(text)) miss('number', text); out += `{n:${text}}`; }
+      else { if (/[{}|]/.test(text)) miss('number', text); out += /\d/.test(text) ? `{n:${text}}` : `{em:${text}}`; }
       continue;
     }
     if ((n.name === 'a' && cls === 'inline-person') || (n.name === 'span' && (cls === 'inline-person' || cls === 'reading-person'))) {
@@ -144,16 +144,22 @@ function blockOf(block, ctx) {
   const docs = () => $k.children('button.training-source').toArray().map(b => { if ($(b).attr('aria-label') || $(b).children().length) miss('문서 단추', $.html(b)); return { url: $(b).attr('data-reference-url'), label: $(b).text() }; });
   const heading = () => { if ($k.children('h3').text() !== block.title) miss('블록 제목', $.html($k.children('h3'))); if (($k.attr('id') || '') !== (block.id || '')) miss('블록 id', block.id); };
   if (k.name === 'span' && !cls && $k.attr('id') === block.id && !$k.contents().length) return out;
-  if (k.name === 'p' && cls === 'gold-rule') { out.notes.push({ type: 'para', text: inline($, k, ctx) }); return out; }
+  // 골드 규칙 문장·2부 골드 글은 gold.json warScreen 한 벌(Fable 검토 44 M5). 1부 규칙 문장은 그 스테이지에서 더한다.
+  if (k.name === 'p' && cls === 'gold-rule') { if (inline($, k, ctx) !== canon.gold.warScreen.rule) miss('골드 규칙 문장(gold.json warScreen.rule과 다름)', block.html); out.notes.push({ type: 'gold-rule', war: true }); return out; }
   if (k.name === 'section' && cls === 'chapter-gold') {
     if ($k.attr('data-gold-route')) miss('1부 골드', block.id);
     heading();
-    out.notes.push({ type: 'gold', war: true, rows: $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note: inline($, $k.children('p.gold-note'), ctx) });
+    const rows = $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note = inline($, $k.children('p.gold-note'), ctx);
+    if (JSON.stringify([rows, note]) !== JSON.stringify([canon.gold.warScreen.rows, canon.gold.warScreen.note])) miss('2부 골드 글(gold.json warScreen과 다름)', block.id);
+    out.notes.push({ type: 'gold', war: true });
     return out;
   }
   if (k.name === 'section' && cls === 'chapter-progression') {
     heading();
-    out.notes.push({ type: 'progression', rows: $k.find('tbody tr').toArray().map(tr => ({ head: inline($, $(tr).children('th'), ctx), text: inline($, $(tr).children('td'), ctx) })), docs: docs() });
+    // 같은 글이 이어지는 장은 heads로 묶는다(Fable 검토 44 M5)
+    const rows = [];
+    for (const tr of $k.find('tbody tr').toArray()) { const head = inline($, $(tr).children('th'), ctx), text = inline($, $(tr).children('td'), ctx), last = rows.at(-1); if (last && last.text === text) last.heads.push(head); else rows.push({ heads: [head], text }); }
+    out.notes.push({ type: 'progression', rows, docs: docs() });
     return out;
   }
   if (k.name === 'section' && cls === 'carry-summary') {
@@ -167,7 +173,9 @@ function blockOf(block, ctx) {
 /** 틀 맞추기: 그 묶음 이름에 맞는 틀과 인자. 없으면 undefined. */
 function templateFor(g) {
   const m = g.id.match(/^army-(theodora|leda|dietrich|cai)-(\d)$/);
-  if (m) { const chapter = +m[2], queue = army.routes[m[1]].examQueue.map(ko => byKo(canon.characters.characters, ko)?.id || miss('군행동 시험 순서 인물', ko)); return { gen: 'army', args: chapter <= 4 ? { chapter, queue } : { chapter } }; }
+  // 상급 증서 순서는 루트판 roster.armyExamQueue(Fable 검토 44 L10). 옛 army-actions.json examQueue와 같은지 여기서 한 번 본다.
+  if (m) { const chapter = +m[2], q = canon.builds[m[1]].roster.armyExamQueue || [], old = army.routes[m[1]].examQueue.map(ko => byKo(canon.characters.characters, ko)?.id || miss('군행동 시험 순서 인물', ko));
+    if (JSON.stringify(q) !== JSON.stringify(old)) miss('군행동 시험 순서', m[1]); return { gen: 'army', args: { chapter }, route: m[1] }; }
 }
 /** 묶음 메모(playbook notes) 분류·순서를 옛 묶음에 맞춘다: 주의 줄의 분류(기본 '주의'와 다르면 category, 줄마다 다르면 배열),
  *  인계 메모 블록의 자리(HTML에서는 늘 할 일 목록 앞에 그려지므로 notes 안 자리는 메모 순서만 정한다). 맞출 수 없으면 멈춘다. */
@@ -185,7 +193,7 @@ function matchNotes(cg, g) {
 function applyTemplate(cg) {
   const t = templateFor(cg);
   if (!t) return { cg, lines: 0 };
-  const made = TASK_TEMPLATES[t.gen].make(t.args, canon).lines, used = new Set();
+  const made = TASK_TEMPLATES[t.gen].make(t.args, canon, t.route).lines, used = new Set();
   const actions = cg.actions.map(a => { const l = !a.plain && made.find(l => !used.has(l.line) && l.cat === a.cat && l.text === a.text); if (!l) return a; used.add(l.line); return { id: a.id, inheritLegacy: a.inheritLegacy, line: l.line }; });
   if (used.size !== made.length) return { cg, lines: 0, unmatched: made.filter(l => !used.has(l.line)).map(l => l.line) };
   return { cg: { kind: cg.kind, id: cg.id, title: cg.title, ...(cg.displayTitle !== undefined ? { displayTitle: cg.displayTitle } : {}), ...(cg.map ? { map: cg.map } : {}), ...(cg.people ? { people: cg.people } : {}), gen: t.gen, args: t.args, actions, notes: cg.notes, ...(cg.plainNotes ? { plainNotes: cg.plainNotes } : {}) }, lines: used.size };
@@ -214,7 +222,7 @@ for (const st of rc.stages) {
       if (unmatched) r.unmatched.push(`${cg.id}: ${unmatched.join(',')}`);
       if (n) { r.genGroups++; r.genLines += n; }
       r.trees += cg.notes.filter(x => x.type === 'tree').length;
-      const made = cg.gen ? TASK_TEMPLATES[cg.gen].make(cg.args, canon).lines : [];
+      const made = cg.gen ? TASK_TEMPLATES[cg.gen].make(cg.args, canon, stageRoute(st.id)).lines : [];
       const lines = cg.actions.map(a => { if (a.line === undefined) return { id: a.id, cat: a.cat, text: a.text, inheritLegacy: a.inheritLegacy, plain: a.plain }; const l = made.find(x => x.line === a.line); return { id: a.id, cat: l.cat, text: l.text, inheritLegacy: a.inheritLegacy }; });
       const html = groupHtml(cg, lines, ctx), same = sameBlock(st.id, b, html, true, new Set(cg.actions.filter(a => a.plain).map(a => a.id)), cg.notes.some(n => n.type === 'training'));
       if (same === true) r.same++; else { r.diff++; if (r.samples.length < 3) r.samples.push({ id: b.id, ...same }); }

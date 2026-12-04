@@ -9,7 +9,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { BuildFile, BUILD_FILES } from '../lib/canon/schema.ts';
-import { BUILD_ROUTE_FILES } from '../lib/canon/load.ts';
+import { BUILD_ROUTE_FILES, CHAPTER_STAGES } from '../lib/canon/load.ts';
+import { chapterView } from '../lib/canon/views.ts';
+import { playbookGroups } from '../lib/canon/legacy-chapters.ts';
 import { parseRefs, missingRefs } from '../lib/canon/refs.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { pathClasses, floorLabel, goalWhen, examSkills } from '../lib/canon/templates/path.ts';
@@ -40,7 +42,9 @@ export function checkRefText(canon, where, at, text, allowed) {
       else assert.ok(allowed.has(k.id), `${where} ${at} 낡은 참조: 이 인물 경로에 없는 병종 {class:${k.id}} — 경로를 고치거나, 일부러면 {class:${k.id}:other}`);
     }
   }
-  const bare = bareNames(tokens.filter(k => k.t === 'text').map(k => k.text).join('\u0000'), canon);
+  // 맨이름은 글 조각뿐 아니라 글 그대로 들어가는 값({n:}·{em:} 글, 링크 글, 재료 단추 뒤 글)에서도 찾는다(Fable 검토 44 L3)
+  const free = tokens.map(k => k.t === 'text' || k.t === 'num' || k.t === 'em' ? k.text : k.t === 'link' ? k.label : k.t === 'mat' ? k.suffix : '').filter(Boolean);
+  const bare = bareNames(free.join('\u0000'), canon);
   assert.deepEqual(bare.map(h => h.name), [], `${where} ${at} 맨이름(참조로 적는다): ${bare.map(h => `${h.name} → {${h.ref}}`).join(', ')}`);
   return { refs, others };
 }
@@ -138,7 +142,10 @@ export function checkBuilds(canon, diffs = []) {
   const squash = t => t.replace(/\s+/g, '');
   const memoOf = (route, war) => { const h = canon.builds[route].roster.handoff, t = war ? h.warFinish : h.finish; return t === undefined ? undefined : L.textOf(canon, t); };
   let memos = 0, notes = 0;
-  for (const st of read('content/derived/checklist.json').stages) { const m = st.id.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
+  //   옮긴 스테이지(5단계)는 옛 사본이 얼어 있으므로 장 정본에서 만든 쪽(chapterView·playbookGroups)을 본다(Fable 검토 44 M4). 최소 수는 그대로.
+  const stagesNow = read('content/derived/checklist.json').stages.map(st => CHAPTER_STAGES.includes(st.id) ? { ...st, chapters: chapterView(st.id, canon).chapters } : st);
+  const groupsNow = read('content/data/playbook.json').groups.flatMap((g, i, all) => !CHAPTER_STAGES.includes(g.stage) ? [g] : all.findIndex(x => x.stage === g.stage) === i ? playbookGroups(canon, g.stage) : []);
+  for (const st of stagesNow) { const m = st.id.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
     const route = m[1], war = !!m[2], h = canon.builds[route].roster.handoff;
     for (const ch of st.chapters) {
       for (const b of ch.blocks) { const walk = nodes => { for (const n of nodes) { if (typeof n === 'string') continue; const kids = n.children.filter(x => typeof x !== 'string');
@@ -149,7 +156,7 @@ export function checkBuilds(canon, diffs = []) {
       if (!war) { const num = +(ch.title.match(/^(\d+)장$/)?.[1] || 0), checkId = h.checks[num - 1];
         if (num) assert.ok(ch.blocks.some(b => b.id === checkId.replace(/--deployment-budget$/, '')), `${route} 인계 장 체크 id ${checkId}의 묶음이 1부 ${ch.title}에 없다`); }
     } }
-  for (const g of read('content/data/playbook.json').groups) { const m = g.stage.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
+  for (const g of groupsNow) { const m = g.stage.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
     for (const n of g.notes) { if (n.category === '막타 배분') { const want = memoOf(m[1], !!m[2]); assert.equal(n.text, want, `playbook.json ${g.id} '막타 배분'이 인계 정본과 다르다`); notes++; }
       if (n.category === '교대·투자') { assert.ok(!m[2], `playbook.json ${g.id} 2부 '교대·투자'에 맞는 정본 글이 없다`); assert.equal(n.text, L.textOf(canon, canon.builds[m[1]].roster.summaries['1']), `playbook.json ${g.id} '교대·투자'가 명단 요약 summaries['1']과 다르다`); notes++; } } }
   assert.ok(memos >= 100 && notes >= 150, `할 일 인계 메모 비교 수가 너무 적다(표시 ${memos}·playbook ${notes})`);

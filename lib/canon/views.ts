@@ -222,7 +222,14 @@ export const goldView = perCanon((canon) => ({
  * 결과는 lib/content.ts의 옛 경로(chaptersForRoute·groupsFor)와 같은 모양이라 화면 부품이 그대로 그린다. 1부는 훈련 표를 정본 계산으로(withTraining).
  * 장 제목은 옛 변환이 블록 제목에서 정한 것과 장 파일의 장 제목이 같아야 한다(다르면 던짐).
  */
+// 정본 한 벌마다 스테이지별로 한 번만 만든다(한 화면에서 여러 번, 첫 화면은 모든 스테이지를 부름, Fable 검토 44 L12). 결과는 고치지 않고 읽기만 한다.
+const chapterViews = perCanon(() => new Map<string, ReturnType<typeof makeChapterView>>());
 export function chapterView(stage: string, canon: Canon = loadCanon(), root: string = process.cwd()) {
+  const memo = chapterViews(canon), key = `${root}|${stage}`;
+  if (!memo.has(key)) memo.set(key, makeChapterView(stage, canon, root));
+  return memo.get(key)!;
+}
+function makeChapterView(stage: string, canon: Canon, root: string) {
   const src = stageSource(canon, stage, root);
   const [st] = deriveStages({ stages: [src.stage] }, { groups: src.groups }) as { id: string; chapters: DerivedChapter[] }[];
   const file = canon.chapters[stage as keyof Canon['chapters']]!;

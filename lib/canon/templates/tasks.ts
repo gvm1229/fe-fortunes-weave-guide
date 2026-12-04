@@ -9,18 +9,21 @@ export type TaskLine = { line: string; cat: string; text: string };
 export type TaskTemplate = {
   /** 이 틀이 낼 수 있는 이름표 전부(검사·[U91] 갈래 시험용). */
   lines: readonly string[];
-  /** 인자 → 묶음 제목(참조 글, 없으면 장 파일 title)과 줄들. */
-  make: (args: Record<string, unknown>, canon: Canon) => { title?: string; lines: TaskLine[] };
+  /** 인자 → 묶음 제목(참조 글, 없으면 장 파일 title)과 줄들. route는 스테이지의 루트(루트판을 읽는 틀). */
+  make: (args: Record<string, unknown>, canon: Canon, route: string) => { title?: string; lines: TaskLine[] };
+  /** 모든 갈래를 도는 인자 목록([U91] 검사가 루트마다 전부 돌린다, Fable 검토 44 L9). */
+  branches: Record<string, unknown>[];
 };
-/** 2부 군행동(스테이지 1, 2026-12-04): 인자 chapter(1~6), queue(상급 증서 배분 순서, 인물 id, 1~4장). 5·6장은 군행동 시설이 없어 줄이 없다.
+/** 2부 군행동(스테이지 1, 2026-12-04): 인자 chapter(1~6). 상급 증서 배분 순서는 루트판 roster.armyExamQueue(1~4장). 5·6장은 군행동 시설이 없어 줄이 없다.
  *  growth = 1·4장 자격 확인 · action = 군행동 고르기(1장은 기본 평준화, 2~4장은 미달에 맞춤) · exams = 상급 증서 배분. 그 밖의 줄(객원·영입 전투)은 손 글. 묶음 제목은 장 파일 title(손 글). */
 const army: TaskTemplate = {
   lines: ['growth', 'action', 'exams'],
-  make: (args) => {
-    const chapter = Number(args.chapter), queue = (args.queue as string[] | undefined) || [];
+  branches: [1, 2, 3, 4, 5, 6].map((chapter) => ({ chapter })),
+  make: (args, canon, route) => {
+    const chapter = Number(args.chapter), queue = (canon.builds as Record<string, { roster: { armyExamQueue?: string[] } }>)[route]?.roster.armyExamQueue || [];
     if (!Number.isInteger(chapter) || chapter < 1 || chapter > 6) throw new Error(`군행동 틀: 장 값 오류(${String(args.chapter)})`);
     if (chapter > 4) return { lines: [] };
-    if (!queue.length) throw new Error(`군행동 틀: ${chapter}장 상급 증서 순서(queue) 없음`);
+    if (!queue.length) throw new Error(`군행동 틀: 루트판 ${route} 상급 증서 순서(roster.armyExamQueue) 없음`);
     const lines: TaskLine[] = [];
     if (chapter === 1 || chapter === 4) lines.push({ line: 'growth', cat: '준비', text: '레벨을 올리기 전 현재 자격 확인 · {n:Lv20~34}는 목표 중급, 이미 {lv:35} 이상·필수 기능 완료면 상급 시험부터 · {class:charioteer} 성장판은 친밀도 5 탈것 탑승' });
     lines.push({ line: 'action', cat: '준비', text: chapter === 1
@@ -34,10 +37,10 @@ const army: TaskTemplate = {
 export const TASK_TEMPLATES: Record<string, TaskTemplate> = { army };
 
 /** 묶음의 할 일 줄을 푼다: 이름표 줄은 틀 결과에서, 손 글 줄은 그대로. 순서는 장 파일 actions 순서. */
-export function groupLines(g: { id: string; gen?: string; args?: Record<string, unknown>; actions: { id: string; inheritLegacy: boolean; cat?: string; text?: string; line?: string; plain?: boolean }[] }, canon: Canon) {
+export function groupLines(g: { id: string; gen?: string; args?: Record<string, unknown>; actions: { id: string; inheritLegacy: boolean; cat?: string; text?: string; line?: string; plain?: boolean }[] }, canon: Canon, route: string) {
   const made = g.gen ? TASK_TEMPLATES[g.gen] : undefined;
   if (g.gen && !made) throw new Error(`${g.id}: 없는 틀 ${g.gen}`);
-  const out = made ? made.make(g.args || {}, canon) : undefined;
+  const out = made ? made.make(g.args || {}, canon, route) : undefined;
   const byLine = new Map((out?.lines || []).map((l) => [l.line, l]));
   const lines = g.actions.map((a) => {
     if (a.line === undefined) return { id: a.id, cat: a.cat as string, text: a.text as string, inheritLegacy: a.inheritLegacy, plain: a.plain };

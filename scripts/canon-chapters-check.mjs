@@ -6,13 +6,15 @@
 //   3. 최소 수(화면이 읽는 canonRead 기준): 묶음 748·할 일 1,966·골드 블록 55·'막타 배분' 109·'지원 집중' 24
 //   4. 옛 세 경로 직접 읽기 금지(Fable 계획 검토 10): 아래 ALLOWED 밖 코드에 playbook.json·derived/checklist.json·display-overrides.json 경로 글이 없다
 //   5. 옮긴 스테이지마다: zod·참조 글(문법·id·맨이름)·ID(옛 playbook과 집합·순서·부모·inheritLegacy 같음, 새 ID 금지)·틀 이름표 집합·[U91] 틀 결과
-//      ·트리 대조(옛 checklist.json + 훈련 표 계산 = chapterView, 조각·빈칸까지, 공유 안내 노드만 뺌, 그림 수 raw·expected 제외)·블록 지도 대상
+//      ·트리 대조(옛 checklist.json + 훈련 표 계산 = chapterView, 조각·빈칸까지)·블록 지도 대상
+//        트리 대조에서 빼는 것(Fable 검토 44 L7): ① 공유 안내 노드(data-shared-notice, 할 일 화면이 그리지 않음) ② 그림 수 raw·expected(옛 HTML 기준 값, canonRead도 옛 값을 둠)
+//        ③ 표시 대체 줄(plain)의 할 일 트리(화면은 트리 대신 대체 글을 그림 — 대신 새 트리 글 = 대체 글을 따로 본다) ④ 장의 notices(공유 안내 모음, 할 일 화면이 그리지 않음)
 //      ·표시 대체(plain 줄 displayText = 옛 대체 글, id 집합 정확히)·playbook 재생성(읽는 칸, 다른 곳은 diffs → regen)·action-links 정확히
 //   6. [U91] 허용 항목(이유에 [U91])의 전·후 줄은 참조 묶음(인물·병종·기능+등급·물품)과 숫자 묶음이 같다(Fable 계획 검토 3)
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { ChapterFile, CHAPTER_FILES } from '../lib/canon/schema.ts';
+import { ChapterFile, ChapterGroup, CHAPTER_FILES } from '../lib/canon/schema.ts';
 import { CHAPTER_STAGES } from '../lib/canon/load.ts';
 import { deriveStages, treeText } from '../lib/canon/derive.mjs';
 import { withTraining, chapterView } from '../lib/canon/views.ts';
@@ -21,11 +23,13 @@ import { TASK_TEMPLATES, groupLines } from '../lib/canon/templates/tasks.ts';
 import { displayText } from '../lib/display.ts';
 import { mapTarget } from '../lib/map-target.ts';
 import { bareNames } from '../lib/canon/names.ts';
+import { parseRefs } from '../lib/canon/refs.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
 import { canonRead } from './lib/canon-read.mjs';
 import { checkRefText, nounOnly } from './canon-builds-check.mjs';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
+const GODS = new Set(Object.keys(read('assets/gods/manifest.json').portraits));
 const plain = v => JSON.parse(JSON.stringify(v));
 /** 옛 세 경로를 글로 적어도 되는 파일(옛 쪽 대조·한 번 쓰는 도구·변환 자체). 이유와 함께. */
 export const ALLOWED = {
@@ -42,9 +46,12 @@ export const ALLOWED = {
   'scripts/ids-check.mjs': '옮기지 않은 스테이지 ID(옮긴 스테이지는 장 정본)',
   'scripts/transfer.mjs': '처음 옮길 때 한 번 쓴 도구(게이트 밖)',
   'scripts/add-recruit-only-cards-20261115.mjs': '한 번 쓴 도구(게이트 밖)',
-  'scripts/yuphas/reference-docs.mjs': '한 번 쓰는 yuphastemple 도구(게이트 밖)',
+  'scripts/yuphas/reference-docs.mjs': '한 번 쓰는 yuphastemple 도구(게이트 밖). canonText로 읽고 경로 글은 표에 적는 파일 이름',
 };
-const LEGACY_PATH = /(?<!canonRead\(|canonText\()['"](?:@\/)?(?:content\/)?(?:data\/playbook(?:\.json)?|derived\/checklist(?:\.json)?|display-overrides\.json)['"]/;
+// 따옴표·백틱 안 어디에 있든 파일 이름을 잡는다('../content/data/playbook.json', `${root}/content/display-overrides.json` 등), path.join('…', 'derived', 'checklist.json')도(Fable 검토 44 L8).
+// canonRead('…')·canonText('…') 호출 글은 먼저 지운다(허용된 읽기).
+const LEGACY_PATH = /['"`][^'"`\n]*(?:playbook\.json|data\/playbook|display-overrides\.json|derived\/checklist)[^'"`\n]*['"`]|join\([^)]*['"`]derived['"`]\s*,\s*['"`]checklist/;
+const CANON_CALL = /canon(?:Read|Text)\(\s*['"`][^'"`\n]*['"`]\s*\)/g;
 
 /** 트리 비교용: 공유 안내 노드만 뺀다(할 일 화면이 그리지 않음, Fable 계획 검토 7). 그림 수 raw·expected는 옛 HTML 기준이라 뺀다. */
 const dropShared = nodes => nodes.filter(n => typeof n === 'string' || !n.attrs['data-shared-notice']).map(n => typeof n === 'string' ? n : { ...n, children: dropShared(n.children) });
@@ -60,6 +67,11 @@ export function checkChapters(canon, diffs = []) {
   const before = diffs.length;
   // 0. 등록
   assert.deepEqual([...CHAPTER_FILES], [...CHAPTER_STAGES], 'schema.ts CHAPTER_FILES와 load.ts CHAPTER_STAGES가 다르다');
+  // 0-1. 모양 자체 시험(Fable 검토 44 L6): 틀 줄에 손 글 칸, 없는 틀, 훈련 묶음의 people은 막는다
+  const g0 = { kind: 'group', id: 'x', title: 't', notes: [] };
+  for (const [name, bad] of [['틀 줄 + text', { ...g0, gen: 'army', actions: [{ id: 'a', inheritLegacy: false, line: 'action', text: 'x' }] }], ['틀 줄 + plain', { ...g0, gen: 'army', actions: [{ id: 'a', inheritLegacy: false, line: 'action', plain: true }] }],
+    ['손 글 cat 없음', { ...g0, actions: [{ id: 'a', inheritLegacy: false, text: 'x' }] }], ['없는 틀', { ...g0, gen: 'nope', actions: [] }], ['훈련 묶음 people', { ...g0, people: [{ c: 'leda' }], notes: [{ type: 'training' }], actions: [] }]])
+    assert.ok(!ChapterGroup.safeParse(bad).success, `장 파일 모양 검사가 틀린 묶음을 받아들인다: ${name}`);
   // 1. 옛 쪽이 지금 것인지
   const rc = read('content/source/react-content.json'), pbRaw = read('content/data/playbook.json'), ckRaw = read('content/derived/checklist.json'), ovRaw = read('content/display-overrides.json');
   assert.ok(JSON.stringify(deriveStages(rc, pbRaw)) === JSON.stringify(ckRaw.stages), 'content/derived/checklist.json이 react-content.json·playbook.json을 옛 변환에 넣은 결과와 다르다(node scripts/derive-checklist.mjs로 다시 만들고 차이를 확인한다)');
@@ -84,9 +96,11 @@ export function checkChapters(canon, diffs = []) {
   for (const st of ck.stages) for (const ch of st.chapters) for (const b of ch.blocks) { if (/^gold-/.test(b.id)) gold++; rows(b.notes); }
   assert.ok(groups >= 748 && actions >= 1966 && gold >= 55 && finish >= 109 && support >= 24, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
   // 4. 옛 세 경로 직접 읽기 금지
+  for (const src of ["import pb from '../content/data/playbook.json'", 'readFileSync(`${root}/content/display-overrides.json`)', "path.join(root, 'content', 'derived', 'checklist.json')", "json('data/playbook')"]) assert.ok(LEGACY_PATH.test(src.replace(CANON_CALL, '')), `직접 읽기 검사가 놓친다: ${src}`);
+  for (const src of ["canonRead('content/data/playbook.json')", "texts['display-overrides'] = 1", "a.download='checklist.json'"]) assert.ok(!LEGACY_PATH.test(src.replace(CANON_CALL, '')), `직접 읽기 검사가 잘못 잡는다: ${src}`);
   const files = [], walk = p => { const s = statSync(p); if (s.isDirectory()) { if (p.replaceAll('\\', '/') === 'scripts/archive') return; for (const e of readdirSync(p)) walk(join(p, e)); } else if (/\.(?:mjs|ts|tsx)$/.test(p)) files.push(p.replaceAll('\\', '/')); };
   for (const d of ['app', 'components', 'lib', 'scripts']) walk(d);
-  const direct = files.filter(f => !ALLOWED[f] && LEGACY_PATH.test(readFileSync(f, 'utf8')));
+  const direct = files.filter(f => !ALLOWED[f] && LEGACY_PATH.test(readFileSync(f, 'utf8').replace(CANON_CALL, '')));
   assert.deepEqual(direct, [], `옛 할 일 파일(playbook·derived/checklist·display-overrides)을 직접 읽는다(scripts/lib/canon-read.mjs canonRead로 읽는다):\n${direct.join('\n')}`);
   // 5. 옮긴 스테이지
   const baseline = read('content/canon/ids-baseline.json').ids, links = read('content/action-links.json');
@@ -97,8 +111,9 @@ export function checkChapters(canon, diffs = []) {
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
     // 참조 글(글 칸 전부. 열쇠·주소·id 칸은 뺀다)
-    const SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'alt', 'aria', 'args', 'c', 'targets', 'bare', 'category', 'label', 'tag', 'attrs', 'displayTitle', 'plainNotes']);
-    const walkText = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walkText(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walkText(x, `${at}.${k}`); } else if (typeof v === 'string') refs += checkRefText(canon, where, at, v).refs; };
+    const SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'alt', 'aria', 'args', 'c', 'targets', 'bare', 'category', 'map', 'tag', 'attrs', 'displayTitle', 'plainNotes']);
+    // 문서 단추 label은 참조 글로 그리므로 검사한다(Fable 검토 44 L11: 지도 칸 map만 뺌). 신 이름은 신 그림 목록에 있어야 한다(L3).
+    const walkText = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walkText(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!SKIP.has(k)) walkText(x, `${at}.${k}`); } else if (typeof v === 'string') { refs += checkRefText(canon, where, at, v).refs; for (const k of parseRefs(v, `${where} ${at}`)) if (k.t === 'god') assert.ok(GODS.has(k.name), `${where} ${at}: 신 그림 목록(assets/gods/manifest.json)에 없는 신: {god:${k.name}}`); } };
     walkText(file.chapters, 'chapters');
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
     const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
@@ -108,12 +123,15 @@ export function checkChapters(canon, diffs = []) {
     // 틀 이름표 집합·[U91] 틀 결과
     for (const ch of file.chapters) for (const g of ch.blocks) { if (g.kind !== 'group' || !g.gen) continue; gens++;
       const t = TASK_TEMPLATES[g.gen]; assert.ok(t, `${where} ${g.id}: 없는 틀 ${g.gen}`);
-      const { labels, title } = groupLines(g, canon), written = g.actions.filter(a => a.line !== undefined).map(a => a.line);
+      const { labels, title } = groupLines(g, canon, stageRoute(stage)), written = g.actions.filter(a => a.line !== undefined).map(a => a.line);
       assert.deepEqual([...written].sort(), [...labels].sort(), `${where} ${g.id}: 틀 ${g.gen} 이름표 집합(${labels})과 적힌 이름표(${written})가 다르다`);
-      for (const l of t.make(g.args || {}, canon).lines) nounOnly(l.text, `${where} ${g.id} ${l.line}`); if (title) nounOnly(title, `${where} ${g.id} 제목`); }
+      if (title) nounOnly(title, `${where} ${g.id} 제목`); }
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon), plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));
+    // 표시 대체 줄: 새 트리 글 = 대체 글(맨글)
+    const plainText0 = new Map(made.flatMap(g => g.actions.filter(a => a.plain).map(a => [a.id, a.text])));
+    for (const ch of view.chapters) for (const blk of ch.blocks) for (const [id, nodes] of Object.entries(blk.actions)) if (plainText0.has(id)) assert.equal(treeText(nodes).replace(/\s+/g, ' ').trim(), plainText0.get(id).replace(/\s+/g, ' ').trim(), `${where} ${id}: 표시 대체 줄의 새 트리 글이 대체 글과 다르다`);
     const strip = chs => comparable(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, actions: Object.fromEntries(Object.entries(b.actions).filter(([id]) => !plainIds.has(id))) })) }));
     for (const d of deepDiff(strip(plain(oldCh)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });
     // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음)
@@ -137,10 +155,20 @@ export function checkChapters(canon, diffs = []) {
     assert.deepEqual(mine, theirs, `${where}: action-links(장 정본으로 만든 것)이 content/action-links.json과 다르다`);
     lines += made.reduce((s, g) => s + g.actions.length, 0);
   }
+  // 5-0. 스테이지끼리 같은 블록(Fable 검토 44 M5): 2부 골드 규칙 문장·골드 표 글은 gold.json warScreen 한 벌이라 같다.
+  //      시작 요약 글(intro·문서 단추)은 레다·디트리히·카이 2부가 같은 글이라(세오도라 2부는 첫 완료 보관 글이 다름) 옮긴 파일끼리 같아야 한다.
+  const carries = CHAPTER_STAGES.filter(st => /^(leda|dietrich|cai)-war-plan$/.test(st)).map(st => [st, JSON.stringify(canon.chapters[st].chapters.flatMap(c => c.blocks).flatMap(b => b.kind === 'block' ? b.notes.filter(n => n.type === 'carry').map(n => [n.intro, n.docs]) : []))]);
+  for (const [st, v] of carries) assert.equal(v, carries[0][1], `${st}: 2부 시작 요약 글(intro·문서 단추)이 ${carries[0][0]}와 다르다(세 스테이지 공통 글)`);
+  // 5-1. [U91] 틀의 모든 갈래(틀마다 branches 인자 × 루트판 4개, Fable 검토 44 L9). 묶음 제목은 장 파일 손 글이고 틀 줄만 본다.
+  let branchLines = 0;
+  for (const [name, t] of Object.entries(TASK_TEMPLATES)) { assert.ok(t.branches.length, `틀 ${name}에 갈래 인자(branches)가 없다`);
+    for (const args of t.branches) for (const route of Object.keys(canon.builds)) { const out = t.make(args, canon, route);
+      for (const l of out.lines) { assert.ok(t.lines.includes(l.line), `틀 ${name}이 목록 밖 이름표를 낸다: ${l.line}`); nounOnly(l.text, `틀 ${name} ${JSON.stringify(args)} ${route} ${l.line}`); branchLines++; } if (out.title) nounOnly(out.title, `틀 ${name} 제목`); } }
   // 6. [U91] 허용 항목의 뜻·숫자
   const allow = read('content/canon/migration-allow.json');
   let u91 = 0;
-  for (const e of allow.snapshot) { if (!/\[U91\]/.test(e.reason || '') || e.before == null || e.after == null) continue; u91++;
+  // 이유가 [U91]인 항목은 전·후가 둘 다 있어야 한다(Fable 검토 44 L9: 한쪽만 있으면 뜻·숫자 비교를 건너뛰게 되므로 실패)
+  for (const e of allow.snapshot) { if (!/\[U91\]/.test(e.reason || '')) continue; assert.ok(e.before != null && e.after != null, `[U91] 허용 항목은 before·after가 둘 다 있어야 한다: ${e.path}`); u91++;
     assert.equal(meaning(e.after, canon), meaning(e.before, canon), `[U91] 허용 항목의 참조·숫자 묶음이 다르다(뜻·숫자는 그대로여야 한다): ${e.path} ${JSON.stringify(e.before)} → ${JSON.stringify(e.after)}`); }
-  return { summary: `할 일 장 정본 ${CHAPTER_STAGES.length}개 스테이지(할 일 ${lines}줄·틀 묶음 ${gens}·참조 ${refs})·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·화면 자료 묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support}·직접 읽기 금지 파일 ${files.length}개 확인·[U91] 허용 ${u91}·재생성 다른 줄 ${diffs.length - before}개` };
+  return { summary: `할 일 장 정본 ${CHAPTER_STAGES.length}개 스테이지(할 일 ${lines}줄·틀 묶음 ${gens}·참조 ${refs})·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·화면 자료 묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support}·직접 읽기 금지 파일 ${files.length}개 확인·[U91] 틀 갈래 ${branchLines}줄·[U91] 허용 ${u91}·재생성 다른 줄 ${diffs.length - before}개` };
 }

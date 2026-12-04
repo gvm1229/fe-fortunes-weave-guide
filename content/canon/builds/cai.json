@@ -34,6 +34,19 @@
       "ninae",
       "esmeralda"
     ],
+    "armyExamQueue": [
+      "tialla",
+      "ninae",
+      "ultand",
+      "nuzzuo",
+      "loretta",
+      "seteth",
+      "cai",
+      "noctula",
+      "peter",
+      "guzran",
+      "mikaela"
+    ],
     "capacities": {
       "1": {
         "planningSlots": 9,

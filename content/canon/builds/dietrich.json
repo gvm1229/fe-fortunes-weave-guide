@@ -36,6 +36,16 @@
       "io",
       "catania"
     ],
+    "armyExamQueue": [
+      "sofia",
+      "ninae",
+      "dietrich",
+      "mikaela",
+      "fabio",
+      "fianna",
+      "ursula",
+      "catania"
+    ],
     "capacities": {
       "1": {
         "planningSlots": 9,

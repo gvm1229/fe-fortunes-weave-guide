@@ -1,6 +1,7 @@
 // 정본 사전의 모양(zod)과 타입(docs/canon-restructure-plan.md 1절). 검사(scripts/canon-check.mjs)와 화면 코드가 같은 한 벌을 쓴다.
 // node가 이 파일을 바로 읽으므로 @/ 경로 별칭·server-only·지워지지 않는 TS 문법(enum 등)을 쓰지 않는다.
 import { z } from 'zod';
+import { TASK_TEMPLATES } from './templates/tasks.ts';
 
 /** 한국어 이름 등급(yuphas-names 규칙): game = 게임 화면 확인, wiki = 도감 확정, wiki-temp = 도감 임시 표기, unverified = 미확인(P09), local = 우리 공략 용어(등급 기록 없음). */
 export const KoStatus = z.enum(['game', 'wiki', 'wiki-temp', 'unverified', 'local']);
@@ -141,7 +142,10 @@ export const Build = z.object({
 export const BuildFile = z.object({
   note: z.string(), route: z.enum(['theodora', 'leda', 'dietrich', 'cai']),
   roster: z.object({
-    summaries: z.record(z.string(), Ref), part1Core: z.array(id), part2Core: z.array(id), part2Development: z.array(id), capacities: z.record(z.string(), z.unknown()),
+    summaries: z.record(z.string(), Ref), part1Core: z.array(id), part2Core: z.array(id), part2Development: z.array(id),
+    /** 2부 군행동 상급 증서 배분 순서(5단계, 옛 army-actions.json examQueue, 할 일 틀 army가 읽음). */
+    armyExamQueue: z.array(id).min(1).optional(),
+    capacities: z.record(z.string(), z.unknown()),
     plan: z.object({ name: z.string(), count: Ref, support: Ref, omit: Ref, rows: z.array(id) }).strict(),
     /**
      * 1부 출격 인계(4단계, 옛 starter-handoffs.json 루트·장 칸): 교대·추가 칸·던전/2부 명단(주력은 명단 요약 summaries['1'] 맨 앞 인물들, lib/canon/legacy-builds.ts handoffCore), 루트 인계 글, 장마다 막타 배분 글(finish), 2부 인계 글.
@@ -254,6 +258,8 @@ export const GoldFile = z.object({
   chapters: z.object({ theodora: z.array(GoldChapter), leda: z.array(GoldChapter), dietrich: z.array(GoldChapter), cai: z.array(GoldChapter), war: z.array(GoldChapter), part3: z.array(GoldChapter) }).strict(),
   /** 할 일 묶음 id → 그 묶음이 시작하는 골드 장(루트:장). */
   starts: z.record(z.string(), z.string()), groupBudget: z.record(z.string(), z.string()), warAnchor: z.string(),
+  /** 할 일 화면 2부 골드 글(5단계, Fable 검토 44 M5: 네 루트 공통 글 한 벌): 골드 규칙 문장, 2부 표 줄마다 작은 글(war 장 순서), 표 아래 글. */
+  warScreen: z.object({ rule: Ref, rows: z.array(Ref).min(1), note: Ref }).strict(),
   sources: z.record(z.string(), z.union([z.string(), z.array(z.string())])), assumptions: z.array(Ref),
   purchases: z.object({
     version: z.number(), reviewed: z.string(), sources: z.record(z.string(), z.string()), rules: z.array(Ref), reserves: z.record(z.string(), Ref),
@@ -290,22 +296,27 @@ export const NoteBlock = z.discriminatedUnion('type', [
   z.object({ type: z.literal('tree'), kind: z.enum(['acquisition', 'purchase-links', 'spoiler']), nodes: z.array(z.union([El, z.string()])).min(1) }).strict(),
 ]);
 const ChapterAction = z.object({ id: z.string(), inheritLegacy: z.boolean(), cat: z.string().optional(), text: z.string().optional(), line: z.string().optional(), plain: z.literal(true).optional() }).strict()
-  .refine((a) => (a.line !== undefined) !== (a.text !== undefined && a.cat !== undefined), { message: '할 일 줄은 틀 이름표(line) 하나 또는 손 글(cat·text) 하나' });
+  // 틀 줄은 이름표만(cat·text·plain 금지), 손 글 줄은 cat·text 둘 다(Fable 검토 44 L6)
+  .refine((a) => (a.line !== undefined ? a.cat === undefined && a.text === undefined && a.plain === undefined : a.cat !== undefined && a.text !== undefined), { message: '할 일 줄은 틀 이름표(line)만, 또는 손 글(cat·text, plain 선택) 하나' });
 export const ChapterGroup = z.object({
   kind: z.literal('group'), id: z.string(), title: z.string(), displayTitle: z.string().optional(),
   map: z.object({ href: z.string(), label: z.string() }).strict().optional(),
   people: z.array(z.object({ c: id, card: z.literal(true).optional() }).strict()).optional(),
-  gen: z.string().optional(), args: z.record(z.string(), z.unknown()).optional(),
+  gen: z.enum(Object.keys(TASK_TEMPLATES) as [string, ...string[]]).optional(), args: z.record(z.string(), z.unknown()).optional(),
   // 할 일 없는 묶음도 있다(2부 5·6장 군행동 묶음: 머리·메모·주의만)
   actions: z.array(ChapterAction), notes: z.array(NoteBlock), plainNotes: z.array(z.object({ category: z.string(), text: z.string() }).strict()).optional(),
-}).strict().refine((g) => !g.actions.some((a) => a.line !== undefined) || g.gen !== undefined, { message: '틀 이름표 줄이 있으면 gen이 있어야 한다' });
+}).strict().refine((g) => !g.actions.some((a) => a.line !== undefined) || g.gen !== undefined, { message: '틀 이름표 줄이 있으면 gen이 있어야 한다' })
+  // 훈련 묶음의 얼굴은 정본 계산(withTraining)이 정한다: 장 파일에 people을 적지 않는다(보류 b, Fable 검토 44 L6)
+  .refine((g) => !g.notes.some((n) => n.type === 'training') || g.people === undefined, { message: '훈련 표 묶음에는 people을 적지 않는다' });
 // 묶음 밖 블록만 쓰는 종류(5단계 스테이지 1, 2026-12-04). 감싸는 section과 h3(블록 title)·id(블록 id)는 그리는 쪽이 낸다(lib/canon/chapter-html.ts).
 const DocLink = z.object({ url: z.string(), label: z.string() }).strict();
 export const OuterNote = z.discriminatedUnion('type', [
-  // 2부 공통 골드 표: 장과 금액은 gold.json war 계산(목표), 줄마다 작은 글과 표 아래 글은 손 글(gold.json 글과 달라 화면 글을 지키려고 손 글로 둠)
-  z.object({ type: z.literal('gold'), war: z.literal(true), rows: z.array(z.string()).min(1), note: z.string() }).strict(),
-  // 장별 성장 점검 표(옛 chapter-progression.json에서 만든 글, 정본 자리가 아직 없어 손 글)
-  z.object({ type: z.literal('progression'), rows: z.array(z.object({ head: z.string(), text: z.string() }).strict()).min(1), docs: z.array(DocLink) }).strict(),
+  // 2부 공통 골드 표: 장과 금액은 gold.json war 계산(목표), 줄 작은 글·표 아래 글은 gold.json warScreen(네 루트 공통 한 벌)
+  z.object({ type: z.literal('gold'), war: z.literal(true) }).strict(),
+  // 골드 규칙 문장(p): gold.json warScreen.rule(2부 네 스테이지 공통 한 벌)
+  z.object({ type: z.literal('gold-rule'), war: z.literal(true) }).strict(),
+  // 장별 성장 점검 표(옛 chapter-progression.json에서 만든 글, 정본 자리가 아직 없어 손 글). 같은 글의 장은 heads로 묶어 한 번만 적는다(줄마다 tr 하나)
+  z.object({ type: z.literal('progression'), rows: z.array(z.object({ heads: z.array(z.string()).min(1), text: z.string() }).strict()).min(1), docs: z.array(DocLink) }).strict(),
   // 시작 요약: 이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 roster.handoff(extraSlots·dungeonAndPart2)
   z.object({ type: z.literal('carry'), intro: z.string(), core: z.array(id).min(1), docs: z.array(DocLink) }).strict(),
 ]);

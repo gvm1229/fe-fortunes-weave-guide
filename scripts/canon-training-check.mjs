@@ -12,7 +12,8 @@ import { TrainingFile } from '../lib/canon/schema.ts';
 import { trainingSection, planLockText } from '../lib/canon/templates/training.ts';
 import { textOf } from '../lib/canon/legacy-builds.ts';
 import { weeklyTrainingFile } from '../lib/canon/legacy-training.ts';
-import { trainingPlan } from '../lib/canon/views.ts';
+import { trainingPlan, chapterView } from '../lib/canon/views.ts';
+import { CHAPTER_STAGES } from '../lib/canon/load.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
 import { checkRefText } from './canon-builds-check.mjs';
 
@@ -53,8 +54,9 @@ export function checkTraining(canon, diffs = []) {
   const cmp = (file, b, a) => { for (const d of deepDiff(b, plain(a))) diffs.push({ path: `${file}#${d.path}`, before: d.before, after: d.after }); };
   cmp('content/data/weekly-training.json', read('content/data/weekly-training.json'), weeklyTrainingFile(canon, plan));
   let sections = 0; const seen = new Set();
+  // 옮긴 스테이지(5단계)는 장 정본에서 만든 쪽(chapterView, 훈련 표는 이미 정본 계산)을 본다(Fable 검토 44 M4)
   for (const st of read('content/derived/checklist.json').stages) { const route = st.id.match(/^(theodora|leda|dietrich|cai)-plan$/)?.[1]; if (!route) continue;
-    for (const ch of st.chapters) for (const b of ch.blocks) { const found = [];
+    for (const ch of CHAPTER_STAGES.includes(st.id) ? chapterView(st.id, canon).chapters : st.chapters) for (const b of ch.blocks) { const found = [];
       const walk = (nodes, at) => nodes.forEach((n, i) => { if (typeof n === 'string') return; if (n.tag === 'section' && n.children[0]?.tag === 'h4' && text(n.children[0]) === t.table.heading) found.push({ n, at: `${at}[${i}]` }); else walk(n.children, `${at}[${i}].children`); });
       walk(b.notes, 'notes');
       if (!found.length) continue;

@@ -12,6 +12,7 @@
 //     루트 화면의 인물 서랍에는 문서를 여는 단추가 없다(PersonSheet에 onDoc이 없음). 병종 문서는 화면의 병종 단추가 부르는 onDoc을 React 내부에서 찾아 경로를 넣어 연다(모든 문서를 빠짐없이 보려고).
 //   - 3단계 전에 더함(2026-12-04, 계획 4절 3단계): 편성안·체험 교체·시간 경과 초상화를 바꾼 뒤의 팀 '최종 25인' 격자(→ team.scenarios.txt),
 //     팀 '루트 편성' 탭의 루트 4개 × 1·2부 전부(→ team.route-parts.txt, 전에는 처음 보이는 세오도라 1부만 team.routes.txt에 있었다).
+//   - 5단계 스테이지 1 뒤에 더함(2026-12-04, Fable 검토 44 M2): 루트×부 9개 할 일 탭의 체크 칸 글(aria-label, 정적 HTML → task-labels.txt). '다음 할 일' 상자가 그리는 글의 원문이다.
 //   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 병종 문서 밖의 참고 문서 서랍.
 //   BROWSER_BASE_URL을 주면 그 서버를 쓰고, 없으면 out 폴더를 직접 띄운다.
 import { load } from 'cheerio';
@@ -217,6 +218,8 @@ async function main() {
   files.set('home', render('첫 화면 /', staticPage(join(OUT, 'index.html'))));
   for (const [r, p] of SCOPES) files.set(`${r}-${p}.tasks`, render(`${r} ${p}부 · 할 일 탭(정적 HTML, 접힌 장 포함)`, staticPage(join(OUT, r, p, 'index.html'))));
   files.set('team.final', render('팀 · 최종 25인 탭(정적 HTML)', staticPage(join(OUT, 'team', 'index.html'))));
+  // 할 일 체크 칸 글(aria-label, 정적 HTML). 화면 글 줄에는 없지만 '다음 할 일' 상자가 같은 글(playbook 글)을 GameText로 그린다(Fable 검토 44 M2, 2026-12-04 5단계).
+  files.set('task-labels', [`# 할 일 체크 칸 글(aria-label = '다음 할 일' 글의 원문) · 루트×부 ${SCOPES.length}개`, ...SCOPES.flatMap(([r, p]) => { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8')), rows = $('input[type=checkbox][id]').map((_, e) => `${$(e).attr('id')} | ${squash($(e).attr('aria-label') || '')}`).get(); return ['', `## ${r} ${p}부 (${rows.length})`, ...rows]; })]);
 
   let base = process.env.BROWSER_BASE_URL, server;
   if (!base) {

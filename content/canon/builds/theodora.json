@@ -30,6 +30,17 @@
     "part2Development": [
       "sirocco"
     ],
+    "armyExamQueue": [
+      "theodora",
+      "sofia",
+      "tobias",
+      "bonaventure",
+      "noctula",
+      "lilian",
+      "dante",
+      "ninae",
+      "loretta"
+    ],
     "capacities": {
       "1": {
         "planningSlots": 9,

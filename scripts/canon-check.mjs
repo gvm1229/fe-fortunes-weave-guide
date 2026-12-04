@@ -23,7 +23,7 @@ import { loadCanon } from '../lib/canon/load.ts';
 import { classDetailsFile, classManifestFile, yuphasClassesFile, peopleDisplayFile, itemManifestFile, affordableGiftsFile, yuphasLinkSections, yuphasNameSections } from '../lib/canon/legacy.ts';
 import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
 import { SKILL_IDS } from '../lib/check-state.ts';
-import { checkBuilds } from './canon-builds-check.mjs';
+import { checkBuilds, checkRefText } from './canon-builds-check.mjs';
 import { checkTeam } from './canon-team-check.mjs';
 import { checkTraining } from './canon-training-check.mjs';
 import { checkGold } from './canon-gold-check.mjs';
@@ -98,6 +98,10 @@ else {
   assert.throws(() => plainText(parseRefs('{build:theodora/theodora:2.unknown}'), canon), /루트판 칸 없음/);
   assert.deepEqual(parseRefs('{class:sentinel:other}'), [{ t: 'class', id: 'sentinel', other: true }]);
   assert.throws(() => parseRefs('{class:sentinel:x}', '자체 시험'));
+  // 맨이름 구멍(Fable 검토 44 L3): {n:}은 숫자가 있어야 하고 숫자 없는 강조는 {em:}, 글 그대로인 값 안의 맨이름도 잡는다
+  for (const bad of ['{n:중급직}', '{n:명성}', '{em:Lv20}', '{em:}']) assert.throws(() => parseRefs(bad, '자체 시험'), undefined, `틀린 참조를 받아들임: ${bad}`);
+  assert.equal(plainText(parseRefs('{em:명성}-레벨'), canon), '명성-레벨');
+  for (const bad of ['{n:무우 5}', '{a:https://x.y|무우 보기}', '{mat:iron-sword:철의 검| 무우}', '{em:무우}']) assert.throws(() => checkRefText(canon, '자체 시험', '', bad), /맨이름/, `맨이름을 놓침: ${bad}`);
   assert.deepEqual(parseRefs('{build:dietrich/esmeralda:1.final}'), [{ t: 'build', route: 'dietrich', character: 'esmeralda', part: '1', field: 'final' }]);
   assert.deepEqual(missingRefs(parseRefs('{build:dietrich/esmeralda:1.final} {build:nowhere/nobody:2.final}'), canon), ['build-route:nowhere', 'build-person:nobody']);
   // 6. 루트판(2단계): scripts/canon-builds-check.mjs

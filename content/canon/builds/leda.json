@@ -32,6 +32,18 @@
       "halvin"
     ],
     "part2Development": [],
+    "armyExamQueue": [
+      "mu",
+      "sirocco",
+      "olympia",
+      "sofia",
+      "esmeralda",
+      "guzran",
+      "catania",
+      "halvin",
+      "fianna",
+      "inyoni"
+    ],
     "capacities": {
       "1": {
         "planningSlots": 9,
