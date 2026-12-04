@@ -113,10 +113,10 @@ export function resolveComputed(token: Extract<RefToken, { t: 'build' | 'exam' }
   if (!id) throw new Error(`루트판 칸 없음: {build:${token.route}/${token.character}:${token.part}.${token.field}}`);
   return name(id);
 }
-/** 토큰 → 맨글(한국어). 이름은 정본 값으로 쓰고, 한국어가 없으면(미확인) 영어 이름을 쓴다. 검사·글 비교용. */
 /** 기능 이름: 줄인 꼴(|short)이면 short, 아니면 ko. 칩 글(chapter-html)과 맨글(plainText)이 같은 함수를 쓴다(Fable 검토 45 L1). */
 export function skillName(s: { ko: string; short?: string | null }, form?: string): string { return form === 'short' ? s.short || s.ko : s.ko; }
 
+/** 토큰 → 맨글(한국어). 이름은 정본 값으로 쓰고, 한국어가 없으면(미확인) 영어 이름을 쓴다. 검사·글 비교용. */
 export function plainText(tokens: RefToken[], canon: Canon): string {
   const find = <T extends { id: string }>(list: T[], id: string) => { const x = list.find((e) => e.id === id); if (!x) throw new Error(`없는 id: ${id}`); return x; };
   const name = (x: { ko: string | null; en: string | null; id: string }) => x.ko || x.en || x.id;
