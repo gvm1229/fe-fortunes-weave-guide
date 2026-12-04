@@ -145,6 +145,11 @@ export const BuildFile = z.object({
   roster: z.object({
     summaries: z.record(z.string(), Ref), part1Core: z.array(id), part2Core: z.array(id), part2Development: z.array(id), capacities: z.record(z.string(), z.unknown()),
     plan: z.object({ name: z.string(), count: Ref, support: Ref, omit: Ref, rows: z.array(id) }).strict(),
+    /**
+     * 1부 출격 인계(4단계, 옛 starter-handoffs.json 루트·장 칸): 주력·교대·추가 칸·던전/2부 명단, 루트 인계 글, 장마다 막타 배분 글(finish), 2부 인계 글.
+     * checks = 1~12장 출격 예산 체크 id(그대로 적음, 장 첫 묶음 = id에서 '--deployment-budget'을 뗀 것). 장마다 교대·투자 글은 명단 요약 summaries['1'], 정원은 capacities['1'].
+     */
+    handoff: z.object({ core: z.array(id), bridge: z.array(id), extraSlots: z.array(id), dungeonAndPart2: z.array(id), text: Ref, finish: Ref, part2: Ref, checks: z.array(z.string().regex(/--deployment-budget$/)).length(12) }).strict(),
   }).strict(),
   /** 카이 루트 전차병 공통 글(content/cai-charioteer.json의 인물 밖 칸). */
   charioteer: z.object({ decided: Ref, source: z.string(), reason: Ref, excluded: z.array(id), skills: z.array(z.object({ skill: id, target: z.string(), kind: z.string(), when: Ref, why: Ref }).strict()), research: z.string(), part3: Ref, weaponNote: Ref, alexandra: Ref }).strict().optional(),
@@ -217,6 +222,50 @@ export const RecruitsFile = z.object({
   }).strict(),
 }).strict();
 
+// 주간 훈련 정본(4단계): content/canon/training.json. 규칙과 손으로 정한 예외만(짝·대기 명단은 lib/canon/templates/training.ts가 계산).
+const TrainingType = z.object({ name: z.string(), skills: z.array(id) }).strict();
+export const TrainingFile = z.object({
+  note: z.string(), reviewed: z.string(), source: z.string(), rule: z.string(),
+  /** 종류 순서와 종류마다 표에 보이는 기능 순서(기능 사전 training과 같은 묶음, canon-check가 본다). */
+  types: z.array(TrainingType),
+  /** 표를 내는 1부 장(루트 4개 모두). */
+  chapters: z.array(z.number().int()),
+  /** 짝에서 빼는 인물(지양 명단 밖, 영입만): 누조. */
+  exclude: z.array(id),
+  /** 함께 앉히지 않는 조. */
+  avoidPairs: z.array(z.object({ type: z.string(), pair: z.tuple([id, id]) }).strict()),
+  purpose: Ref, limit: Ref,
+  /** 그 루트·장·종류만 다른 목적 글(손 글). */
+  purposeOverrides: z.array(z.object({ route: RouteId, chapters: z.array(z.number().int()), type: z.string(), purpose: Ref }).strict()),
+  table: z.object({ heading: z.string(), intro: z.string(), typeColumn: z.string(), pairColumn: z.string(), alternates: z.string(), teacher: z.string(), footer: z.string(), sourceButton: z.object({ label: z.string(), url: z.string() }).strict() }).strict(),
+  /** 얼굴 그림을 보이는 종류(옛 표에서 줄마다 정해진 그대로, 장 from부터). 그림은 묶음 얼굴 목록(이 장의 인물)에 들어간다. */
+  faces: z.record(RouteId, z.array(z.object({ from: z.number().int(), types: z.array(z.string()) }).strict())),
+}).strict();
+
+// 장별 골드·구매 계획 정본(4단계): content/canon/gold.json. 목표·지출 뒤·단가×수량·축복 묶음 합계는 lib/canon/legacy-gold.ts가 계산한다.
+const GoldItem = z.object({ label: Ref, amount: z.number().optional(), kind: z.enum(['due', 'buffer', 'carry']), note: Ref, unit: z.number().optional(), count: z.number().optional() }).strict()
+  .refine((i) => (i.amount === undefined) === (i.unit !== undefined && i.count !== undefined), '금액(amount)과 단가·수량(unit·count) 중 하나만');
+const GoldChapter = z.object({ chapter: z.number().int(), anchor: z.string().optional(), items: z.array(GoldItem), extras: z.array(z.object({ label: Ref, amount: z.number(), note: Ref }).strict()), notes: z.array(Ref) }).strict();
+const Boon = z.object({ name: z.string(), price: z.number(), taskId: z.string(), reason: Ref }).strict();
+export const GoldFile = z.object({
+  note: z.string(), reviewed: z.string(), mode: z.string(), unit: z.string(), meaning: Ref, rule: Ref,
+  /** 루트 4개(1부 장)·war(2부)·part3(3부 구간). */
+  chapters: z.object({ theodora: z.array(GoldChapter), leda: z.array(GoldChapter), dietrich: z.array(GoldChapter), cai: z.array(GoldChapter), war: z.array(GoldChapter), part3: z.array(GoldChapter) }).strict(),
+  /** 할 일 묶음 id → 그 묶음이 시작하는 골드 장(루트:장). */
+  starts: z.record(z.string(), z.string()), groupBudget: z.record(z.string(), z.string()), warAnchor: z.string(),
+  sources: z.record(z.string(), z.union([z.string(), z.array(z.string())])), assumptions: z.array(Ref),
+  purchases: z.object({
+    version: z.number(), reviewed: z.string(), sources: z.record(z.string(), z.string()), rules: z.array(Ref), reserves: z.record(z.string(), Ref),
+    routes: z.record(z.string(), z.array(z.object({ weapon: z.string(), priority: z.string(), target: Ref, users: z.array(id), condition: Ref }).strict())),
+    boons: z.object({
+      firstTierPackage: z.array(Boon), reserveFloor: z.number(), hardBattlePriority: Ref, nextRoute: z.record(z.string(), Ref), conditional: z.array(Ref), source: z.string(),
+      discountPricing: z.object({ aurora20: z.number(), jurah20: z.number(), unverifiedPrice: z.boolean(), source: z.string(), confirmedFromWebDate: z.string() }).strict(),
+      reservePolicy: Ref,
+      expPurchasePolicy: z.object({ currentCapPercent: z.number(), canSelectLowerRate: z.boolean(), twentyAdditionalCost: z.number(), thirtyAdditionalCost: z.number(), default: Ref, twentyWhen: Ref, thirtyWhen: Ref }).strict(),
+    }).strict(),
+  }).strict(),
+}).strict();
+
 export type Skill = z.infer<typeof Skill>;
 export type Class = z.infer<typeof Class>;
 export type LocalClass = z.infer<typeof LocalClass>;
@@ -233,4 +282,7 @@ export type BuildRouteId = (typeof BUILD_FILES)[number];
 export type TeamFile = z.infer<typeof TeamFile>;
 export type TeamUnit = z.infer<typeof TeamUnit>;
 export type RecruitsFile = z.infer<typeof RecruitsFile>;
-export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile };
+export type TrainingFile = z.infer<typeof TrainingFile>;
+export type GoldFile = z.infer<typeof GoldFile>;
+export type GoldChapter = z.infer<typeof GoldChapter>;
+export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile; training: TrainingFile; gold: GoldFile };

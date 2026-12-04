@@ -1,11 +1,12 @@
 import { scopeTree } from './scope';
 import { prepPanels, type PrepPanels } from './prep';
 import { json, presentation, type Route, type Part, type Tree } from './content';
+import { goldView } from './canon/views';
 export type Material={id:string;name:string;quantity:string;place:string;method:string;steps:string[];warning:string;images:{file:string;caption:string}[];info?:unknown};
 export type Secondary = { notices:Tree[]; purchases:unknown; gold:unknown; rules:unknown; materials:Material[]; materialsTree:Tree[]; panels:PrepPanels };
 export function secondaryFor(route:Route,part:Part):Secondary{
-  const purchases=presentation<{routes:Record<string,unknown>;rules:unknown}>('purchase-plan');
-  const gold=presentation<{routes:Record<string,unknown>;war:unknown;part3:unknown}>('chapter-gold');
+  // 구매 계획·장별 골드는 골드 정본(content/canon/gold.json)에서 만든다(2026-12-04 4단계, lib/canon/views.ts goldView).
+  const {purchases,gold}=goldView();
   const materials=json<Record<string,Material&{routeDetails?:Record<string,Partial<Material>>}>>('data/recruit-materials');
   const parity=json<{parity:{notices:Tree[];prep:Tree[];materials:Tree[]}}>('derived/presentation').parity;
   const materialInfo=presentation<Record<string,Record<string,unknown>&{routeDetails?:Record<string,Record<string,unknown>>}>>('recruit-materials');

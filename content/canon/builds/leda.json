@@ -73,6 +73,47 @@
         "sha-lan",
         "halvin"
       ]
+    },
+    "handoff": {
+      "core": [
+        "leda",
+        "mu",
+        "sirocco",
+        "olympia",
+        "guzran",
+        "catania",
+        "esmeralda"
+      ],
+      "bridge": [
+        "buccar",
+        "fianna",
+        "halvin"
+      ],
+      "extraSlots": [
+        "inyoni"
+      ],
+      "dungeonAndPart2": [
+        "fianna",
+        "sofia",
+        "halvin"
+      ],
+      "text": "{c:buccar}는 초반 물리 벽이다. {c:esmeralda}가 실제 합류해 전열을 맡고 본대가 정원을 채우기 전까지 사용한다. 영입이 늦으면 계속 쓰되8장 마지막 날 장비 회수는 별도로 끝낸다.",
+      "finish": "{c:mu}·{c:sirocco}·{c:guzran}·{c:catania}와 실제 합류한 {c:esmeralda}의 공격 역할 우선 · {c:leda} 재행동·{c:olympia} 회복 · {c:inyoni}/{c:halvin} 합류 뒤 역할별 교대 · 같은 레벨 강제 없음",
+      "part2": "현재 주력이 승리 담당 · 준비된 예약자를 단계적으로 추가 · 인원 채우기용 전원 동급/상급 육성 없음 · 실제 출격 칸/게스트 확인",
+      "checks": [
+        "leda-01--deployment-budget",
+        "buy-leda02-mini-bow--deployment-budget",
+        "leda-route-03--deployment-budget",
+        "miss-leda04-mikaela--deployment-budget",
+        "miss-leda05-kalla--deployment-budget",
+        "miss-leda06-olympia--deployment-budget",
+        "leda-05--deployment-budget",
+        "leda-06--deployment-budget",
+        "miss-leda09-sirocco--deployment-budget",
+        "leda-10--deployment-budget",
+        "leda-11--deployment-budget",
+        "leda-13--deployment-budget"
+      ]
     }
   },
   "cards": [

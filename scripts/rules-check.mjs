@@ -3,7 +3,8 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { weeklyModel } from './weekly-training-model.mjs';
+import { weeklyModel } from '../lib/canon/templates/training.ts';
+import { loadCanon } from '../lib/canon/load.ts';
 import { canonRead, canonText } from './lib/canon-read.mjs';
 import { routeRosterView } from '../lib/canon/views.ts';
 import { spaced } from '../lib/canon/templates/team.ts';
@@ -317,7 +318,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   for (const [k, es] of Object.entries(wt)) if (/^(dietrich|leda):/.test(k)) assert.ok(!es.find(e => e.type === '기마·비행').pair.includes('피아나'), `[U86] ${k} 기마·비행에 피아나(시작 기마술 D)`);
   assert.deepEqual([...pair('dietrich:9', '기마·비행')].sort(), ['우술라', '울턴드'].sort(), '[U86] 디트리히 9장 기마·비행');
   for (let c = 5; c <= 12; c++) assert.ok(pair(`leda:${c}`, '마법병').includes('무우'), `[U86] 레다 ${c}장 마법병 무우(백마술 C)`);
-  // [U86] 할 일 화면(content/derived/checklist.json)의 1부 훈련 표 모든 줄이 주간 훈련 자료와 같다(짝·대기 명단).
+  // [U86] 할 일 화면의 1부 훈련 표(content/derived/checklist.json에 정본 계산을 넣은 것 = 화면이 그리는 lib/canon/views.ts withTraining) 모든 줄이 주간 훈련 자료와 같다(짝·대기 명단).
   { const text = n => typeof n === 'string' ? n : n.children.map(text).join(''), els = n => typeof n === 'string' ? [] : n.children.filter(c => typeof c !== 'string');
     const types = new Set(Object.values(wt).flatMap(es => es.map(e => e.type))), seen = new Set();
     for (const st of read('content/derived/checklist.json').stages.filter(s => /^(theodora|leda|dietrich|cai)-plan$/.test(s.id))) { const route = st.id.split('-')[0];
@@ -327,11 +328,11 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
           assert.deepEqual(names(divs[0]), e.pair, `[U86] 할 일 표 ${route} ${num}장 ${type} 짝`); assert.deepEqual(names(divs[1]), e.alternates, `[U86] 할 일 표 ${route} ${num}장 ${type} 대기`); seen.add(`${route}:${num}|${type}`); return; } } n.children.forEach(walk); };
         for (const b of ch.blocks) (b.notes || []).forEach(walk); } }
     for (const [k, es] of Object.entries(wt)) for (const e of es) assert.ok(seen.has(`${k}|${e.type}`), `[U86] 할 일 표에 없는 줄 ${k} ${e.type}`); }
-  // [U86] 주간 훈련 짝(종류마다 한 주 2명): 지금 병종으로 그 기능이 저절로 오르지 않는 미달자를 먼저 앉힌다(규칙 전문: scripts/weekly-training-model.mjs 머리말).
+  // [U86] 주간 훈련 짝(종류마다 한 주 2명): 지금 병종으로 그 기능이 저절로 오르지 않는 미달자를 먼저 앉힌다(규칙 전문: lib/canon/templates/training.ts 머리말).
   //   남는 자리는 다른 미달자가 없을 때만 스승(teacher, 그 기능을 첫 병종·지금 병종 모두 실제로 쓰고 목표 등급이 같거나 높음) 또는 저절로 오르는 미달자.
   //   같은 마감끼리는 앉은 횟수가 적은 사람부터 돌아가며 앉는다. 1명·빈 칸은 앉을 사람이 정말 없을 때만. 대기 명단은 그 종류 목표가 있는 사람만.
   const rs0 = read('content/data/roster-selection.json').routes, avoid0 = new Set([...read('content/data/final-roster.json').avoidDefault, '누조']);
-  const model = weeklyModel(), wplan = model.plan();
+  const model = weeklyModel(loadCanon()), wplan = model.plan();
   for (const [k, es] of Object.entries(wt)) for (const e of es) {
     const a = wplan[k][e.type], by = Object.fromEntries(a.learners.map(l => [l.n, l])), [route, c] = k.split(':'), ch = +c;
     assert.deepEqual({ pair: e.pair, teacher: e.teacher, alternates: e.alternates }, { pair: a.pair, teacher: a.teacher, alternates: a.alternates }, `[U86] ${k} ${e.type} 짝이 훈련 규칙 계산과 다름`);
@@ -389,7 +390,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     assert.equal(rsel.dietrich.people['카타냐'].roles['2'], '보완', '[U90] 카타냐 디트리히 2부 예비'); assert.ok(rsel.dietrich.part2Core.includes('울턴드') && !rsel.dietrich.part2Core.includes('카타냐'), '[U90] 디트리히 2부 핵심 명단');
     // M5: 디트리히 할 일에 '마법 가능 리네'(헤비 아머는 백마법 불가)가 남지 않는다.
     for (const g of pbk.groups.filter(g => /^dietrich/.test(g.stage))) assert.ok(!JSON.stringify(g).includes('마법 가능 리네'), '[U90] 디트리히 ' + g.id + ' 마법 가능 리네');
-    assert.ok(!readFileSync('content/data/starter-handoffs.json', 'utf8').includes('마법 가능 리네'), '[U90] 1부 시작 인계 자료 마법 가능 리네');
+    assert.ok(!canonText('content/data/starter-handoffs.json').includes('마법 가능 리네'), '[U90] 1부 시작 인계 자료 마법 가능 리네');
     assert.ok(!readFileSync('content/notes/chapter-route-plan.md', 'utf8').includes('마법 가능 리네'), '[U90] 참고 문서 chapter-route-plan.md 마법 가능 리네');
     // 인물 카드 원본의 역할 칸(data-role·역할 배지)과 표시 자료 역할이 편성 이유(roster-selection)와 같다: 디트리히 재진행 7명 + 카타냐.
     for (const [n, slug] of Object.entries({ 디트리히: 'dietrich', 에스메랄다: 'esmeralda', 미카엘라: 'mikaela', 우술라: 'ursula', 파비오: 'fabio', 단테: 'dante', 울턴드: 'ultand', 카타냐: 'catania' })) { const p = rc.people.find(x => x.id === 'person-dietrich-' + slug), q = dp.people.find(x => x.id === p.id), R = rsel.dietrich.people[n].roles;

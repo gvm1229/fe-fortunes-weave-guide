@@ -1,0 +1,37 @@
+{
+  "note": "주간 훈련 정본(docs/canon-restructure-plan.md 1절·4단계). 규칙과 손으로 정한 예외만 적는다. 장마다 짝·스승·대기 명단은 저장하지 않고 lib/canon/templates/training.ts가 루트판에서 계산한다(U86). 할 일 화면의 '이번 장 · 매주 훈련 조' 표도 그 계산으로 그린다(lib/canon/views.ts withTraining). 옛 content/data/weekly-training.json은 7단계까지 이 정본에서 다시 만든 것과 같아야 한다(scripts/canon-check.mjs).",
+  "reviewed": "2026-12-03",
+  "source": "https://www.reddit.com/r/fireemblem/comments/1wr99ah/a_comprehensive_guide_to_training_in_the_arena/",
+  "rule": "이번 주 메뉴에 열린 종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자 · 미영입자는 선택 불가 · 목표 충족자는 다음 미달자에게 교대",
+  "types": [
+    { "name": "보병", "skills": ["sword", "bow", "infantry"] },
+    { "name": "전투병", "skills": ["sword", "axe", "gauntlet"] },
+    { "name": "중갑병", "skills": ["spear", "axe", "armor", "authority"] },
+    { "name": "마법병", "skills": ["black_magic", "white_magic", "authority"] },
+    { "name": "기마·비행", "skills": ["spear", "riding", "flying", "authority"] }
+  ],
+  "chapters": [5, 6, 7, 8, 9, 10, 11, 12],
+  "exclude": ["nuzzuo"],
+  "avoidPairs": [{ "type": "전투병", "pair": ["tobias", "noctula"] }],
+  "purpose": "저절로 안 오르는 미달자 먼저(마감 순) · 남는 자리는 기능이 같거나 높은 스승 또는 주력 무기 미달자 · 목표 등급이면 다음 후보 · 같은 레벨 맞추기용 반복 없음",
+  "limit": "영입 전·목표 달성·의욕 부족이면 다음 후보 · {c:tobias}+{c:noctula} 전투병 조는 피함",
+  "purposeOverrides": [
+    { "route": "theodora", "chapters": [7, 8, 9, 10, 11, 12], "type": "마법병", "purpose": "{c:dante} 흑C·{c:ninae} 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 {c:dante}+{c:bonaventure},백B 회복 준비가 급하면 {c:ninae}+{c:sofia} · 목표 이상이면 다른 미달자" }
+  ],
+  "table": {
+    "heading": "이번 장 · 매주 훈련 조",
+    "intro": "미영입자는 제외 · 목표 기능을 채웠으면 다음 조 · 해당 종류를 받을 때만 실행",
+    "typeColumn": "훈련·기능",
+    "pairColumn": "종류별 1회·2명 · 저절로 안 오르는 미달자 먼저, 남는 자리는 스승 또는 주력 무기 미달자",
+    "alternates": "미영입·목표 달성 시",
+    "teacher": "스승",
+    "footer": "남는 자리는 기능이 높은 스승(낮은 쪽에 차이 보너스) 또는 주력 무기 미달자 · 현재 병과에서 못 쓰는 기능도 투기장에서는 훈련 가능 · 토·일 반값, 일요일 갱신",
+    "sourceButton": { "label": "훈련 순서·시설Lv·스승 근거", "url": "notes/arena-training-review.html" }
+  },
+  "faces": {
+    "theodora": [{ "from": 5, "types": ["보병", "전투병"] }, { "from": 7, "types": ["보병", "전투병", "중갑병", "마법병"] }],
+    "leda": [{ "from": 5, "types": ["보병", "중갑병", "마법병"] }, { "from": 9, "types": ["보병", "전투병", "중갑병", "마법병"] }],
+    "dietrich": [{ "from": 5, "types": ["보병"] }, { "from": 6, "types": ["보병", "중갑병"] }, { "from": 8, "types": ["보병", "중갑병", "마법병"] }],
+    "cai": [{ "from": 5, "types": ["보병", "전투병"] }, { "from": 6, "types": ["보병", "전투병", "중갑병", "마법병"] }]
+  }
+}

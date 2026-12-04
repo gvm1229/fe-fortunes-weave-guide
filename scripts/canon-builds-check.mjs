@@ -5,7 +5,7 @@
 //      표시가 경로 안 병종에 붙어 있어도 실패(표시가 낡음). 기능 기한 exam:<병종>도 경로 안이어야 한다.
 //   4. 맨이름: 참조 밖 글에 인물·병종·기능·물품 이름이 그대로 있으면 실패(lib/canon/names.ts)
 //   5. [U91] 틀이 새로 만드는 문장은 두괄식 단답형·명사형: lib/canon/templates/*.ts의 글 조각과 틀 결과(모든 갈래를 자리표시 값으로 돌림)가 "~다"·"~함"·"~니다"로 끝나지 않는다
-//   6. 재생성 자체 검사: 루트판에서 옛 파일 7개의 인물 칸을 다시 만들어 지금 파일과 비교한 다른 줄을 diffs에 넣는다(허용 목록 대조는 scripts/lib/migration-allow.mjs, canon-check가 한 번에 한다)
+//   6. 재생성 자체 검사: 루트판에서 옛 파일 8개의 인물 칸(starter-handoffs는 4단계부터 루트·장 칸 전부)을 다시 만들어 지금 파일과 비교한 다른 줄을 diffs에 넣는다(허용 목록 대조는 scripts/lib/migration-allow.mjs, canon-check가 한 번에 한다)
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { BuildFile, BUILD_FILES } from '../lib/canon/schema.ts';
@@ -53,6 +53,7 @@ export function checkBuilds(canon, diffs = []) {
   assert.deepEqual([...BUILD_FILES], [...BUILD_ROUTE_FILES], 'schema.ts BUILD_FILES와 load.ts BUILD_ROUTE_FILES가 다르다');
   const has = { c: new Set(canon.characters.characters.map(c => c.id)), class: new Set(canon.classes.classes.map(c => c.id)), skill: new Set(canon.skills.skills.map(s => s.id)) };
   let records = 0, refs = 0, others = 0;
+  const baselineIds = new Set(Object.keys(read('content/canon/ids-baseline.json').ids));
   for (const route of BUILD_FILES) {
     const f = canon.builds[route], where = `content/canon/builds/${route}.json`;
     const r = BuildFile.safeParse(f);
@@ -74,6 +75,10 @@ export function checkBuilds(canon, diffs = []) {
     }
     for (const id of [...f.roster.part1Core, ...f.roster.part2Core, ...f.roster.part2Development, ...f.roster.plan.rows, ...(f.charioteer?.excluded || [])]) assert.ok(has.c.has(id), `${where} 명단 인물 id 없음: ${id}`);
     for (const id of f.roster.plan.rows) assert.ok(seen.has(id), `${where} 명단 줄 인물에 사본이 없다: ${id}`);
+    // 1부 출격 인계(4단계): 명단 인물 id, 장 체크 id는 ID 기준 목록에 있는 것만(ID는 계산하지 않고 적은 그대로)
+    const h = f.roster.handoff;
+    for (const id of [...h.core, ...h.bridge, ...h.extraSlots, ...h.dungeonAndPart2]) assert.ok(has.c.has(id), `${where} 인계 명단 인물 id 없음: ${id}`);
+    for (const id of h.checks) assert.ok(baselineIds.has(id), `${where} 인계 장 체크 id가 ID 기준 목록(content/canon/ids-baseline.json)에 없다: ${id}`);
     // 2. 참조 · 3. 낡은 참조 · 4. 맨이름
     const check = (at, text, allowed) => { const c = checkRefText(canon, where, at, text, allowed); refs += c.refs; others += c.others; };
     for (const b of f.records) {
@@ -116,7 +121,8 @@ export function checkBuilds(canon, diffs = []) {
   cmp('content/data/roster-plan.json', read('content/data/roster-plan.json').map(({ collectOnly, ...x }) => x), L.rosterPlanFile(canon));
   cmp('content/cai-charioteer.json', read('content/cai-charioteer.json'), L.caiCharioteerFile(canon));
   cmp('content/data/class-path-reasons.json', L.projectClassPathReasons(read('content/data/class-path-reasons.json').routes), L.classPathReasonParts(canon));
-  const sh = read('content/data/starter-handoffs.json').routes;
-  cmp('content/data/starter-handoffs.json', Object.fromEntries(Object.entries(sh).map(([k, v]) => [k, { starter: v.starter, automatic: v.automatic }])), L.starterParts(canon));
+  // starter-handoffs: 루트·장 칸 전부(4단계, 루트 전체 규칙·근거·지원 순서는 아직 옛 파일만)
+  const sh = read('content/data/starter-handoffs.json');
+  cmp('content/data/starter-handoffs.json', { routes: sh.routes, chapters: sh.chapters }, L.starterHandoffParts(canon));
   return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
 }

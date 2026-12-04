@@ -77,6 +77,48 @@
         "ultand",
         "sofia"
       ]
+    },
+    "handoff": {
+      "core": [
+        "dietrich",
+        "esmeralda",
+        "fabio",
+        "mikaela",
+        "ursula",
+        "ultand",
+        "ninae",
+        "sofia"
+      ],
+      "bridge": [
+        "io",
+        "fianna",
+        "catania"
+      ],
+      "extraSlots": [
+        "alexandra",
+        "gaitz"
+      ],
+      "dungeonAndPart2": [
+        "fianna",
+        "catania"
+      ],
+      "text": "{c:esmeralda}2장·{c:mikaela}4장 합류 뒤 육성 · {c:io}는4장 영입 뒤5장 레버·기동 · {c:fianna} 명성7 합류 전 {c:fabio}·도구,{c:ninae}는 {class:dreadnought}라 회복하지 않음,{c:sofia} 명성9 합류 뒤 원격 회복 · 본대10명 충족 뒤 {c:io} 투자 중단",
+      "finish": "{c:dietrich}·{c:esmeralda}·{c:fabio}만 독점하지 않도록 실제 준비된 {c:mikaela}·{c:ursula}에게 안전한 막타 · {c:sofia}/{c:fianna}/{c:fabio}의 회복 역할 보존",
+      "part2": "현재 주력이 승리 담당 · 준비된 예약자를 단계적으로 추가 · 인원 채우기용 전원 동급/상급 육성 없음 · 실제 출격 칸/게스트 확인",
+      "checks": [
+        "di-01--deployment-budget",
+        "di-route-02--deployment-budget",
+        "di-route-03--deployment-budget",
+        "miss-di04-south--deployment-budget",
+        "miss-di05-fabio-chain--deployment-budget",
+        "miss-di06-alexandra--deployment-budget",
+        "di-08--deployment-budget",
+        "miss-di08-night--deployment-budget",
+        "di-12--deployment-budget",
+        "miss-di10-fabio-chain--deployment-budget",
+        "di-20--deployment-budget",
+        "miss-di12-answerer--deployment-budget"
+      ]
     }
   },
   "cards": [

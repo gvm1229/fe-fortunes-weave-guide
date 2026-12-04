@@ -11,8 +11,10 @@ import { routeUnit, routeIntro, partTitle, partCount, TEAM_PHRASES, type RoutePa
 import { loadCanon, perCanon } from './load.ts';
 import { textOf, phaseGoalsRoutes, unitReadinessRoutes } from './legacy-builds.ts';
 import { classManifestFile } from './legacy.ts';
-import { readable } from './readable.ts';
+import { readable, readableRecord } from './readable.ts';
+import { chapterGoldFile, purchasePlanFile } from './legacy-gold.ts';
 import { classKo, goalWhen, skillKo } from './templates/path.ts';
+import { weeklyModel, trainingSection } from './templates/training.ts';
 import { personSummary, personDetail, charioteerSkills, charioteerGoal, charioteerPart2Goal, dipWithExams, joinFromTasks, recruitOnlyReason, type Exam, type PersonData, type Summary, type DetailPair, type SkillGoal } from './templates/person.ts';
 
 /** 표시 자료 트리(lib/content.ts Tree와 같은 모양). */
@@ -173,3 +175,41 @@ export function teamView(canon: Canon = loadCanon(), root: string = process.cwd(
   const routeParts = Object.fromEntries(ROUTES.map((r) => { const one = routeRosterView(r, '1', canon), two = routeRosterView(r, '2', canon); return [r, { intro: one.intro, parts: { 1: one.part, 2: two.part } }]; }));
   return { baseline: d.baseline, units, proposal, sections: { spells: sections.spells }, white: teamWhiteFile(canon, true), routeParts };
 }
+
+/** 주간 훈련 계산(정본 한 벌에 한 번). */
+export const trainingPlan = perCanon((canon) => weeklyModel(canon).plan());
+type TrainingChapter = { title: string; blocks: { portraits: { src: string; name: string }[]; notes: Tree[] }[] };
+const treeText = (n: Tree): string => (typeof n === 'string' ? n : n.children.map(treeText).join(''));
+/** 장 하나의 훈련 표(트리)와 그 표의 얼굴 목록(4단계, docs/canon-restructure-plan.md). */
+export function trainingView(route: string, chapter: number, canon: Canon = loadCanon()) { return trainingSection(canon, trainingPlan(canon), route, chapter); }
+/**
+ * 할 일 화면(옛 content/derived/checklist.json 장 목록)의 '이번 장 · 매주 훈련 조' 표를 정본 계산으로 바꾼다(4단계).
+ * 표가 있는 자리는 아직 옛 표시 자료가 정한다(5단계에서 장 정본의 훈련 블록으로). 표가 있는 묶음의 얼굴 목록은 그 표의 얼굴뿐이다(canon-check가 확인).
+ */
+export function withTraining<C extends TrainingChapter>(route: string, chapters: C[], canon: Canon = loadCanon()): C[] {
+  if (!(route in canon.builds)) return chapters;
+  const heading = canon.training.table.heading;
+  return chapters.map((ch) => {
+    const num = Number(ch.title.match(/^(\d+)장$/)?.[1]);
+    if (!canon.training.chapters.includes(num)) return ch;
+    return { ...ch, blocks: ch.blocks.map((b) => {
+      let faces: { src: string; name: string }[] | undefined;
+      const swap = (nodes: Tree[]): Tree[] => nodes.map((n) => {
+        if (typeof n === 'string') return n;
+        if (n.tag === 'section' && typeof n.children[0] !== 'string' && n.children[0]?.tag === 'h4' && treeText(n.children[0]) === heading) { const v = trainingView(route, num, canon); faces = v.faces; return v.tree as Tree; }
+        return { ...n, children: swap(n.children) };
+      });
+      const notes = swap(b.notes);
+      return faces ? { ...b, notes, portraits: faces } : b;
+    }) };
+  });
+}
+
+/**
+ * 장별 골드·구매 계획 화면 자료(4단계): 골드 정본(content/canon/gold.json)에서 옛 파일 모양을 만들고 표시 자료 records와 같은 규칙으로 문장을 나눈다
+ * (옛 content/derived/presentation.json records['chapter-gold']·['purchase-plan']와 같다, canon-check가 비교).
+ */
+export const goldView = perCanon((canon) => ({
+  gold: readableRecord(chapterGoldFile(canon)) as { routes: Record<string, unknown>; war: unknown; part3: unknown },
+  purchases: readableRecord(purchasePlanFile(canon)) as { routes: Record<string, unknown>; rules: unknown },
+}));

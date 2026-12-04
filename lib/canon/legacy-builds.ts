@@ -1,8 +1,8 @@
 // 루트판 → 옛 파일 모양(docs/canon-restructure-plan.md 2단계). 옛 파일을 지우기(7단계) 전까지 scripts/canon-check.mjs가 이 결과와 지금 파일을 비교하고,
 // 다른 곳은 content/canon/migration-allow.json에 적힌 것과 정확히 같아야 한다(재생성 자체 검사).
-// scripts/weekly-training-model.mjs도 이 함수로 루트판에서 옛 모양(목표·경로·준비도·역할)을 만들어 읽는다.
+// lib/canon/templates/training.ts(주간 훈련 계산)도 이 함수로 루트판에서 옛 모양(목표·경로·준비도·역할)을 만들어 읽는다.
 // 루트판이 맡는 칸만 만든다: 인물별 칸과 루트 명단 칸. 파일 머리(version·rules·sources 등), roster-plan collectOnly(3단계 영입),
-// starter-handoffs의 인계 글(4단계), class-path-reasons의 병종 공통 칸(성장·이동·마스터 보상·출처·다음 시험)은 아직 옛 파일에만 있다.
+// starter-handoffs의 루트 전체 규칙·근거·지원 순서(인계 글·장 칸은 4단계부터 roster.handoff), class-path-reasons의 병종 공통 칸(성장·이동·마스터 보상·출처·다음 시험)은 아직 옛 파일에만 있다.
 import type { Build, Canon } from './schema.ts';
 import { parseRefs, plainText } from './refs.ts';
 import { battleClass, classKo, floorLabel, goalWhen, growthClass, investOf, mainSkills, middleClass, examSkills, skillKo, SKILLS_BY } from './templates/path.ts';
@@ -133,4 +133,22 @@ export function starterParts(canon: Canon) {
     starter: f.records.filter((b) => b.join?.how === 'starter').map((b) => ko(canon, b.character)),
     automatic: Object.fromEntries(f.records.filter((b) => b.join?.how === 'automatic').map((b) => [ko(canon, b.character), b.join!.chapter])),
   }]));
+}
+
+/**
+ * content/data/starter-handoffs.json routes·chapters(4단계): 시작 동료·자동 합류(사본 join) + roster.handoff.
+ * 계산 칸: 루트 이름(진영장), after = 명단 요약 summaries['1'], source = capacities['1'].source, 장마다 정원(12장은 chapter12Slots)·교대 글(after)·장 첫 묶음(체크 id에서).
+ * 루트 전체 규칙(rules)·근거(evidence)·지원 순서(supportQueues)는 아직 옛 파일에만 있다.
+ */
+export function starterHandoffParts(canon: Canon) {
+  const starters = starterParts(canon) as Record<string, { starter: string[]; automatic: Record<string, number> }>;
+  const T = (s: string) => textOf(canon, s), K = (ids: string[]) => ids.map((id) => ko(canon, id));
+  const out = { routes: {} as Record<string, unknown>, chapters: {} as Record<string, unknown> };
+  for (const f of routes(canon)) {
+    const h = f.roster.handoff, cap = f.roster.capacities['1'] as { planningSlots: number; chapter12Slots: number; source: string }, after = T(f.roster.summaries['1']);
+    out.routes[f.route] = { name: ko(canon, f.route), ...starters[f.route], core: K(h.core), bridge: K(h.bridge), handoff: T(h.text), after, part2: T(h.part2), source: cap.source, extraSlots: K(h.extraSlots), dungeonAndPart2: K(h.dungeonAndPart2) };
+    h.checks.forEach((checkId, i) => { const chapter = i + 1;
+      out.chapters[`${f.route}:${chapter}`] = { route: f.route, chapter, anchor: checkId.replace(/--deployment-budget$/, ''), planningSlots: chapter === 12 ? cap.chapter12Slots : cap.planningSlots, actualWindowFirst: true, finish: T(h.finish), handoff: after, checkId }; });
+  }
+  return out;
 }

@@ -6,6 +6,10 @@ import { readFileSync } from 'node:fs';
 import { loadCanon } from '../../lib/canon/load.ts';
 import * as L from '../../lib/canon/legacy-builds.ts';
 import * as LT from '../../lib/canon/legacy-team.ts';
+import { weeklyTrainingFile } from '../../lib/canon/legacy-training.ts';
+import { chapterGoldFile, purchasePlanFile } from '../../lib/canon/legacy-gold.ts';
+import { readableRecord } from '../../lib/canon/readable.ts';
+import { trainingPlan, withTraining } from '../../lib/canon/views.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const plain = v => JSON.parse(JSON.stringify(v));
@@ -17,6 +21,8 @@ const OWNED = {
   'content/data/roster-selection.json': (old, c) => ({ ...old, ...L.rosterSelectionParts(c) }),
   'content/data/roster-plan.json': (old, c) => L.rosterPlanFile(c).map((x, i) => ({ ...x, collectOnly: old[i].collectOnly })),
   'content/cai-charioteer.json': (old, c) => L.caiCharioteerFile(c),
+  // 4단계: 1부 출격 인계(루트판 roster.handoff). 루트 전체 규칙·근거·지원 순서는 옛 파일 그대로
+  'content/data/starter-handoffs.json': (old, c) => ({ ...old, ...L.starterHandoffParts(c) }),
   // 경로 이유: 루트판이 맡는 칸(병종·이유 등)은 루트판, 병종 공통 칸(성장·이동·마스터 보상·다음 시험)은 옛 파일의 같은 병종 단계에서
   'content/data/class-path-reasons.json': (old, c) => {
     const gen = L.classPathReasonParts(c);
@@ -34,7 +40,13 @@ const OWNED = {
   'content/display-parity.json': (old, c) => ({ ...old, team: LT.displayTeamFile(c), teamWhite: LT.teamWhiteFile(c) }),
   'content/source/react-content.json': (old, c) => ({ ...old, team: LT.displayTeamFile(c) }),
   // 표시 자료: 팀(team·teamWhite)과 인물 목록(parity.people의 id·역할·묶음·정렬 열쇠, 트리는 옛 그대로)
-  'content/derived/presentation.json': (old, c) => { const cards = LT.peopleCards(c); return { ...old, parity: { ...old.parity, team: LT.displayTeamFile(c), teamWhite: LT.teamWhiteFile(c, true), people: cards.map(p => ({ ...p, tree: old.parity.people.find(x => x.id === p.id)?.tree })) } }; },
+  // 4단계: 주간 훈련(content/canon/training.json + 계산)과 할 일 화면의 1부 훈련 표(화면은 lib/canon/views.ts withTraining으로 바꿔 그린다)
+  'content/data/weekly-training.json': (old, c) => weeklyTrainingFile(c, trainingPlan(c)),
+  'content/derived/checklist.json': (old, c) => ({ ...old, stages: old.stages.map(st => { const route = st.id.match(/^(theodora|leda|dietrich|cai)-plan$/)?.[1]; return route ? { ...st, chapters: withTraining(route, st.chapters, c) } : st; }) }),
+  // 4단계: 장별 골드·구매 계획(content/canon/gold.json)
+  'content/data/chapter-gold.json': (old, c) => chapterGoldFile(c),
+  'content/data/purchase-plan.json': (old, c) => purchasePlanFile(c),
+  'content/derived/presentation.json': (old, c) => { const cards = LT.peopleCards(c); return { ...old, records: { ...old.records, 'chapter-gold': readableRecord(chapterGoldFile(c)), 'purchase-plan': readableRecord(purchasePlanFile(c)) }, parity: { ...old.parity, team: LT.displayTeamFile(c), teamWhite: LT.teamWhiteFile(c, true), people: cards.map(p => ({ ...p, tree: old.parity.people.find(x => x.id === p.id)?.tree })) } }; },
 };
 /** 옛 파일 경로 → 정본이 맡은 칸을 정본에서 만든 자료. 정본이 맡지 않는 파일은 그대로 읽는다. */
 export function canonRead(path) {

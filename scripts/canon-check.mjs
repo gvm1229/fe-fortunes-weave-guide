@@ -6,12 +6,14 @@
 //   3. 그림 경로의 파일이 대소문자까지 그대로 있는지([U84] assets/·/yuphas/ 경로)
 //   4. 재생성 자체 검사: 1단계가 대신하는 옛 파일을 정본에서 다시 만들어 지금 파일과 깊이 같은지(옛 파일은 지우기 전까지 정본과 같아야 한다).
 //      전부: class-details.json · people-display.json · assets/classes/manifest.json · yuphas-classes.json · assets/items/manifest.json · affordable-gifts.json
-//      일부(정본이 가진 칸만): yuphas-links.json 물품·인물·병종 · yuphas-names.json 인물·병종·물품·enOnly(usedIn 제외) · weekly-training.json 훈련 종류 · character-copy.json 인물 이름
+//      일부(정본이 가진 칸만): yuphas-links.json 물품·인물·병종 · yuphas-names.json 인물·병종·물품·enOnly(usedIn 제외) · character-copy.json 인물 이름
 //            · yuphas-images.json 기능 그림(skills)·물품 종류 그림(yuphasTypeIcon) · 기능 id 목록 = lib/check-state.ts SKILL_IDS(육성 기록 열쇠)
 //   5. 참조 글 문법(lib/canon/refs.ts) 자체 시험(계산 참조 {build:…}·{exam:…}·경로 밖 표시 {class:id:other} 포함)
 //   6. 루트판(content/canon/builds, 2단계): scripts/canon-builds-check.mjs — 모양·참조·낡은 참조·맨이름·[U91] 틀 끝맺음·옛 파일 재생성 다른 줄
 //   7. 팀·영입 정본(content/canon/team.json·recruits.json, 3단계): scripts/canon-team-check.mjs — 모양·id·참조·맨이름·낡은 참조·융합 기준판·[U91] 팀 틀·옛 파일·화면 읽기 재생성 다른 줄
-//   8. 허용 목록(scripts/lib/migration-allow.mjs): 재생성 다른 줄 전부 = regen, 스냅숏 바뀐 줄 = snapshot(새 스냅숏 파일은 snapshotAdded 사본과 비교), 빠짐·남음 모두 실패
+//   8. 훈련 정본(content/canon/training.json, 4단계): scripts/canon-training-check.mjs — 모양·id·기능 사전 training과 같은 묶음·참조 글·weekly-training.json 전부와 할 일 훈련 표 재생성 다른 줄
+//   9. 골드 정본(content/canon/gold.json, 4단계): scripts/canon-gold-check.mjs — 모양·인물 id·참조 글·chapter-gold.json·purchase-plan.json 전부와 표시 자료 records 재생성 다른 줄
+//   10. 허용 목록(scripts/lib/migration-allow.mjs): 재생성 다른 줄 전부 = regen, 스냅숏 바뀐 줄 = snapshot(새 스냅숏 파일은 snapshotAdded 사본과 비교), 빠짐·남음 모두 실패
 // release.mjs가 먼저 돌린 뒤 verify.mjs를 부를 때는 CANON_CHECK_DONE=1을 넘겨 같은 검사를 두 번 돌리지 않는다.
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -22,6 +24,8 @@ import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
 import { SKILL_IDS } from '../lib/check-state.ts';
 import { checkBuilds } from './canon-builds-check.mjs';
 import { checkTeam } from './canon-team-check.mjs';
+import { checkTraining } from './canon-training-check.mjs';
+import { checkGold } from './canon-gold-check.mjs';
 import { checkAllow } from './lib/migration-allow.mjs';
 
 if (process.env.CANON_CHECK_DONE === '1') console.log('건너뜀: 정본 사전 검사는 release.mjs 첫 단계에서 이미 돌았다(CANON_CHECK_DONE=1)');
@@ -73,8 +77,6 @@ else {
   const names = read('content/data/yuphas-names.json'), madeNames = yuphasNameSections(canon);
   const noUsed = o => Object.fromEntries(Object.entries(o).map(([k, { usedIn, ...rest }]) => [k, rest]));
   for (const k of ['people', 'classes', 'items', 'enOnly']) assert.deepStrictEqual(plain(madeNames[k]), noUsed(names[k]), `yuphas-names.json ${k}가 정본과 다르다`);
-  const types = read('content/data/weekly-training.json').types;
-  for (const [type, list] of Object.entries(types)) assert.deepEqual(new Set(list), new Set(skills.filter(s => s.training.includes(type)).map(s => s.ko)), `주간 훈련 종류 ${type}의 기능이 정본 training과 다르다`);
   const images = read('content/data/yuphas-images.json');
   for (const s of skills) assert.deepStrictEqual(s.yuphasIcons, images.skills[s.icon], `기능 ${s.id} 그림이 yuphas-images.json skills와 다르다`);
   for (const i of items) assert.equal(i.yuphasIcon ?? null, images.items[i.id]?.yuphasTypeIcon ?? null, `물품 ${i.id} 종류 그림이 yuphas-images.json과 다르다`);
@@ -98,7 +100,11 @@ else {
   const builds = checkBuilds(canon, diffs);
   // 7. 팀·영입 정본(3단계): scripts/canon-team-check.mjs
   const team = checkTeam(canon, diffs);
-  // 8. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)
+  // 8. 훈련 정본(4단계): scripts/canon-training-check.mjs
+  const training = checkTraining(canon, diffs);
+  // 9. 골드 정본(4단계): scripts/canon-gold-check.mjs
+  const gold = checkGold(canon, diffs);
+  // 10. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)
   const allowed = checkAllow(diffs);
-  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·5개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds.summary} · ${team.summary} · ${allowed} (${process.uptime().toFixed(1)}초)`);
+  console.log(`통과: 정본 사전 기능 ${skills.length} · 병종 ${classes.length} · 인물 ${characters.length} · 물품 ${items.length} · 그림 ${paths.size}개 · 옛 파일 6개 전부·4개 일부 재생성 같음 · 기능 id = SKILL_IDS · ${builds.summary} · ${team.summary} · ${training.summary} · ${gold.summary} · ${allowed} (${process.uptime().toFixed(1)}초)`);
 }

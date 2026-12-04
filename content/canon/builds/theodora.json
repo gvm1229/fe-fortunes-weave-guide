@@ -71,6 +71,48 @@
         "loretta",
         "ludia"
       ]
+    },
+    "handoff": {
+      "core": [
+        "theodora",
+        "bonaventure",
+        "tobias",
+        "noctula",
+        "lilian",
+        "sofia"
+      ],
+      "bridge": [
+        "lysander",
+        "sirocco",
+        "loretta"
+      ],
+      "extraSlots": [
+        "dante",
+        "ninae",
+        "alexandra"
+      ],
+      "dungeonAndPart2": [
+        "sirocco",
+        "loretta",
+        "ursula"
+      ],
+      "text": "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 유지 · {c:lysander}는 거의 미사용인 실제 상태 우선 · 신규 동료는 던전에서 준비해 역할 가능할 때 교대",
+      "finish": "{c:theodora}·{c:tobias}·{c:noctula}·{c:lilian}·{c:bonaventure}의 현재 공격 역할 유지 · {c:sofia} 회복 · 신규 동료 때문에 강제 교체하지 않음",
+      "part2": "현재 주력이 승리 담당 · 준비된 예약자를 단계적으로 추가 · 인원 채우기용 전원 동급/상급 육성 없음 · 실제 출격 칸/게스트 확인",
+      "checks": [
+        "theo-01--deployment-budget",
+        "theo-route-02--deployment-budget",
+        "miss-theo03-outfit--deployment-budget",
+        "theo-02--deployment-budget",
+        "miss-theo05-anatolia--deployment-budget",
+        "theo-04--deployment-budget",
+        "miss-theo07-alexandra--deployment-budget",
+        "theo-07--deployment-budget",
+        "theo-08--deployment-budget",
+        "miss-theo10-back-entrance--deployment-budget",
+        "theo-10--deployment-budget",
+        "theo-12--deployment-budget"
+      ]
     }
   },
   "cards": [

@@ -76,7 +76,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  assert.deepEqual(validateChecks({schemaVersion:1,revision:1,checks:{}},lim),{schemaVersion:1,revision:1,checks:{}});
  for(const bad of [{boons:{'class-exp':9},gods:{}},{boons:{nope:1},gods:{}},{boons:{},gods:{'아우로라':-1}},{boons:{},gods:{},shards:1.5},[]])assert.throws(()=>validateChecks({schemaVersion:1,revision:1,checks:{},status:bad},lim),JSON.stringify(bad));
  assert.deepEqual(sanitizeStatus({boons:{gone:2,'class-exp':9},gods:{'없는신':1,'주라':5},gold:3},lim),{boons:{'class-exp':lim.boons['class-exp']},gods:{'주라':lim.gods['주라']},gold:3},'저장소 내 상태는 버리고 줄여 읽음');
- const pp=readFileSync('content/data/purchase-plan.json','utf8');for(const k of ['"purchased"','purchasedPackageCount','purchasedDiscountsUserConfirmed','currentPercent'])assert.ok(!pp.includes(k),'구매 계획에 개인 구매 기록 '+k);
+ const pp=JSON.stringify(canonRead('content/data/purchase-plan.json'));for(const k of ['"purchased"','purchasedPackageCount','purchasedDiscountsUserConfirmed','currentPercent'])assert.ok(!pp.includes(k),'구매 계획에 개인 구매 기록 '+k);
  const mine='progress/my-progress.json';if(existsSync(mine)){const m=JSON.parse(readFileSync(mine,'utf8'));/* 사이트 가져오기와 같은 엄격 검사(육성 기록 포함, Fable 검토 21 지적 8) */assert.deepEqual(validateChecks(m,lim,true),m);}}
 // 원래 이름을 한국어로 바꾸며 생긴 "X(X)"·"X가 X다" 같은 말 되풀이 금지(2026-11-15 사용자 지적: "반짝반짝어가 반짝반짝어 위치입니다").
 {const rcT=read('content/source/react-content.json'),strip=h=>h.replace(/<svg.*?<\/svg>/gs,'').replace(/<small class="recruit-material-hint">위치<\/small>/g,'').replace(/<[^>]+>/g,'');
@@ -134,7 +134,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   // 누조는 카이 훈련 후보가 아니다(영입만).
   for(const st of ['cai-plan','cai-war-plan'])for(const b of read('content/source/react-content.json').stages.find(s=>s.id===st).blocks)assert.ok(!/<span class="training-person">(?:<img[^>]*\/>)?<b>누조<\/b>/.test(b.html),`${st} ${b.id} 누조 훈련 후보`);
   // 골드 표: 항목 합 = 목표, 목표 − 이번 장 지출 = 지출 뒤.
-  for(const [r,chs] of Object.entries(read('content/data/chapter-gold.json').routes))for(const ch of chs){assert.equal(ch.items.reduce((s,i)=>s+i.amount,0),ch.target,`${r} ${ch.chapter}장 골드 합`);assert.equal(ch.target-ch.items.filter(i=>i.kind==='due').reduce((s,i)=>s+i.amount,0),ch.afterScheduledSpend,`${r} ${ch.chapter}장 지출 뒤`);}
+  for(const [r,chs] of Object.entries(canonRead('content/data/chapter-gold.json').routes))for(const ch of chs){assert.equal(ch.items.reduce((s,i)=>s+i.amount,0),ch.target,`${r} ${ch.chapter}장 골드 합`);assert.equal(ch.target-ch.items.filter(i=>i.kind==='due').reduce((s,i)=>s+i.amount,0),ch.afterScheduledSpend,`${r} ${ch.chapter}장 지출 뒤`);}
   // 은퇴한 행동 ID도 체크 ID 목록에 남는다(체크 기록 보존).
   for(const a of [...playbook.retiredActions,...playbook.retiredGroups.flatMap(g=>g.actions)])assert.ok(ids.includes(a.id),'은퇴 ID 보존 '+a.id);
   const checkedIds=Object.entries(progress?.checks||{}).filter(([,v])=>v).map(([k])=>k);

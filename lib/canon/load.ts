@@ -17,6 +17,10 @@ export function loadCanon(root: string = process.cwd()): Canon {
   canon.builds = Object.fromEntries(BUILD_ROUTE_FILES.map((r) => [r, read('builds/' + r)])) as Canon['builds'];
   // 팀·영입 정본(3단계)
   canon.team = read('team'); canon.recruits = read('recruits');
+  // 훈련 정본(4단계)
+  canon.training = read('training');
+  // 장별 골드·구매 계획 정본(4단계)
+  canon.gold = read('gold');
   cache = { root, canon };
   return canon;
 }

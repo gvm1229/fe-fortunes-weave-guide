@@ -72,6 +72,45 @@
         "loretta",
         "ninae"
       ]
+    },
+    "handoff": {
+      "core": [
+        "cai",
+        "tialla",
+        "peter",
+        "guzran",
+        "mikaela",
+        "ultand",
+        "loretta"
+      ],
+      "bridge": [
+        "noctula"
+      ],
+      "extraSlots": [
+        "seteth",
+        "nuzzuo",
+        "alexandra"
+      ],
+      "dungeonAndPart2": [
+        "ninae"
+      ],
+      "text": "초기 동료와 실제 합류한 {class:charioteer} 대상 우선 · {c:noctula}는 빈 역할 대체 · {c:seteth}/{c:nuzzuo}/{c:alexandra}는 맵 역할에 맞춰 교대하고 같은 레벨 강제 없음",
+      "finish": "{c:peter}·{c:guzran}→{c:mikaela}→{c:loretta}의 실제 합류 순서로 성장 확대 · 네 명 같은 레벨 강제 없음 · {c:tialla}·{c:ultand}는 회복 · 새 보완판보다 현재 {class:charioteer} 대상 우선",
+      "part2": "현재 주력이 승리 담당 · 준비된 예약자를 단계적으로 추가 · 인원 채우기용 전원 동급/상급 육성 없음 · 실제 출격 칸/게스트 확인",
+      "checks": [
+        "cai-01--deployment-budget",
+        "miss-cai02-stairs--deployment-budget",
+        "cai-route-03--deployment-budget",
+        "miss-cai04-bertrand--deployment-budget",
+        "cai-03--deployment-budget",
+        "miss-cai06-mural--deployment-budget",
+        "cai-05--deployment-budget",
+        "cai-route-08--deployment-budget",
+        "cai-route-09--deployment-budget",
+        "cai-route-10--deployment-budget",
+        "cai-route-11--deployment-budget",
+        "cai-06--deployment-budget"
+      ]
     }
   },
   "charioteer": {
