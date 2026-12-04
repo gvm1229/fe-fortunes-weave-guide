@@ -134,11 +134,13 @@ export function checkChapters(canon, diffs = []) {
     for (const ch of view.chapters) for (const blk of ch.blocks) for (const [id, nodes] of Object.entries(blk.actions)) if (plainText0.has(id)) assert.equal(treeText(nodes).replace(/\s+/g, ' ').trim(), plainText0.get(id).replace(/\s+/g, ' ').trim(), `${where} ${id}: 표시 대체 줄의 새 트리 글이 대체 글과 다르다`);
     const strip = chs => comparable(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, actions: Object.fromEntries(Object.entries(b.actions).filter(([id]) => !plainIds.has(id))) })) }));
     for (const d of deepDiff(strip(plain(oldCh)), strip(plain(view.chapters)))) diffs.push({ path: `content/derived/checklist.json(${stage})#${d.path}`, before: d.before, after: d.after });
-    // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음)
+    // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음). 지도 대상은 주의 글 안 지도 단추(data-map-link)만 쓰므로(components/tasks.tsx, yuphas-links-check와 같음)
+    // 옛·새 어느 쪽이든 지도 단추가 있는 블록만 비교한다(지도 단추 없는 묶음의 표시 대체 줄 글은 화면에 닿지 않음, 스테이지 3 war-di-new).
     const yl = read('content/data/yuphas-links.json'), places = Object.entries(yl.places).map(([ko, [en, slug, routes]]) => ({ ko, en, slug, routes })), items = Object.entries(yl.items).map(([ko, r]) => ({ ko, en: r[0], slug: r[1] }));
     const target = b => JSON.stringify(mapTarget([...b.heading, ...Object.values(b.actions).flat(), ...b.notes].map(n => treeText([n])).join(' '), stageRoute(stage), places, items));
     const newBlocks = new Map(view.chapters.flatMap(ch => ch.blocks).map(b => [b.id, b]));
-    for (const b of oldCh.flatMap(ch => ch.blocks)) if (newBlocks.has(b.id)) assert.equal(target(newBlocks.get(b.id)), target(b), `${where} ${b.id}: 지도 대상이 옛 트리와 다르다`);
+    const hasMap = n => typeof n !== 'string' && (n.attrs?.['data-map-link'] || (n.children || []).some(hasMap)), mapped = b => b.notes.some(hasMap);
+    for (const b of oldCh.flatMap(ch => ch.blocks)) if (newBlocks.has(b.id) && (mapped(b) || mapped(newBlocks.get(b.id)))) assert.equal(target(newBlocks.get(b.id)), target(b), `${where} ${b.id}: 지도 대상이 옛 트리와 다르다`);
     // 표시 대체: plain 줄 displayText = 옛 대체 글, id 집합 정확히(Fable 계획 검토 6)
     const ovNew = overridesOf(canon, stage), oldIds = new Set(old.flatMap(g => [g.id, ...g.actions.map(a => a.id)]));
     for (const k of ['actions', 'groups', 'notes']) {

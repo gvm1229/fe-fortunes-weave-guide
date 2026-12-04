@@ -276,7 +276,7 @@ export const GoldFile = z.object({
 /** 할 일 장 정본(5단계, content/canon/chapters/<stage>.json). 글 칸은 참조 글(scripts/canon-chapters-check.mjs가 문법·id·맨이름을 본다). */
 export const STAGES = ['theodora-plan', 'leda-plan', 'dietrich-plan', 'cai-plan', 'theodora-war-plan', 'leda-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan'] as const;
 /** 옮긴 스테이지(장 파일이 정본). lib/canon/load.ts CHAPTER_STAGES와 같아야 한다(canon-check 비교). 여기 없는 스테이지는 옛 경로(react-content·playbook·표시 대체). */
-export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan'];
+export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan'];
 type ElT = { tag: string; attrs?: Record<string, string>; children?: (ElT | string)[] };
 const El: z.ZodType<ElT> = z.lazy(() => z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()).optional(), children: z.array(z.union([El, z.string()])).optional() }).strict());
 const Figure = z.object({ src: asset, alt: z.string(), zoom: z.string().optional(), href: z.string().optional(), title: z.string().optional(), bare: z.literal(true).optional(), caption: z.string() }).strict();

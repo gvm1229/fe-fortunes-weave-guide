@@ -576,3 +576,16 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - `regen` +31: 모두 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 할 일 글 17개(16개는 체크 칸 aria-label·'다음 할 일'이 띄어쓰기만 바뀜, `sequential-theodora-register-20261108--3`은 체크 칸 글이 이미 띄어 써 있어 안 바뀜), 묶음 제목 12개·묶음 메모 2개(화면에 그리지 않음).
 - '실제로 다름' 줄: 이 스테이지에는 없다(계획의 6줄 중 남은 5줄은 세오도라·레다 1부). 사용자 규칙과 어긋나는 글도 찾지 못했다(융합·파편 글 확인).
 - `node scripts/release.mjs fast` 통과(129.8초).
+
+## 5단계 스테이지 3(dietrich-war) 결과 (2026-12-04)
+
+- 시작 전 정리는 641bfd5(허용 목록 `snapshot` 비움, `snapshotBase` 391443d).
+- 옮긴 것: `content/canon/chapters/dietrich-war-plan.json`(이전 스크립트가 씀, 장 7개). 묶음 13·할 일 32줄(틀 줄 10·손 글 22, 그중 표시 대체 `plain` 7)·묶음 제목 대체 `displayTitle` 3·묶음 밖 블록 3(시작 요약 `carry`·골드 규칙 `gold-rule`·끝 빈 블록)·`tree` 블록 0. 이전 스크립트 `--dry-run`에서 16블록 모두 같음. `CHAPTER_STAGES`·`CHAPTER_FILES` = `['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan']`.
+- 스테이지 1·2 기계를 그대로 썼다: `army` 틀 4묶음(1~4장, 상급 증서 순서는 루트판 `roster.armyExamQueue`), `gold-rule`은 `gold.json` `warScreen.rule`. 이 스테이지에는 2부 골드 표·점검(`progression`)·인계 메모가 없다. 시작 요약 글(intro·문서 단추)은 레다 2부와 같아 공통 글 검사를 통과하고, 이야기 주력 인물은 루트판 요약과 달라(스테이지 1에서 확인) 파일에 적었다.
+- 고친 검사 2곳:
+  - `canon-chapters-check` 블록 지도 대상 비교는 옛·새 어느 쪽이든 주의 글 안 지도 단추(`data-map-link`)가 있는 블록만 본다. 지도 대상은 그 단추에만 쓰인다(`components/tasks.tsx`, `yuphas-links-check`도 같은 기준). `war-di-new`는 지도 단추가 없는데, 표시 대체 줄(`war-dietrich-first-transfer--inventory`) 글이 새 트리에 들어가 물품이 하나(강화 앤서러)만 남으면서 계산 대상만 루트 지도 → 물품 검색으로 달라졌다(화면에 닿지 않음).
+  - `rules-check` [U74] 새 2부 제목: 옮긴 스테이지의 표시 대체 제목은 `canonRead` 대체 파일에서 빠지므로 playbook 묶음 `title`(`plainTitle`)에서 읽는다(assert 글은 그대로).
+- 화면에 보일 바뀜: 할 일 화면 스냅숏 바뀐 줄 0. 체크 칸 글 `task-labels.txt` 14줄이 띄어쓰기만 바뀜(허용 목록 `snapshot`).
+- `regen` +25: 모두 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 할 일 글 14개(체크 칸 aria-label·'다음 할 일'이 띄어쓰기만 바뀜), 묶음 제목 9개·묶음 메모 2개(표시 대체 없는 묶음이라 화면에 그리지 않음).
+- '실제로 다름' 줄: 이 스테이지에는 없다(남은 5줄은 세오도라·레다 1부). 사용자 규칙과 어긋나는 글도 찾지 못했다(울턴드 '카이판 융합'은 최종 25명 안이라 [U60]에 맞음, 다시 완료 줄은 '파편 없음').
+- `node scripts/release.mjs fast` 통과(142.0초).

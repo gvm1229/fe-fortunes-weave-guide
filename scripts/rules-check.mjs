@@ -264,7 +264,8 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   assert.ok(text(G + '--mounts').includes('마구간에 있는지 확인'), '[U74] 탈것 보관은 확인으로');
   assert.ok(text(G + '--ch12').includes('1장부터 다시 시작하기 전에만'), '[U74] 12장 아이템 기한');
   assert.ok(text('war-di-new--9957d94d2b').includes('다시 완료'), '[U74] 새 2부는 다시 완료');
-  assert.ok((ov.groups['war-di-new'] || '').includes('다시 완료'), '[U74] 새 2부 제목');
+  // 옮긴 스테이지(5단계)의 표시 대체 제목은 canonRead 대체 파일에서 빠지고 playbook 묶음 title(plainTitle)로 온다
+  assert.ok((ov.groups['war-di-new'] ?? (pb.groups[gi('war-di-new')]?.plainTitle ? pb.groups[gi('war-di-new')].title : '')).includes('다시 완료'), '[U74] 새 2부 제목');
   assert.ok(text('di-27--use-items-20261128'), '[U74] 새 1부 아이템 사용 줄');
   assert.ok(!pb.groups[gIdx].notes.some(n => /\(U\d+\)/.test(n.text)), '[U74] 화면 메모에 규칙 번호 없음');
   // 디트리히 루트의 옛 첫 보관 절차 말이 남지 않는다(id가 바뀌어 빈 글이면 실패).
