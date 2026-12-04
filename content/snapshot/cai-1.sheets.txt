@@ -6397,7 +6397,7 @@ https://yuphastemple.com/seteth/liked-gifts/?item=sweet-and-sour-stick-bugs | Sw
 https://yuphastemple.com/seteth/supports/ | Seteth · Supports ↗
 
 ## 8. 로레타
-### 글 (656)
+### 글 (655)
 로레타
 로레타
 Loretta
@@ -6660,9 +6660,8 @@ C
 B
 무기
 궁술
-실전 명중이 부족할 때만
 스나이퍼
-자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은
+는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은
 전차병
 궁술 A · 주력
 실제 출격·목표 병과 사용 전.
@@ -6698,11 +6697,11 @@ D
 · 1부 12장 주 전투 전
 레벨업·실전 병종
 전차병
-/
-스나이퍼
 · 전차병+친밀도5 탈것은 물리 성장용 ·
 포레스트 나이트
-/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+/
+스나이퍼
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 7장 영입을 계획합니다. 실제 합류 후 · 현재 자격·기능 확인 · 이야기 전투에 우선 출격
 육성판: 기준 육성 · 현재 루트 기준판
@@ -6727,7 +6726,7 @@ Iron Sword
 전차병
 은 활만 사용하며 회피 불가 · 성장용과 회피용 운용 구별 ·
 스나이퍼
-는 실전 명중이 부족할 때만 선택 자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은 전차병 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다
+는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은 전차병 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다
 선호 선물·음식
 Loretta · Liked Gifts
 ↗
@@ -7123,8 +7122,8 @@ Loretta · Supports
 /assets/skills/bow.webp | 
 /assets/skills/riding.webp | 
 /assets/classes/charioteer.webp | 
-/assets/classes/sniper.webp | 
 /assets/classes/forest-knight.webp | 
+/assets/classes/sniper.webp | 
 /yuphas/icons/items/sword.webp | 
 /assets/classes/gladiator.webp | 
 /assets/classes/charioteer.webp | 

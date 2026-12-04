@@ -195,6 +195,7 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 
 1. **할 일 손 글도 명사형**(질문 1, 추천과 다름): 1부 스테이지(6~9번)를 옮길 때 손 글도 U91 명사형으로 바꾼다(뜻·숫자 그대로, 바뀐 줄은 허용 목록에 [U91]로). 이미 옮긴 2부·3부 장 파일의 손 글도 같은 뜻으로 5단계 안에서 따로 한 번 바꾼다(진행 담당 결정: 화면끼리 섞이지 않게). 루트판 손 글·`hand-text.ts`는 6단계까지 예외로 둔다(진행 담당 결정: 질문 범위가 할 일 화면). U91 줄을 고쳤다.
 2. **로레타 2부**(질문 3, 추천): 2부에서는 스나이퍼 자격만 따고 출격은 전차병. 할 일 두 줄(`loretta-war-cai--20261106-sniper`·`-marksman`)과 루트판 카드 글을 그 뜻으로 고친다. U13 줄에 더했다.
+   - 반영(12-05, Opus): `chapters/cai-war-plan.json` 할 일 2줄, `builds/cai.json` 로레타 카드 7줄(교체 이유·1부 경로 메모·1부/2부 스나이퍼 단계 글·`battle` sniper→charioteer, `optionalClasses`·`qualificationsOnly`의 sniper는 자격이라 유지), 옛 파일 사본 차이 regen 24건, 스냅숏 5개 파일 29+/25-줄 snapshot 21건. 문서 `content/notes/loretta-archer-build.md` 6번 줄을 같은 뜻으로 고치고 `content/derived/documents.json`의 그 문서 항목(sourceSha256·body)만 `deriveMarkdown`으로 다시 만들었다(verify-readability 통과, 화면 글 스냅숏 바뀜 없음). 검사: `verify-character-data.mjs` [U13] 로레타 단언(1·2부 실전 병종 전차병, 카드·2부 묶음 글에 전차병 아닌 병종 출격·실전·선택 글 금지). 같은 검사를 모두에게 넓히면 피터·구즈란·미카엘라(포레스트 나이트 "실전용 자격")·이오(바딩거 "선택")가 걸려 따로 묻는다.
 3. **로레타 3부 묶음**(질문 4, 추천): `loretta-p3-archer`를 2구간 장의 융합 묶음·릴리안 보우 나이트 묶음 뒤로 옮긴다(ID 그대로). U40 줄에 더했다.
 4. **훈련 표 얼굴**(질문 2): 모든 줄에 얼굴을 보인다. `training.json` `faces`를 없앤다. U92를 더했다.
 

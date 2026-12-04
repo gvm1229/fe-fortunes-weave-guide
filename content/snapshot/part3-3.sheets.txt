@@ -25248,11 +25248,11 @@ A
 3부 합류·비교 후 한 명에게 적용할 목표 · 각 루트판의 반복 완성 과제 아님
 레벨업·실전 병종
 전차병
-/
-스나이퍼
 · 전차병+친밀도5 탈것은 물리 성장용 ·
 포레스트 나이트
-/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+/
+스나이퍼
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 3부 정식 합류·자격 해금 뒤
 육성판: 기준 육성 · 현재 루트 기준판
@@ -25662,8 +25662,8 @@ Loretta · Supports
 /assets/classes/charioteer.webp | 
 /assets/portraits/post-timeskip/theodora.png | 
 /assets/classes/charioteer.webp | 
-/assets/classes/sniper.webp | 
 /assets/classes/forest-knight.webp | 
+/assets/classes/sniper.webp | 
 /yuphas/icons/items/sword.webp | 
 /assets/classes/gladiator.webp | 
 /yuphas/icons/items/gift_common-v2.png | 

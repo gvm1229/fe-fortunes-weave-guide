@@ -2109,12 +2109,6 @@
       "reason": "5단계 스테이지 4: playbook 글을 화면 할 일 트리 글에서 다시 만듦(옛 playbook 사본은 숫자·이름 앞 띄어쓰기를 붙여 쓴 글, 띄어쓰기 밖 글자는 같음). 할 일 화면의 글(트리)은 그대로다. 이 글을 쓰는 체크 칸 aria-label과 '다음 할 일' 글은 띄어쓰기만 바뀐다(체크 칸 글은 스냅숏 task-labels.txt에 바뀐 줄로 적음)"
     },
     {
-      "path": "content/data/playbook.json(cai-war-plan)#[3].actions[1].text",
-      "before": "궁술 B·미보유 상급 자격과2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼 선택, 전차병 자격을 버리지 않음",
-      "after": "궁술 B·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼 선택, 전차병 자격을 버리지 않음",
-      "reason": "5단계 스테이지 4: playbook 글을 화면 할 일 트리 글에서 다시 만듦(옛 playbook 사본은 숫자·이름 앞 띄어쓰기를 붙여 쓴 글, 띄어쓰기 밖 글자는 같음). 할 일 화면의 글(트리)은 그대로다. 이 글을 쓰는 체크 칸 aria-label과 '다음 할 일' 글은 띄어쓰기만 바뀐다(체크 칸 글은 스냅숏 task-labels.txt에 바뀐 줄로 적음)"
-    },
-    {
       "path": "content/data/playbook.json(cai-war-plan)#[4].title",
       "before": "카이2부1장 · 실제 미달에 맞춘 군행동",
       "after": "카이 2부 1장 · 실제 미달에 맞춘 군행동",
@@ -2959,9 +2953,337 @@
       "before": "2부 한 루트6장 직접 완료와3부 진행 조건을 모두 갖춘 뒤 재강림1회로 두 장면을 모아 본다. 방첨탑 저장→제목 재강림→하드·캐주얼 유지→커스터마이즈와 서막 진행. 새 저장 만들기가 아니다. Game8은 복귀까지 약20분, 기존 이야기·능력·축복 유지라고 설명하며 게임1.1.0 직접 재현은 하지 않음.",
       "after": "2부 한 루트 6장 직접 완료와 3부 진행 조건을 모두 갖춘 뒤 재강림 1회로 두 장면을 모아 본다. 방첨탑 저장→제목 재강림→하드·캐주얼 유지→커스터마이즈와 서막 진행. 새 저장 만들기가 아니다. Game8은 복귀까지 약 20분, 기존 이야기·능력·축복 유지라고 설명하며 게임 1.1.0 직접 재현은 하지 않음.",
       "reason": "5단계 스테이지 5: playbook 글을 화면 할 일 트리 글에서 다시 만듦(옛 playbook 사본은 숫자·이름 앞 띄어쓰기를 붙여 쓴 글, 띄어쓰기 밖 글자는 같음). 할 일 화면의 글(트리)은 그대로다. 이 칸(묶음 제목·묶음 메모)은 표시 대체가 없는 묶음이라 화면에 그리지 않는다(화면은 트리 제목·주의 글). 바뀐 화면 글 없음"
+    },
+    {
+      "path": "content/data/phase-goals.json#cai.로레타.1.pathNotes",
+      "before": [
+        "실제 합류 병과가 더 높으면 선행 하급 자격·마스터 생략",
+        "전차병은 활만 사용하며 회피 불가 · 성장용과 회피용 운용 구별",
+        "스나이퍼는 실전 명중이 부족할 때만 선택 자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은 전차병",
+        "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+        "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+      ],
+      "after": [
+        "실제 합류 병과가 더 높으면 선행 하급 자격·마스터 생략",
+        "전차병은 활만 사용하며 회피 불가 · 성장용과 회피용 운용 구별",
+        "스나이퍼는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은 전차병",
+        "Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지",
+        "이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 소급하지 않음"
+      ],
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.로레타.battleClass",
+      "before": "스나이퍼",
+      "after": "전차병",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/unit-readiness.json#cai.로레타.swapReason",
+      "before": "전차병+친밀도5 탈것은 물리 성장용 · 포레스트 나이트/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가",
+      "after": "전차병+친밀도5 탈것은 물리 성장용 · 포레스트 나이트/스나이퍼는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.1.steps[2].purposes",
+      "before": [
+        "활 전투",
+        "성장"
+      ],
+      "after": [
+        "자격"
+      ],
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.1.steps[2].reason",
+      "before": "실전 명중이 부족할 때만 스나이퍼 자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은 전차병",
+      "after": "스나이퍼는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은 전차병",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.1.steps[2].compact.reason",
+      "before": "실전 명중이 부족할 때만 스나이퍼 자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은 전차병",
+      "after": "스나이퍼는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은 전차병",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.2.steps[1].label",
+      "before": "선택 · 실전 명중",
+      "after": "자격만",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.2.steps[1].purposes",
+      "before": [
+        "활 전투",
+        "성장"
+      ],
+      "after": [
+        "자격"
+      ],
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.2.steps[1].reason",
+      "before": "명중이 부족한 전투의 활 병과 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "after": "2부는 자격만 · 출격은 전차병 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/class-path-reasons.json#cai.로레타.2.steps[1].compact.reason",
+      "before": "명중이 부족한 전투의 활 병과 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "after": "2부는 자격만 · 출격은 전차병 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-sniper[0].children[1]",
+      "before": "·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 ",
+      "after": "·미보유 상급 자격과 2부 지급 증서 확인 · ",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-sniper[0].children[3]",
+      "before": " 선택, ",
+      "after": "는 자격만 취득, 2부 끝까지 출격은 ",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-sniper[0].children[5]",
+      "before": " 자격을 버리지 않음",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[0]",
+      "before": "실제 출격 ",
+      "after": "2부는 ",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[0].attrs.src",
+      "before": "assets/classes/sniper.webp",
+      "after": "assets/classes/charioteer.webp",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].attrs.aria-label",
+      "before": "스나이퍼 시험 조건, 병과 스킬, 마스터 보상",
+      "after": "전차병 시험 조건, 병과 스킬, 마스터 보상",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].attrs.data-reference-url",
+      "before": "/notes/classes/sniper.html",
+      "after": "/notes/classes/charioteer.html",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[0].children",
+      "before": [
+        "스나이퍼"
+      ],
+      "after": [
+        "전차병"
+      ],
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[1].children[1].children[1].children",
+      "before": [
+        "상급직"
+      ],
+      "after": [
+        "중급직"
+      ],
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[2]",
+      "before": "에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
+      "after": " 출격이라 ",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[3]",
+      "after": {
+        "tag": "span",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "img",
+            "attrs": {
+              "alt": "",
+              "src": "assets/classes/sniper.webp"
+            },
+            "children": []
+          },
+          {
+            "tag": "span",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "button",
+                "attrs": {
+                  "aria-label": "스나이퍼 시험 조건, 병과 스킬, 마스터 보상",
+                  "data-reference-url": "/notes/classes/sniper.html"
+                },
+                "children": [
+                  "스나이퍼"
+                ]
+              },
+              {
+                "tag": "small",
+                "attrs": {},
+                "children": [
+                  "상급직"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-war-plan)#[0].blocks[5].actions.loretta-war-cai--20261106-marksman[0].children[4]",
+      "after": " 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
+    },
+    {
+      "path": "content/data/playbook.json(cai-war-plan)#[3].actions[1].text",
+      "before": "궁술 B·미보유 상급 자격과2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼 선택, 전차병 자격을 버리지 않음",
+      "after": "궁술 B·미보유 상급 자격과 2부 지급 증서 확인 · 스나이퍼는 자격만 취득, 2부 끝까지 출격은 전차병",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로 (붙여 쓴 「과2부」 띄어쓰기는 5단계 스테이지 4 재생성)"
+    },
+    {
+      "path": "content/data/playbook.json(cai-war-plan)#[3].actions[2].text",
+      "before": "실제 출격 스나이퍼에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
+      "after": "2부는 전차병 출격이라 스나이퍼 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05: 카이 2부 로레타는 스나이퍼 자격만 따고 출격은 전차병. 정본 카드·할 일 글을 고쳤고 옛 파일 사본은 옛 글 그대로"
     }
   ],
-  "snapshot": [],
+  "snapshot": [
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "### 글 (656)",
+      "after": "### 글 (655)",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "실전 명중이 부족할 때만",
+      "after": "는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은",
+      "after": "는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가",
+      "after": "는 자격만 · 급하지 않으면2부 지급 증서까지 보류 · 2부 끝까지 성장·출격은 전차병 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-1.sheets.txt",
+      "before": "는 실전 명중이 부족할 때만 선택 자격 · 급하지 않으면2부 지급 증서까지 보류 · 기본 성장은 전차병 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 글 (611)",
+      "after": "전차병",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "명중이 부족한 전투의 활 병과 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "after": "/assets/classes/charioteer.webp | ",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가",
+      "after": "### 글 (613)",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "before": "### 그림 (154)",
+      "after": "2부는 자격만 · 출격은",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "after": "· 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "after": "는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.sheets.txt",
+      "after": "### 그림 (155)",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "궁술B·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼상급직 선택, 전차병중급직 자격을 버리지 않음",
+      "after": "궁술B·미보유 상급 자격과 2부 지급 증서 확인 · 스나이퍼상급직는 자격만 취득, 2부 끝까지 출격은 전차병중급직",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "실제 출격 스나이퍼상급직에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
+      "after": "2부는 전차병중급직 출격이라 스나이퍼상급직 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "## 그림 (167)",
+      "after": "## 그림 (168)",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "## 단추 (84)",
+      "after": "/assets/classes/charioteer.webp | ",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "after": "## 단추 (85)",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "after": "전차병 [전차병 시험 조건, 병과 스킬, 마스터 보상]",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/part3-3.sheets.txt",
+      "before": "/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가",
+      "after": "는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/task-labels.txt",
+      "before": "loretta-war-cai--20261106-sniper | 궁술 B·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 스나이퍼 선택, 전차병 자격을 버리지 않음",
+      "after": "loretta-war-cai--20261106-sniper | 궁술 B·미보유 상급 자격과 2부 지급 증서 확인 · 스나이퍼는 자격만 취득, 2부 끝까지 출격은 전차병",
+      "reason": "[U13] 사용자 결정 12-05"
+    },
+    {
+      "path": "content/snapshot/task-labels.txt",
+      "before": "loretta-war-cai--20261106-marksman | 실제 출격 스나이퍼에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음",
+      "after": "loretta-war-cai--20261106-marksman | 2부는 전차병 출격이라 스나이퍼 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음",
+      "reason": "[U13] 사용자 결정 12-05"
+    }
+  ],
   "snapshotBase": "f7ce93e",
   "snapshotAdded": {}
 }

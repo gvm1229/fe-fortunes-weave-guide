@@ -211,13 +211,13 @@
               "id": "loretta-war-cai--20261106-sniper",
               "inheritLegacy": false,
               "cat": "육성",
-              "text": "{skill:bow:B}·미보유 상급 자격과 2부 지급 증서 확인 · 실전 명중이 부족하면 {class:sniper} 선택, {class:charioteer} 자격을 버리지 않음"
+              "text": "{skill:bow:B}·미보유 상급 자격과 2부 지급 증서 확인 · {class:sniper}는 자격만 취득, 2부 끝까지 출격은 {class:charioteer}"
             },
             {
               "id": "loretta-war-cai--20261106-marksman",
               "inheritLegacy": false,
               "cat": "육성",
-              "text": "실제 출격 {class:sniper}에서 마스터를 채웠으면 사격의 달인 장착 · 활 명중+15, 자격 합격만으로 습득된 것으로 세지 않음"
+              "text": "2부는 {class:charioteer} 출격이라 {class:sniper} 사격의 달인(활 명중+15) 미습득 · 자격 합격만으로 습득된 것으로 세지 않음"
             },
             {
               "id": "loretta-war-cai--20261106-rash",

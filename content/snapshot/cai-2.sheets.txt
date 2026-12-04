@@ -7607,7 +7607,7 @@ https://yuphastemple.com/alexandra/liked-gifts/?item=charred-fish-grill | Charre
 https://yuphastemple.com/alexandra/supports/ | Alexandra · Supports ↗
 
 ## 11. 로레타
-### 글 (611)
+### 글 (613)
 로레타
 로레타
 Loretta
@@ -7849,7 +7849,9 @@ C
 B
 무기
 궁술
-명중이 부족한 전투의 활 병과 · 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15
+2부는 자격만 · 출격은
+전차병
+· 마스터 사격의 달인은 습득 뒤 장착해야 활 명중+15
 궁술 A · 주력
 실제 출격·목표 병과 사용 전.
 전차병
@@ -7869,11 +7871,11 @@ B→난사 A
 · 이미 준비한 기능 반복 생략
 레벨업·실전 병종
 전차병
-/
-스나이퍼
 · 전차병+친밀도5 탈것은 물리 성장용 ·
 포레스트 나이트
-/스나이퍼는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+/
+스나이퍼
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 2부 1장 준비 · 전직과 성장 설정을 마친 뒤 군행동에 투입합니다
 육성판: 기준 육성 · 현재 루트 기준판
@@ -8219,7 +8221,7 @@ Loretta · Supports
 골라이어스♥ C (1부)B (1부)A (3부)
 사란 C (1부)B (1부)
 미카엘라 C (1부)B (1부)
-### 그림 (154)
+### 그림 (155)
 /yuphas/portraits/loretta.webp | 로레타
 /yuphas/classes/female/commoner.webp | 
 /yuphas/icons/skills/infantry-flat.png | 보병
@@ -8268,14 +8270,15 @@ Loretta · Supports
 /assets/skills/bow.webp | 
 /assets/skills/bow.webp | 
 /assets/classes/charioteer.webp | 
+/assets/classes/charioteer.webp | 
 /assets/classes/sniper.webp | 
 /assets/classes/charioteer.webp | 
 /assets/skills/bow.webp | 
 /assets/portraits/c04.webp | 
 /assets/portraits/c06.webp | 
 /assets/classes/charioteer.webp | 
-/assets/classes/sniper.webp | 
 /assets/classes/forest-knight.webp | 
+/assets/classes/sniper.webp | 
 /yuphas/icons/items/sword.webp | 
 /assets/classes/gladiator.webp | 
 /yuphas/icons/items/gift_common-v2.png | 
