@@ -30,3 +30,10 @@ export function mapTarget(text: string, route: string, places: MapPlace[], items
   if (item.length === 1) return { tier: 'item', href: routeMapUrl(route, item[0].en), label: 'World Map' };
   return { tier: 'route', href: routeMapUrl(route), label: 'World Map' };
 }
+/** 할 일 트리 조각(lib/content.ts Tree와 같은 모양, 가져오기 없이 쓰려고 구조만 적음). */
+export type MapNode = string | { attrs?: Record<string, string | undefined>; children?: MapNode[] };
+/** 조각 안에 지도 단추(data-map-link)가 있는지. 지도 대상은 주의 글 안 이 단추에만 쓰인다(components/tasks.tsx). */
+export const hasMapLink = (n: MapNode): boolean => typeof n !== 'string' && (!!n.attrs?.['data-map-link'] || (n.children || []).some(hasMapLink));
+const nodeText = (n: MapNode): string => (typeof n === 'string' ? n : (n.children || []).map(nodeText).join(''));
+/** 블록의 지도 대상을 고르는 글: 제목·할 일 줄·주의 글 조각마다 글자를 잇고 한 칸으로 붙임(화면·검사가 같은 글을 씀). */
+export const blockMapText = (b: { heading: MapNode[]; actions: Record<string, MapNode[]>; notes: MapNode[] }): string => [...b.heading, ...Object.values(b.actions).flat(), ...b.notes].map(nodeText).join(' ');

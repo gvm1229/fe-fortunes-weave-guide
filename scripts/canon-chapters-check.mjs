@@ -21,7 +21,7 @@ import { withTraining, chapterView } from '../lib/canon/views.ts';
 import { playbookGroups, overridesOf, actionLinksOf, stageRoute, stagePart } from '../lib/canon/legacy-chapters.ts';
 import { TASK_TEMPLATES, groupLines } from '../lib/canon/templates/tasks.ts';
 import { displayText } from '../lib/display.ts';
-import { mapTarget } from '../lib/map-target.ts';
+import { mapTarget, hasMapLink, blockMapText } from '../lib/map-target.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { parseRefs } from '../lib/canon/refs.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
@@ -137,9 +137,10 @@ export function checkChapters(canon, diffs = []) {
     // 블록 지도 대상(옛·새, 공유 안내 글까지 읽음). 지도 대상은 주의 글 안 지도 단추(data-map-link)만 쓰므로(components/tasks.tsx, yuphas-links-check와 같음)
     // 옛·새 어느 쪽이든 지도 단추가 있는 블록만 비교한다(지도 단추 없는 묶음의 표시 대체 줄 글은 화면에 닿지 않음, 스테이지 3 war-di-new).
     const yl = read('content/data/yuphas-links.json'), places = Object.entries(yl.places).map(([ko, [en, slug, routes]]) => ({ ko, en, slug, routes })), items = Object.entries(yl.items).map(([ko, r]) => ({ ko, en: r[0], slug: r[1] }));
-    const target = b => JSON.stringify(mapTarget([...b.heading, ...Object.values(b.actions).flat(), ...b.notes].map(n => treeText([n])).join(' '), stageRoute(stage), places, items));
-    const newBlocks = new Map(view.chapters.flatMap(ch => ch.blocks).map(b => [b.id, b]));
-    const hasMap = n => typeof n !== 'string' && (n.attrs?.['data-map-link'] || (n.children || []).some(hasMap)), mapped = b => b.notes.some(hasMap);
+    const target = b => JSON.stringify(mapTarget(blockMapText(b), stageRoute(stage), places, items));
+    const newBlocks = new Map(view.chapters.flatMap(ch => ch.blocks).map(b => [b.id, b])), mapped = b => b.notes.some(hasMapLink);
+    // 위 비교의 전제: 지도 단추는 주의 글에만 있고 제목·할 일 줄에는 없다(Fable 검토 46 L2)
+    for (const b of [...oldCh, ...view.chapters].flatMap(ch => ch.blocks)) assert.ok(![...b.heading, ...Object.values(b.actions).flat()].some(hasMapLink), `${where} ${b.id}: 제목·할 일 줄에 지도 단추(data-map-link)가 있다(지도 대상 비교는 주의 글 단추만 본다)`);
     for (const b of oldCh.flatMap(ch => ch.blocks)) if (newBlocks.has(b.id) && (mapped(b) || mapped(newBlocks.get(b.id)))) assert.equal(target(newBlocks.get(b.id)), target(b), `${where} ${b.id}: 지도 대상이 옛 트리와 다르다`);
     // 표시 대체: plain 줄 displayText = 옛 대체 글, id 집합 정확히(Fable 계획 검토 6)
     const ovNew = overridesOf(canon, stage), oldIds = new Set(old.flatMap(g => [g.id, ...g.actions.map(a => a.id)]));
@@ -158,9 +159,10 @@ export function checkChapters(canon, diffs = []) {
     lines += made.reduce((s, g) => s + g.actions.length, 0);
   }
   // 5-0. 스테이지끼리 같은 블록(Fable 검토 44 M5): 2부 골드 규칙 문장·골드 표 글은 gold.json warScreen 한 벌이라 같다.
-  //      시작 요약 글(intro·문서 단추)은 레다·디트리히·카이 2부가 같은 글이라(세오도라 2부는 첫 완료 보관 글이 다름) 옮긴 파일끼리 같아야 한다.
-  const carries = CHAPTER_STAGES.filter(st => /^(leda|dietrich|cai)-war-plan$/.test(st)).map(st => [st, JSON.stringify(canon.chapters[st].chapters.flatMap(c => c.blocks).flatMap(b => b.kind === 'block' ? b.notes.filter(n => n.type === 'carry').map(n => [n.intro, n.docs]) : []))]);
-  for (const [st, v] of carries) assert.equal(v, carries[0][1], `${st}: 2부 시작 요약 글(intro·문서 단추)이 ${carries[0][0]}와 다르다(세 스테이지 공통 글)`);
+  //      시작 요약 글(intro·문서 단추)은 레다·카이 2부가 같은 글이라 옮긴 파일끼리 같아야 한다. 세오도라 2부는 첫 완료 보관 글이 다르고,
+  //      디트리히 2부는 첫 보관 스킵 없이 1장부터 직접 진행하는 글이다([U74], Fable 검토 46 M1, rules-check [U74]가 그 글을 본다).
+  const carries = CHAPTER_STAGES.filter(st => /^(leda|cai)-war-plan$/.test(st)).map(st => [st, JSON.stringify(canon.chapters[st].chapters.flatMap(c => c.blocks).flatMap(b => b.kind === 'block' ? b.notes.filter(n => n.type === 'carry').map(n => [n.intro, n.docs]) : []))]);
+  for (const [st, v] of carries) assert.equal(v, carries[0][1], `${st}: 2부 시작 요약 글(intro·문서 단추)이 ${carries[0][0]}와 다르다(레다·카이 공통 글)`);
   // 5-1. [U91] 틀의 모든 갈래(틀마다 branches 인자 × 루트판 4개, Fable 검토 44 L9). 묶음 제목은 장 파일 손 글이고 틀 줄만 본다.
   let branchLines = 0;
   for (const [name, t] of Object.entries(TASK_TEMPLATES)) { assert.ok(t.branches.length, `틀 ${name}에 갈래 인자(branches)가 없다`);

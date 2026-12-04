@@ -150,6 +150,7 @@ ID 지키기(가장 중요):
 - 스크립트: `derive-checklist.mjs`, `checklist-source.mjs`, 대조용 verify 스크립트들
 - 코드: `GameText`의 이름 추측과 `nameStops`
 - `react-content.json`은 질문 1에서 정한다.
+- 표시 대체를 없앨 때(장 파일 `displayTitle`·`plain`·`plainNotes`를 본문에 합칠 때) 대체 밑에 숨은 옛 제목·글이 다시 보이지 않게 한다. 예: `dietrich-war-plan` 6장 `sequential-dietrich-war06-preserve-20261108`의 숨은 제목 "…첫 보관 뒤 장착 자료 확인"은 [U74]와 어긋난다(Fable 검토 46 L5).
 
 ## 5. 빠른 관문
 
@@ -585,7 +586,13 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 고친 검사 2곳:
   - `canon-chapters-check` 블록 지도 대상 비교는 옛·새 어느 쪽이든 주의 글 안 지도 단추(`data-map-link`)가 있는 블록만 본다. 지도 대상은 그 단추에만 쓰인다(`components/tasks.tsx`, `yuphas-links-check`도 같은 기준). `war-di-new`는 지도 단추가 없는데, 표시 대체 줄(`war-dietrich-first-transfer--inventory`) 글이 새 트리에 들어가 물품이 하나(강화 앤서러)만 남으면서 계산 대상만 루트 지도 → 물품 검색으로 달라졌다(화면에 닿지 않음).
   - `rules-check` [U74] 새 2부 제목: 옮긴 스테이지의 표시 대체 제목은 `canonRead` 대체 파일에서 빠지므로 playbook 묶음 `title`(`plainTitle`)에서 읽는다(assert 글은 그대로).
-- 화면에 보일 바뀜: 할 일 화면 스냅숏 바뀐 줄 0. 체크 칸 글 `task-labels.txt` 14줄이 띄어쓰기만 바뀜(허용 목록 `snapshot`).
-- `regen` +25: 모두 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 할 일 글 14개(체크 칸 aria-label·'다음 할 일'이 띄어쓰기만 바뀜), 묶음 제목 9개·묶음 메모 2개(표시 대체 없는 묶음이라 화면에 그리지 않음).
-- '실제로 다름' 줄: 이 스테이지에는 없다(남은 5줄은 세오도라·레다 1부). 사용자 규칙과 어긋나는 글도 찾지 못했다(울턴드 '카이판 융합'은 최종 25명 안이라 [U60]에 맞음, 다시 완료 줄은 '파편 없음').
-- `node scripts/release.mjs fast` 통과(142.0초).
+- 화면에 보일 바뀜: 할 일 화면 스냅숏 바뀐 줄 1(검토 46 M1, 아래). 체크 칸 글 `task-labels.txt` 14줄이 띄어쓰기만 바뀜(허용 목록 `snapshot`).
+- `regen` +26(검토 46 M1 1줄 포함): 모두 옛 playbook 사본이 숫자·이름 앞 띄어쓰기를 붙여 쓴 것(글자는 같음). 할 일 글 14개(체크 칸 aria-label·'다음 할 일'이 띄어쓰기만 바뀜), 묶음 제목 9개·묶음 메모 2개(표시 대체 없는 묶음이라 화면에 그리지 않음).
+- '실제로 다름' 줄: 이 스테이지에는 없다(남은 5줄은 세오도라·레다 1부). 처음에는 사용자 규칙과 어긋나는 글이 없다고 적었으나 틀렸다: 시작 요약 글 "1장 첫 보관 스킵 → 재장착 후 직접 진행"이 [U74](새 디트리히 2부는 첫 보관 스킵 없음)와 같은 화면 `war-di-new--c61f2d01d5`에 어긋났다(Fable 검토 46 M1, 아래에서 고침). 울턴드 '카이판 융합'은 최종 25명 안이라 [U60]에 맞다.
+- Fable 검토 46 반영(중간 1·낮음 4):
+  - M1 디트리히 2부 시작 요약 글을 "첫 보관 스킵 없이 1장부터 직접 진행 → 6장 장착 자료 확인"으로 고침(진행 담당이 화면 할 일 글과 [U74] 검사로 정함, 사용자가 뒤집을 수 있음). 스냅숏 바뀐 줄 1개(`dietrich-2.tasks.txt`, 허용 목록 이유 [U74]), 체크 칸 글은 묶음 밖 블록이라 그대로. 공통 시작 요약 글 검사는 레다·카이 2부만 본다(엄격 그대로). `rules-check` [U74]가 디트리히 2부 묶음 밖 블록 글도 읽는다(새 글 있음·옛 첫 보관 절차 글 없음).
+  - L2 지도 대상 비교의 전제(지도 단추는 주의 글에만 있음)를 assert로: 제목·할 일 줄에 `data-map-link`가 있으면 실패.
+  - L3 `hasMapLink`·`blockMapText`를 `lib/map-target.ts` 한 곳에 두고 `canon-chapters-check`·`yuphas-links-check`·`components/tasks.tsx`가 쓴다(화면 동작 같음, 스냅숏 바뀐 줄 없음). `canon-chapters-check`는 전에 `data-editorial` 글을 빼는 `treeText`로 지도 글을 만들었는데 이제 화면과 같은 글을 쓴다.
+  - L4 `rules-check` [U74] 화면 묶음 제목 읽기를 `shownTitle(id)` 하나로 합침(assert 그대로).
+  - L5 7단계 지울 것에 '숨은 옛 제목이 다시 보이지 않게'(`sequential-dietrich-war06-preserve-20261108`)를 더함(4절).
+- `node scripts/release.mjs fast` 통과(142.0초, 검토 46 반영 뒤 145.2초).

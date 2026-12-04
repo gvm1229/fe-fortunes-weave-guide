@@ -9,6 +9,7 @@ import { handoffCore } from '../lib/canon/legacy-builds.ts';
 import { canonRead, canonText } from './lib/canon-read.mjs';
 import { routeRosterView, trainingView } from '../lib/canon/views.ts';
 import { spaced } from '../lib/canon/templates/team.ts';
+import { treeText } from '../lib/canon/derive.mjs';
 // 루트판이 맡은 옛 파일(phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons)은 루트판에서 만든 자료를 읽는다(2026-12-04 2단계, scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
 const read = f => canonRead(f);
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
@@ -254,6 +255,8 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
 // [U74] 디트리히 1부를 1장부터 다시 하기 전에 진행 중인 디트리히 2부를 먼저 완료한다. 새 디트리히 2부는 다시 완료(첫 보관 스킵 없음).
 { const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), text = id => ov.actions[id] || pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
   const gi = id => pb.groups.findIndex(g => g.id === id);
+  // 화면 묶음 제목: 표시 대체가 있으면 그 글. 옮긴 스테이지(5단계)의 대체 제목은 canonRead 대체 파일에서 빠지고 playbook 묶음 title(plainTitle)로 온다
+  const shownTitle = id => ov.groups[id] ?? pb.groups[gi(id)]?.title ?? '';
   assert.ok(gi('old-dietrich-war-clear-20261128') >= 0 && gi('old-dietrich-war-clear-20261128') < gi('start-dietrich-route'), '[U74] 먼저 하는 디트리히 2부 묶음이 1장 새로 시작 앞');
   assert.ok(text('old-dietrich-war-clear-20261128--why').includes('직접 완료'), '[U74] 먼저 한 2부 완료 글');
   assert.ok(text('leda-post-clear-boons-20261110--start-dietrich-part1').includes('진행 중인 디트리히 2부 저장을 먼저 완료'), '[U74] 레다 뒤 이동 글');
@@ -264,8 +267,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   assert.ok(text(G + '--mounts').includes('마구간에 있는지 확인'), '[U74] 탈것 보관은 확인으로');
   assert.ok(text(G + '--ch12').includes('1장부터 다시 시작하기 전에만'), '[U74] 12장 아이템 기한');
   assert.ok(text('war-di-new--9957d94d2b').includes('다시 완료'), '[U74] 새 2부는 다시 완료');
-  // 옮긴 스테이지(5단계)의 표시 대체 제목은 canonRead 대체 파일에서 빠지고 playbook 묶음 title(plainTitle)로 온다
-  assert.ok((ov.groups['war-di-new'] ?? (pb.groups[gi('war-di-new')]?.plainTitle ? pb.groups[gi('war-di-new')].title : '')).includes('다시 완료'), '[U74] 새 2부 제목');
+  assert.ok(shownTitle('war-di-new').includes('다시 완료'), '[U74] 새 2부 제목');
   assert.ok(text('di-27--use-items-20261128'), '[U74] 새 1부 아이템 사용 줄');
   assert.ok(!pb.groups[gIdx].notes.some(n => /\(U\d+\)/.test(n.text)), '[U74] 화면 메모에 규칙 번호 없음');
   // 디트리히 루트의 옛 첫 보관 절차 말이 남지 않는다(id가 바뀌어 빈 글이면 실패).
@@ -273,8 +275,12 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   for (const id of ['war-di-new--c61f2d01d5', 'war-di-new--9957d94d2b', 'war-dietrich-restart--mounts', 'sequential-dietrich-war06-preserve-20261108--1', 'di-26--0786e0be37', 'mount-prep-dietrich--io-class', 'mount-prep-dietrich--alex-class', 'finish-dietrich-part1--battle', 'di-27--394e7fead1', 'war-di-play--b6f5c789f0', 'di-08--f0187602fe', 'recruit-dietrich-alexandra--hold-advanced']) {
     assert.ok(text(id), '[U74] 글 없음 ' + id); assert.ok(!oldWords.test(text(id)), '[U74] 옛 첫 보관 절차 글 ' + id); }
   for (const g of pb.groups.filter(g => g.stage === 'dietrich-plan' || g.stage === 'dietrich-war-plan')) {
-    assert.ok(!/첫 반입|첫 보관 뒤/.test(ov.groups[g.id] || g.title), '[U74] 옛 첫 보관 제목 ' + g.id);
+    assert.ok(!/첫 반입|첫 보관 뒤/.test(shownTitle(g.id)), '[U74] 옛 첫 보관 제목 ' + g.id);
     for (const n of ov.notes[g.id] || g.notes) assert.ok(!/먼저 스킵하지 않는다|보관판/.test(n.text), '[U74] 옛 첫 보관 메모 ' + g.id); }
+  // 디트리히 2부 묶음 밖 블록(시작 요약)도 첫 보관 스킵 없이 1장부터 직접 진행(Fable 검토 46 M1)
+  const di2 = canonRead('content/derived/checklist.json').stages.find(s => s.id === 'dietrich-war-plan').chapters.flatMap(c => c.blocks).filter(b => !b.group).map(b => treeText(b.notes));
+  assert.ok(di2.some(t => t.includes('첫 보관 스킵 없이 1장부터 직접 진행')), '[U74] 디트리히 2부 시작 요약 글');
+  for (const t of di2) assert.ok(!oldWords.test(t) && !/첫 보관 스킵 →/.test(t), '[U74] 디트리히 2부 묶음 밖 블록의 옛 첫 보관 절차 글: ' + t.slice(0, 80));
   assert.ok(readFileSync('content/notes/dietrich-old-war-clear.md', 'utf8').includes('먼저 하는 디트리히 2부 완료'), '[U74] 근거 문서'); }
 
 // [U71] 루트 머리 왼쪽 '첫 화면' 옆에 팀 화면(/team/) 단추(2026-11-27).
