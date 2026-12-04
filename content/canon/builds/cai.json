@@ -608,7 +608,7 @@
       "fusion": "힘·기술·속도 기준판",
       "usage": "활 공격 · 한혈마 성장",
       "reason": "활 기술 사거리+1로 반격 밖에서 적을 줄이는 저격 담당",
-      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 2부 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
+      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
       "exclusive": false,
       "floorRequired": true,
       "sources": {
@@ -861,7 +861,7 @@
       "fusion": "{c:leda} 검·속도와 {c:cai} {class:charioteer} 힘·기술·수비 비교 · 세 번째 {c:dietrich}판 제외",
       "usage": "한혈마 2번",
       "reason": "검·보병 특기와 검 필살 보정으로 빠른 물리 마무리",
-      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 2부 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
+      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
       "exclusive": false,
       "floorRequired": true,
       "sources": {
@@ -1107,7 +1107,7 @@
       "fusion": "{c:cai} {class:charioteer}의 기술·수비 + {c:dietrich} 재진행 {class:ranger:other}의 속도·기술·마방 · 도끼·격투 기능은 옛 {c:dietrich} 판({class:warrior:other})에서 합쳐 받음.",
       "usage": "활·물리 공격으로 마무리",
       "reason": "도끼·격투로 전열 적을 처치하고 블레이즈로 근접 화력 보강",
-      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 2부 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
+      "swap": "{class:charioteer}+친밀도5 탈것은 물리 성장용 · {class:forest-knight}/{class:sniper:other}는 자격만, 2부 끝까지 출격은 {class:charioteer} · 회피 세팅은 {class:charioteer}에서 불가",
       "exclusive": false,
       "floorRequired": true,
       "sources": {

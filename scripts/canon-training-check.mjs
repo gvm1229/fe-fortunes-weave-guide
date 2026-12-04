@@ -64,8 +64,8 @@ export function checkTraining(canon, diffs = []) {
       sections++; seen.add(`${route}:${num}`);
       const v = trainingSection(canon, plan, route, num), file = `content/derived/checklist.json(${st.id} ${b.id})`;
       cmp(file, { [found[0].at]: found[0].n, portraits: b.portraits }, { [found[0].at]: v.tree, portraits: v.faces });
-      // [U92] 주간 훈련 표는 모든 줄에 인물 얼굴(2026-12-05 사용자 결정): 줄마다 짝·대기 인물 모두가 그 묶음 얼굴 목록(portraits)에 있다
-      for (const r of trainingRows(canon, plan, `${route}:${num}`)) { assert.ok(r.pair.length > 0, `[U92] ${route} ${num}장 ${r.type}: 얼굴을 보일 인물이 없다`); for (const n of [...r.pair, ...r.alternates]) assert.ok(v.faces.some(f => f.name === n), `[U92] ${route} ${num}장 ${r.type}: ${n} 얼굴 없음`); }
+      // [U92] 주간 훈련 표는 모든 줄에 인물 얼굴(2026-12-05 사용자 결정): 줄마다 짝·대기 이름이 인물 사전에 있고(표 줄의 얼굴 칩, GameText) 모두가 그 묶음 머리 얼굴 목록(portraits)에 있다
+      for (const r of trainingRows(canon, plan, `${route}:${num}`)) { assert.ok(r.pair.length > 0, `[U92] ${route} ${num}장 ${r.type}: 얼굴을 보일 인물이 없다`); for (const n of [...r.pair, ...r.alternates]) { assert.ok(canon.characters.characters.some(c => c.ko === n), `[U92] ${route} ${num}장 ${r.type}: ${n}이 인물 사전에 없다(표 줄 얼굴 칩이 안 됨)`); assert.ok(v.faces.some(f => f.name === n), `[U92] ${route} ${num}장 ${r.type}: ${n} 얼굴 없음`); } }
     } }
   // 루트 4개 × 표 장마다 적어도 한 곳(Fable 검토 43 L10)
   for (const r of Object.keys(canon.builds)) for (const c of t.chapters) assert.ok(seen.has(`${r}:${c}`), `할 일 표시 자료에 훈련 표가 없다: ${r} ${c}장`);
