@@ -136,6 +136,28 @@
 
 ## 6. 사이트 상태와 남은 일
 
+### 2026-12-04 정본 재구성 진행 중 (다음 세션은 여기서 시작)
+
+- 계획과 단계별 결과: [docs/canon-restructure-plan.md](docs/canon-restructure-plan.md). 사용자 승인을 받았다.
+- 배포 완료(main 4d55e9e):
+  - 최종 25인 검토 반영(docs/fable-review-31.md)
+  - 0단계 안전망(37): 화면 글 스냅숏, ID 기준 목록, `release.mjs fast`, 브라우저 검사 동시 실행
+  - 1단계 사전(40): `content/canon`의 기능·병종·인물·물품
+  - 2단계 루트판(41): `content/canon/builds`, 인물 화면 틀, U91 명사형 규칙
+  - 3단계 팀·영입(42): `team.json`·`recruits.json`, 팀 루트 편성의 HTML 뜯기 제거
+- 4단계 시작 전 정리:
+  - `content/canon/migration-allow.json`의 `snapshot`·`snapshotAdded`를 비운다.
+  - `snapshotBase`를 `4d55e9e`로 옮긴다.
+  - `content/canon/snapshot-added/`를 지운다.
+  - `regen`은 7단계까지 둔다.
+- 남은 단계: 4(훈련·골드·인계) → 5(할 일, 스테이지 9개씩 나눠 배포, 배포마다 `ids-check --live`) → 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제).
+- 작업 방식:
+  - 고치는 동안은 `node scripts/release.mjs fast`를 쓴다.
+  - 배포 전 한 번 `check`를 돌린다.
+  - Fable 검토(P01·P03)를 거친 뒤 `deploy`한다.
+  - 코드는 Opus 5.5 중간 강도가 쓰고, Fable은 검토만 한다(P12).
+- 사용자에게 물을 것: 카이 루트 누조가 "1·2부 우선 전력" 명단에 있는데 카드는 "영입만 · 육성 없음"이다. 명단에서 뺄지 정해야 한다.
+
 ### 2026-11-27 고침 5건(작업 폴더 claude/yuphas-design-sample, 배포 전·Fable 검토 대기)
 
 - 계획 docs/fixes-impl-plan.md(끝에 Fable 검토), 자문 docs/fixes-round-plan.md, 디자인 값 docs/design-spec.md "고침 5건" 절. 규칙 U68~U72(U02·U25·U26·U65·U66 대체 표시).
