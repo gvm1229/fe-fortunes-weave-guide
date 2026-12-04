@@ -150,7 +150,7 @@ function blockOf(block, ctx) {
     if ($k.attr('data-gold-route')) miss('1부 골드', block.id);
     heading();
     const rows = $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note = inline($, $k.children('p.gold-note'), ctx);
-    if (JSON.stringify([rows, note]) !== JSON.stringify([canon.gold.warScreen.rows, canon.gold.warScreen.note])) miss('2부 골드 글(gold.json warScreen과 다름)', block.id);
+    if (JSON.stringify([rows, note]) !== JSON.stringify([canon.gold.warScreen.rows, canon.gold.warScreen.foot])) miss('2부 골드 글(gold.json warScreen과 다름)', block.id);
     out.notes.push({ type: 'gold', war: true });
     return out;
   }
