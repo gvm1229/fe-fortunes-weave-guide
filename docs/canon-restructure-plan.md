@@ -201,6 +201,9 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 4. **훈련 표 얼굴**(질문 2): 모든 줄에 얼굴을 보인다. `training.json` `faces`를 없앤다. U92를 더했다.
    - 반영(12-05, Opus): `training.json` `faces`·zod 칸·`canon-training-check`의 faces 검사를 없애고 `templates/training.ts`가 모든 줄의 짝·대기 인물을 묶음 얼굴 목록(portraits)에 넣는다(기존 얼굴 줄 그대로, 새 모양 없음). 짝 계산은 그대로라 `lock`은 바뀌지 않았다. 훈련 묶음에 `people`을 적지 않는 zod 줄은 그대로(얼굴은 계산). 검사: `canon-training-check` [U92] 줄마다 짝·대기 인물 모두가 얼굴 목록에 있고 짝이 비지 않음(옛 코드로 돌리면 실패). regen 197(옛 checklist.json 얼굴 목록, 자리 번호 비교).
 
+5. **피터·구즈란·미카엘라**(Fable 검토 47·49 M3, 12-05 답): 로레타와 같이 포레스트 나이트 등은 자격만, 2부 끝까지 출격은 전차병. U13 줄에 더했다.
+   - 반영(12-05, Opus): `builds/cai.json` 세 사람 카드 15줄(교체 이유·1부 경로 메모·포레스트 나이트 단계 목적 ['자격']·이유, 2부 글 "실전은 보유 상급 활용" → "한혈마 성장·출격(보유 상급은 자격만)"), `content/notes/class-path-reasons-review.md` 1줄(documents.json 그 항목·`refresh-manifest.mjs`). 할 일 줄·골드 글은 이미 같은 뜻이라 그대로. 검사: `verify-character-data` [U13] 단계 구조 검사를 카이 루트 마법·회복 담당(charioteer.excluded: 티아라·울턴드·니나에)·알렉산드라·누조 밖 전원으로 넓힘(전차병 앞 경유 병종은 밖), 2부 글 "실전은 보유 상급", 세 사람 글의 전차병 아닌 출격 글 금지(8e0fa65 자료로 실패 확인). 이오의 바딩거 "선택"은 U13 밖.
+
 순서: 결정 2~4를 한 배포로 먼저 낸다(할 일 하나마다 커밋) → 2부·3부 손 글 명사형 → 1부 스테이지 6~9.
 
 ## Fable 검토 49 반영 (2026-12-05, 커밋 전)

@@ -2003,7 +2003,7 @@ https://yuphastemple.com/tialla/liked-gifts/?item=sweet-and-sour-stick-bugs | Sw
 https://yuphastemple.com/tialla/supports/ | Tialla · Supports ↗
 
 ## 3. 피터르
-### 글 (688)
+### 글 (687)
 피터르
 피터르
 Peter
@@ -2203,8 +2203,7 @@ C
 선택
 목표
 전차병
-에서 한혈마 성장
-실전은 보유 상급 활용
+에서 한혈마 성장·출격(보유 상급은 자격만)
 궁술
 A
 준비
@@ -2255,7 +2254,7 @@ C
 포레스트 나이트
 /
 스나이퍼
-는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 2부 1장 준비 · 전직과 성장 설정을 마친 뒤 군행동에 투입합니다
 육성판: 기준 육성 · 현재 루트 기준판
@@ -3628,7 +3627,7 @@ https://yuphastemple.com/ultand/liked-gifts/?item=coffee-berry-paste | Coffee-Be
 https://yuphastemple.com/ultand/supports/ | Ultand · Supports ↗
 
 ## 5. 그자람
-### 글 (513)
+### 글 (512)
 그자람
 그자람
 Guzran
@@ -3830,8 +3829,7 @@ A
 다른 루트
 목표
 전차병
-에서 한혈마 성장
-실전은 보유 상급 활용
+에서 한혈마 성장·출격(보유 상급은 자격만)
 궁술
 A
 준비
@@ -3882,7 +3880,7 @@ A
 포레스트 나이트
 /
 스나이퍼
-는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 2부 1장 준비 · 전직과 성장 설정을 마친 뒤 군행동에 투입합니다
 육성판: 기준 육성 · 현재 루트 기준판
@@ -4884,7 +4882,7 @@ https://yuphastemple.com/noctula/liked-gifts/?item=pumpkin-soup | Pumpkin Soup �
 https://yuphastemple.com/noctula/supports/ | Noctula · Supports ↗
 
 ## 7. 미카엘라
-### 글 (556)
+### 글 (555)
 미카엘라
 미카엘라
 Mikaela
@@ -5091,8 +5089,7 @@ D
 함께 준비
 목표
 전차병
-에서 한혈마 성장
-실전은 보유 상급 활용
+에서 한혈마 성장·출격(보유 상급은 자격만)
 궁술
 A
 준비
@@ -5134,7 +5131,7 @@ C
 포레스트 나이트
 /
 스나이퍼
-는 명중·전투 자격 선택 · 회피 세팅은 전차병에서 불가
+는 2부 자격만, 2부 끝까지 출격은 전차병 · 회피 세팅은 전차병에서 불가
 육성
 시작: 2부 1장 준비 · 전직과 성장 설정을 마친 뒤 군행동에 투입합니다
 육성판: 기준 육성 · 현재 루트 기준판
