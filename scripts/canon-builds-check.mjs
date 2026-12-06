@@ -169,8 +169,10 @@ export function checkBuilds(canon, diffs = []) {
     } }
   for (const g of groupsNow) { const m = g.stage.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
     for (const n of g.notes) { if (n.category === '막타 배분') { const want = memoOf(m[1], !!m[2]); assert.equal(n.text, want, `playbook.json ${g.id} '막타 배분'이 인계 정본과 다르다`); notes++; }
-      if (n.category === '교대·투자') { assert.ok(!m[2], `playbook.json ${g.id} 2부 '교대·투자'에 맞는 정본 글이 없다`); // 옮긴 1부 스테이지(스테이지 6~)의 메모는 장 파일 주의 글(화면 글, 숫자 앞 띄어 씀)에서 만들므로 빈칸을 빼고 비교한다(위 표시 메모 비교와 같음)
-        assert.equal(squash(n.text), squash(L.textOf(canon, canon.builds[m[1]].roster.summaries['1'])), `playbook.json ${g.id} '교대·투자'가 명단 요약 summaries['1']과 다르다`); notes++; } } }
+      if (n.category === '교대·투자') { assert.ok(!m[2], `playbook.json ${g.id} 2부 '교대·투자'에 맞는 정본 글이 없다`); // 옮긴 1부 스테이지(스테이지 6~)만 빈칸을 빼고 비교한다: 메모는 장 파일 주의 글(화면 글, 숫자 앞 띄어 씀)에서 만든다(위 표시 메모 비교와 같음, Fable 검토 51 L4). 옮기지 않은 스테이지는 정확히 같음.
+        // 6단계: '교대·투자' 주의 줄도 '막타 배분'처럼 장 파일에 글을 적지 않고 루트판 summaries['1']에서 그린다(그때 이 빈칸 예외를 지운다).
+        const sumText = L.textOf(canon, canon.builds[m[1]].roster.summaries['1']), moved = CHAPTER_STAGES.includes(g.stage);
+        assert.equal(moved ? squash(n.text) : n.text, moved ? squash(sumText) : sumText, `playbook.json ${g.id} '교대·투자'가 명단 요약 summaries['1']과 다르다`); notes++; } } }
   assert.ok(memos >= 100 && notes >= 150, `할 일 인계 메모 비교 수가 너무 적다(표시 ${memos}·playbook ${notes})`);
   return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·할 일 인계 메모 ${memos}+${notes}곳 = 정본·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
 }

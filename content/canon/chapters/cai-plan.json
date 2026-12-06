@@ -299,7 +299,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "peter"
           },
           "actions": [
             {
@@ -334,7 +334,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "tialla"
           },
           "actions": [
             {
@@ -369,7 +369,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "cai"
           },
           "actions": [
             {
@@ -847,7 +847,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "guzran"
           },
           "actions": [
             {
@@ -1052,7 +1052,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "초반 대체·실전 예비"
+            "who": "noctula"
           },
           "actions": [
             {
@@ -1956,7 +1956,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "mikaela"
           },
           "actions": [
             {
@@ -2793,7 +2793,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "기능 준비·2부 교대",
+            "who": "ninae",
             "heal": true
           },
           "actions": [
@@ -3250,7 +3250,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "추가 칸·역할 교대"
+            "who": "seteth"
           },
           "actions": [
             {
@@ -3273,7 +3273,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "ultand"
           },
           "actions": [
             {
@@ -3657,7 +3657,7 @@
           ],
           "gen": "ready",
           "args": {
-            "role": "이야기 주력"
+            "who": "loretta"
           },
           "actions": [
             {
@@ -4239,7 +4239,7 @@
               "id": "cai-route-08--9f4d213302",
               "inheritLegacy": true,
               "cat": "미리 준비",
-              "text": "다음 9장의 32턴에 새 장거리 채집이 남지 않게 정리"
+              "text": "다음 9장의 32턴에 새 장거리 채집 남기지 않기"
             },
             {
               "id": "cai-route-08--32c3fcf01f",
@@ -4340,9 +4340,7 @@
           "gen": "ready",
           "args": {
             "who": "peter",
-            "cls": "charioteer",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4366,9 +4364,7 @@
           "gen": "ready",
           "args": {
             "who": "tialla",
-            "cls": "priest",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4392,9 +4388,7 @@
           "gen": "ready",
           "args": {
             "who": "cai",
-            "cls": "light-cavalry",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4418,9 +4412,7 @@
           "gen": "ready",
           "args": {
             "who": "guzran",
-            "cls": "charioteer",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4444,9 +4436,7 @@
           "gen": "ready",
           "args": {
             "who": "mikaela",
-            "cls": "charioteer",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4470,9 +4460,7 @@
           "gen": "ready",
           "args": {
             "who": "ultand",
-            "cls": "priest",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {
@@ -4496,9 +4484,7 @@
           "gen": "ready",
           "args": {
             "who": "loretta",
-            "cls": "charioteer",
-            "chapter": 8,
-            "level": 20
+            "deadline": true
           },
           "actions": [
             {

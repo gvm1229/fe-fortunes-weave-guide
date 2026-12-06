@@ -15,7 +15,8 @@ import { checkChapters } from '../canon-chapters-check.mjs';
 const P = 'content/canon/migration-allow.json', allow = JSON.parse(readFileSync(P, 'utf8'));
 const save = () => writeFileSync(P, JSON.stringify(allow, null, 2) + '\n');
 const ST = '스테이지 6 cai-plan';
-const U91_HAND = `[U91] 사용자 결정 12-05 손 글 명사형(${ST}, 뜻·숫자 그대로)`, U91_GEN = g => `[U91] 1부 틀 ${g} 명사형(${ST}, 옛 손 글 줄을 틀 줄로, 뜻·숫자 그대로)`;
+const U91_HAND = `[U91] 사용자 결정 12-05 손 글 명사형(${ST}, 뜻·숫자 그대로)`, U91_GEN = g => `[U91] 1부 틀 ${g} 명사형(${ST}, 옛 손 글 줄을 틀 줄로, 뜻·숫자 그대로)${g === 'xp-review' ? PARTICLE : ''}`;
+const PARTICLE = " · 조사 고침(권장 Lv5·Lv35 뒤 '을'→'를', Fable 검토 51 L7)";
 const canon = loadCanon(), file = canon.chapters['cai-plan'], groups = playbookGroups(canon, 'cai-plan');
 const genOf = new Map(file.chapters.flatMap(ch => ch.blocks).filter(b => b.kind === 'group' && b.gen).flatMap(b => b.actions.filter(a => a.line !== undefined).map(a => [a.id, b.gen])));
 // 인계 메모를 주의 줄 뒤로 옮긴 묶음(옛 playbook에서 메모가 주의 줄 사이)
@@ -63,6 +64,7 @@ if (mode === 'regen') {
   const a = JSON.parse(readFileSync(P, 'utf8'));
   for (const e of a.snapshot) e.reason = /녹투라.*전차병|녹투라 준비|브리건드/.test(`${e.before}${e.after}`) && /브리건드/.test(e.before || '') ? U13['ready-cai-noctula--readiness-middle']
     : /탈것 유지/.test(e.after || '') && /유지 가능/.test(e.before || '') ? U13['ready-cai-mikaela--readiness-skills']
-    : e.before != null && e.after != null ? `[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(${ST})` : `${ST} 줄 수 바뀜(짝 없는 줄)`;
+    : e.before != null && e.after != null && e.before.replace(/\s/g, '') === e.after.replace(/\s/g, '') ? `옛 사본 띄어쓰기(${ST}: 체크 칸 글은 옛 playbook 사본이 숫자·이름 앞을 붙여 쓴 글, 장 파일 글은 띄어 씀. 글자는 같음, Fable 검토 51 L1)`
+    : e.before != null && e.after != null ? `[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(${ST})${/경험치 축복 끄기/.test(e.after) && /Lv(5|35)를/.test(e.after) ? PARTICLE : ''}` : `${ST} 줄 수 바뀜(짝 없는 줄)`;
   writeFileSync(P, JSON.stringify(a, null, 2) + '\n');
 }

@@ -27,6 +27,8 @@ import { mapTarget, hasMapLink, blockMapText } from '../lib/map-target.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { parseRefs, plainText } from '../lib/canon/refs.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
+import { sentences } from '../lib/canon/readable.ts';
+import { goldTotals } from '../lib/canon/gold-calc.ts';
 import { canonRead, IMAGE_SHIFT } from './lib/canon-read.mjs';
 import { checkRefText, nounOnly, notNoun } from './canon-builds-check.mjs';
 
@@ -149,6 +151,15 @@ export function checkChapters(canon, diffs = []) {
     // 골드 갈래 = 스테이지(Fable 검토 48 L3): war(2부 공통 표·규칙)는 2부 스테이지에만, chapter·war 없는 규칙(1부·3부, 그 스테이지 루트의 gold.json)은 1부·3부 스테이지에만
     for (const ch of file.chapters) for (const b of ch.blocks) if (b.kind === 'block') for (const n of b.notes) if (n.type === 'gold' || n.type === 'gold-rule')
       assert.equal(n.war === true, stagePart(stage) === '2', `${where} ${b.id || b.title}: 골드 블록 갈래(${n.war ? 'war' : '1부·3부'})가 스테이지(${stagePart(stage)}부)와 맞지 않다`);
+    // 틀 인자 = 정본 값(Fable 검토 51 M2): 레벨 설정(xp-review) level·renown은 같은 장 '전직 준비 점검'의 '다음 시험' 권장 값과 같다(준비도 ready는 루트판을 직접 읽음)
+    for (const ch of file.chapters) { const next = ch.blocks.flatMap(b => b.kind === 'block' ? b.notes.filter(n => n.type === 'progression') : []).flatMap(n => n.rows).find(r => r.heads.includes('다음 시험'));
+      for (const g of ch.blocks) if (g.kind === 'group' && g.gen === 'xp-review') assert.equal(`권장 {lv:${g.args.level}} · {renown:${g.args.renown}}`, next?.text, `${where} ${g.id}: 레벨 설정 틀 인자(level·renown)가 같은 장 점검 '다음 시험' 권장 값과 다르다`); }
+    // 골드 임시 손 글(gold.hand, '사용자에게 물을 것' 5, Fable 검토 51 M3): 첫 문단 = 'gold.json 그 장 목표' 금액, 둘째 문단 = gold.json 그 장 notes[0](끝맺음만 다름: 문장 수·문장마다 앞 두 낱말·참조·숫자 묶음이 같다)
+    const words2 = t => sentences(plainText(parseRefs(t), canon)).map(x => x.trim().split(/\s+/).slice(0, 2).join(' '));
+    for (const ch of file.chapters) for (const b of ch.blocks) if (b.kind === 'block') for (const n of b.notes) if (n.type === 'gold' && n.hand) {
+      const gc = canon.gold.chapters[stageRoute(stage)].find(c => c.chapter === n.chapter), note = gc?.notes[0] ?? '';
+      assert.equal(n.hand[0]?.text, `추가 돈벌이 목표 {gold:${goldTotals(gc.items).target}}`, `${where} ${b.id}: 골드 임시 손 글 첫 문단이 gold.json 목표와 다르다`);
+      assert.ok(n.hand.length === 2 && isDeepStrictEqual(words2(n.hand[1].text), words2(note)) && meaning(n.hand[1].text, canon) === meaning(note, canon), `${where} ${b.id}: 골드 임시 손 글 둘째 문단이 gold.json ${n.chapter}장 notes[0]과 다르다(끝맺음만 달라야 한다)`); }
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
     const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
     const idsOf = gs => gs.map(g => [g.id, ...g.actions.map(a => `${a.id}|${g.id}|${a.inheritLegacy}`)]);

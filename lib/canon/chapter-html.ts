@@ -192,7 +192,10 @@ function outerHtml(n: OuterNote, b: ChapterBlock, ctx: HtmlCtx, where: string): 
     // 2부 공통 골드: 장·금액(목표)은 gold.json war 계산, 줄 글·표 아래 글은 gold.json warScreen. 1부·3부는 장 골드(chapterGoldHtml)
     case 'gold': {
       // 임시 손 글(사용자 질문 답 전까지): hand는 section·h3 안 문단만, example은 표 뒤 예시 문단
-      if (n.hand) return `${open('chapter-gold')}${n.hand.map((p) => noteHtml(p, ctx, where)).join('')}</section>`;
+      if (n.hand) { const gc = (ctx.canon.gold.chapters as Record<string, Canon['gold']['chapters']['part3']>)[ctx.route]?.find((x) => x.chapter === n.chapter);
+        // 임시 손 글은 gold.json에 항목·추가 비용이 없는 장에만(있으면 계산 금액을 숨기게 되므로 실패, Fable 검토 51 L3)
+        if (!gc || gc.items.length || gc.extras.length) throw new Error(`${where}: 골드 임시 손 글(hand)은 gold.json ${ctx.route} ${n.chapter}장 항목·추가 비용이 비었을 때만`);
+        return `${open('chapter-gold')}${n.hand.map((p) => noteHtml(p, ctx, where)).join('')}</section>`; }
       if (n.chapter !== undefined) return chapterGoldHtml(n.chapter, open('chapter-gold'), ctx, where, n.example);
       const war = ctx.canon.gold.chapters.war, screen = ctx.canon.gold.warScreen;
       if (war.length !== screen.rows.length) throw new Error(`${where}: gold.json warScreen 줄 수(${screen.rows.length})가 war 장 수(${war.length})와 다르다`);

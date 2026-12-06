@@ -37,7 +37,9 @@ const titleOf = (canon: Canon, text: string, where: string) => parseRefs(text, w
   if (k.t !== 'class' || k.form === 'plain') return t;
   const tier = canon.classes.classes.find((c) => c.id === k.id)?.local?.tier;
   return tier ? `${t} ${tier}` : t;
-}).join('').replace(/\n/g, '');
+}).join('').replace(/\n/g, '')
+  // 날짜 범위는 옛 title처럼 ' ~ '(할 일 화면 장 머리 날짜 chapterDates가 이 칸을 그대로 보임, Fable 검토 51 M1. 옛 react-content title 84곳이 모두 이 꼴)
+  .replace(/(\d{1,2}\/\d{1,2})\s*~\s*(?=\d{1,2}\/\d{1,2})/g, '$1 ~ ');
 
 function chapterFile(canon: Canon, stage: string): ChapterFile {
   const f = canon.chapters[stage as keyof Canon['chapters']];

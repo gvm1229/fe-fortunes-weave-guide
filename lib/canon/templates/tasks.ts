@@ -36,20 +36,30 @@ const army: TaskTemplate = {
 // ── 1부 틀(스테이지 6 cai-plan, 2026-12-07). 옛 손 글과 참조·숫자 묶음이 같은 줄만 틀로 옮겼다([U91] 명사형, 뜻·숫자 그대로). 묶음 제목·주의 글은 장 파일 손 글.
 const str = (v: unknown, what: string) => { if (typeof v !== 'string' || !v) throw new Error(`틀 인자 오류: ${what}(${String(v)})`); return v; };
 const int = (v: unknown, what: string) => { if (!Number.isInteger(v)) throw new Error(`틀 인자 오류: ${what}(${String(v)})`); return v as number; };
-/** 레벨 설정(xp-review): 인자 level(권장 레벨)·renown(명성). 줄 setting 하나. */
+/** 숫자 뒤 목적격 조사: 끝자리를 우리말로 읽어 받침이 없으면(2·4·5·9) '를', 있으면 '을'(Fable 검토 51 L7: Lv5를·Lv20을·Lv35를). */
+const objParticle = (n: number) => ([2, 4, 5, 9].includes(n % 10) ? '를' : '을');
+/** 레벨 설정(xp-review): 인자 level(권장 레벨)·renown(명성). 같은 장 '전직 준비 점검'의 '다음 시험' 권장 값과 같아야 한다(canon-chapters-check, Fable 검토 51 M2). 줄 setting 하나. */
 const xpReview: TaskTemplate = {
   lines: ['setting'],
-  branches: [{ level: 5, renown: 1 }, { level: 35, renown: 8 }],
-  make: (args) => ({ lines: [{ line: 'setting', cat: '레벨 도달 시', text: `주력이 권장 {lv:${int(args.level, 'level')}}을 넘기기 전, {renown:${int(args.renown, 'renown')}}·기능·해금이 모자라 이 시점의 목표 성장 병과로 전직하지 못했다면 보유한 인물 경험치 축복 끄기(OFF). 전직 후에는 원래 쓰던 보너스(ON) 복구, 이미 목표 병과인 주력은 ON 상태만 확인` }] }),
+  branches: [{ level: 5, renown: 1 }, { level: 20, renown: 4 }, { level: 35, renown: 8 }],
+  make: (args) => { const lv = int(args.level, 'level'); return { lines: [{ line: 'setting', cat: '레벨 도달 시', text: `주력이 권장 {lv:${lv}}${objParticle(lv)} 넘기기 전, {renown:${int(args.renown, 'renown')}}·기능·해금이 모자라 이 시점의 목표 성장 병과로 전직하지 못했다면 보유한 인물 경험치 축복 끄기(OFF). 전직 후에는 원래 쓰던 보너스(ON) 복구, 이미 목표 병과인 주력은 ON 상태만 확인` }] }; },
 };
-/** 준비도(ready): start = 합류 뒤 육성 시작(인자 role = 역할 글, heal이면 분류 '회복 준비'), deadline = 장 종료 전 중급 자격(인자 who·cls·chapter·level). 둘 중 하나만. 그 밖의 꼴은 손 글. */
+/** 준비도(ready): 인자 who(인물 id)와 deadline(참이면 중급 마감 줄). 값은 루트판(content/canon/builds/<루트>.json) 그 인물 1부 칸에서 읽는다(Fable 검토 51 M2):
+ *  start = 합류 뒤 육성 시작(역할 글 = parts.1.lane, heal이면 분류 '회복 준비'), deadline = 중급 자격 마감(장 = parts.1.middleBy의 'N장', 병종 = 1부 경로의 첫 중급직, 레벨 = 중급 기준 Lv20).
+ *  루트판에 그 인물이 없으면 줄을 내지 않는다(장 파일 이름표 검사가 잡음). 그 밖의 꼴(기능 준비 등)은 손 글. */
+type ReadyPart = { lane?: string; middleBy?: string; path: string[] };
+const MIDDLE_LEVEL = 20;
 const ready: TaskTemplate = {
   lines: ['start', 'deadline'],
-  branches: [{ role: '이야기 주력' }, { role: '기능 준비·2부 교대', heal: true }, { who: 'cai', cls: 'light-cavalry', chapter: 8, level: 20 }],
-  make: (args) => {
-    if (args.role !== undefined) return { lines: [{ line: 'start', cat: args.heal ? '회복 준비' : '육성 시작', text: `${str(args.role, 'role')} · \n실제 합류 뒤 역할 수행 가능 여부 확인 · \n이야기 전투 주력 강제 교체 없음 · \n시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성 · \n실제 시험 전 현재 자격·합격률 확인` }] };
-    const lv = `{lv:${int(args.level, 'level')}}`;
-    return { lines: [{ line: 'deadline', cat: '준비', text: `${int(args.chapter, 'chapter')}장 종료 전까지 {c:${str(args.who, 'who')}}의 ${lv}·{class:${str(args.cls, 'cls')}} 확인 · 이미 중급 이상·${lv}이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음` }] };
+  branches: [{ who: 'cai' }, { who: 'ninae', heal: true }, { who: 'cai', deadline: true }],
+  make: (args, canon, route) => {
+    const who = str(args.who, 'who'), part = (canon.builds as Record<string, { records: { character: string; parts?: Record<string, ReadyPart | undefined> }[] }>)[route]?.records.find((r) => r.character === who)?.parts?.['1'];
+    if (!part) return { lines: [] };
+    if (!args.deadline) return { lines: [{ line: 'start', cat: args.heal ? '회복 준비' : '육성 시작', text: `${str(part.lane, `${route} ${who} parts.1.lane`)} · \n실제 합류 뒤 역할 수행 가능 여부 확인 · \n이야기 전투 주력 강제 교체 없음 · \n시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성 · \n실제 시험 전 현재 자격·합격률 확인` }] };
+    const chapter = Number(str(part.middleBy, `${route} ${who} parts.1.middleBy`).match(/(\d+)장/)?.[1]), cls = part.path.find((id) => canon.classes.classes.find((c) => c.id === id)?.local?.tier === '중급직');
+    if (!chapter || !cls) throw new Error(`준비도 틀: 루트판 ${route} ${who} 1부 중급 마감 장·중급 병종 없음`);
+    const lv = `{lv:${MIDDLE_LEVEL}}`;
+    return { lines: [{ line: 'deadline', cat: '준비', text: `${chapter}장 종료 전까지 {c:${who}}의 ${lv}·{class:${cls}} 확인 · 이미 중급 이상·${lv}이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음` }] };
   },
 };
 /** 달력(calendar): 자유행동 시작 때 달력 확인. 인자 없음. 줄 open. */
@@ -83,25 +93,27 @@ const watch: TaskTemplate = {
   make: (args) => ({ lines: [{ line: 'return', cat: '관전 전 귀환', text: `{date:${str(args.date, 'date')}} ${args.time === undefined ? '관전 접수 시각' : str(args.time, 'time')} 전에 다그시온으로 귀환. 가능하면 전날 귀환, 이미 제도에 있으면 관전까지 머물기. 다른 루트의 날짜는 그대로 쓰지 않음` }] }),
 };
 /** 주간 봉사·훈련(service): 인자 weeks = [{date?, reset}](reset 0 = 첫 주 미사용분, N = N번째 일요일 리셋 뒤, date 없음 = 실제 달력 추가 주차),
- *  first·rest = 봉사 신 순서([신, 수, 'bare'?], 첫 주는 first 전체, 그 뒤는 남은 rest). 줄 temple-K(봉사)·training-K(훈련, date 있는 주만), K = weeks 자리. */
+ *  first·rest = 봉사 신 순서([신, 수, 'bare'?], 첫 주는 first 전체, 그 뒤는 남은 rest). 줄 temple-K(봉사)·training-K(훈련, date 있는 주만), K = weeks 자리.
+ *  주의 꼴은 한 번만 고른다(kind: extra·first·rest, 갈래 조건 2개) — 꼴마다 봉사 글과 훈련 줄 유무는 WEEK 표(Fable 검토 51 L2). */
 type God = [string, number, 'bare'?];
 const chain = (v: unknown, what: string) => { if (!Array.isArray(v) || !v.length) throw new Error(`틀 인자 오류: ${what}`); return (v as God[]).map(([g, n, bare]) => `{god:${g}:${n}${bare ? '|bare' : ''}}`).join(' → '); };
 const SKIP = '이미 이번 주 봉사했거나 이야기 진행으로 해당 리셋까지 가지 않았으면 이 줄은 생략. \n모두 3이면 추가 봉사 없음. \n';
+const restText = (reset: number, args: Record<string, unknown>) => `${reset}번째 일요일 리셋 뒤에 이번 주 1회만 봉사. \n남은 ${chain(args.rest, 'rest')}이 기본 목표, 앞 목표가 미달이면 그 신부터. \n${SKIP}`;
+const WEEK: Record<'extra' | 'first' | 'rest', { temple: (d: string, reset: number, args: Record<string, unknown>) => string; training: boolean }> = {
+  extra: { training: false, temple: (d, reset, args) => `실제 달력의 추가 주차가 있을 때만: ${restText(reset, args)}해당 주차가 없으면 넘김으로 확인, 실제 봉사 횟수에 더하지 않음` },
+  first: { training: true, temple: (d, reset, args) => `자료상 ${d} 주차: 첫 주의 미사용분에 이번 주 1회만 봉사. \n${chain(args.first, 'first')} 중 첫 미달 목표 선택. \n${SKIP}현재 게임의 해당 주차·미사용 여부 우선` },
+  rest: { training: true, temple: (d, reset, args) => `자료상 ${d} 주차: ${restText(reset, args)}현재 게임의 해당 주차·미사용 여부 우선` },
+};
 const service: TaskTemplate = {
   lines: Array.from({ length: 8 }, (_, k) => [`temple-${k}`, `training-${k}`]).flat(),
   branches: [{ weeks: [{ date: '3/15', reset: 0 }, { date: '3/18', reset: 1 }, { reset: 7 }], first: [['크레르', 1], ['칼라', 3], ['크레르', 3, 'bare']], rest: [['마스', 3], ['스미르노스', 3]] }],
   make: (args) => {
-    const weeks = args.weeks as { date?: string; reset: number }[];
-    if (!Array.isArray(weeks) || !weeks.length || weeks.length > 8) throw new Error('주간 봉사 틀: weeks 오류');
+    const weeks = (Array.isArray(args.weeks) ? args.weeks : []).slice(0, 8) as { date?: string; reset: number }[];
     const temples: TaskLine[] = [], trainings: TaskLine[] = [];
     weeks.forEach((w, k) => {
-      const reset = int(w.reset, 'reset'), d = w.date === undefined ? undefined : `{date:${str(w.date, 'date')}}`;
-      const rest = () => `${reset}번째 일요일 리셋 뒤에 이번 주 1회만 봉사. \n남은 ${chain(args.rest, 'rest')}이 기본 목표, 앞 목표가 미달이면 그 신부터. \n${SKIP}`;
-      const text = d === undefined ? `실제 달력의 추가 주차가 있을 때만: ${rest()}해당 주차가 없으면 넘김으로 확인, 실제 봉사 횟수에 더하지 않음`
-        : reset === 0 ? `자료상 ${d} 주차: 첫 주의 미사용분에 이번 주 1회만 봉사. \n${chain(args.first, 'first')} 중 첫 미달 목표 선택. \n${SKIP}현재 게임의 해당 주차·미사용 여부 우선`
-          : `자료상 ${d} 주차: ${rest()}현재 게임의 해당 주차·미사용 여부 우선`;
-      temples.push({ line: `temple-${k}`, cat: '주간 봉사', text });
-      if (d !== undefined) trainings.push({ line: `training-${k}`, cat: '주간 훈련', text: `${d} 주간 갱신 뒤 · \n아래 5종 중 이번 주 메뉴에 열린 훈련에서 목표 미달인 종류만 선택 · \n현재 영입·의욕·기능 등급 확인 후 실행 · \n이미 목표 이상인 종류는 생략` });
+      const reset = int(w.reset, 'reset'), d = `{date:${w.date}}`, kind = w.date === undefined ? 'extra' : reset === 0 ? 'first' : 'rest';
+      temples.push({ line: `temple-${k}`, cat: '주간 봉사', text: WEEK[kind].temple(d, reset, args) });
+      if (WEEK[kind].training) trainings.push({ line: `training-${k}`, cat: '주간 훈련', text: `${d} 주간 갱신 뒤 · \n아래 5종 중 이번 주 메뉴에 열린 훈련에서 목표 미달인 종류만 선택 · \n현재 영입·의욕·기능 등급 확인 후 실행 · \n이미 목표 이상인 종류는 생략` });
     });
     return { lines: [...temples, ...trainings] };
   },
