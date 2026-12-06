@@ -45,7 +45,7 @@ export function groupLines(g: { id: string; gen?: string; args?: Record<string, 
   const lines = g.actions.map((a) => {
     if (a.line === undefined) return { id: a.id, cat: a.cat as string, text: a.text as string, inheritLegacy: a.inheritLegacy, plain: a.plain };
     const l = byLine.get(a.line);
-    if (!l) throw new Error(`${g.id}: 틀 ${g.gen}이 이름표 ${a.line}을 내지 않는다(${a.id})`);
+    if (!l) throw new Error(`${g.id}: 틀 ${g.gen}의 이름표 ${a.line} 없음(${a.id})`);
     return { id: a.id, cat: l.cat, text: l.text, inheritLegacy: a.inheritLegacy };
   });
   return { title: out?.title, lines, labels: [...byLine.keys()] };

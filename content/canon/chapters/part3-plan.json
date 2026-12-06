@@ -263,7 +263,7 @@
               "id": "p3-roster--7c14fd9170",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "그 뒤 운명의 문으로 이동. ‘3부에 들어가면 모든 재작업이 불가능’한 것은 아니지만, 먼저 끝내면 일반 동료 갱신의 추가 파편 감소"
+              "text": "그 뒤 운명의 문으로 이동. ‘3부에 들어가면 모든 재작업이 불가능’한 것은 아니지만, 먼저 끝내면 일반 동료 갱신에 드는 추가 파편이 줄어듦"
             }
           ],
           "notes": []
@@ -658,7 +658,7 @@
               "id": "p3-stables--02b0fc0a1a",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "원본+최대 네 복사본(미확인)."
+              "text": "원본+최대 네 복사본(미확인)"
             }
           ],
           "notes": [
@@ -887,7 +887,7 @@
               "images": [
                 {
                   "src": "assets/shopping/southern-passage.png",
-                  "alt": "남쪽 통로 던전 위치·상자 참고.1부와3부 상자 내용은 다릅니다.",
+                  "alt": "남쪽 통로 던전 위치·상자 참고. 1부와 3부 상자 내용은 서로 다름",
                   "zoom": "위치 그림 크게 보기",
                   "caption": "남쪽 통로 던전 위치·상자 참고. 1부와 3부 상자 내용은 서로 다름. {a:https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625787|그림 출처}"
                 }
@@ -1026,7 +1026,7 @@
               "id": "p3-free02-20261125--temple",
               "inheritLegacy": false,
               "cat": "전용 최상급",
-              "text": "신전을 복구하고 그 신의 부탁을 끝내 전용 최상급을 연다: 스미르노스 {class:high-savant|plain}, 크레르 {class:great-knight|plain}, 오로라 {class:war-monk|plain}, 마르스 {class:swordmaster|plain}, 쥬라 {class:valkyrium|plain}. 칼라 {class:bow-knight|plain}는 3구간에 열린다(아래 3구간 할 일)."
+              "text": "신전을 복구하고 그 신의 부탁을 끝내 전용 최상급 개방: 스미르노스 {class:high-savant|plain}, 크레르 {class:great-knight|plain}, 오로라 {class:war-monk|plain}, 마르스 {class:swordmaster|plain}, 쥬라 {class:valkyrium|plain}. 칼라 {class:bow-knight|plain}는 3구간에 개방(아래 3구간 할 일)"
             },
             {
               "id": "p3-free02-20261125--dagsion",
@@ -1044,7 +1044,7 @@
               "id": "p3-free02-20261125--lord-scenes",
               "inheritLegacy": false,
               "cat": "선택 장면",
-              "text": "아래 네 주인공 선택 장면은 그 주인공의 2부를 스킵하지 않고 끝냈을 때만 나온다(GameWith)."
+              "text": "아래 네 주인공 선택 장면은 그 주인공의 2부를 스킵하지 않고 끝냈을 때만 등장(GameWith)"
             },
             {
               "id": "p3-free02-20261125--leftover",
@@ -1289,7 +1289,7 @@
               "id": "p3-squads-20261125--lords",
               "inheritLegacy": false,
               "cat": "주인공 행동",
-              "text": "{c:cai} 동물 포획·{c:theodora} 군단·{c:leda} 공연 같은 지도 행동은 그 주인공이 부대에 있을 때만 쓴다(1곳)."
+              "text": "{c:cai} 동물 포획·{c:theodora} 군단·{c:leda} 공연 같은 지도 행동은 그 주인공이 부대에 있을 때만 사용 가능(1곳)"
             }
           ],
           "notes": [
@@ -6264,7 +6264,7 @@
                                         }
                                       ]
                                     },
-                                    "의 본대 궁수에게 장거리 전투기술용 1자루. 기존 소지 시 중복 구매 없음."
+                                    "의 본대 궁수에게 장거리 전투기술용 1자루. 기존 소지 시 중복 구매 없음"
                                   ]
                                 },
                                 {
@@ -7445,7 +7445,7 @@
               "id": "p3-gate03-split-20261125--s2",
               "inheritLegacy": false,
               "cat": "2조 방위",
-              "text": "2조는 다그시온으로 오는 적을 길에서 막는다(닿으면 아주 어려운 방위전이 열린다). 옛 관문 요새에 「방위 파병」을 두면 지나가는 적을 정해진 횟수만큼 쓰러뜨린다(1곳)."
+              "text": "2조는 다그시온으로 오는 적을 길에서 차단(닿으면 아주 어려운 방위전 발생). 옛 관문 요새에 「방위 파병」을 두면 지나가는 적을 정해진 횟수만큼 격파(1곳)"
             },
             {
               "id": "p3-gate03-split-20261125--s3",
@@ -8087,7 +8087,7 @@
               "id": "p3-free05-20261125--s5",
               "inheritLegacy": false,
               "cat": "5조",
-              "text": "부대가 5개로 증가. 4조·5조를 남은 동료와 새로 합류한 동료로 채워 정화·방위 담당"
+              "text": "부대가 5개로 증가. 4조·5조를 남은 동료와 새로 합류한 동료로 채워 정화·방위에 배치"
             },
             {
               "id": "p3-free05-20261125--rest",
@@ -8285,7 +8285,7 @@
               "id": "p3-support-talks-20261112--inn",
               "inheritLegacy": false,
               "cat": "여관 대화",
-              "text": "여관에서 3부 한정 대화 보기. 목록은 「루트별 {em:지원 대화}」 문서의 3부 표."
+              "text": "여관에서 3부 한정 대화 보기. 목록은 「루트별 {em:지원 대화}」 문서의 3부 표"
             },
             {
               "id": "p3-support-talks-20261112--eshmel",
@@ -8303,7 +8303,7 @@
               "id": "p3-support-talks-20261112--memory",
               "inheritLegacy": false,
               "cat": "다시 보기",
-              "text": "놓친 1·2부 대화는 오벨리스크로 해당 장을 다시 해서 볼 수 있다는 자료가 있다(단일 출처)."
+              "text": "놓친 1·2부 대화는 오벨리스크로 해당 장을 다시 해서 볼 수 있다는 자료 있음(단일 출처)"
             }
           ],
           "notes": [
@@ -8598,7 +8598,7 @@
               "id": "p3-free06-20261125--aurora",
               "inheritLegacy": false,
               "cat": "지름길",
-              "text": "오로라 신전을 복구했다면 다그시온에서 마지막 신전까지 약 6턴에 가는 길을 쓴다(1곳)."
+              "text": "오로라 신전을 복구했다면 다그시온에서 마지막 신전까지 약 6턴에 가는 길 사용(1곳)"
             },
             {
               "id": "p3-free06-20261125--leda-arts",
@@ -8674,7 +8674,7 @@
               "id": "miss-post-prologue--descend",
               "inheritLegacy": false,
               "cat": "준비",
-              "text": "제목 화면에서 재강림 1회 선택. 새 저장 파일 생성 없음"
+              "text": "제목 화면에서 재강림 1회 선택. 새 저장 파일은 만들지 않음"
             },
             {
               "id": "miss-post-prologue--settings",
@@ -8693,7 +8693,7 @@
             {
               "type": "caution",
               "items": [
-                "2부 한 루트 6장 직접 완료와 3부 진행 조건을 모두 갖춘 뒤 재강림 1회로 두 장면 모아 보기. \n방첨탑 저장→제목 재강림→하드·캐주얼 유지→커스터마이즈와 서막 진행. 새 저장 만들기 아님. \nGame8은 복귀까지 약 20분, 기존 이야기·능력·축복 유지라고 설명하며 게임 1.1.0 직접 재현은 하지 않음.",
+                "2부 한 루트 6장 직접 완료와 3부 진행 조건을 모두 갖춘 뒤 재강림 1회로 두 장면 모아 보기. \n방첨탑 저장→제목 재강림→하드·캐주얼 유지→커스터마이즈와 서막 진행. 새 저장 만들기 아님. \nGame8은 복귀까지 약 20분, 기존 이야기·능력·축복 유지라고 설명하며 게임 1.1.0 직접 재현은 하지 않음",
                 "앞의 재강림과 같은 한 번의 진행에서 확인. 스킵만으로는 해금되지 않음."
               ],
               "category": "조건"
@@ -8704,7 +8704,7 @@
               "images": [
                 {
                   "src": "assets/events/descend-again-menu.png",
-                  "alt": "제목 화면의 재강림. 하드·캐주얼을 유지한다.",
+                  "alt": "제목 화면의 재강림. 하드·캐주얼 유지",
                   "zoom": "위치 그림 크게 보기",
                   "caption": "제목 화면의 재강림. 하드·캐주얼 유지. {a:https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624943|그림 출처}"
                 }

@@ -65,8 +65,8 @@ function meaning(text, canon) {
   return JSON.stringify({ refs, nums });
 }
 
-/** 장 파일 손 글 전부(사용자 결정 12-05 1번, [U91]): [경로, 참조 글, 맨글]. 열쇠·주소·id·속성 칸은 빼고, 표시 대체 글(plain 줄 text·displayTitle·plainNotes text)과 tree 글 조각은 넣는다. */
-const HAND_SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'alt', 'aria', 'args', 'c', 'targets', 'bare', 'category', 'map', 'tag', 'attrs']);
+/** 장 파일 손 글 전부(사용자 결정 12-05 1번, [U91]): [경로, 참조 글, 맨글]. 열쇠·주소·id·속성 칸은 빼고, 표시 대체 글(plain 줄 text·displayTitle·plainNotes text)·tree 글 조각·그림 alt(화면 읽기 글 = 캡션, Fable 검토 50 L2)는 넣는다. */
+const HAND_SKIP = new Set(['id', 'kind', 'stage', 'type', 'gen', 'line', 'cat', 'href', 'src', 'url', 'zoom', 'aria', 'args', 'c', 'targets', 'bare', 'category', 'map', 'tag', 'attrs']);
 export function* handTexts(canon, stage) {
   const where = `content/canon/chapters/${stage}.json`;
   function* walk(v, at) { if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* walk(v[i], `${at}[${i}]`); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!HAND_SKIP.has(k)) yield* walk(x, `${at}.${k}`); } else if (typeof v === 'string' && v.trim()) yield [at, v, plainText(parseRefs(v, `${where} ${at}`), canon)]; }
@@ -86,6 +86,13 @@ export function checkChapters(canon, diffs = []) {
   const before = diffs.length;
   // 0. 등록
   assert.deepEqual([...CHAPTER_FILES], [...CHAPTER_STAGES], 'schema.ts CHAPTER_FILES와 load.ts CHAPTER_STAGES가 다르다');
+  // 0-2. [U91] 끝맺음 자체 시험(Fable 검토 50 M1·L1): 괄호 꼬리·닫는 괄호 뒤 끝맺음은 잡고, 끝이 다·함·요인 명사(필요·소요·보관함·사전 이름)는 통과
+  for (const bad of ['남지 않는다(altema)', '확인한다(1곳)', '열린다(Game8)', '준비한다(A)(B).', '「보관한다」', '갑니다', '돌아와요', '확인 · 지킨다(초안, 미검증)']) assert.ok(notNoun(bad).length, `[U91] 끝맺음 검사가 놓친다: ${bad}`);
+  for (const ok of ['재완료 필요', '각 1턴 소요', '보관함', '없음(altema)', '확인(미확인)', '2부 완료가 조건', '전투 담당(1곳).'])
+    assert.deepEqual(notNoun(ok), [], `[U91] 끝맺음 검사가 명사형을 잘못 잡는다: ${ok}`);
+  // 참조가 글 끝에 오면 이름이 끝맺음 자리에 온다: 사전의 이름 중 끝이 다·함·요인 것({c:leda} 레다 등)은 모두 통과해야 한다
+  for (const n of [...canon.characters.characters, ...canon.classes.classes, ...canon.items.items, ...canon.skills.skills].map(x => x.ko).filter(n => n && /(?:다|함|요)$/.test(n)))
+    assert.deepEqual(notNoun(`확인 대상 ${n}`), [], `[U91] 끝맺음 검사가 이름을 끝맺음으로 잡는다: ${n}(canon-builds-check NOUN_FINAL에 더한다)`);
   // 0-1. 모양 자체 시험(Fable 검토 44 L6): 틀 줄에 손 글 칸, 없는 틀, 훈련 묶음의 people은 막는다
   const g0 = { kind: 'group', id: 'x', title: 't', notes: [] };
   for (const [name, bad] of [['틀 줄 + text', { ...g0, gen: 'army', actions: [{ id: 'a', inheritLegacy: false, line: 'action', text: 'x' }] }], ['틀 줄 + plain', { ...g0, gen: 'army', actions: [{ id: 'a', inheritLegacy: false, line: 'action', plain: true }] }],
