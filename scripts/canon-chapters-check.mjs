@@ -159,6 +159,8 @@ export function checkChapters(canon, diffs = []) {
     assert.deepEqual(chapterOrderMismatch(file, old), [], `${where}: 장 안 묶음 순서가 옛 playbook(그 장 묶음만)과 다르다('다음 할 일'·장 진행 수가 장 안 순서를 따른다)`);
     const reordered = order(made).join() !== order(old).join();
     if (reordered) diffs.push({ path: `content/data/playbook.json(${stage})#groupOrder`, before: order(old), after: order(made) });
+    // 영입 묶음 루트(verify-redesign [U81]이 playbook route를 읽음, 스테이지 6): 옛 playbook에 route가 있는 recruit-all-* 묶음은 새 쪽도 같은 값
+    for (const g of old) if (/^recruit-all-/.test(g.id) && g.route !== undefined) assert.equal(made.find(x => x.id === g.id)?.route, g.route, `${where} ${g.id}: 영입 묶음 route가 옛 playbook과 다르다([U81])`);
     for (const g of made) for (const id of [g.id, ...g.actions.map(a => a.id)]) assert.ok(baseline[id] && !baseline[id].retired, `${where}: ID 기준 목록에 없는 ID(5단계 동안 새 ID 금지): ${id}`);
     // 틀 이름표 집합·[U91] 틀 결과
     for (const ch of file.chapters) for (const g of ch.blocks) { if (g.kind !== 'group' || !g.gen) continue; gens++;

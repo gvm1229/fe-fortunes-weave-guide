@@ -1607,7 +1607,7 @@
         "anchor": "miss-cai04-bertrand",
         "items": [
           {
-            "label": "{c:mikaela} 영입용",
+            "label": "{c:mikaela|chip} 영입용",
             "amount": 3000,
             "kind": "carry",
             "note": ""
@@ -1628,12 +1628,12 @@
         ],
         "extras": [
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           }
@@ -1647,7 +1647,7 @@
         "anchor": "cai-03",
         "items": [
           {
-            "label": "{c:mikaela} 영입용",
+            "label": "{c:mikaela|chip} 영입용",
             "amount": 3000,
             "kind": "due",
             "note": ""
@@ -1675,17 +1675,17 @@
         ],
         "extras": [
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
@@ -1699,7 +1699,7 @@
         "anchor": "miss-cai06-mural",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}3개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|3개} 적립",
             "kind": "carry",
             "note": "리베이라 기본750G×3. 영입 전 확보하고 보유분은 제외.",
             "unit": 750,
@@ -1713,9 +1713,9 @@
             "count": 2
           },
           {
-            "label": "실전 {item:선더 소드}2자루 +1 강화용",
+            "label": "실전 {item:선더 소드|+2자루} +1 강화용",
             "kind": "due",
-            "note": "자루당 {item:뇌석}2·기본500G. 이미 +1 이상인 자루는 제외.",
+            "note": "자루당 {item:뇌석|+2}·기본500G. 이미 +1 이상인 자루는 제외.",
             "unit": 500,
             "count": 2
           },
@@ -1728,22 +1728,22 @@
         ],
         "extras": [
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
@@ -1757,14 +1757,14 @@
         "anchor": "cai07-carriage-unlock",
         "items": [
           {
-            "label": "마차 해금용 {item:차축 부품}1개",
+            "label": "마차 해금용 {item:차축 부품|plain}1개",
             "kind": "due",
             "note": "{c:cai}7장 마부 의뢰 수주 뒤 메가이라 시장에서 구매. 이미 마차 이용 가능·부품 소지면 제외.",
             "unit": 500,
             "count": 1
           },
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}3개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|3개} 적립",
             "kind": "carry",
             "note": "리베이라 기본750G×3. 영입 전 확보하고 보유분은 제외.",
             "unit": 750,
@@ -1784,7 +1784,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -1793,33 +1793,33 @@
         ],
         "extras": [
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
         ],
         "notes": [
-          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer}으로 성장시킨다.",
+          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer|plain}으로 성장시킨다.",
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
         ]
       },
@@ -1828,7 +1828,7 @@
         "anchor": "cai-route-08",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}3개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|3개} 적립",
             "kind": "carry",
             "note": "리베이라 기본750G×3. 영입 전 확보하고 보유분은 제외.",
             "unit": 750,
@@ -1848,7 +1848,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -1857,24 +1857,24 @@
         ],
         "extras": [
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
             "label": "보완 인물의 중급 시험이 더 필요하면",
@@ -1882,13 +1882,13 @@
             "note": "본대 외 실제 추가 육성을 고른 인원1명당."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
         ],
         "notes": [
-          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer}으로 성장시킨다.",
+          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer|plain}으로 성장시킨다.",
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
         ]
       },
@@ -1897,7 +1897,7 @@
         "anchor": "cai-route-09",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}3개 구입",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|3개} 구입",
             "kind": "due",
             "note": "리베이라 기본750G×3. 이미 재료를 갖췄다면 제외.",
             "unit": 750,
@@ -1917,7 +1917,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -1926,24 +1926,24 @@
         ],
         "extras": [
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
             "label": "보완 인물의 중급 시험이 더 필요하면",
@@ -1951,13 +1951,13 @@
             "note": "본대 외 실제 추가 육성을 고른 인원1명당."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
         ],
         "notes": [
-          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer}으로 성장시킨다.",
+          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer|plain}으로 성장시킨다.",
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
         ]
       },
@@ -1973,7 +1973,7 @@
             "count": 2
           },
           {
-            "label": "{c:io} 영입용",
+            "label": "{c:io|chip} 영입용",
             "amount": 4000,
             "kind": "due",
             "note": ""
@@ -1985,7 +1985,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -1994,29 +1994,29 @@
         ],
         "extras": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}이 아직 없으면",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활}이 아직 없으면",
             "amount": 4500,
             "note": "Game8 다그시온 기본1,500G×3개 예산. 로컬 리베이라750G 표기와 차이가 있어 실제 상점·할인 적용 가격을 우선. 이미 보유하면 제외."
           },
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
             "label": "보완 인물의 중급 시험이 더 필요하면",
@@ -2024,13 +2024,13 @@
             "note": "본대 외 실제 추가 육성을 고른 인원1명당."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
         ],
         "notes": [
-          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer}으로 성장시킨다.",
+          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer|plain}으로 성장시킨다.",
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
         ]
       },
@@ -2052,7 +2052,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -2061,29 +2061,29 @@
         ],
         "extras": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}이 아직 없으면",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활}이 아직 없으면",
             "amount": 4500,
             "note": "Game8 다그시온 기본1,500G×3개 예산. 로컬 리베이라750G 표기와 차이가 있어 실제 상점·할인 적용 가격을 우선. 이미 보유하면 제외."
           },
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
             "label": "보완 인물의 중급 시험이 더 필요하면",
@@ -2091,18 +2091,18 @@
             "note": "본대 외 실제 추가 육성을 고른 인원1명당."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 4000,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }
         ],
         "notes": [
-          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer}으로 성장시킨다.",
+          "{class:forest-knight} 자격을 따도 {c:peter}·{c:guzran}·{c:mikaela}는 {class:charioteer|plain}으로 성장시킨다.",
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
         ]
       },
@@ -2111,7 +2111,7 @@
         "anchor": "cai-06",
         "items": [
           {
-            "label": "{c:alexandra}·{c:io} 비탑승 중급 자격용",
+            "label": "{c:alexandra|chip}·{c:io|chip} 비탑승 중급 자격용",
             "kind": "due",
             "note": "중급 증서2장 기준. 이미 가진 자격은 무료 변경. {c:io}가 상급 자격까지 가졌다면 같은 등급 비탑승용으로2,500G 추가.",
             "unit": 500,
@@ -2124,7 +2124,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:loretta} 영입용 {item:철의 검}3개",
+            "label": "{c:loretta|chip} 영입용 {mat:iron-sword:철의 검|3개}",
             "kind": "carry",
             "note": "Game8 다그시온 기본1,500G×3 예산. 보유분·현재 무기 할인·실제 상점 가격을 반영하고, 이미 영입했으면 전액 해제.",
             "unit": 1500,
@@ -2133,29 +2133,29 @@
         ],
         "extras": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}이 아직 없으면",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활}이 아직 없으면",
             "amount": 4500,
             "note": "Game8 다그시온 기본1,500G×3개 예산. 로컬 리베이라750G 표기와 차이가 있어 실제 상점·할인 적용 가격을 우선. 이미 보유하면 제외."
           },
           {
-            "label": "{c:mikaela}가 아직 미영입이면",
+            "label": "{c:mikaela|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "5장에 지급했다면 다시 준비하지 않는다."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
           {
             "label": "표보다 상급 시험1회가 더 필요하면",
             "amount": 3000,
-            "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
+            "note": "이미 합격·증서 보유면 제외. 2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
             "label": "보완 인물의 중급 시험이 더 필요하면",
@@ -2163,17 +2163,17 @@
             "note": "본대 외 실제 추가 육성을 고른 인원1명당."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 4000,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           },
           {
-            "label": "{c:io} 보관용 자격이 상급이어야 하면",
+            "label": "{c:io|chip} 보관용 자격이 상급이어야 하면",
             "amount": 2500,
             "note": "기본 중급500 대신 상급3,000이 필요할 때의 차액. 이미 비탑승 상급 자격이 있으면0G."
           },
           {
-            "label": "{c:ninae} 회복용 {class:priest} 미합격이면 중급1장",
+            "label": "{c:ninae|chip} 회복용 {class:priest} 미합격이면 중급1장",
             "amount": 500,
             "note": "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면0G · {class:bishop} 상급은2부 지급 증서 우선"
           }

@@ -1,5 +1,5 @@
 // 한 번 쓰는 도구(2026-12-07, 사용자 결정 12-05 1번): 장 파일 손 글 [U91] 명사형 바꾸기.
-//   node scripts/archive/u91-hand-apply-20261207.mjs <손으로 쓴 표.tsv> [--write]
+//   node scripts/archive/u91-hand-apply-20261207.mjs <손으로 쓴 표.tsv> [--write] [--pairs=<쌍 파일>]   (스테이지 6 cai-plan: u91-cai-plan-rewrite-20261207.tsv · --pairs=scripts/archive/u91-cai-plan-pairs-20261207.json)
 //   표: "번호<TAB>새 글"(번호 = u91-hand-list 순서, \n은 줄 나눔). 되풀이 꼴(상점 방문·보유 수량·자격 확인)은 아래 규칙으로 바꾼다.
 //   검사: 참조 묶음(인물·병종·기능·물품 등 토큰)과 숫자 묶음이 그대로, 새 글은 명사형. --write면 장 파일에 쓰고 전·후 쌍을 u91-hand-pairs-20261207.json에 남긴다.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -34,5 +34,5 @@ if (process.argv.includes('--write') && !problems.length) {
   const map = new Map(pairs), counts = {};
   const sub = v => Array.isArray(v) ? v.map(sub) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, sub(x)])) : typeof v === 'string' && map.has(v) ? (counts.n++, map.get(v)) : v;
   for (const st of CHAPTER_STAGES) { const p = `content/canon/chapters/${st}.json`; counts.n = 0; const j = sub(JSON.parse(readFileSync(p, 'utf8'))); writeFileSync(p, JSON.stringify(j, null, 2) + '\n'); console.log(st, counts.n); }
-  writeFileSync('scripts/archive/u91-hand-pairs-20261207.json', JSON.stringify(pairs, null, 1) + '\n');
+  writeFileSync(process.argv.find(x => x.startsWith('--pairs='))?.slice(8) || 'scripts/archive/u91-hand-pairs-20261207.json', JSON.stringify(pairs, null, 1) + '\n');
 }

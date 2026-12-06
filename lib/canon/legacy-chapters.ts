@@ -11,7 +11,7 @@ import { groupHtml, blockHtml, type HtmlCtx, type ChapterGroup, type ChapterBloc
 import { groupLines } from './templates/tasks.ts';
 
 export type LegacyAction = { id: string; category: string; text: string; inheritLegacy: boolean; plain?: true };
-export type LegacyGroup = { id: string; stage: string; title: string; people: string[]; actions: LegacyAction[]; notes: { category: string; text: string }[]; figures: string[]; plainTitle?: true; plainNotes?: true };
+export type LegacyGroup = { id: string; stage: string; route?: string; title: string; people: string[]; actions: LegacyAction[]; notes: { category: string; text: string }[]; figures: string[]; plainTitle?: true; plainNotes?: true };
 
 /** 스테이지 → 루트(인물 링크 주소의 루트). */
 export const stageRoute = (stage: string) => (stage === 'part3-plan' ? 'part3' : stage.replace(/-war-plan$|-plan$/, ''));
@@ -66,7 +66,8 @@ export function playbookGroups(canon: Canon, stage: string): LegacyGroup[] {
     const { title, lines } = groupLines(g, canon, stageRoute(stage)), heading = title ?? g.title;
     return {
       // people: 묶음 얼굴 줄 인물의 한국어 이름(rules-check [U90]·verify-redesign이 읽음)
-      id: g.id, stage, title: g.displayTitle ?? plainOf(canon, heading, g.id), people: (g.people || []).map((p) => canon.characters.characters.find((c) => c.id === p.c)?.ko ?? p.c),
+      // route: 1부 영입 묶음(recruit-all-*)의 루트(verify-redesign [U81]이 읽음, 스테이지 6). 옛 playbook 값 = 스테이지 루트(canon-chapters-check가 비교)
+      id: g.id, stage, ...(/^recruit-all-/.test(g.id) ? { route: stageRoute(stage) } : {}), title: g.displayTitle ?? plainOf(canon, heading, g.id), people: (g.people || []).map((p) => canon.characters.characters.find((c) => c.id === p.c)?.ko ?? p.c),
       actions: lines.map((a) => ({ id: a.id, category: a.cat, text: plainOf(canon, a.text, `${g.id} ${a.id}`), inheritLegacy: a.inheritLegacy, ...(a.plain ? { plain: true as const } : {}) })),
       notes: g.plainNotes ?? notesOf(g, canon, stage), figures: [],
       ...(g.displayTitle !== undefined ? { plainTitle: true as const } : {}), ...(g.plainNotes ? { plainNotes: true as const } : {}),
@@ -79,7 +80,8 @@ export function stageSource(canon: Canon, stage: string, root: string = process.
   const f = chapterFile(canon, stage), ctx = htmlCtx(canon, stage, root);
   const blocks = f.chapters.flatMap((ch) => (ch.blocks as unknown as (ChapterGroup | ChapterBlock)[]).map((b) => {
     // chapter: 장 파일의 장(deriveChecklist가 제목 대신 이것으로 장을 정함)
-    if (b.kind === 'block') return { id: b.id, title: b.title, chapter: ch.title, html: blockHtml(b, ctx) };
+    // 묶음 밖 블록 제목도 화면 글(1부 골드 제목의 {c:cai} 등, 스테이지 6)
+    if (b.kind === 'block') return { id: b.id, title: titleOf(canon, b.title, b.id || b.title), chapter: ch.title, html: blockHtml(b, ctx) };
     const { title, lines } = groupLines(b, canon, stageRoute(stage)), heading = title ?? b.title;
     return { id: b.id, title: titleOf(canon, heading, b.id), chapter: ch.title, html: groupHtml({ ...b, title: heading }, lines, ctx) };
   }));

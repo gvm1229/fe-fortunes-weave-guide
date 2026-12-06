@@ -154,7 +154,8 @@
   - 스냅숏 `task-labels.txt`(체크 칸 글 = '다음 할 일' 원문)를 더했다(스테이지 1 배포부터 커밋된 스냅숏).
   - 사용자 결정 12-05 반영 배포(49, docs/fable-review-49.md): 카이 2부 로레타·피터르·그자람·미카엘라는 자격만·출격은 전차병([U13]), 3부 로레타 궁수 묶음은 2구간 융합 뒤([U40]), 훈련 표 묶음 머리에 모든 줄 얼굴([U92]). 화면의 장은 장 파일이 정한다(`block.chapter`).
   - 2부·3부 장 파일 손 글 명사형 배포(50, docs/fable-review-50.md). 장 파일 손 글은 canon-chapters-check가 [U91] 끝맺음을 검사한다.
-  - 다음: 1부 스테이지 6~9(`cai-plan` → `leda-plan` → `theodora-plan` → `dietrich-plan`, 손 글도 명사형). 루트판 손 글·hand-text.ts는 6단계까지 예외. 순서·스테이지마다 할 일은 계획 문서 "5단계 작업 계획", 1부 골드·장 순서 처리는 "5단계 스테이지 5(part3) 결과".
+  - 스테이지 6 `cai-plan` 옮김(2026-12-07, 커밋·Fable 검토 전): 1부 틀 7개(`xp-review`·`ready`·`calendar`·`exam-dungeon`·`holiday`·`watch`·`service`), 손 글 명사형, 1부 골드 1~3장·5장 예시는 장 파일 임시 손 글(계획 문서 '사용자에게 물을 것' 5·6 답 기다림). 결과는 계획 문서 "5단계 스테이지 6(cai-plan) 결과".
+  - 다음: `leda-plan`(그 뒤 `theodora-plan` → `dietrich-plan`, 손 글도 명사형). 루트판 손 글·hand-text.ts는 6단계까지 예외. 순서·스테이지마다 할 일은 계획 문서 "5단계 작업 계획", 1부 골드·틀·메모 자리 처리는 "5단계 스테이지 6(cai-plan) 결과".
 - 남은 단계: 5(할 일) → 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제).
 - 작업 방식:
   - 고치는 동안은 `node scripts/release.mjs fast`를 쓴다.
