@@ -8655,14 +8655,14 @@
       "route": "part3",
       "width": 1440,
       "theme": "dark",
-      "scrollY": 800,
+      "scrollY": 785,
       "toolbarTop": 0,
       "toolbarHeight": 60,
       "railTop": 76,
       "railHeight": 478.6875,
       "railOverflow": "auto",
       "railPosition": "sticky",
-      "chapterClearance": 16.1875,
+      "chapterClearance": 15.59375,
       "passed": true
     },
     {
@@ -8812,7 +8812,7 @@
       "railHeight": 157.671875,
       "railOverflow": "auto",
       "railPosition": "static",
-      "chapterClearance": 16,
+      "chapterClearance": 16.40625,
       "passed": true
     },
     {
