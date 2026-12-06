@@ -235,7 +235,7 @@ export function checkChapters(canon, diffs = []) {
   // 5-1. [U91] 틀의 모든 갈래(틀마다 branches 인자 × 루트판 4개, Fable 검토 44 L9). 묶음 제목은 장 파일 손 글이고 틀 줄만 본다.
   let branchLines = 0;
   for (const [name, t] of Object.entries(TASK_TEMPLATES)) { assert.ok(t.branches.length, `틀 ${name}에 갈래 인자(branches)가 없다`);
-    for (const args of t.branches) for (const route of Object.keys(canon.builds)) { const out = t.make(args, canon, route);
+    for (const args of t.branches) for (const route of Object.keys(canon.builds)) { if (args.route !== undefined && args.route !== route) continue; const out = t.make(args, canon, route);
       for (const l of out.lines) { assert.ok(t.lines.includes(l.line), `틀 ${name}이 목록 밖 이름표를 낸다: ${l.line}`); nounOnly(l.text, `틀 ${name} ${JSON.stringify(args)} ${route} ${l.line}`); branchLines++; } if (out.title) nounOnly(out.title, `틀 ${name} 제목`); } }
   // 6. [U91] 허용 항목의 뜻·숫자
   const allow = read('content/canon/migration-allow.json');

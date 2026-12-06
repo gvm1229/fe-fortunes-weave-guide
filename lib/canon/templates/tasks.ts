@@ -11,7 +11,7 @@ export type TaskTemplate = {
   lines: readonly string[];
   /** 인자 → 묶음 제목(참조 글, 없으면 장 파일 title)과 줄들. route는 스테이지의 루트(루트판을 읽는 틀). */
   make: (args: Record<string, unknown>, canon: Canon, route: string) => { title?: string; lines: TaskLine[] };
-  /** 모든 갈래를 도는 인자 목록([U91] 검사가 루트마다 전부 돌린다, Fable 검토 44 L9). */
+  /** 모든 갈래를 도는 인자 목록([U91] 검사가 루트마다 전부 돌린다, Fable 검토 44 L9). 갈래에 route가 있으면 그 루트에서만 돈다(루트판 인물을 읽는 틀, Fable 검토 51-2 L2). */
   branches: Record<string, unknown>[];
 };
 /** 2부 군행동(스테이지 1, 2026-12-04): 인자 chapter(1~6). 상급 증서 배분 순서는 루트판 roster.armyExamQueue(1~4장). 5·6장은 군행동 시설이 없어 줄이 없다.
@@ -46,15 +46,16 @@ const xpReview: TaskTemplate = {
 };
 /** 준비도(ready): 인자 who(인물 id)와 deadline(참이면 중급 마감 줄). 값은 루트판(content/canon/builds/<루트>.json) 그 인물 1부 칸에서 읽는다(Fable 검토 51 M2):
  *  start = 합류 뒤 육성 시작(역할 글 = parts.1.lane, heal이면 분류 '회복 준비'), deadline = 중급 자격 마감(장 = parts.1.middleBy의 'N장', 병종 = 1부 경로의 첫 중급직, 레벨 = 중급 기준 Lv20).
- *  루트판에 그 인물이 없으면 줄을 내지 않는다(장 파일 이름표 검사가 잡음). 그 밖의 꼴(기능 준비 등)은 손 글. */
+ *  루트판에 그 인물이 없으면 던진다. 그 밖의 꼴(기능 준비 등)은 손 글. */
 type ReadyPart = { lane?: string; middleBy?: string; path: string[] };
 const MIDDLE_LEVEL = 20;
 const ready: TaskTemplate = {
   lines: ['start', 'deadline'],
-  branches: [{ who: 'cai' }, { who: 'ninae', heal: true }, { who: 'cai', deadline: true }],
+  // 루트마다 그 루트판에 있는 인물로 시작·마감 줄을 모두 돈다(루트 4개가 실제 줄을 냄)
+  branches: [...(['theodora', 'leda', 'dietrich', 'cai'] as const).flatMap((route) => [{ route, who: route }, { route, who: route, deadline: true }]), { route: 'cai', who: 'ninae', heal: true }],
   make: (args, canon, route) => {
     const who = str(args.who, 'who'), part = (canon.builds as Record<string, { records: { character: string; parts?: Record<string, ReadyPart | undefined> }[] }>)[route]?.records.find((r) => r.character === who)?.parts?.['1'];
-    if (!part) return { lines: [] };
+    if (!part) throw new Error(`준비도 틀: 루트판 ${route}에 ${who} 1부 칸 없음`);
     if (!args.deadline) return { lines: [{ line: 'start', cat: args.heal ? '회복 준비' : '육성 시작', text: `${str(part.lane, `${route} ${who} parts.1.lane`)} · \n실제 합류 뒤 역할 수행 가능 여부 확인 · \n이야기 전투 주력 강제 교체 없음 · \n시험 레벨에 가까운데 필수 기능만 부족하면 던전 별도 편성 · \n실제 시험 전 현재 자격·합격률 확인` }] };
     const chapter = Number(str(part.middleBy, `${route} ${who} parts.1.middleBy`).match(/(\d+)장/)?.[1]), cls = part.path.find((id) => canon.classes.classes.find((c) => c.id === id)?.local?.tier === '중급직');
     if (!chapter || !cls) throw new Error(`준비도 틀: 루트판 ${route} ${who} 1부 중급 마감 장·중급 병종 없음`);
@@ -108,7 +109,9 @@ const service: TaskTemplate = {
   lines: Array.from({ length: 8 }, (_, k) => [`temple-${k}`, `training-${k}`]).flat(),
   branches: [{ weeks: [{ date: '3/15', reset: 0 }, { date: '3/18', reset: 1 }, { reset: 7 }], first: [['크레르', 1], ['칼라', 3], ['크레르', 3, 'bare']], rest: [['마스', 3], ['스미르노스', 3]] }],
   make: (args) => {
-    const weeks = (Array.isArray(args.weeks) ? args.weeks : []).slice(0, 8) as { date?: string; reset: number }[];
+    // 인자 값 검사(갈래 조건으로 세지 않음, 계획 문서 스테이지 6 결과)
+    if (!Array.isArray(args.weeks) || !args.weeks.length || args.weeks.length > 8) throw new Error('주간 봉사 틀: weeks 오류(1~8주 배열)');
+    const weeks = args.weeks as { date?: string; reset: number }[];
     const temples: TaskLine[] = [], trainings: TaskLine[] = [];
     weeks.forEach((w, k) => {
       const reset = int(w.reset, 'reset'), d = `{date:${w.date}}`, kind = w.date === undefined ? 'extra' : reset === 0 ? 'first' : 'rest';
