@@ -140,7 +140,7 @@ ID 지키기(가장 중요):
 | 4. 훈련·골드·인계 | 훈련 표는 저장하지 않고 계산, 골드·인계는 정본·틀로 | 장별 표 스냅숏 같음 | 2 |
 | 5. 할 일 | 스테이지 하나씩(9번): 묶음 줄은 틀로, 이름 든 줄은 참조 글로, 주의 글은 블록으로, 표시 대체 글은 본문에 합침 | 스테이지 스냅숏·ID·부모·바로가기 같음, `--live` 확인 | 4~6 |
 | 6. 준비·재료·시험·예산 | 블록과 정본 참조로 | 탭 스냅숏 같음 | 2 |
-| 7. 정리 | 들어가기 전: 스냅숏 순서 비교 추가(허용 목록 snapshot은 줄 개수만 비교해 같은 줄의 순서 바뀜을 못 봄, Fable 검토 49 L5). 옛 파일·스크립트 삭제, 검사가 정본을 읽게, HANDOFF·AGENTS 갱신 | 전체 관문 | 1~2 |
+| 7. 정리 | 들어가기 전: 스냅숏 순서 비교와 장마다 옆 칸 '이 장의 인물' 스냅숏 추가(옆 칸은 첫 장만 담김, Fable 검토 49-3 L2. 허용 목록 snapshot은 줄 개수만 비교해 같은 줄의 순서 바뀜을 못 봄, Fable 검토 49 L5). 옛 파일·스크립트 삭제, 검사가 정본을 읽게, HANDOFF·AGENTS 갱신 | 전체 관문 | 1~2 |
 
 - 단계마다 따로 배포할 수 있다. 중간 상태에서도 사이트는 온전하다.
 - 화면 디자인은 바꾸지 않는다.
@@ -195,7 +195,7 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 
 1. **할 일 손 글도 명사형**(질문 1, 추천과 다름): 1부 스테이지(6~9번)를 옮길 때 손 글도 U91 명사형으로 바꾼다(뜻·숫자 그대로, 바뀐 줄은 허용 목록에 [U91]로). 이미 옮긴 2부·3부 장 파일의 손 글도 같은 뜻으로 5단계 안에서 따로 한 번 바꾼다(진행 담당 결정: 화면끼리 섞이지 않게). 루트판 손 글·`hand-text.ts`는 6단계까지 예외로 둔다(진행 담당 결정: 질문 범위가 할 일 화면). U91 줄을 고쳤다.
 2. **로레타 2부**(질문 3, 추천): 2부에서는 스나이퍼 자격만 따고 출격은 전차병. 할 일 두 줄(`loretta-war-cai--20261106-sniper`·`-marksman`)과 루트판 카드 글을 그 뜻으로 고친다. U13 줄에 더했다.
-   - 반영(12-05, Opus): `chapters/cai-war-plan.json` 할 일 2줄, `builds/cai.json` 로레타 카드 7줄(교체 이유·1부 경로 메모·1부/2부 스나이퍼 단계 글·`battle` sniper→charioteer, `optionalClasses`·`qualificationsOnly`의 sniper는 자격이라 유지), 옛 파일 사본 차이 regen 24건, 스냅숏 5개 파일 29+/25-줄 snapshot 21건. 문서 `content/notes/loretta-archer-build.md` 6번 줄을 같은 뜻으로 고치고 `content/derived/documents.json`의 그 문서 항목(sourceSha256·body)만 `deriveMarkdown`으로 다시 만들었다(verify-readability 통과, 화면 글 스냅숏 바뀜 없음). 검사: `verify-character-data.mjs` [U13] 로레타 단언(1·2부 실전 병종 전차병, 카드·2부 묶음 글에 전차병 아닌 병종 출격·실전·선택 글 금지). 같은 검사를 모두에게 넓히면 피터·구즈란·미카엘라(포레스트 나이트 "실전용 자격")·이오(바딩거 "선택")가 걸려 따로 묻는다.
+   - 반영(12-05, Opus): `chapters/cai-war-plan.json` 할 일 2줄, `builds/cai.json` 로레타 카드 7줄(교체 이유·1부 경로 메모·1부/2부 스나이퍼 단계 글·`battle` sniper→charioteer, `optionalClasses`·`qualificationsOnly`의 sniper는 자격이라 유지), 옛 파일 사본 차이 regen 24건, 스냅숏 5개 파일 29+/25-줄 snapshot 21건. 문서 `content/notes/loretta-archer-build.md` 6번 줄을 같은 뜻으로 고치고 `content/derived/documents.json`의 그 문서 항목(sourceSha256·body)만 `deriveMarkdown`으로 다시 만들었다(verify-readability 통과, 화면 글 스냅숏 바뀜 없음). 검사: `verify-character-data.mjs` [U13] 로레타 단언(1·2부 실전 병종 전차병, 카드·2부 묶음 글에 전차병 아닌 병종 출격·실전·선택 글 금지). 같은 검사를 모두에게 넓히면 피터르·그자람·미카엘라(포레스트 나이트 "실전용 자격")·이오(바딩거 "선택")가 걸려 따로 묻는다.
 3. **로레타 3부 묶음**(질문 4, 추천): `loretta-p3-archer`를 2구간 장의 융합 묶음·릴리안 보우 나이트 묶음 뒤로 옮긴다(ID 그대로). U40 줄에 더했다.
    - 반영(12-05, Opus): 장 파일만 옮기면 화면이 묶음 제목("3부 1구간 …")으로 장을 정해 1구간에 남았다(검사도 통과). 그래서 장 파일이 장을 정하게 바꿨다: `stageSource`가 블록마다 장 파일의 장(`chapter`)을 넘기고 `deriveChecklist`는 `block.chapter ?? chapterTitle(...)`(제목은 옛 스테이지만). `canon-chapters-check`에 화면 장·블록 순서 = 장 파일 검사와, 장 사이 옮김을 블록마다 `#chapterOf`(옛 장 → 새 장) 한 항목으로 적고 트리는 새 장 배치에 맞춘 옛 블록과 비교하는 규칙을 더했다. 코드만 바꾼 상태에서 fast 화면 바뀜 0을 확인한 뒤 `part3-plan.json`에서 `loretta-p3-archer`를 2구간 `team-p3-lilian-bow-knight-20261107` 뒤로 옮겼다(ID·글 그대로). 뒤이어 `verify.mjs` [U16] 제목 검사("3부 1구간 …" 묶음은 1구간)가 걸려(앞의 [U92] 실패에 가려 있었음) 제목을 "3부 2구간 융합 뒤 · {c:loretta} 명중 보강 궁수"로 고쳤다(허용 목록 [U40][U16]). 카드·팀·문서의 "3부 1구간 뒤 {class:bow-adept}"(시험이 열리는 때)와 묶음 제목 "3부 2구간 융합 뒤"(융합·응시를 실제로 하는 때, [U40])는 다른 일을 말해 둘 다 맞다(Fable 검토 49 L8, 고치지 않음). regen: `#groupOrder` 새 순서·`#chapterOf` 1·playbook 띄어쓰기 항목 14개 자리 번호만 바꿈. [U40] 단언은 `verify.mjs`(2구간, 융합·릴리안 묶음 뒤).
 4. **훈련 표 얼굴**(질문 2): 모든 줄에 얼굴을 보인다. `training.json` `faces`를 없앤다. U92를 더했다.
