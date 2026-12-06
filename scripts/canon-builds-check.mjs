@@ -26,8 +26,10 @@ function* strings(v, at = '') { if (typeof v === 'string') yield [at, v]; else i
 
 const ENDING = /(?:다|함|니다|요)[.!]?[)」\]]*\s*$/;
 const segments = text => text.split(/ · |(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
-/** [U91] 틀 문장 끝맺음 검사(팀 틀 검사 scripts/canon-team-check.mjs도 쓴다). */
-export const nounOnly = (text, where) => { for (const s of segments(text)) assert.ok(!ENDING.test(s), `[U91] 틀 문장이 명사형이 아니다(${where}): ${JSON.stringify(s)}`); };
+/** [U91] 명사형이 아닌 글 조각(끝맺음 "~다"·"~함"·"~니다"·"~요", 닫는 괄호가 뒤에 붙어도). 줄 나눔마다 따로 본다. */
+export const notNoun = text => text.split('\n').flatMap(segments).filter(s => ENDING.test(s));
+/** [U91] 틀 문장 끝맺음 검사(팀 틀 검사 scripts/canon-team-check.mjs, 장 파일 손 글 검사 scripts/canon-chapters-check.mjs도 쓴다). */
+export const nounOnly = (text, where, what = '틀 문장') => { for (const s of notNoun(text)) assert.fail(`[U91] ${what}이 명사형이 아니다(${where}): ${JSON.stringify(s)}`); };
 
 /** 참조 글 하나: 문법·참조 id·낡은 참조(allowed = 그 인물 경로의 병종 id, 없으면 보지 않음)·맨이름. 참조 수와 경로 밖 표시 수를 돌려준다. */
 export function checkRefText(canon, where, at, text, allowed) {

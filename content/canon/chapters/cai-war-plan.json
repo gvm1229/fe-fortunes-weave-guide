@@ -63,37 +63,37 @@
               "id": "cai-06--c3b17b4c1a",
               "inheritLegacy": false,
               "cat": "행동",
-              "text": "{c:cai} 2부 1장 준비 화면으로 들어간다."
+              "text": "{c:cai} 2부 1장 준비 화면 진입"
             },
             {
               "id": "cai-06--c3b17b4c1a-s2",
               "inheritLegacy": false,
               "cat": "행동",
-              "text": "전원의 탈것을 해제한다."
+              "text": "전원의 탈것 해제"
             },
             {
               "id": "cai-06--c3b17b4c1a-s3",
               "inheritLegacy": false,
               "cat": "행동",
-              "text": "마구간에 보관된 탈것을 확인한다."
+              "text": "마구간에 보관된 탈것 확인"
             },
             {
               "id": "cai-part2-first-transfer--inventory",
               "inheritLegacy": false,
               "cat": "첫 반입 직전",
-              "text": "{c:cai} 전용 무기·{item:선더 소드}·회복 도구와 수송대를 확인한다. 이 첫 스킵이 일반 물품 반입 묶음을 정하는 시점이다."
+              "text": "{c:cai} 전용 무기·{item:선더 소드}·회복 도구와 수송대 확인. 이 첫 스킵이 일반 물품 반입 묶음을 정하는 시점"
             },
             {
               "id": "cai-06--c3b17b4c1a-s4",
               "inheritLegacy": false,
               "cat": "행동",
-              "text": "{c:cai} 2부를 처음 스킵해 보관 물품을 반입한다."
+              "text": "{c:cai} 2부 첫 스킵으로 보관 물품 반입"
             },
             {
               "id": "cai-06--6d3dd9bd44",
               "inheritLegacy": true,
               "cat": "끝내기 전",
-              "text": "첫 물품 묶음과 나중 탑승 자료는 다른 기록이다."
+              "text": "첫 물품 묶음과 나중 탑승 자료는 다른 기록"
             }
           ],
           "notes": []
@@ -107,7 +107,7 @@
               "id": "cai-06--faa3ba2f05",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "다시 2부 1장부터 시작해 원래 기병·{class:wing-soldier}·탈것을 장착한다. 다음 {c:cai} 2부 실제 주력·준비된 예약자 육성 절차로 이어 간다."
+              "text": "다시 2부 1장부터 시작해 원래 기병·{class:wing-soldier}·탈것 장착. 다음 {c:cai} 2부 실제 주력·준비된 예약자 육성 절차로 연결"
             }
           ],
           "notes": []
@@ -173,13 +173,13 @@
               "id": "team-cai-war--2",
               "inheritLegacy": false,
               "cat": "준비",
-              "text": "{c:tialla}는 {class:bishop|plain}으로 회복하면서 {skill:bow:B}를 준비한다. {class:dancer} 전환은 3부 자격 이전 뒤이며 현재 {item:리브로|plain}를 먼저 잃지 않는다."
+              "text": "{c:tialla}는 {class:bishop|plain}으로 회복하면서 {skill:bow:B} 준비. {class:dancer} 전환은 3부 자격 이전 뒤, 현재 {item:리브로|plain}는 먼저 잃지 않게 유지"
             },
             {
               "id": "team-cai-war--3",
               "inheritLegacy": false,
               "cat": "준비",
-              "text": "{c:cai}판 {c:mikaela}는 한혈마·{class:charioteer} 성장 자료를 유지한다. 도끼·격투 기능은 옛 {c:dietrich} 완료 자료({class:warrior})에서 합쳐 받고, {c:dietrich} 재진행판은 {class:ranger}로 속도·기술·마방을 맡는다."
+              "text": "{c:cai}판 {c:mikaela}는 한혈마·{class:charioteer} 성장 자료 유지. 도끼·격투 기능은 옛 {c:dietrich} 완료 자료({class:warrior})에서 합쳐 받고, {c:dietrich} 재진행판은 {class:ranger}로 속도·기술·마방 담당"
             },
             {
               "id": "team-cai-war--20261106-healing",
@@ -498,21 +498,21 @@
               "id": "support-talks-cai-part2-20261112--feast",
               "inheritLegacy": false,
               "cat": "지원 확인",
-              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:cai} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "text": "2부에는 연회 없음. 지원은 1부에서 올린 단계 그대로 사용. 여관에서 지원 목록을 열어 {c:cai} 표의 1·2부·2부 단계가 열려 있는지 확인",
               "plain": true
             },
             {
               "id": "support-talks-cai-part2-20261112--inn",
               "inheritLegacy": false,
               "cat": "여관 대화",
-              "text": "2부를 끝내기 전에 여관에서 {c:cai} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.",
+              "text": "2부를 끝내기 전에 여관에서 {c:cai} 루트의 1·2부·2부 단계 대화 모두 보기. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영",
               "plain": true
             },
             {
               "id": "support-talks-cai-part2-20261112--order",
               "inheritLegacy": false,
               "cat": "순서 잠금",
-              "text": "{c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B → {c:tialla}·{c:peter} A → {c:tialla}·{c:ultand} B 순서로 본다(Game8 확인). {c:tialla}·{c:ultand} B를 이미 먼저 봤다면 {c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B로 잇는다. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 본다."
+              "text": "{c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B → {c:tialla}·{c:peter} A → {c:tialla}·{c:ultand} B 순서로 보기(Game8 확인). {c:tialla}·{c:ultand} B를 이미 먼저 봤다면 {c:tialla}·{c:peter} B → {c:peter}·{c:ultand} B로 잇기. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
             }
           ],
           "notes": [
@@ -537,7 +537,7 @@
               "id": "team-cai-war--direct-clear",
               "inheritLegacy": false,
               "cat": "직접 완료",
-              "text": "편성·성장 병종·기능 준비를 확인한 {c:cai} 2부를 6장까지 직접 완료하고, 각 인물의 완료 자료를 등록한다."
+              "text": "편성·성장 병종·기능 준비를 확인한 {c:cai} 2부를 6장까지 직접 완료, 각 인물의 완료 자료 등록"
             }
           ],
           "notes": []
@@ -557,13 +557,13 @@
               "id": "sequential-cai-war-reward-20261108--2",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "3부에 들어가기 전 실제 가호·구매 축복과 잔액을 확인한다."
+              "text": "3부에 들어가기 전 실제 가호·구매 축복과 잔액 확인"
             },
             {
               "id": "sequential-cai-war-reward-20261108--check-part3-entry",
               "inheritLegacy": false,
               "cat": "다음 단계",
-              "text": "{c:cai} 2부 직접 완료와 장착 자료를 확인하고 3부 진입 준비를 점검한다."
+              "text": "{c:cai} 2부 직접 완료와 장착 자료 확인 뒤 3부 진입 준비 점검"
             }
           ],
           "notes": []

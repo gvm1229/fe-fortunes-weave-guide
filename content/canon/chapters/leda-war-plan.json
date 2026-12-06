@@ -73,26 +73,26 @@
               "id": "war-inventory-final--b136488b3a",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "해당 루트의 첫 2부 완료·스킵 직전이 마지막 확인 지점입니다."
+              "text": "해당 루트의 첫 2부 완료·스킵 직전이 마지막 확인 지점"
             },
             {
               "id": "war-inventory-final--ba91e0d6f3",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "{c:leda} 부대의 {item:칼라의 활}·쓰는 {item:선더 소드}+1·고유 무기·회복 도구와 수송대를 확인한다. 다른 루트의 물품을 현재 {c:leda} 재고로 세지 않는다."
+              "text": "{c:leda} 부대의 {item:칼라의 활}·쓰는 {item:선더 소드}+1·고유 무기·회복 도구와 수송대 확인. 다른 루트의 물품은 현재 {c:leda} 재고에서 제외"
             },
             {
               "id": "war-inventory-final--afb6a05f57",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "2부에 들고 갈 물건 선택은 전쟁편에서 쓸 물건 선택이며, 거기서 고르지 않은 1부 수송대 물품이 모두 소멸한다는 뜻은 아닙니다."
+              "text": "2부에 들고 갈 물건 선택은 전쟁편에서 쓸 물건 선택(거기서 고르지 않은 1부 수송대 물품이 모두 소멸한다는 뜻은 아님)"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "1부 수송대와 동료가 든 일반 무기·장비·재료는 첫 반입 묶음의 바탕입니다."
+                "1부 수송대와 동료가 든 일반 무기·장비·재료가 첫 반입 묶음의 바탕"
               ]
             }
           ]
@@ -106,20 +106,20 @@
               "id": "prep-read-transfer--47a20b96f7",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "물품·탈것 보존표를 한 번 확인합니다."
+              "text": "물품·탈것 보존표 한 번 확인"
             },
             {
               "id": "prep-read-transfer--d08c4429a3",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "처음에는 탈것을 마구간에 보관한 채 완료하고, 그 뒤 장착한 인물 자료를 따로 갱신합니다."
+              "text": "처음에는 탈것을 마구간에 보관한 채 완료, 그 뒤 장착한 인물 자료 따로 갱신"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "첫 물품 반입을 고정한 뒤 새 검을 추가해도 일반 아이템은 무료로 다시 합쳐지지 않습니다."
+                "첫 물품 반입 고정 뒤에는 새 검을 추가해도 일반 아이템 무료 재합치기 없음"
               ]
             }
           ]
@@ -149,14 +149,14 @@
                     "3장",
                     "4장"
                   ],
-                  "text": "권장 {lv:35} · 상급 권장 {lv:35}·기존 합격 자격을 확인하고 성장 병종으로 계속 레벨업한다. 새로운 {em:명성}-레벨 목표를 만들지 않는다. 아직 자격이 없으면 준비 화면의 시험 조건을 확인한다."
+                  "text": "권장 {lv:35} · 상급 권장 {lv:35}·기존 합격 자격 확인 후 성장 병종으로 계속 레벨업. 새로운 {em:명성}-레벨 목표 없음. 아직 자격이 없으면 준비 화면의 시험 조건 확인"
                 },
                 {
                   "heads": [
                     "5장",
                     "6장"
                   ],
-                  "text": "권장 {lv:35} · 상급 권장 {lv:35}·기존 합격 자격을 확인하고 성장 병종으로 계속 레벨업한다. 새로운 {em:명성}-레벨 목표를 만들지 않는다. 5~6장의 시험 메뉴는 미확인이므로 앞 장에서 자격을 준비하고 이 장은 보유 자격을 쓴다."
+                  "text": "권장 {lv:35} · 상급 권장 {lv:35}·기존 합격 자격 확인 후 성장 병종으로 계속 레벨업. 새로운 {em:명성}-레벨 목표 없음. 5~6장의 시험 메뉴는 미확인이라 앞 장에서 자격 준비, 이 장은 보유 자격 사용"
                 }
               ],
               "docs": [
@@ -203,7 +203,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:leda} 본대가 전투를 맡습니다."
+                "{c:leda} 본대가 전투 담당"
               ]
             }
           ]
@@ -269,14 +269,14 @@
               "id": "team-war-leda--2",
               "inheritLegacy": false,
               "cat": "준비",
-              "text": "실제 13칸 중 {c:creek}·{c:nathan} 합류 자리를 확인한 뒤 본대 11명만 육성한다. {c:fianna}·{c:halvin}은 실제 출격할 때 재개하며, 추가 예비의 유료 훈련·시험은 하지 않는다."
+              "text": "실제 13칸 중 {c:creek}·{c:nathan} 합류 자리 확인 뒤 본대 11명만 육성. {c:fianna}·{c:halvin}은 실제 출격할 때 재개, 추가 예비의 유료 훈련·시험 없음"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "{c:creek}·{c:nathan} 합류 전 빈칸은 이미 준비된 보완·예비로 채울 수 있다. 그 두 자리만을 위해 새 반복 육성을 늘리지 않는다."
+                "{c:creek}·{c:nathan} 합류 전 빈칸은 이미 준비된 보완·예비로 채우기 가능. 그 두 자리만을 위한 새 반복 육성 추가 없음"
               ],
               "category": "합류 전"
             }
@@ -346,28 +346,28 @@
               "id": "war-creek-nathan--194939803d",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "{c:leda} 2부 2장에서 {c:creek}을 격파해 영입한다. {c:leda} 1부 「죽은 여동생의 장신구」 완료가 필요하다.",
+              "text": "{c:leda} 2부 2장에서 {c:creek} 격파로 영입. {c:leda} 1부 「죽은 여동생의 장신구」 완료가 조건",
               "plain": true
             },
             {
               "id": "war-creek-nathan--437b0832d1",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "2부 3장 {c:nathan}의 막타는 {c:creek|chip0}이 친다. 다른 동료의 선공·반격으로 먼저 처치하지 않는다."
+              "text": "2부 3장 {c:nathan}의 막타는 {c:creek|chip0} 담당. 다른 동료의 선공·반격으로 먼저 처치 금지"
             },
             {
               "id": "war-creek-nathan--25d80e1ad1",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "{c:aswan}·{c:tahonia}는 3장 불길 구간에서 본대 뒤에 두고, 4~6장도 패배 조건과 생존 여부를 확인한다."
+              "text": "{c:aswan}·{c:tahonia}는 3장 불길 구간에서 본대 뒤에 배치, 4~6장도 패배 조건과 생존 여부 확인"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "먼저 다른 강자로 처치하지 않습니다.",
-                "게스트 {c:aswan}·{c:tahonia} 생존도 지킵니다.",
+                "다른 강자로 먼저 처치 금지",
+                "게스트 {c:aswan}·{c:tahonia} 생존도 유지",
                 "{c:leda}/{c:dietrich}. 1부 {c:creek} 의뢰 완료 후 {c:creek} 격파·합류 확인.",
                 "2장 {c:creek} 영입이 선행. 다른 인물로 마무리하지 않음."
               ],
@@ -691,14 +691,14 @@
               "id": "support-talks-leda-part2-20261112--feast",
               "inheritLegacy": false,
               "cat": "지원 확인",
-              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:leda} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "text": "2부에는 연회 없음. 지원은 1부에서 올린 단계 그대로 사용. 여관에서 지원 목록을 열어 {c:leda} 표의 1·2부·2부 단계가 열려 있는지 확인",
               "plain": true
             },
             {
               "id": "support-talks-leda-part2-20261112--inn",
               "inheritLegacy": false,
               "cat": "여관 대화",
-              "text": "2부를 끝내기 전에 여관에서 {c:leda} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.",
+              "text": "2부를 끝내기 전에 여관에서 {c:leda} 루트의 1·2부·2부 단계 대화 모두 보기. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영",
               "plain": true
             }
           ],
@@ -764,7 +764,7 @@
               "id": "sequential-leda-war-reward-20261108--2",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액을 확인한다.",
+              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액 확인",
               "plain": true
             }
           ],
@@ -779,26 +779,26 @@
               "id": "war-no-new-items--480d34b3c1",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "첫 완료 뒤 새 1부에서 찾은 {item:선더 소드}는 새 2부에 쓸 수 있으나 첫 3부 반입 묶음을 교체하지 않습니다."
+              "text": "첫 완료 뒤 새 1부에서 찾은 {item:선더 소드}는 새 2부에서 사용 가능, 첫 3부 반입 묶음은 교체 안 됨"
             },
             {
               "id": "war-no-new-items--7fdca90571",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "재완료 후 성궤에서 파편으로 재구매하는 길은 별도입니다."
+              "text": "재완료 후 성궤에서 파편으로 재구매하는 길은 별도"
             },
             {
               "id": "war-no-new-items--903c1a8380",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "직접 완료의 별도 보상 무기 세 종은 예외로 영구 추가된다는 원문 설명입니다."
+              "text": "직접 완료의 별도 보상 무기 세 종은 예외로 영구 추가(미확인)"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "2부에서 임시로 얻은 일반 아이템도 1부 물품 반입과 구분합니다."
+                "2부에서 임시로 얻은 일반 아이템도 1부 물품 반입과 구분"
               ]
             }
           ]
@@ -818,32 +818,32 @@
               "id": "war-clear-record--b831f9b861",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "방첨탑의 완료 자료를 봅니다."
+              "text": "방첨탑의 완료 자료 확인"
             },
             {
               "id": "war-clear-record--4433cdcbd2",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "{c:alexandra}가 {class:wing-soldier|plain}이고 전용 페가수스를 갖는지 확인합니다.",
+              "text": "{c:alexandra}가 {class:wing-soldier|plain}이고 전용 페가수스를 갖는지 확인",
               "plain": true
             },
             {
               "id": "war-clear-record--c13d64606a",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "능력치·기능의 높은 값 합치기와 장착 탈것 교체는 다른 규칙입니다."
+              "text": "능력치·기능의 높은 값 합치기와 장착 탈것 교체는 다른 규칙"
             },
             {
               "id": "war-clear-record--a1df5ac4ce",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "같은 루트 갱신은 3부 영입 전에 끝내 불필요한 유료 융합을 피합니다."
+              "text": "3부 영입 전 같은 루트 갱신 완료(불필요한 유료 융합 방지)"
             },
             {
               "id": "sequential-leda-war-reward-20261108--start-dietrich-war",
               "inheritLegacy": false,
               "cat": "다음 단계",
-              "text": "{c:leda} 2부 직접 완료와 장착 자료를 확인하고 새 {c:dietrich} 2부 1장으로 간다."
+              "text": "{c:leda} 2부 직접 완료와 장착 자료 확인 뒤 새 {c:dietrich} 2부 1장으로 이동"
             }
           ],
           "notes": []

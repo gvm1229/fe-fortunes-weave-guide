@@ -64,34 +64,34 @@
               "id": "war-di-new--ea9a4b48ee",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "하드·캐주얼에서 새 1부 자료를 읽어 시작합니다."
+              "text": "하드·캐주얼에서 새 1부 자료를 읽어 시작"
             },
             {
               "id": "war-dietrich-first-transfer--inventory",
               "inheritLegacy": false,
               "cat": "물품 확인",
-              "text": "{c:dietrich} 루트 3부 물품은 먼저 한 2부 완료로 이미 고정됐다. 새 1부의 {item:강화 앤서러|plain}·새 물건은 다시 완료해도 3부 물품에 더해지지 않고 떠도는 성궤에 들어간다.",
+              "text": "{c:dietrich} 루트 3부 물품은 먼저 한 2부 완료로 이미 고정. 새 1부의 {item:강화 앤서러|plain}·새 물건은 다시 완료해도 3부 물품에 더해지지 않고 떠도는 성궤로 이동",
               "plain": true
             },
             {
               "id": "war-di-new--c61f2d01d5",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "탈것은 먼저 완료한 2부에서 보관했는지 마구간 기록을 확인한다. 첫 보관 스킵 없이 2부 1장부터 직접 진행한다."
+              "text": "탈것은 먼저 완료한 2부에서 보관했는지 마구간 기록 확인. 첫 보관 스킵 없이 2부 1장부터 직접 진행"
             },
             {
               "id": "war-di-new--9957d94d2b",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "이번 완료는 다시 완료라 인물 자료가 앞 완료 자료 위에 쌓인다(높은 값 유지, 파편 없음). 3부에서 그 동료를 영입하기 전에 끝낸다."
+              "text": "이번 완료는 다시 완료라 인물 자료가 앞 완료 자료 위에 쌓임(높은 값 유지, 파편 없음). 3부에서 그 동료를 영입하기 전에 완료"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "진행 중이던 2부를 이어 하는 것이 아닙니다.",
-                "새 검·네 희망 동료가 맞는지 봅니다."
+                "진행 중이던 2부 이어 하기 아님",
+                "새 검·네 희망 동료가 맞는지 확인"
               ]
             }
           ]
@@ -116,22 +116,22 @@
               "id": "war-dietrich-restart--mounts",
               "inheritLegacy": false,
               "cat": "직접 육성 시작",
-              "text": "새 {c:dietrich} 2부 1장부터 시작한다. {c:io}는 의도한 기병, {c:alexandra}는 {class:wing-soldier|plain}으로 두고 각각 전용 탈것 장착을 확인한다.",
+              "text": "새 {c:dietrich} 2부 1장부터 시작. {c:io}는 의도한 기병, {c:alexandra}는 {class:wing-soldier|plain}으로 두고 각각 전용 탈것 장착 확인",
               "plain": true
             },
             {
               "id": "war-di-play--b6f5c789f0",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "{c:dietrich} 루트는 보관용 준비가 필요 없다. {c:alexandra}는 {class:wing-soldier} 등 전투 병종으로 키운다."
+              "text": "{c:dietrich} 루트는 보관용 준비 필요 없음. {c:alexandra}는 {class:wing-soldier} 등 전투 병종으로 육성"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "{c:io}가 기병, {c:alexandra}가 {class:wing-soldier|plain}인지 확인하고 직접 플레이합니다.",
-                "다른 희망 동료는 상급 병종으로 키웁니다."
+                "{c:io}가 기병, {c:alexandra}가 {class:wing-soldier|plain}인지 확인 후 직접 플레이",
+                "다른 희망 동료는 상급 병종으로 육성"
               ]
             }
           ]
@@ -210,7 +210,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:creek}·{c:nathan} 합류 전 빈칸은 이미 준비된 보완·예비로 채울 수 있다. 그 두 자리만을 위해 새 반복 육성을 늘리지 않는다."
+                "{c:creek}·{c:nathan} 합류 전 빈칸은 이미 준비된 보완·예비로 채우기 가능. 그 두 자리만을 위한 새 반복 육성 추가 없음"
               ],
               "category": "합류 전"
             }
@@ -475,7 +475,7 @@
               "id": "sequential-dietrich-war06-preserve-20261108--1",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "{c:dietrich} 루트의 첫 완료(먼저 한 2부)에서 {c:io}·{c:alexandra} 탈것을 보관했는지 마구간 기록을 확인한다. 이번 완료는 다시 완료다.",
+              "text": "{c:dietrich} 루트의 첫 완료(먼저 한 2부)에서 {c:io}·{c:alexandra} 탈것을 보관했는지 마구간 기록 확인. 이번 완료는 다시 완료",
               "plain": true
             },
             {
@@ -532,14 +532,14 @@
               "id": "support-talks-dietrich-part2-20261112--feast",
               "inheritLegacy": false,
               "cat": "지원 확인",
-              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:dietrich} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "text": "2부에는 연회 없음. 지원은 1부에서 올린 단계 그대로 사용. 여관에서 지원 목록을 열어 {c:dietrich} 표의 1·2부·2부 단계가 열려 있는지 확인",
               "plain": true
             },
             {
               "id": "support-talks-dietrich-part2-20261112--inn",
               "inheritLegacy": false,
               "cat": "여관 대화",
-              "text": "2부를 끝내기 전에 여관에서 {c:dietrich} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다. {c:gaitz}·{c:lilian} C는 2부 2장부터 열린다.",
+              "text": "2부를 끝내기 전에 여관에서 {c:dietrich} 루트의 1·2부·2부 단계 대화 모두 보기. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영. {c:gaitz}·{c:lilian} C는 2부 2장부터 열림",
               "plain": true
             }
           ],
@@ -565,13 +565,13 @@
               "id": "finish-dietrich-war--clear",
               "inheritLegacy": false,
               "cat": "2부 완료",
-              "text": "편성·성장 병종을 확인한 새 {c:dietrich} 2부를 6장까지 직접 완료한다. {c:creek}·{c:nathan}은 앞의 2~3장 합류 순서를 따른다."
+              "text": "편성·성장 병종을 확인한 새 {c:dietrich} 2부를 6장까지 직접 완료. {c:creek}·{c:nathan}은 앞의 2~3장 합류 순서대로"
             },
             {
               "id": "war-di-play--9a0b45e1ea",
               "inheritLegacy": true,
               "cat": "행동",
-              "text": "종료 뒤 기록의 병종·장착 탈것을 다시 확인합니다."
+              "text": "종료 뒤 기록의 병종·장착 탈것 다시 확인"
             }
           ],
           "notes": []
@@ -592,14 +592,14 @@
               "id": "sequential-dietrich-war-reward-20261108--2",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액을 확인한다.",
+              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액 확인",
               "plain": true
             },
             {
               "id": "sequential-dietrich-war-reward-20261108--start-cai-war",
               "inheritLegacy": false,
               "cat": "다음 단계",
-              "text": "새 {c:dietrich} 2부 직접 완료와 장착 자료를 확인하고 {c:cai} 2부 1장으로 간다."
+              "text": "새 {c:dietrich} 2부 직접 완료와 장착 자료 확인 뒤 {c:cai} 2부 1장으로 이동"
             }
           ],
           "notes": []

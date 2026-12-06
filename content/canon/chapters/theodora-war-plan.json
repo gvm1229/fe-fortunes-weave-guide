@@ -83,7 +83,7 @@
               "id": "sequential-theodora-war-entry-20261108--1",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "네 루트의 1부 완료 자료를 확인한다. {c:theodora} 1부에서 준비한 물품·고유 무기·{c:alexandra}의 보관 자격을 확인하고 새 2부 1장을 시작한다.",
+              "text": "네 루트의 1부 완료 자료 확인. {c:theodora} 1부에서 준비한 물품·고유 무기·{c:alexandra}의 보관 자격 확인 뒤 새 2부 1장 시작",
               "plain": true
             },
             {
@@ -473,21 +473,21 @@
               "id": "support-talks-theodora-part2-20261112--feast",
               "inheritLegacy": false,
               "cat": "지원 확인",
-              "text": "2부에는 연회가 없다. 지원은 1부에서 올린 단계를 그대로 쓴다. 여관에서 지원 목록을 열어 {c:theodora} 표의 1·2부·2부 단계가 열려 있는지 확인한다.",
+              "text": "2부에는 연회 없음. 지원은 1부에서 올린 단계 그대로 사용. 여관에서 지원 목록을 열어 {c:theodora} 표의 1·2부·2부 단계가 열려 있는지 확인",
               "plain": true
             },
             {
               "id": "support-talks-theodora-part2-20261112--inn",
               "inheritLegacy": false,
               "cat": "여관 대화",
-              "text": "2부를 끝내기 전에 여관에서 {c:theodora} 루트의 1·2부·2부 단계 대화를 모두 본다. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영된다.",
+              "text": "2부를 끝내기 전에 여관에서 {c:theodora} 루트의 1·2부·2부 단계 대화 모두 보기. 앞 루트에서 본 대화는 이 루트 2부 완료(또는 스킵) 뒤 3부에 반영",
               "plain": true
             },
             {
               "id": "support-talks-theodora-part2-20261112--order",
               "inheritLegacy": false,
               "cat": "순서 잠금",
-              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 본다. 두 {c:theodora} B 중 하나라도 먼저 보면 {c:lysander}·{c:lilian} C·B가 막힌다({c:theodora}·{c:lilian} B는 Game8, 둘 다는 Anna's Notebook 초안). {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열린다. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저 보고 {c:bonaventure}·{c:lilian} A는 그 뒤에 본다. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤(이 둘과 두 {c:theodora} B 조건은 Anna's Notebook 초안, 미검증). 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 본다."
+              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 보기. 두 {c:theodora} B 중 하나라도 먼저 보면 {c:lysander}·{c:lilian} C·B 막힘({c:theodora}·{c:lilian} B는 Game8, 둘 다는 Anna's Notebook 초안). {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열림. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저, {c:bonaventure}·{c:lilian} A는 그 뒤. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤(이 둘과 두 {c:theodora} B 조건은 Anna's Notebook 초안, 미검증). 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
             }
           ],
           "notes": [
@@ -533,7 +533,7 @@
               "id": "sequential-theodora-war-reward-20261108--2",
               "inheritLegacy": false,
               "cat": "확인",
-              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액을 확인한다.",
+              "text": "이 루트의 2부 완료 뒤 실제 가호·구매 축복과 잔액 확인",
               "plain": true
             }
           ],
@@ -573,7 +573,7 @@
               "id": "sequential-theodora-register-20261108--start-leda-war",
               "inheritLegacy": false,
               "cat": "다음 단계",
-              "text": "{c:theodora}의 직접 완료와 장착 자료 등록을 마치고 {c:leda} 2부 1장으로 간다."
+              "text": "{c:theodora}의 직접 완료와 장착 자료 등록 뒤 {c:leda} 2부 1장으로 이동"
             }
           ],
           "notes": [

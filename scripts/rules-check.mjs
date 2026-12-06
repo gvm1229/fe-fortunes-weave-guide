@@ -179,7 +179,7 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
 // [U60] 융합은 최종 25명만 한다. 25명 밖 동료에게 융합을 권하지 않는다(할 일·인물 카드·3부 문서 표).
 { const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), text = id => ov.actions[id] || pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
   for (const id of ['p3-import-base-safety--cai-merge', 'p3-merge--20261125-cai-base', 'p3-merge--20261125-limited']) assert.ok(text(id).includes('최종 25명'), '[U60] ' + id);
-  assert.ok(text('p3-io-pick--b8ae039641').includes('합치지 않는다'), '[U60] 이오 기준판 글');
+  assert.ok(text('p3-io-pick--b8ae039641').includes('최종 25명 밖이라 디트리히판을 합치지 않음'), '[U60] 이오 기준판 글'); // 2026-12-07 [U91] 손 글 명사형('합치지 않는다' → '합치지 않음')
   const final = new Set(read('content/data/final-roster.json').final25Example.map(x => x.name));
   // 25명 밖 인물의 모든 글(인물 카드·목표·선발·훈련 자료): 융합 말이 있으면 '융합하지 않'·'융합 없음'·'융합 대상으로 삼지 않' 같은 부정이 같이 있어야 한다.
   const okNeg = /융합하지 않|융합 없음|대상으로 삼지 않|합치지 않/, strs = o => typeof o === 'string' ? [o] : o && typeof o === 'object' ? Object.values(o).flatMap(strs) : [];
