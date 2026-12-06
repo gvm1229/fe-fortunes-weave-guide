@@ -25,7 +25,7 @@ import { mapTarget, hasMapLink, blockMapText } from '../lib/map-target.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { parseRefs } from '../lib/canon/refs.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
-import { canonRead } from './lib/canon-read.mjs';
+import { canonRead, IMAGE_SHIFT } from './lib/canon-read.mjs';
 import { checkRefText, nounOnly } from './canon-builds-check.mjs';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -209,5 +209,5 @@ export function checkChapters(canon, diffs = []) {
   // 이유가 [U91]인 항목은 전·후가 둘 다 있어야 한다(Fable 검토 44 L9: 한쪽만 있으면 뜻·숫자 비교를 건너뛰게 되므로 실패)
   for (const e of allow.snapshot) { if (!/\[U91\]/.test(e.reason || '')) continue; assert.ok(e.before != null && e.after != null, `[U91] 허용 항목은 before·after가 둘 다 있어야 한다: ${e.path}`); u91++;
     assert.equal(meaning(e.after, canon), meaning(e.before, canon), `[U91] 허용 항목의 참조·숫자 묶음이 다르다(뜻·숫자는 그대로여야 한다): ${e.path} ${JSON.stringify(e.before)} → ${JSON.stringify(e.after)}`); }
-  return { summary: `할 일 장 정본 ${CHAPTER_STAGES.length}개 스테이지(할 일 ${lines}줄·틀 묶음 ${gens}·참조 ${refs})·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·화면 자료 묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support}·직접 읽기 금지 파일 ${files.length}개 확인·[U91] 틀 갈래 ${branchLines}줄·[U91] 허용 ${u91}·재생성 다른 줄 ${diffs.length - before}개` };
+  return { summary: `할 일 장 정본 ${CHAPTER_STAGES.length}개 스테이지(할 일 ${lines}줄·틀 묶음 ${gens}·참조 ${refs})·옛 쪽 변환 = 표시 자료·옮기지 않은 스테이지 = 옛 파일·화면 자료 묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support}·직접 읽기 금지 파일 ${files.length}개 확인·[U91] 틀 갈래 ${branchLines}줄·[U91] 허용 ${u91}·재생성 다른 줄 ${diffs.length - before}개·기준 그림 수 옮김 ${Object.entries(IMAGE_SHIFT).filter(([, v]) => v).map(([k, v]) => `${k} +${v}`).join(" ") || "0"}` };
 }

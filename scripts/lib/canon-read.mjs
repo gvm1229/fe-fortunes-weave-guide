@@ -30,9 +30,12 @@ function viewCounts(b) {
 }
 /** 그림 수 기준(expected): 옛 HTML 값에 정본이 그 묶음에서 바꾼 만큼(정본 화면 자료 − 옛 표시 자료)만 더한다. 정본이 바꾼 트리는 canon-chapters-check(옮긴 스테이지는
  *  migration-allow 허용 목록, 옮기지 않은 스테이지는 훈련 표만)가 막으므로, 브라우저 검사는 화면이 그 자료를 빠짐없이 그리는지 본다([U92] 훈련 표 얼굴, [U13] 등). */
+/** 정본이 옮긴 기준 그림 수의 합(종류별). canon-chapters-check가 통과 글에 찍는다(Fable 검토 49-4 L1). 줄어드는 묶음은 뜻하지 않은 그림 삭제로 보고 멈춘다. */
+export const IMAGE_SHIFT = emptyCounts();
 function shifted(expected, before, after) {
   if (!before) return expected;
   const a = viewCounts(after), b = viewCounts(before);
+  for (const k in a) { const d = a[k] - b[k]; if (d < 0) throw new Error(`정본이 묶음 ${after.id ?? before.id}의 ${k} 그림을 ${-d}개 줄였다(그림 수 기준 감소, canon-read.mjs shifted): 의도한 삭제면 이 검사와 허용 목록을 함께 고친다`); IMAGE_SHIFT[k] += d; }
   return Object.fromEntries(Object.entries(expected).map(([k, v]) => [k, v + a[k] - b[k]]));
 }
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
