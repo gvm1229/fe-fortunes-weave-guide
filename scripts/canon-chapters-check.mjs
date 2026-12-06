@@ -94,7 +94,9 @@ export function checkChapters(canon, diffs = []) {
   for (const st of ckRaw.stages) {
     if (CHAPTER_STAGES.includes(st.id)) continue;
     const want = stagePart(st.id) === '1' && st.id !== 'part3-plan' ? withTraining(stageRoute(st.id), st.chapters, canon) : st.chapters;
-    assert.deepStrictEqual(plain(ck.stages.find(s => s.id === st.id).chapters), plain(want), `canonRead checklist ${st.id}가 옛 파일(+1부 훈련 표 계산)과 다르다`);
+    // 그림 수 기준(expected)은 훈련 표가 바꾼 묶음만 바뀐 만큼 옮긴다(canon-read.mjs shifted, 브라우저 검사가 화면과 대조). 나머지 칸은 정확히 같다
+    const noExpected = chs => plain(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(({ expected, ...b }) => b) }));
+    assert.deepStrictEqual(noExpected(ck.stages.find(s => s.id === st.id).chapters), noExpected(want), `canonRead checklist ${st.id}가 옛 파일(+1부 훈련 표 계산)과 다르다`);
   }
   // 3. 최소 수(화면이 읽는 것)
   const groups = pb.groups.length, actions = pb.groups.reduce((s, g) => s + g.actions.length, 0);
