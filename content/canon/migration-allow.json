@@ -9677,36 +9677,6 @@
       "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[0].children",
-      "before": [
-        "이야기를 진행하며 받은 돈은 보관한다."
-      ],
-      "after": [
-        "이야기를 진행하며 받은 돈은 보관."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[1].children",
-      "before": [
-        " 이 장에서 별도 돈벌이를 강제하지 않는다."
-      ],
-      "after": [
-        " 이 장에서 별도 돈벌이 강제 없음."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[2].children",
-      "before": [
-        " 4장 자유행동부터 다음 표의 적립을 준비한다."
-      ],
-      "after": [
-        " 4장 자유행동부터 다음 표의 적립 준비"
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[1].blocks[1].notes[0].children[0].children[1].children[0].children[2].children[1].children",
       "before": [
         "시설이 열리면 초급 시험 확인. 강제 이야기 중에는 레벨을 맞추려고 멈추지 않는다."
@@ -9815,36 +9785,6 @@
       ],
       "after": [
         "OFF는 추가 보너스만 0%로 낮추는 설정. 기본 경험치는 계속 들어옴"
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[0].children",
-      "before": [
-        "이야기를 진행하며 받은 돈은 보관한다."
-      ],
-      "after": [
-        "이야기를 진행하며 받은 돈은 보관."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[1].children",
-      "before": [
-        " 이 장에서 별도 돈벌이를 강제하지 않는다."
-      ],
-      "after": [
-        " 이 장에서 별도 돈벌이 강제 없음."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[2].children",
-      "before": [
-        " 4장 자유행동부터 다음 표의 적립을 준비한다."
-      ],
-      "after": [
-        " 4장 자유행동부터 다음 표의 적립 준비"
       ],
       "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
     },
@@ -10017,36 +9957,6 @@
       ],
       "after": [
         " 아래 지도 버튼에서는 현재 루트를 고른 뒤 괄호 속 지명 검색."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[0].children",
-      "before": [
-        "이야기를 진행하며 받은 돈은 보관한다."
-      ],
-      "after": [
-        "이야기를 진행하며 받은 돈은 보관."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[1].children",
-      "before": [
-        " 이 장에서 별도 돈벌이를 강제하지 않는다."
-      ],
-      "after": [
-        " 이 장에서 별도 돈벌이 강제 없음."
-      ],
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[2].children",
-      "before": [
-        " 4장 자유행동부터 다음 표의 적립을 준비한다."
-      ],
-      "after": [
-        " 4장 자유행동부터 다음 표의 적립 준비"
       ],
       "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
     },
@@ -10562,12 +10472,6 @@
       "path": "content/derived/checklist.json(cai-plan)#[5].blocks[0].notes[0].children[0].children[2].children[0].children[3]",
       "before": "은 훈련이나 지침서로 올린다.",
       "after": "은 훈련이나 지침서로 올리기",
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[4].children[0].children[1].children[0].children[2].children[0].children[0].children[2]",
-      "before": "부터 유지하면 됩니다.",
-      "after": "부터 유지",
       "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 6 cai-plan, 뜻·숫자 그대로)"
     },
     {
@@ -18153,9 +18057,1632 @@
       "before": "주력이 권장Lv35을 넘기기 전, 명성8·기능·해금이 모자라 이 시점의 목표 성장 병과로 전직하지 못했다면 보유한 인물 경험치 축복을 끈다(OFF). 전직 후에는 원래 쓰던 보너스(ON)를 복구하며, 이미 목표 병과인 주력은 ON 상태만 확인한다.",
       "after": "주력이 권장 Lv35를 넘기기 전, 명성 8·기능·해금이 모자라 이 시점의 목표 성장 병과로 전직하지 못했다면 보유한 인물 경험치 축복 끄기(OFF). 전직 후에는 원래 쓰던 보너스(ON) 복구, 이미 목표 병과인 주력은 ON 상태만 확인",
       "reason": "[U91] 1부 틀 xp-review 명사형(스테이지 6 cai-plan, 옛 손 글 줄을 틀 줄로, 뜻·숫자 그대로) · 조사 고침(권장 Lv5·Lv35 뒤 '을'→'를', Fable 검토 51 L7)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[1].children[0]",
+      "before": "추가 돈벌이 목표 ",
+      "after": "지출 전 권장 최소 ",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "p",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
+      "before": "true",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[0]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          "이야기를 진행하며 받은 돈은 보관한다."
+        ]
+      },
+      "after": "이 금액은 적립금·여유금으로 유지합니다.",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[1]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 이 장에서 별도 돈벌이를 강제하지 않는다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[2]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 4장 자유행동부터 다음 표의 적립을 준비한다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "table",
+        "attrs": {
+          "data-gold-table": "true"
+        },
+        "children": [
+          {
+            "tag": "thead",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "tr",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "용도"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "금액"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "조건"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tbody",
+            "attrs": {},
+            "children": []
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[5]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[1].children[0]",
+      "before": "추가 돈벌이 목표 ",
+      "after": "지출 전 권장 최소 ",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "p",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
+      "before": "true",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[0]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          "이야기를 진행하며 받은 돈은 보관한다."
+        ]
+      },
+      "after": "이 금액은 적립금·여유금으로 유지합니다.",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[1]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 이 장에서 별도 돈벌이를 강제하지 않는다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[2]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 4장 자유행동부터 다음 표의 적립을 준비한다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "table",
+        "attrs": {
+          "data-gold-table": "true"
+        },
+        "children": [
+          {
+            "tag": "thead",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "tr",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "용도"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "금액"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "조건"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tbody",
+            "attrs": {},
+            "children": []
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[5]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[1].children[0]",
+      "before": "추가 돈벌이 목표 ",
+      "after": "지출 전 권장 최소 ",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "p",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
+      "before": "true",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[0]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          "이야기를 진행하며 받은 돈은 보관한다."
+        ]
+      },
+      "after": "이 금액은 적립금·여유금으로 유지합니다.",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[1]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 이 장에서 별도 돈벌이를 강제하지 않는다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[2]",
+      "before": {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+          " 4장 자유행동부터 다음 표의 적립을 준비한다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "table",
+        "attrs": {
+          "data-gold-table": "true"
+        },
+        "children": [
+          {
+            "tag": "thead",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "tr",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "용도"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "금액"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "조건"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tbody",
+            "attrs": {},
+            "children": []
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[5]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[4].tag",
+      "before": "div",
+      "after": "h4",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[4].children[0]",
+      "before": {
+        "tag": "table",
+        "attrs": {
+          "data-gold-table": "true"
+        },
+        "children": [
+          {
+            "tag": "thead",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "tr",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "용도"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "금액"
+                    ]
+                  },
+                  {
+                    "tag": "th",
+                    "attrs": {
+                      "data-editorial": "true"
+                    },
+                    "children": [
+                      "조건"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tbody",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "tr",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "td",
+                    "attrs": {},
+                    "children": [
+                      {
+                        "tag": "section",
+                        "attrs": {
+                          "data-readable-group": "true"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  "미카엘라"
+                                ]
+                              }
+                            ]
+                          },
+                          " 영입용"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "td",
+                    "attrs": {
+                      "data-amount": "true"
+                    },
+                    "children": [
+                      " ",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "3,000G"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "td",
+                    "attrs": {},
+                    "children": [
+                      {
+                        "tag": "section",
+                        "attrs": {
+                          "data-readable-group": "true"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "만 지급했다면 ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  "9,000G"
+                                ]
+                              },
+                              "부터 유지하면 됩니다."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "after": "해당할 때만 추가",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[5].tag",
+      "before": "h4",
+      "after": "table",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[5].attrs.data-gold-table",
+      "before": null,
+      "after": "true",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[5].children[0]",
+      "before": "해당할 때만 추가",
+      "after": {
+        "tag": "thead",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "용도"
+                ]
+              },
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "금액"
+                ]
+              },
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "조건"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[5].children[1]",
+      "before": null,
+      "after": {
+        "tag": "tbody",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "attrs": {},
+                        "children": [
+                          "롱 보우 1자루"
+                        ]
+                      },
+                      "를 사야 하면 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "2,000G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "현재 ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "alt": "",
+                                      "src": "assets/skills/bow.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  "궁술",
+                                  {
+                                    "tag": "b",
+                                    "attrs": {},
+                                    "children": [
+                                      "C"
+                                    ]
+                                  }
+                                ]
+                              },
+                              " 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "attrs": {},
+                        "children": [
+                          "재계의 검 1자루"
+                        ]
+                      },
+                      "를 구매하면 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "3,000G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "리네"
+                            ]
+                          }
+                        ]
+                      },
+                      " 회복용 ",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "img",
+                            "attrs": {
+                              "alt": "",
+                              "src": "assets/classes/priest.webp"
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "button",
+                                "attrs": {
+                                  "aria-label": "프리스트 시험 조건, 병과 스킬, 마스터 보상",
+                                  "data-reference-url": "/notes/classes/priest.html"
+                                },
+                                "children": [
+                                  "프리스트"
+                                ]
+                              },
+                              {
+                                "tag": "small",
+                                "attrs": {},
+                                "children": [
+                                  "중급직"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      " 미합격이면 중급 1장 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "500G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면 ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  "0G"
+                                ]
+                              },
+                              " · ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "alt": "",
+                                      "src": "assets/classes/bishop.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {},
+                                    "children": [
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "aria-label": "비숍 시험 조건, 병과 스킬, 마스터 보상",
+                                          "data-reference-url": "/notes/classes/bishop.html"
+                                        },
+                                        "children": [
+                                          "비숍"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "small",
+                                        "attrs": {},
+                                        "children": [
+                                          "상급직"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              " 상급은 2부 지급 증서 우선"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[6].tag",
+      "before": "table",
+      "after": "p",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[6].attrs.data-gold-table",
+      "before": "true",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[6].attrs.data-readable-group",
+      "before": null,
+      "after": "prose",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[6].children[0]",
+      "before": {
+        "tag": "thead",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "용도"
+                ]
+              },
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "금액"
+                ]
+              },
+              {
+                "tag": "th",
+                "attrs": {
+                  "data-editorial": "true"
+                },
+                "children": [
+                  "조건"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "after": "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[6].children[1]",
+      "before": {
+        "tag": "tbody",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "attrs": {},
+                        "children": [
+                          "롱 보우 1자루"
+                        ]
+                      },
+                      "를 사야 하면 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "2,000G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "현재 ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "alt": "",
+                                      "src": "assets/skills/bow.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  "궁술",
+                                  {
+                                    "tag": "b",
+                                    "attrs": {},
+                                    "children": [
+                                      "C"
+                                    ]
+                                  }
+                                ]
+                              },
+                              " 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "attrs": {},
+                        "children": [
+                          "재계의 검 1자루"
+                        ]
+                      },
+                      "를 구매하면 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "3,000G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "리네"
+                            ]
+                          }
+                        ]
+                      },
+                      " 회복용 ",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "img",
+                            "attrs": {
+                              "alt": "",
+                              "src": "assets/classes/priest.webp"
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "button",
+                                "attrs": {
+                                  "aria-label": "프리스트 시험 조건, 병과 스킬, 마스터 보상",
+                                  "data-reference-url": "/notes/classes/priest.html"
+                                },
+                                "children": [
+                                  "프리스트"
+                                ]
+                              },
+                              {
+                                "tag": "small",
+                                "attrs": {},
+                                "children": [
+                                  "중급직"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      " 미합격이면 중급 1장 "
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {
+                  "data-amount": "true"
+                },
+                "children": [
+                  {
+                    "tag": "b",
+                    "attrs": {},
+                    "children": [
+                      "+",
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          "500G"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "data-readable-group": "true"
+                    },
+                    "children": [
+                      {
+                        "tag": "span",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "small",
+                            "attrs": {},
+                            "children": [
+                              "실제 중급 자격이 없고 회복 전환이 필요할 때만 · 보유 자격이면 ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  "0G"
+                                ]
+                              },
+                              " · ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "alt": "",
+                                      "src": "assets/classes/bishop.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {},
+                                    "children": [
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "aria-label": "비숍 시험 조건, 병과 스킬, 마스터 보상",
+                                          "data-reference-url": "/notes/classes/bishop.html"
+                                        },
+                                        "children": [
+                                          "비숍"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "small",
+                                        "attrs": {},
+                                        "children": [
+                                          "상급직"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              " 상급은 2부 지급 증서 우선"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[5].blocks[1].notes[0].children[0].children[7]",
+      "before": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
     }
   ],
-  "snapshot": [],
+  "snapshot": [
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "## 글 (3161)",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "추가 돈벌이 목표 0G",
+      "after": null,
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "이야기를 진행하며 받은 돈은 보관.",
+      "after": null,
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "이 장에서 별도 돈벌이 강제 없음.",
+      "after": null,
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "4장 자유행동부터 다음 표의 적립 준비",
+      "after": null,
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "3,000G",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "미카엘라 영입용",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "만 지급했다면 9,000G부터 유지",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "## 그림 (2301)",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "/assets/portraits/c13.webp | ",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "## 글 (3170)",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "지출 전 권장 최소 0G",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "이 금액은 적립금·여유금으로 유지합니다.",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "용도",
+      "count": 2,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "금액",
+      "count": 2,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "조건",
+      "count": 2,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "이야기를 진행하며 받은 돈은 보관한다.",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "이 장에서 별도 돈벌이를 강제하지 않는다.",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "4장 자유행동부터 다음 표의 적립을 준비한다.",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
+      "count": 3,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "## 그림 (2300)",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+    }
+  ],
   "snapshotBase": "b10a813",
   "snapshotAdded": {}
 }

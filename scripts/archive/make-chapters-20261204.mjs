@@ -6,7 +6,7 @@
 // 글 속 표식은 참조 글로(lib/canon/refs.ts), 맨글 이름은 같은 글자를 내는 참조로(인물 {c:id}, 병종·기능·물품 |plain). 모르는 표식·블록은 멈추고 보고한다(Fable 계획 검토 12).
 // 틀(gen): 틀 줄이 낸 참조 글·분류가 옛 줄과 글자까지 같을 때만 그 줄을 {id, line}으로 적는다. 틀의 줄이 하나라도 안 맞으면 그 묶음은 손 글 그대로(군행동 틀은 스테이지 1, 2026-12-04).
 // 묶음 밖 블록: 빈 블록·빈 자리표시(span id)·골드 규칙 문장(para)·2부 공통 골드(gold war)·장별 성장 점검(progression)·시작 요약(carry). 1부 골드(루트·장)는 그 스테이지에서 더한다.
-// 스테이지 6(cai-plan, 2026-12-07): 1부 골드(gold chapter, 표 없는 장은 임시 hand, 예시 문단은 example)·점검 표 뒤 문단(text)·지원 집중 얼굴 없는 대상(bare)·용어 단추({term:})·1부 틀(part1Template: 줄 꼴 정규식 → 인자, 같은 분류·참조·숫자 묶음일 때만)·--allow=<블록>.
+// 스테이지 6(cai-plan, 2026-12-07): 1부 골드(gold chapter, 12-07부터 1~3장·5장 예시도 장 번호만 [U93])·점검 표 뒤 문단(text)·지원 집중 대상(12-07부터 모두 얼굴 [U94])·용어 단추({term:})·1부 틀(part1Template: 줄 꼴 정규식 → 인자, 같은 분류·참조·숫자 묶음일 때만)·--allow=<블록>.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { load } from 'cheerio';
 import { loadCanon } from '../../lib/canon/load.ts';
@@ -109,7 +109,7 @@ function groupOf(block, g, ctx) {
       for (const dt of $k.children('dt').toArray()) { const label = $(dt).text(), dd = $(dt).next('dd');
         if (label === '지원 집중') b.support = dd.children('.support-focus-row').toArray().map(r => { const as = $(r).find('.support-targets > a').toArray(), imgs = as.filter(a => $(a).children('img').length).length;
           if (imgs && imgs !== as.length) miss('지원 대상 얼굴 섞임', g.id);
-          return { targets: as.map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id || miss('지원 대상', $.html(a))), text: inline($, $(r).children('p'), ctx), ...(as.length && !imgs ? { bare: true } : {}) }; });
+          return { targets: as.map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id || miss('지원 대상', $.html(a))), text: inline($, $(r).children('p'), ctx) }; }); // [U94] 12-07: 얼굴 없던 대상도 얼굴 단추(bare 없음, --dry-run에서 그 블록은 다름 → --allow)
         else if (label === '막타 배분') { b.finish = true; if (g.stage.includes('-war-')) b.war = true; const bare = dd.children('a.inline-person').toArray().filter(a => !$(a).children('img').length).map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id); if (bare.length) b.bare = [...new Set(bare)]; }
         else miss('메모', label); }
       notes.push(b);
@@ -162,9 +162,7 @@ function blockOf(block, ctx) {
     // 1부·3부 장 골드: 그 스테이지 루트의 gold.json 장(금액·글은 그리는 쪽이 gold.json에서, 같은지는 아래 트리 비교가 본다)
     if ($k.attr('data-gold-route')) { if ($k.attr('data-gold-route') !== ctx.route) miss('골드 루트', block.id); heading();
       const n = { type: 'gold', chapter: +$k.attr('data-gold-chapter') };
-      // 1부 임시 손 글(스테이지 6, 사용자 질문 답 전까지): 표 없는 '추가 돈벌이 목표' 장은 문단 그대로(hand), 표 뒤 예시 문단은 example
-      if (!$k.children('table').length) n.hand = $k.children().toArray().slice(1).map(p => { if (p.name !== 'p') miss('골드 손 글', $.html(p)); return { type: 'para', text: inline($, p, ctx) }; });
-      const ex = $k.children('p.gold-example'); if (ex.length) n.example = inline($, ex, ctx);
+      // [U93] 12-07: 1~3장(표 없는 장)도 gold.json 표 꼴, 5장 예시 문단은 지움(장 번호만 적음, --dry-run에서 그 블록은 다름 → --allow)
       out.notes.push(n); return out; }
     heading();
     const rows = $k.find('tbody tr').toArray().map(tr => inline($, $(tr).find('small'), ctx)), note = inline($, $k.children('p.gold-note'), ctx);

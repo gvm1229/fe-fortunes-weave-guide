@@ -10,8 +10,7 @@ import { goldAmount, goldTotals } from './gold-calc.ts';
 /** 장 파일의 블록·묶음 모양(zod는 schema.ts ChapterFile). */
 /** bare: 크게 보기 링크 없이 그림만(옛 꼴). */
 export type Figure = { src: string; alt: string; zoom?: string; href?: string; title?: string; bare?: true; caption: string };
-/** bare: 대상 단추에 얼굴 그림 없이(옛 꼴, 1부 일부). */
-export type SupportRow = { targets: string[]; text: string; bare?: true };
+export type SupportRow = { targets: string[]; text: string };
 export type El = { tag: string; attrs?: Record<string, string>; children?: (El | string)[] };
 export type NoteBlock =
   | { type: 'caution'; items: string[]; category?: string | string[] }
@@ -32,7 +31,7 @@ export type ChapterGroup = {
 /** 묶음 밖 블록만 쓰는 종류(zod는 schema.ts OuterNote). 감싸는 section·h3(블록 title)·id(블록 id)는 blockHtml이 낸다. */
 export type DocLink = { url: string; label: string };
 export type OuterNote =
-  | { type: 'gold'; war?: true; chapter?: number; hand?: { type: 'para'; text: string }[]; example?: string }
+  | { type: 'gold'; war?: true; chapter?: number }
   | { type: 'gold-rule'; war?: true }
   | { type: 'progression'; rows: { heads: string[]; text: string }[]; text?: string; docs: DocLink[] }
   | { type: 'carry'; intro: string; core: string[]; docs: DocLink[] };
@@ -110,7 +109,7 @@ function elHtml(n: El | string, ctx: HtmlCtx, where: string): string {
 /** 인계 메모(dl.chapter-memo): '지원 집중'은 장 파일의 줄, '막타 배분'은 루트판 roster.handoff.finish(2부 warFinish)를 인물 링크 꼴로. */
 function handoffHtml(b: Extract<NoteBlock, { type: 'handoff' }>, ctx: HtmlCtx, where: string): string {
   const parts: string[] = [];
-  if (b.support?.length) parts.push(`<dt><span class="number-token support-token support-req">지원 집중</span></dt><dd class="support-focus">${b.support.map((r) => `<div class="support-focus-row"><div class="support-targets">${r.targets.map((id) => { const c = find(ctx.canon.characters.characters, id, '인물'); return `<a class="support-person" href="#person-${ctx.route}-${cardSlug(ctx, id)}">${r.bare ? '' : `<img alt="" height="54" loading="lazy" src="${attr(c.portrait)}" width="46"/>`}<span>${esc(c.ko)}</span></a>`; }).join('')}</div><p>${inlineHtml(r.text, ctx, where)}</p></div>`).join('')}</dd>`);
+  if (b.support?.length) parts.push(`<dt><span class="number-token support-token support-req">지원 집중</span></dt><dd class="support-focus">${b.support.map((r) => `<div class="support-focus-row"><div class="support-targets">${r.targets.map((id) => { const c = find(ctx.canon.characters.characters, id, '인물'); return `<a class="support-person" href="#person-${ctx.route}-${cardSlug(ctx, id)}"><img alt="" height="54" loading="lazy" src="${attr(c.portrait)}" width="46"/><span>${esc(c.ko)}</span></a>`; }).join('')}</div><p>${inlineHtml(r.text, ctx, where)}</p></div>`).join('')}</dd>`);
   if (b.finish) {
     const h = (ctx.canon.builds as Record<string, { roster: { handoff: { finish?: string; warFinish?: string } } }>)[ctx.route]?.roster.handoff;
     const text = b.war ? h?.warFinish : h?.finish;
@@ -173,8 +172,8 @@ const goldNote = (t: string) => sentences(t).map((s, i) => (i < 2 ? s : '\n' + s
 /** 골드 항목 종류 → 옛 표의 종류 글. */
 const GOLD_KIND = { carry: '지급 전까지 보관', due: '이번 장', buffer: '추천 여유금' } as const;
 /** 1부·3부 장 골드: 그 스테이지 루트의 gold.json 장 하나(목표 = 항목 합, 지출 뒤 = 목표 − 이번 장(due) 합, lib/canon/gold-calc.ts). 끝 공유 안내는 gold.json screen.notice.
- *  옛 트리와 같음은 3부 6곳으로 확인했다(스테이지 5). 1부 49곳은 아직 다르다(스테이지 6에서 맞춤). */
-function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: string, example?: string): string {
+ *  옛 트리와 같음은 3부 6곳으로 확인했다(스테이지 5). 1부 49곳은 아직 다르다(스테이지 6에서 맞춤). 1부 1~3장(빈 표)·5장도 이 한 갈래([U93] 사용자 결정 12-07). */
+function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: string): string {
   const c = (ctx.canon.gold.chapters as Record<string, Canon['gold']['chapters']['part3']>)[ctx.route]?.find((x) => x.chapter === chapter);
   if (!c) throw new Error(`${where}: gold.json ${ctx.route}에 ${chapter}장이 없다`);
   const T = (t: string) => inlineHtml(goldText(t, ctx, where), ctx, where), G = (v: number) => inlineHtml(`{gold:${v}}`, ctx, where);
@@ -182,7 +181,7 @@ function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: str
   const rows = c.items.map((i) => `<tr><td><span class="gold-kind">${GOLD_KIND[i.kind]}</span><span class="gold-purpose">${T(i.label)}</span><small class="gold-item-note">${T(i.note)}</small></td><td>${G(goldAmount(i))}</td></tr>`).join('');
   const extras = c.extras.length ? `<h4>해당할 때만 추가</h4><ul class="gold-extras">${c.extras.map((e) => `<li>${T(e.label)} <b>+${G(e.amount)}</b><small>${T(e.note)}</small></li>`).join('')}</ul>` : '';
   const afterLine = after < target ? `아래 이번 장 지출을 마치면 ${G(after)} 유지` : '이 금액은 적립금·여유금으로 유지합니다.';
-  return `${open}<p class="gold-target">지출 전 권장 최소 ${G(target)}</p><p class="gold-after">${afterLine}</p><table class="gold-table"><thead><tr><th>용도</th><th>준비액</th></tr></thead><tbody>${rows}</tbody></table>${example === undefined ? '' : `<p class="gold-example">${inlineHtml(example, ctx, where)}</p>`}${extras}${c.notes.map((t) => `<p class="gold-note">${T(goldNote(t))}</p>`).join('')}<p class="gold-note">${inlineHtml(ctx.canon.gold.screen.notice, ctx, where)}</p></section>`;
+  return `${open}<p class="gold-target">지출 전 권장 최소 ${G(target)}</p><p class="gold-after">${afterLine}</p><table class="gold-table"><thead><tr><th>용도</th><th>준비액</th></tr></thead><tbody>${rows}</tbody></table>${extras}${c.notes.map((t) => `<p class="gold-note">${T(goldNote(t))}</p>`).join('')}<p class="gold-note">${inlineHtml(ctx.canon.gold.screen.notice, ctx, where)}</p></section>`;
 }
 const docsHtml = (docs: DocLink[], ctx: HtmlCtx, where: string) => docs.map((d) => noteHtml({ type: 'doc', url: d.url, label: d.label }, ctx, where)).join('');
 /** 묶음 밖 블록만 쓰는 종류 → 옛 꼴 HTML(감싸는 section·h3는 블록 title, id는 블록 id). */
@@ -191,12 +190,7 @@ function outerHtml(n: OuterNote, b: ChapterBlock, ctx: HtmlCtx, where: string): 
   switch (n.type) {
     // 2부 공통 골드: 장·금액(목표)은 gold.json war 계산, 줄 글·표 아래 글은 gold.json warScreen. 1부·3부는 장 골드(chapterGoldHtml)
     case 'gold': {
-      // 임시 손 글(사용자 질문 답 전까지): hand는 section·h3 안 문단만, example은 표 뒤 예시 문단
-      if (n.hand) { const gc = (ctx.canon.gold.chapters as Record<string, Canon['gold']['chapters']['part3']>)[ctx.route]?.find((x) => x.chapter === n.chapter);
-        // 임시 손 글은 gold.json에 항목·추가 비용이 없는 장에만(있으면 계산 금액을 숨기게 되므로 실패, Fable 검토 51 L3)
-        if (!gc || gc.items.length || gc.extras.length) throw new Error(`${where}: 골드 임시 손 글(hand)은 gold.json ${ctx.route} ${n.chapter}장 항목·추가 비용이 비었을 때만`);
-        return `${open('chapter-gold')}${n.hand.map((p) => noteHtml(p, ctx, where)).join('')}</section>`; }
-      if (n.chapter !== undefined) return chapterGoldHtml(n.chapter, open('chapter-gold'), ctx, where, n.example);
+      if (n.chapter !== undefined) return chapterGoldHtml(n.chapter, open('chapter-gold'), ctx, where);
       const war = ctx.canon.gold.chapters.war, screen = ctx.canon.gold.warScreen;
       if (war.length !== screen.rows.length) throw new Error(`${where}: gold.json warScreen 줄 수(${screen.rows.length})가 war 장 수(${war.length})와 다르다`);
       const rows = war.map((c, i) => { const { target } = goldTotals(c.items); return `<tr data-gold-war-chapter="${c.chapter}"><td><b>${c.chapter}장</b><small>${inlineHtml(screen.rows[i], ctx, where)}</small></td><td>${inlineHtml(`{gold:${target}}`, ctx, where)}</td></tr>`; }).join('');

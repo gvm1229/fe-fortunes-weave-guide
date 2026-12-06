@@ -292,7 +292,7 @@ export const NoteBlock = z.discriminatedUnion('type', [
   z.object({ type: z.literal('doc'), url: z.string(), label: z.string(), aria: z.string().optional() }).strict(),
   // 훈련 표는 자리만(표·얼굴은 정본 계산, Fable 계획 검토 보류 b: 장 파일에 훈련 얼굴 칸을 두지 않는다)
   z.object({ type: z.literal('training') }).strict(),
-  z.object({ type: z.literal('handoff'), support: z.array(z.object({ targets: z.array(id).min(1), text: z.string(), bare: z.literal(true).optional() }).strict()).optional(), finish: z.boolean().optional(), war: z.boolean().optional(), bare: z.array(id).optional() }).strict(),
+  z.object({ type: z.literal('handoff'), support: z.array(z.object({ targets: z.array(id).min(1), text: z.string() }).strict()).optional(), finish: z.boolean().optional(), war: z.boolean().optional(), bare: z.array(id).optional() }).strict(),
   // 드문 모양만(Fable 계획 검토 12: 종류를 넓히지 않는다, 맞는 블록이 없으면 멈추고 묻는다)
   z.object({ type: z.literal('tree'), kind: z.enum(['acquisition', 'purchase-links', 'spoiler']), nodes: z.array(z.union([El, z.string()])).min(1) }).strict(),
 ]);
@@ -314,12 +314,9 @@ const DocLink = z.object({ url: z.string(), label: z.string() }).strict();
 export const OuterNote = z.discriminatedUnion('type', [
   // 골드 표: war = 2부 공통 표(장과 금액은 gold.json war 계산(목표), 줄 작은 글·표 아래 글은 gold.json warScreen(네 루트 공통 한 벌)),
   // chapter = 1부·3부 장 골드(그 스테이지 루트의 gold.json 장 하나, 금액·글 모두 gold.json, 5단계 스테이지 5). 둘 중 하나만
-  // 임시 손 글(스테이지 6, 계획 문서 '사용자에게 물을 것' 5·6 답 전까지 지금 화면 꼴 유지): hand = gold.json 계산 대신 section·h3 안에 그릴 문단(1부 1~3장 '추가 돈벌이 목표 0G'),
-  // example = 표 바로 뒤 예시 문단(1부 5장 '…만 지급했다면 …부터 유지'). 둘 다 chapter 갈래에만
-  z.object({ type: z.literal('gold'), war: z.literal(true).optional(), chapter: z.number().int().optional(), hand: z.array(z.object({ type: z.literal('para'), text: z.string() }).strict()).min(1).optional(), example: z.string().optional() }).strict()
-    .refine((n) => (n.war === true) !== (n.chapter !== undefined), { message: '골드 블록은 war 또는 chapter 하나만' })
-    .refine((n) => (n.hand === undefined && n.example === undefined) || n.chapter !== undefined, { message: '골드 임시 손 글(hand·example)은 chapter 갈래에만' })
-    .refine((n) => n.hand === undefined || n.example === undefined, { message: '골드 hand와 example은 함께 쓰지 않는다' }),
+  // 1부 1~3장(항목 없는 장)도 같은 표 꼴, 장 파일에 골드 글을 적지 않는다([U93] 사용자 결정 12-07: 임시 손 글 hand·예시 문단 example 없앰)
+  z.object({ type: z.literal('gold'), war: z.literal(true).optional(), chapter: z.number().int().optional() }).strict()
+    .refine((n) => (n.war === true) !== (n.chapter !== undefined), { message: '골드 블록은 war 또는 chapter 하나만' }),
   // 골드 규칙 문장(p): war면 gold.json warScreen.rule(2부 네 스테이지 공통 한 벌), 아니면 gold.json screen lead·rule(1부·3부 공통 한 벌)
   z.object({ type: z.literal('gold-rule'), war: z.literal(true).optional() }).strict(),
   // 장별 성장 점검 표(옛 chapter-progression.json에서 만든 글, 정본 자리가 아직 없어 손 글). 같은 글의 장은 heads로 묶어 한 번만 적는다(줄마다 tr 하나)

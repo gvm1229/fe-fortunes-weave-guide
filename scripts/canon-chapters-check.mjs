@@ -27,8 +27,6 @@ import { mapTarget, hasMapLink, blockMapText } from '../lib/map-target.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { parseRefs, plainText } from '../lib/canon/refs.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
-import { sentences } from '../lib/canon/readable.ts';
-import { goldTotals } from '../lib/canon/gold-calc.ts';
 import { canonRead, IMAGE_SHIFT } from './lib/canon-read.mjs';
 import { checkRefText, nounOnly, notNoun } from './canon-builds-check.mjs';
 
@@ -138,6 +136,15 @@ export function checkChapters(canon, diffs = []) {
   let lines = 0, refs = 0, gens = 0, hand = 0;
   for (const stage of CHAPTER_STAGES) {
     const file = canon.chapters[stage], where = `content/canon/chapters/${stage}.json`;
+    // [U93] 사용자 결정 12-07: 1부 골드 블록은 장 번호만(1~3장도 3부와 같은 gold.json 표 꼴, 임시 손 글 hand·5장 예시 줄 example 없음), 1~3장 골드 블록이 있다.
+    // [U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 줄에 얼굴 없음 표시 bare 없음). zod(strict)보다 먼저 봐서 규칙 번호로 실패한다.
+    const blocksOf = kind => file.chapters.flatMap(ch => ch.blocks.filter(b => b.kind === kind));
+    if (stagePart(stage) === '1') {
+      const golds = blocksOf('block').flatMap(b => b.notes.filter(n => n.type === 'gold').map(n => [b.id, n]));
+      for (const [id, n] of golds) assert.deepEqual(Object.keys(n).sort(), ['chapter', 'type'], `[U93] ${where} ${id}: 1부 골드 블록은 gold.json 장 표 꼴(type·chapter만, hand·example 없음)`);
+      for (const c of [1, 2, 3]) assert.ok(golds.some(([, n]) => n.chapter === c), `[U93] ${where}: 1부 ${c}장 골드 블록(gold.json 표 꼴)이 없다`);
+    }
+    for (const g of blocksOf('group')) for (const n of g.notes) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상은 모두 얼굴 단추(bare 금지)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
@@ -154,12 +161,6 @@ export function checkChapters(canon, diffs = []) {
     // 틀 인자 = 정본 값(Fable 검토 51 M2): 레벨 설정(xp-review) level·renown은 같은 장 '전직 준비 점검'의 '다음 시험' 권장 값과 같다(준비도 ready는 루트판을 직접 읽음)
     for (const ch of file.chapters) { const next = ch.blocks.flatMap(b => b.kind === 'block' ? b.notes.filter(n => n.type === 'progression') : []).flatMap(n => n.rows).find(r => r.heads.includes('다음 시험'));
       for (const g of ch.blocks) if (g.kind === 'group' && g.gen === 'xp-review') assert.equal(`권장 {lv:${g.args.level}} · {renown:${g.args.renown}}`, next?.text, `${where} ${g.id}: 레벨 설정 틀 인자(level·renown)가 같은 장 점검 '다음 시험' 권장 값과 다르다`); }
-    // 골드 임시 손 글(gold.hand, '사용자에게 물을 것' 5, Fable 검토 51 M3): 첫 문단 = 'gold.json 그 장 목표' 금액, 둘째 문단 = gold.json 그 장 notes[0](끝맺음만 다름: 문장 수·문장마다 앞 두 낱말·참조·숫자 묶음이 같다)
-    const words2 = t => sentences(plainText(parseRefs(t), canon)).map(x => x.trim().split(/\s+/).slice(0, 2).join(' '));
-    for (const ch of file.chapters) for (const b of ch.blocks) if (b.kind === 'block') for (const n of b.notes) if (n.type === 'gold' && n.hand) {
-      const gc = canon.gold.chapters[stageRoute(stage)].find(c => c.chapter === n.chapter), note = gc?.notes[0] ?? '';
-      assert.equal(n.hand[0]?.text, `추가 돈벌이 목표 {gold:${goldTotals(gc.items).target}}`, `${where} ${b.id}: 골드 임시 손 글 첫 문단이 gold.json 목표와 다르다`);
-      assert.ok(n.hand.length === 2 && isDeepStrictEqual(words2(n.hand[1].text), words2(note)) && meaning(n.hand[1].text, canon) === meaning(note, canon), `${where} ${b.id}: 골드 임시 손 글 둘째 문단이 gold.json ${n.chapter}장 notes[0]과 다르다(끝맺음만 달라야 한다)`); }
     // ID: 옛 playbook과 같은 집합·순서·부모·inheritLegacy, 새 ID 금지(Fable 계획 검토 11)
     const old = pbRaw.groups.filter(g => g.stage === stage), made = playbookGroups(canon, stage);
     const idsOf = gs => gs.map(g => [g.id, ...g.actions.map(a => `${a.id}|${g.id}|${a.inheritLegacy}`)]);

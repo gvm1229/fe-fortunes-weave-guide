@@ -148,17 +148,7 @@
           "notes": [
             {
               "type": "gold",
-              "chapter": 1,
-              "hand": [
-                {
-                  "type": "para",
-                  "text": "추가 돈벌이 목표 {gold:0}"
-                },
-                {
-                  "type": "para",
-                  "text": "이야기를 진행하며 받은 돈은 보관. 이 장에서 별도 돈벌이 강제 없음. 4장 자유행동부터 다음 표의 적립 준비"
-                }
-              ]
+              "chapter": 1
             }
           ]
         },
@@ -404,17 +394,7 @@
           "notes": [
             {
               "type": "gold",
-              "chapter": 2,
-              "hand": [
-                {
-                  "type": "para",
-                  "text": "추가 돈벌이 목표 {gold:0}"
-                },
-                {
-                  "type": "para",
-                  "text": "이야기를 진행하며 받은 돈은 보관. 이 장에서 별도 돈벌이 강제 없음. 4장 자유행동부터 다음 표의 적립 준비"
-                }
-              ]
+              "chapter": 2
             }
           ]
         },
@@ -647,17 +627,7 @@
           "notes": [
             {
               "type": "gold",
-              "chapter": 3,
-              "hand": [
-                {
-                  "type": "para",
-                  "text": "추가 돈벌이 목표 {gold:0}"
-                },
-                {
-                  "type": "para",
-                  "text": "이야기를 진행하며 받은 돈은 보관. 이 장에서 별도 돈벌이 강제 없음. 4장 자유행동부터 다음 표의 적립 준비"
-                }
-              ]
+              "chapter": 3
             }
           ]
         },
@@ -1774,8 +1744,7 @@
           "notes": [
             {
               "type": "gold",
-              "chapter": 5,
-              "example": "{c:mikaela|chip} 영입용 {gold:3000}만 지급했다면 {gold:9000}부터 유지"
+              "chapter": 5
             }
           ]
         },
@@ -3499,8 +3468,7 @@
                     "alexandra",
                     "io"
                   ],
-                  "text": "{c:alexandra|read0} {renown:7}·{n:지원 2}를 준비하고, 이어 {c:io|read0}의 {renown:10}·{n:지원 3}을 미리 쌓기",
-                  "bare": true
+                  "text": "{c:alexandra|read0} {renown:7}·{n:지원 2}를 준비하고, 이어 {c:io|read0}의 {renown:10}·{n:지원 3}을 미리 쌓기"
                 }
               ],
               "finish": true
