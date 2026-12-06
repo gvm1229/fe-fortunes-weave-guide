@@ -221,6 +221,13 @@ async function main() {
   // 할 일 체크 칸 글(aria-label, 정적 HTML). 화면 글 줄에는 없지만 '다음 할 일' 상자가 같은 글(playbook 글)을 GameText로 그린다(Fable 검토 44 M2, 2026-12-04 5단계).
   files.set('task-labels', [`# 할 일 체크 칸 글(aria-label = '다음 할 일' 글의 원문) · 루트×부 ${SCOPES.length}개`, ...SCOPES.flatMap(([r, p]) => { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8')), rows = $('input[type=checkbox][id]').map((_, e) => `${$(e).attr('id')} | ${squash($(e).attr('aria-label') || '')}`).get(); return ['', `## ${r} ${p}부 (${rows.length})`, ...rows]; })]);
 
+  // [U94] 지원 집중 대상 단추는 모두 얼굴 단추(사용자 결정 12-07): 정적 할 일 화면의 대상 단추(data-support-target)마다 얼굴 그림이 정확히 하나,
+  // 단추 수 = 옛 HTML(content/source/react-content.json)의 지원 대상 링크(support-person) 수. 단추를 고르는 규칙과 따로 센 수와 맞춰 빠진 줄을 잡는다.
+  { const want = (readFileSync('content/source/react-content.json', 'utf8').match(/class=\\"support-person\\"/g) || []).length, bad = []; let got = 0;
+    for (const [r, p] of SCOPES) { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8'));
+      $('[data-support-target]').each((_, e) => { got++; const n = $(e).find('img').length; if (n !== 1) bad.push(`${r} ${p}부 ${squash($(e).text())}: 얼굴 ${n}개`); }); }
+    if (bad.length || got !== want) throw new Error(`[U94] 지원 집중 대상 단추는 모두 얼굴 하나(단추 ${got}개 · 옛 HTML 대상 ${want}개): ${bad.join(' / ')}`); }
+
   let base = process.env.BROWSER_BASE_URL, server;
   if (!base) {
     server = spawn(process.execPath, ['scripts/serve-static.mjs', OUT, String(PORT)], { stdio: ['ignore', 'pipe', 'pipe'] });

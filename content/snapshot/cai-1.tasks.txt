@@ -1,6 +1,6 @@
 # cai 1부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (3170)
+## 글 (3167)
 첫 화면팀 25인
 카이
 1부2부
@@ -53,7 +53,6 @@ EXP10%·병과+1·검/창/도끼/활/격투/흑/백+1·무기 10%·아우로라/
 1장0/6
 카이 1장 · 골드
 지출 전 권장 최소 0G
-이 금액은 적립금·여유금으로 유지합니다.
 용도
 금액
 조건
@@ -132,7 +131,6 @@ Lv20에서 실전을 멈추고 중급 시험 · 기능 부족이면 레벨 대�
 2장0/11
 카이 2장 · 골드
 지출 전 권장 최소 0G
-이 금액은 적립금·여유금으로 유지합니다.
 용도
 금액
 조건
@@ -201,7 +199,6 @@ World Map↗
 3장0/10
 카이 3장 · 골드
 지출 전 권장 최소 0G
-이 금액은 적립금·여유금으로 유지합니다.
 용도
 금액
 조건
@@ -3171,7 +3168,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2300)
+## 그림 (2302)
 /assets/portraits/c04.webp | 
 /yuphas/emblems/ribeira-winds.webp | 
 /assets/portraits/pre-timeskip/large/cai.webp | 
@@ -3962,6 +3959,8 @@ World Map↗
 /assets/skills/riding.webp | 
 /assets/skills/bow.webp | 
 /assets/classes/charioteer.webp | 
+/assets/portraits/c39.webp | 
+/assets/portraits/c35.webp | 
 /assets/portraits/c39.webp | 
 /assets/portraits/c35.webp | 
 /assets/portraits/c09.webp | 

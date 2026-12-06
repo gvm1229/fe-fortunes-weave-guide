@@ -3048,7 +3048,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2628)
+## 그림 (2630)
 /assets/portraits/c07.webp | 
 /yuphas/emblems/rose-tempest.webp | 
 /assets/portraits/pre-timeskip/large/leda.webp | 
@@ -3992,6 +3992,7 @@ World Map↗
 /assets/portraits/c39.webp | 
 /assets/portraits/c39.webp | 
 /assets/portraits/c39.webp | 
+/assets/portraits/c39.webp | 
 /assets/portraits/c21.webp | 
 /assets/portraits/c19.webp | 
 /assets/portraits/c34.webp | 
@@ -4023,6 +4024,7 @@ World Map↗
 /yuphas/icons/items/vegetable_common-v2.png | 
 /assets/portraits/c51.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c51.webp | 
 /assets/portraits/c34.webp | 그자람
 /assets/portraits/c36.webp | 카타냐
 /assets/portraits/c07.webp | 레다

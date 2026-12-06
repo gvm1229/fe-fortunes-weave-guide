@@ -3368,7 +3368,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2537)
+## 그림 (2538)
 /assets/portraits/c06.webp | 
 /yuphas/emblems/megairas-beacon.webp | 
 /assets/portraits/pre-timeskip/large/theodora.webp | 
@@ -4484,6 +4484,7 @@ World Map↗
 /yuphas/icons/items/fish_common-v2.png | 
 /yuphas/icons/items/ore_uncommon-v2.png | 
 /assets/classes/cataphract.webp | 
+/assets/portraits/c39.webp | 
 /assets/portraits/c39.webp | 
 /assets/portraits/c39.webp | 
 /assets/portraits/c24.webp | 

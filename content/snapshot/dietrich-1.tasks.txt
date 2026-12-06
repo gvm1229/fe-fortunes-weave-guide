@@ -3322,7 +3322,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2553)
+## 그림 (2554)
 /assets/portraits/c05.webp | 
 /yuphas/emblems/house-lamine.webp | 
 /assets/portraits/pre-timeskip/large/dietrich.webp | 
@@ -3527,6 +3527,7 @@ World Map↗
 /assets/portraits/c05.webp | 
 /assets/portraits/c35.webp | 
 /assets/portraits/c05.webp | 
+/assets/portraits/c35.webp | 
 /assets/portraits/c26.webp | 
 /assets/portraits/c30.webp | 
 /assets/portraits/c39.webp | 

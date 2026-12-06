@@ -137,14 +137,14 @@ export function checkChapters(canon, diffs = []) {
   for (const stage of CHAPTER_STAGES) {
     const file = canon.chapters[stage], where = `content/canon/chapters/${stage}.json`;
     // [U93] 사용자 결정 12-07: 1부 골드 블록은 장 번호만(1~3장도 3부와 같은 gold.json 표 꼴, 임시 손 글 hand·5장 예시 줄 example 없음), 1~3장 골드 블록이 있다.
-    // [U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 줄에 얼굴 없음 표시 bare 없음). zod(strict)보다 먼저 봐서 규칙 번호로 실패한다.
-    const blocksOf = kind => file.chapters.flatMap(ch => ch.blocks.filter(b => b.kind === kind));
+    // [U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추. 장 파일에는 얼굴 없음 표시 bare가 없다(화면 얼굴 하나는 render-text [U94]). zod(strict)보다 먼저 봐서 규칙 번호로 실패한다.
+    const blocksOf = kind => (file.chapters || []).flatMap(ch => (ch.blocks || []).filter(b => b.kind === kind));
     if (stagePart(stage) === '1') {
-      const golds = blocksOf('block').flatMap(b => b.notes.filter(n => n.type === 'gold').map(n => [b.id, n]));
+      const golds = blocksOf('block').flatMap(b => (b.notes || []).filter(n => n.type === 'gold').map(n => [b.id, n]));
       for (const [id, n] of golds) assert.deepEqual(Object.keys(n).sort(), ['chapter', 'type'], `[U93] ${where} ${id}: 1부 골드 블록은 gold.json 장 표 꼴(type·chapter만, hand·example 없음)`);
       for (const c of [1, 2, 3]) assert.ok(golds.some(([, n]) => n.chapter === c), `[U93] ${where}: 1부 ${c}장 골드 블록(gold.json 표 꼴)이 없다`);
     }
-    for (const g of blocksOf('group')) for (const n of g.notes) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상은 모두 얼굴 단추(bare 금지)`);
+    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상 칸에 얼굴 없음 표시(bare) 금지(화면 얼굴은 scripts/render-text.mjs [U94]가 봄)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);

@@ -172,7 +172,7 @@ const goldNote = (t: string) => sentences(t).map((s, i) => (i < 2 ? s : '\n' + s
 /** 골드 항목 종류 → 옛 표의 종류 글. */
 const GOLD_KIND = { carry: '지급 전까지 보관', due: '이번 장', buffer: '추천 여유금' } as const;
 /** 1부·3부 장 골드: 그 스테이지 루트의 gold.json 장 하나(목표 = 항목 합, 지출 뒤 = 목표 − 이번 장(due) 합, lib/canon/gold-calc.ts). 끝 공유 안내는 gold.json screen.notice.
- *  옛 트리와 같음은 3부 6곳으로 확인했다(스테이지 5). 1부 49곳은 아직 다르다(스테이지 6에서 맞춤). 1부 1~3장(빈 표)·5장도 이 한 갈래([U93] 사용자 결정 12-07). */
+ *  3부 6곳(스테이지 5)·카이 1부 12곳(스테이지 6, 1~3장 빈 표 포함 [U93] 사용자 결정 12-07)이 이 한 갈래. 옮기지 않은 1부 스테이지는 옮길 때 gold.json 꼴 표식으로 맞춘다. */
 function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: string): string {
   const c = (ctx.canon.gold.chapters as Record<string, Canon['gold']['chapters']['part3']>)[ctx.route]?.find((x) => x.chapter === chapter);
   if (!c) throw new Error(`${where}: gold.json ${ctx.route}에 ${chapter}장이 없다`);
@@ -180,8 +180,9 @@ function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: str
   const { target, afterScheduledSpend: after } = goldTotals(c.items);
   const rows = c.items.map((i) => `<tr><td><span class="gold-kind">${GOLD_KIND[i.kind]}</span><span class="gold-purpose">${T(i.label)}</span><small class="gold-item-note">${T(i.note)}</small></td><td>${G(goldAmount(i))}</td></tr>`).join('');
   const extras = c.extras.length ? `<h4>해당할 때만 추가</h4><ul class="gold-extras">${c.extras.map((e) => `<li>${T(e.label)} <b>+${G(e.amount)}</b><small>${T(e.note)}</small></li>`).join('')}</ul>` : '';
-  const afterLine = after < target ? `아래 이번 장 지출을 마치면 ${G(after)} 유지` : '이 금액은 적립금·여유금으로 유지합니다.';
-  return `${open}<p class="gold-target">지출 전 권장 최소 ${G(target)}</p><p class="gold-after">${afterLine}</p><table class="gold-table"><thead><tr><th>용도</th><th>준비액</th></tr></thead><tbody>${rows}</tbody></table>${extras}${c.notes.map((t) => `<p class="gold-note">${T(goldNote(t))}</p>`).join('')}<p class="gold-note">${inlineHtml(ctx.canon.gold.screen.notice, ctx, where)}</p></section>`;
+  // 목표 0G(1부 1~3장)는 유지 줄을 그리지 않는다([U93] 진행 담당 결정 12-07, 3부는 모두 0G가 아님)
+  const afterLine = target === 0 ? '' : after < target ? `아래 이번 장 지출을 마치면 ${G(after)} 유지` : '이 금액은 적립금·여유금으로 유지합니다.';
+  return `${open}<p class="gold-target">지출 전 권장 최소 ${G(target)}</p>${afterLine ? `<p class="gold-after">${afterLine}</p>` : ''}<table class="gold-table"><thead><tr><th>용도</th><th>준비액</th></tr></thead><tbody>${rows}</tbody></table>${extras}${c.notes.map((t) => `<p class="gold-note">${T(goldNote(t))}</p>`).join('')}<p class="gold-note">${inlineHtml(ctx.canon.gold.screen.notice, ctx, where)}</p></section>`;
 }
 const docsHtml = (docs: DocLink[], ctx: HtmlCtx, where: string) => docs.map((d) => noteHtml({ type: 'doc', url: d.url, label: d.label }, ctx, where)).join('');
 /** 묶음 밖 블록만 쓰는 종류 → 옛 꼴 HTML(감싸는 section·h3는 블록 title, id는 블록 id). */

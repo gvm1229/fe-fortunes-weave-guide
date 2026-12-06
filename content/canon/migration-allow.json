@@ -18065,38 +18065,8 @@
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].tag",
-      "before": "ul",
-      "after": "p",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
       "before": "true",
-      "after": null,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[0]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          "이야기를 진행하며 받은 돈은 보관한다."
-        ]
-      },
-      "after": "이 금액은 적립금·여유금으로 유지합니다.",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[1]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          " 이 장에서 별도 돈벌이를 강제하지 않는다."
-        ]
-      },
       "after": null,
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
@@ -18113,156 +18083,14 @@
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[3]",
-      "before": null,
-      "after": {
-        "tag": "table",
-        "attrs": {
-          "data-gold-table": "true"
-        },
-        "children": [
-          {
-            "tag": "thead",
-            "attrs": {},
-            "children": [
-              {
-                "tag": "tr",
-                "attrs": {},
-                "children": [
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "용도"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "금액"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "조건"
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tag": "tbody",
-            "attrs": {},
-            "children": []
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[4]",
-      "before": null,
-      "after": {
-        "tag": "ul",
-        "attrs": {
-          "data-sentence-list": "true",
-          "data-readable-group": "prose"
-        },
-        "children": [
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              "이야기를 진행하며 받은 돈은 보관한다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " 이 장에서 별도 돈벌이를 강제하지 않는다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " ",
-              {
-                "tag": "br",
-                "attrs": {},
-                "children": []
-              },
-              "4장 자유행동부터 다음 표의 적립을 준비한다."
-            ]
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[5]",
-      "before": null,
-      "after": {
-        "tag": "p",
-        "attrs": {
-          "data-readable-group": "prose"
-        },
-        "children": [
-          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[1].children[0]",
       "before": "추가 돈벌이 목표 ",
       "after": "지출 전 권장 최소 ",
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].tag",
-      "before": "ul",
-      "after": "p",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
       "before": "true",
-      "after": null,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[0]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          "이야기를 진행하며 받은 돈은 보관한다."
-        ]
-      },
-      "after": "이 금액은 적립금·여유금으로 유지합니다.",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[1]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          " 이 장에서 별도 돈벌이를 강제하지 않는다."
-        ]
-      },
       "after": null,
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
@@ -18279,156 +18107,14 @@
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[3]",
-      "before": null,
-      "after": {
-        "tag": "table",
-        "attrs": {
-          "data-gold-table": "true"
-        },
-        "children": [
-          {
-            "tag": "thead",
-            "attrs": {},
-            "children": [
-              {
-                "tag": "tr",
-                "attrs": {},
-                "children": [
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "용도"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "금액"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "조건"
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tag": "tbody",
-            "attrs": {},
-            "children": []
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[4]",
-      "before": null,
-      "after": {
-        "tag": "ul",
-        "attrs": {
-          "data-sentence-list": "true",
-          "data-readable-group": "prose"
-        },
-        "children": [
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              "이야기를 진행하며 받은 돈은 보관한다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " 이 장에서 별도 돈벌이를 강제하지 않는다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " ",
-              {
-                "tag": "br",
-                "attrs": {},
-                "children": []
-              },
-              "4장 자유행동부터 다음 표의 적립을 준비한다."
-            ]
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[5]",
-      "before": null,
-      "after": {
-        "tag": "p",
-        "attrs": {
-          "data-readable-group": "prose"
-        },
-        "children": [
-          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[1].children[0]",
       "before": "추가 돈벌이 목표 ",
       "after": "지출 전 권장 최소 ",
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].tag",
-      "before": "ul",
-      "after": "p",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
       "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].attrs.data-sentence-list",
       "before": "true",
-      "after": null,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[0]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          "이야기를 진행하며 받은 돈은 보관한다."
-        ]
-      },
-      "after": "이 금액은 적립금·여유금으로 유지합니다.",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[1]",
-      "before": {
-        "tag": "li",
-        "attrs": {},
-        "children": [
-          " 이 장에서 별도 돈벌이를 강제하지 않는다."
-        ]
-      },
       "after": null,
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
@@ -18442,118 +18128,6 @@
         ]
       },
       "after": null,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[3]",
-      "before": null,
-      "after": {
-        "tag": "table",
-        "attrs": {
-          "data-gold-table": "true"
-        },
-        "children": [
-          {
-            "tag": "thead",
-            "attrs": {},
-            "children": [
-              {
-                "tag": "tr",
-                "attrs": {},
-                "children": [
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "용도"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "금액"
-                    ]
-                  },
-                  {
-                    "tag": "th",
-                    "attrs": {
-                      "data-editorial": "true"
-                    },
-                    "children": [
-                      "조건"
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tag": "tbody",
-            "attrs": {},
-            "children": []
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[4]",
-      "before": null,
-      "after": {
-        "tag": "ul",
-        "attrs": {
-          "data-sentence-list": "true",
-          "data-readable-group": "prose"
-        },
-        "children": [
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              "이야기를 진행하며 받은 돈은 보관한다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " 이 장에서 별도 돈벌이를 강제하지 않는다."
-            ]
-          },
-          {
-            "tag": "li",
-            "attrs": {},
-            "children": [
-              " ",
-              {
-                "tag": "br",
-                "attrs": {},
-                "children": []
-              },
-              "4장 자유행동부터 다음 표의 적립을 준비한다."
-            ]
-          }
-        ]
-      },
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[5]",
-      "before": null,
-      "after": {
-        "tag": "p",
-        "attrs": {
-          "data-readable-group": "prose"
-        },
-        "children": [
-          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
-        ]
-      },
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
     {
@@ -19540,6 +19114,399 @@
       },
       "after": null,
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "table",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].attrs.data-readable-group",
+      "before": "prose",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].attrs.data-gold-table",
+      "before": null,
+      "after": "true",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[0].tag",
+      "before": "li",
+      "after": "thead",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[0].children[0]",
+      "before": "이야기를 진행하며 받은 돈은 보관한다.",
+      "after": {
+        "tag": "tr",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "용도"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "금액"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "조건"
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[1].tag",
+      "before": "li",
+      "after": "tbody",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[2].children[1].children",
+      "before": [
+        " 이 장에서 별도 돈벌이를 강제하지 않는다."
+      ],
+      "after": [],
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[1].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "table",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].attrs.data-readable-group",
+      "before": "prose",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].attrs.data-gold-table",
+      "before": null,
+      "after": "true",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[0].tag",
+      "before": "li",
+      "after": "thead",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[0].children[0]",
+      "before": "이야기를 진행하며 받은 돈은 보관한다.",
+      "after": {
+        "tag": "tr",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "용도"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "금액"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "조건"
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[1].tag",
+      "before": "li",
+      "after": "tbody",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[2].children[1].children",
+      "before": [
+        " 이 장에서 별도 돈벌이를 강제하지 않는다."
+      ],
+      "after": [],
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[2].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].tag",
+      "before": "ul",
+      "after": "table",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].attrs.data-readable-group",
+      "before": "prose",
+      "after": null,
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].attrs.data-gold-table",
+      "before": null,
+      "after": "true",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[0].tag",
+      "before": "li",
+      "after": "thead",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[0].children[0]",
+      "before": "이야기를 진행하며 받은 돈은 보관한다.",
+      "after": {
+        "tag": "tr",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "용도"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "금액"
+            ]
+          },
+          {
+            "tag": "th",
+            "attrs": {
+              "data-editorial": "true"
+            },
+            "children": [
+              "조건"
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[1].tag",
+      "before": "li",
+      "after": "tbody",
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[2].children[1].children",
+      "before": [
+        " 이 장에서 별도 돈벌이를 강제하지 않는다."
+      ],
+      "after": [],
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[3]",
+      "before": null,
+      "after": {
+        "tag": "ul",
+        "attrs": {
+          "data-sentence-list": "true",
+          "data-readable-group": "prose"
+        },
+        "children": [
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              "이야기를 진행하며 받은 돈은 보관한다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " 이 장에서 별도 돈벌이를 강제하지 않는다."
+            ]
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              " ",
+              {
+                "tag": "br",
+                "attrs": {},
+                "children": []
+              },
+              "4장 자유행동부터 다음 표의 적립을 준비한다."
+            ]
+          }
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
+    },
+    {
+      "path": "content/derived/checklist.json(cai-plan)#[3].blocks[0].notes[0].children[0].children[4]",
+      "before": null,
+      "after": {
+        "tag": "p",
+        "attrs": {
+          "data-readable-group": "prose"
+        },
+        "children": [
+          "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다."
+        ]
+      },
+      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     }
   ],
   "snapshot": [
@@ -19599,7 +19566,7 @@
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 그림 (2301)",
       "after": null,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰) · [U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 그림 수: 얼굴 늘고 예시 줄 칩 하나 빠짐)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
@@ -19610,20 +19577,13 @@
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
-      "after": "## 글 (3170)",
+      "after": "## 글 (3167)",
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "지출 전 권장 최소 0G",
-      "count": 3,
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
-    },
-    {
-      "path": "content/snapshot/cai-1.tasks.txt",
-      "before": null,
-      "after": "이 금액은 적립금·여유금으로 유지합니다.",
       "count": 3,
       "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)"
     },
@@ -19679,8 +19639,80 @@
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
-      "after": "## 그림 (2300)",
-      "reason": "[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰) · 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 머리 수)"
+      "after": "## 그림 (2302)",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰) · [U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄(\"미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지\") 삭제(example 없앰)(화면 그림 수: 얼굴 늘고 예시 줄 칩 하나 빠짐)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c39.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c35.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": "## 그림 (2553)",
+      "after": null,
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": null,
+      "after": "## 그림 (2554)",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c35.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": "## 그림 (2628)",
+      "after": null,
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": null,
+      "after": "## 그림 (2630)",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c51.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c39.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "## 그림 (2537)",
+      "after": null,
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": null,
+      "after": "## 그림 (2538)",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)(화면 그림 수)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c39.webp | ",
+      "reason": "[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)"
     }
   ],
   "snapshotBase": "b10a813",

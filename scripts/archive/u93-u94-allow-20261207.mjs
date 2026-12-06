@@ -14,7 +14,7 @@ const P = 'content/canon/migration-allow.json', allow = JSON.parse(readFileSync(
 const save = () => writeFileSync(P, JSON.stringify(allow, null, 2) + '\n');
 export const U93_GOLD = '[U93] 사용자 결정 12-07: 카이 1부 1~3장 골드 칸을 3부와 같은 gold.json 표 꼴로(지출 전 권장 최소 0G·빈 표·gold.json 안내 글 그대로, 임시 손 글 hand 없앰)';
 export const U93_EXAMPLE = '[U93] 사용자 결정 12-07: 카이 1부 5장 골드 칸 예시 줄("미카엘라 영입용 3,000G만 지급했다면 9,000G부터 유지") 삭제(example 없앰)';
-export const U94 = '[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(카이 5장 알렉산드라·이오, bare 없앰)';
+export const U94 = '[U94] 사용자 결정 12-07: 지원 집중 줄 대상은 모두 얼굴 단추(대상 단추는 같은 묶음에 얼굴이 있어도 얼굴 칩, components/source-markup.tsx · 카이 5장 bare 없앰)';
 const mode = process.argv[2];
 if (mode === 'regen') {
   const canon = loadCanon(), diffs = [];
@@ -37,9 +37,13 @@ if (mode === 'regen') {
     const a = count(old.stdout), b = count(readFileSync(path, 'utf8'));
     for (const [side, x, y] of [['-', a, b], ['+', b, a]]) for (const [line, n] of x) { const c = n - (y.get(line) || 0); if (c > 0) out.push({ path, side, line, n: c }); }
   }
-  // 카이 1부 할 일 화면만 바뀐다. 지원 집중 얼굴([U94])은 트리가 인물 그림을 묶음 얼굴 줄로 모으고(이미 있는 얼굴이라 중복 제거) 대상 이름은 전과 같은 단추라 화면 글이 바뀌지 않는다.
-  // 더한 줄(+)은 1~3장 표 꼴, 지운 줄(-)은 1~3장 옛 손 글이면 표 꼴, 나머지(5장 예시 줄 표·미카엘라 칩 그림)는 예시 줄 삭제. 머리 수 줄(## 글·## 그림)은 둘 다.
-  const why = e => { if (e.path !== 'content/snapshot/cai-1.tasks.txt') throw new Error(`예상 밖 스냅숏 바뀜: ${e.path} ${e.line}`);
+  // 글 줄은 카이 1부 할 일 화면만 바뀐다([U93]). [U94] 대상 단추 얼굴은 그림 줄(초상화 경로)과 그림 수 머리 줄만 더한다(세오도라·레다·카이 1부 등 지원 집중 줄이 있는 화면).
+  // 카이 1부: 더한 글 줄(+)은 1~3장 표 꼴, 지운 글 줄(-)은 1~3장 옛 손 글이면 표 꼴, 나머지(5장 예시 줄 표·미카엘라 칩 그림 지움)는 예시 줄 삭제.
+  const cai = 'content/snapshot/cai-1.tasks.txt', img = l => /^\/assets\//.test(l);
+  const why = e => {
+    if (/^## 그림/.test(e.line)) return e.path === cai ? `${U94} · ${U93_EXAMPLE}(화면 그림 수: 얼굴 늘고 예시 줄 칩 하나 빠짐)` : `${U94}(화면 그림 수)`;
+    if (img(e.line)) return e.path === cai && e.side === '-' ? U93_EXAMPLE : U94;
+    if (e.path !== cai) throw new Error(`예상 밖 스냅숏 바뀜: ${e.path} ${e.line}`);
     if (/^## /.test(e.line)) return `${U93_GOLD} · ${U93_EXAMPLE.replace('[U93] 사용자 결정 12-07: ', '')}(화면 머리 수)`;
     if (e.side === '+' || /추가 돈벌이 목표|보관\.$|강제 없음|적립 준비$/.test(e.line)) return U93_GOLD;
     return U93_EXAMPLE; };
