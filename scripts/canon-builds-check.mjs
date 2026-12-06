@@ -25,13 +25,18 @@ const plain = v => JSON.parse(JSON.stringify(v));
 function* strings(v, at = '') { if (typeof v === 'string') yield [at, v]; else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* strings(v[i], `${at}[${i}]`); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* strings(x, at ? `${at}.${k}` : k); }
 
 const ENDING = /(?:다|함|요)$/;
-// 끝이 다·함·요인 명사(Fable 검토 50 L1): 이름(레다·에스메랄다 — canon-chapters-check 자체 시험이 사전의 그런 이름을 모두 확인)·보관함·필요·소요·중요·개요
-const NOUN_FINAL = /(?:레다|에스메랄다|보관함|필요|소요|중요|개요)$/;
+// 끝이 다·함·요인 명사(Fable 검토 50 L1): 이름(레다·에스메랄다 — canon-chapters-check 자체 시험이 사전의 그런 이름을 모두 확인)·보관함·필요·소요·중요·주요·개요
+const NOUN_FINAL = /(?:레다|에스메랄다|보관함|필요|소요|중요|주요|개요)$/;
 const segments = text => text.split(/ · |(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
 /** 끝맺음 자리: 끝의 빈칸·마침표·느낌표, 괄호 묶음 "(…)"(출처·꼬리말, Fable 검토 50 M1: "남지 않는다(altema)"), 닫는 괄호·낫표를 되풀이해 벗긴다. */
-const core = s => { let t = s, prev; do { prev = t; t = t.replace(/\s+$/, '').replace(/[.!]+$/, ''); const g = t.replace(/\s*\([^()]*\)$/, ''); t = g !== t ? g : t.replace(/[)」\]]+$/, ''); } while (t !== prev); return t; };
-/** [U91] 명사형이 아닌 글 조각(끝맺음 "~다"·"~함"·"~니다"·"~요", 뒤에 괄호 묶음·닫는 괄호가 붙어도). 줄 나눔마다 따로 본다. */
-export const notNoun = text => text.split('\n').flatMap(segments).filter(s => { const t = core(s); return ENDING.test(t) && !NOUN_FINAL.test(t); });
+//   괄호 묶음을 벗길 때 그 안 글의 끝맺음도 본다(Fable 검토 50-2 M1-2: "선택(…있다)"를 잡음, 겹친 괄호 "준비한다(A(B))"는 되풀이로, L1-2).
+/** 끝 괄호 묶음의 여는 괄호 자리(겹친 괄호 짝 맞춤). 끝이 ")"가 아니거나 짝이 없으면 -1. */
+const openOf = t => { if (!t.endsWith(')')) return -1; let d = 0; for (let i = t.length - 1; i >= 0; i--) { if (t[i] === ')') d++; else if (t[i] === '(' && --d === 0) return i; } return -1; };
+const endsBad = s => { let t = s, prev; do { prev = t; t = t.replace(/\s+$/, '').replace(/[.!]+$/, ''); const o = openOf(t);
+  if (o >= 0) { if (endsBad(t.slice(o + 1, -1))) return true; t = t.slice(0, o); } else t = t.replace(/[)」\]]+$/, ''); } while (t !== prev);
+  return ENDING.test(t) && !NOUN_FINAL.test(t); };
+/** [U91] 명사형이 아닌 글 조각(끝맺음 "~다"·"~함"·"~니다"·"~요", 뒤에 괄호 묶음·닫는 괄호가 붙어도, 괄호 안 글의 끝도). 줄 나눔마다 따로 본다. */
+export const notNoun = text => text.split('\n').flatMap(segments).filter(endsBad);
 /** [U91] 틀 문장 끝맺음 검사(팀 틀 검사 scripts/canon-team-check.mjs, 장 파일 손 글 검사 scripts/canon-chapters-check.mjs도 쓴다). */
 export const nounOnly = (text, where, what = '틀 문장') => { for (const s of notNoun(text)) assert.fail(`[U91] ${what}이 명사형이 아니다(${where}): ${JSON.stringify(s)}`); };
 

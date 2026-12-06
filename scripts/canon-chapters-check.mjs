@@ -87,8 +87,9 @@ export function checkChapters(canon, diffs = []) {
   // 0. 등록
   assert.deepEqual([...CHAPTER_FILES], [...CHAPTER_STAGES], 'schema.ts CHAPTER_FILES와 load.ts CHAPTER_STAGES가 다르다');
   // 0-2. [U91] 끝맺음 자체 시험(Fable 검토 50 M1·L1): 괄호 꼬리·닫는 괄호 뒤 끝맺음은 잡고, 끝이 다·함·요인 명사(필요·소요·보관함·사전 이름)는 통과
-  for (const bad of ['남지 않는다(altema)', '확인한다(1곳)', '열린다(Game8)', '준비한다(A)(B).', '「보관한다」', '갑니다', '돌아와요', '확인 · 지킨다(초안, 미검증)']) assert.ok(notNoun(bad).length, `[U91] 끝맺음 검사가 놓친다: ${bad}`);
-  for (const ok of ['재완료 필요', '각 1턴 소요', '보관함', '없음(altema)', '확인(미확인)', '2부 완료가 조건', '전투 담당(1곳).'])
+  for (const bad of ['남지 않는다(altema)', '확인한다(1곳)', '열린다(Game8)', '준비한다(A)(B).', '「보관한다」', '갑니다', '돌아와요', '확인 · 지킨다(초안, 미검증)',
+    '기준판으로 선택(탈것 유대 레벨은 카이 루트에만 있다)', '확인(게임에서 확인한다).', '준비한다(A(B))', '확인(A(B 확인한다))', '선택(A)(B한다)']) assert.ok(notNoun(bad).length, `[U91] 끝맺음 검사가 놓친다: ${bad}`);
+  for (const ok of ['재완료 필요', '각 1턴 소요', '보관함', '주요', '선택(카이 루트에만 있음)', '확인(A(B 미확인))', '없음(altema)', '확인(미확인)', '2부 완료가 조건', '전투 담당(1곳).'])
     assert.deepEqual(notNoun(ok), [], `[U91] 끝맺음 검사가 명사형을 잘못 잡는다: ${ok}`);
   // 참조가 글 끝에 오면 이름이 끝맺음 자리에 온다: 사전의 이름 중 끝이 다·함·요인 것({c:leda} 레다 등)은 모두 통과해야 한다
   for (const n of [...canon.characters.characters, ...canon.classes.classes, ...canon.items.items, ...canon.skills.skills].map(x => x.ko).filter(n => n && /(?:다|함|요)$/.test(n)))
