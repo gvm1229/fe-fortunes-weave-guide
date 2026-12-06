@@ -8647,7 +8647,7 @@
       "railHeight": 625.6875,
       "railOverflow": "auto",
       "railPosition": "sticky",
-      "chapterClearance": 15.78125,
+      "chapterClearance": 16.1875,
       "passed": true
     },
     {
@@ -8797,7 +8797,7 @@
       "railHeight": 304.671875,
       "railOverflow": "auto",
       "railPosition": "static",
-      "chapterClearance": 16.03125,
+      "chapterClearance": 16.4375,
       "passed": true
     },
     {
