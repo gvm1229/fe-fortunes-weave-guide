@@ -722,7 +722,7 @@ Master License
 해당 병과의 숙련도를 채워 마스터하면 아래 보상을 배웁니다.
 보상 효과
 Hunter's Cross
-명중·필살이 높습니다. 구체 수치는 미확인입니다.
+명중·필살이 높은 활 전투 기술입니다. 위력 +8·명중 +20·필살 +10·사거리 2입니다.
 ### 그림 (8)
 /assets/classes/bow-knight.webp | 
 /assets/skills/riding.webp | 

@@ -4294,19 +4294,19 @@
         "gates": [
           {
             "route": "theodora",
-            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:theodora} 11장, 9/24~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 상점 → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 상점은 밤 18:00~5:59 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
+            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:theodora} 11장, 9/24~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 다그다 신전 앞 '안나의 비밀 상점' → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 기존 안나 상점은 밤 18:00~5:59 · 1.2 비밀 상점 시간 미확인 · 3부 시설은 자격 시험·투기장 훈련·마구간·스미르노스 신전 전투 기술만 사용 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
           },
           {
             "route": "leda",
-            "localCondition": "{c:leda}편은 외전 '황금색의 비밀' 없음 · 10장 이후 밤 다그시온 최상층 안나 상점 이용 가능 · 1.2 비밀 상점이 같은 길로 열리는지 미확인 → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 상점은 밤 18:00~5:59 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
+            "localCondition": "{c:leda}편은 외전 '황금색의 비밀' 없음. 기존 안나 상점은 10장 시작 때 다그시온 최상층에 저절로 열림(밤 18:00~5:59). 1.2 '안나의 비밀 상점'(다그다 신전 앞)이 {c:leda}편에서 열리는지는 미확인 → 열리면 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 1.2 비밀 상점 시간 미확인 · 3부 시설은 자격 시험·투기장 훈련·마구간·스미르노스 신전 전투 기술만 사용 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
           },
           {
             "route": "dietrich",
-            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:dietrich} 10~11장, 9/29~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 상점 → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 상점은 밤 18:00~5:59 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
+            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:dietrich} 10~11장, 9/29~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 다그다 신전 앞 '안나의 비밀 상점' → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 기존 안나 상점은 밤 18:00~5:59 · 1.2 비밀 상점 시간 미확인 · 3부 시설은 자격 시험·투기장 훈련·마구간·스미르노스 신전 전투 기술만 사용 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
           },
           {
             "route": "cai",
-            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:cai} 10장, 9/24~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 상점 → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 상점은 밤 18:00~5:59 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
+            "localCondition": "1부 외전 '황금색의 비밀'(안나 외전) — {c:cai} 10장, 9/24~10/5, 다그시온 다그다 신전 앞 안나에게 수주 → 클리어 뒤 다그다 신전 앞 '안나의 비밀 상점' → 3부에서 천사의 옷·힘의 물방울·정령의 가루·비전서·질풍의 깃털·여신상(각 14,000G) 모두 구매 시 합류 · 기존 안나 상점은 밤 18:00~5:59 · 1.2 비밀 상점 시간 미확인 · 3부 시설은 자격 시험·투기장 훈련·마구간·스미르노스 신전 전투 기술만 사용 · 무료 업데이트 Ver1.2.0(12-16 배포 예정) · 3부 구간 미확인"
           }
         ],
         "join": "3부(구세편) '안나의 비밀 상점' 상품 모두 구매 시 합류",
@@ -4314,7 +4314,15 @@
           "https://m.ruliweb.com/news/board/1001/read/2367770",
           "http://www.nintendoworldreport.com/news/78626/fire-emblem-fortunes-weave-update-due-on-december-16-adds-part-ii-of-dlc",
           "https://www.archynewsy.com/fire-emblem-fortunes-weave-adds-three-gods-anna-on-december-16/",
-          "https://gamewith.jp/fefw/577829"
+          "https://gamewith.jp/fefw/577829",
+          "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e",
+          "https://allthings.how/fire-emblem-fortune-s-weave-part-3-salvation-arc-guide/",
+          "https://annasnotebook.net/en/characters/anna/",
+          "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/paralogue-anna/",
+          "https://gamecap.jp/fe_fw/anna.html",
+          "https://appmedia.jp/fe_banshisenkou/80419939",
+          "https://elpisoul.site/fireem/fe-anna-shop/",
+          "https://serenesforest.net/2026/12/07/fortunes-weave-free-update-1-2-0-and-dlc-wave-2-arriving-on-16th-december/"
         ]
       },
       {

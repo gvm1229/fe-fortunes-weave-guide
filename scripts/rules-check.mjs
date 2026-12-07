@@ -102,15 +102,15 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   // 화면에 나가는 자료(파생 표시·문서)에도 카이 누조를 전력으로 적지 않는다. 카드 화면은 rules-browser-check.mjs.
   for (const n of ['presentation', 'documents', 'checklist']) assert.ok(!canonText(`content/derived/${n}.json`).includes('카이의 실제 활 전력'), `[U42] ${n}: 카이 누조를 전력으로 적음`); }
 
-// [U46] 사용자가 확인한 사실은 사실로(여관 식사는 영입 전 두 사람끼리도 지원이 오른다), 한 곳에서만 나온 사실은 자료에 그 꼬리말을 두고(누조 선더 소드 지참·제스터–레다 명성 10),
+// [U46] 사용자가 확인한 사실은 사실로(여관 식사는 영입 전 두 사람끼리도 지원이 오른다), 한 곳에서만 나온 사실은 자료에 그 꼬리말을 두고(제스터–레다 명성 10. 누조 선더 소드 지참은 12-08 재조사로 두 공략 확인 → 사실),
 //       화면에는 한 낱말 '미확인'만 보인다(2026-11-27, lib/display.ts verificationTail). 설명은 docs/reference/unverified.md.
 { const p = JSON.stringify(canonRead('content/data/playbook.json')), txt = id => (p.match(new RegExp('"id":"' + id + '"[^{}]*?"text":"([^"]*)"')) || [])[1] || '';
   const inn = txt('feast-loop-theodora-part1-20261114--inn-pair'); assert.ok(/아직 영입하지 않은 두 사람도 함께 식사하면 서로 지원 상승/.test(inn) && !/확인되지|미확인|추정/.test(inn), '[U46] 여관 식사 지원은 사실로');
-  for (const id of ['theo-recruit-nujo--join', 'recruit-all-leda-nujo-20261114--scout', 'recruit-all-cai-nujo-20261114--scout']) assert.ok(/한 곳에서만 확인/.test(txt(id)), `[U46] ${id} 선더 소드 미확인 표시`);
+  for (const id of ['theo-recruit-nujo--join', 'recruit-all-leda-nujo-20261114--scout', 'recruit-all-cai-nujo-20261114--scout']) assert.ok(/12장 무렵 영입이면/.test(txt(id)) && !/한 곳에서만 확인|미확인/.test(txt(id)), `[U46] ${id} 선더 소드 지참은 사실로(12-08 재조사 두 공략 확인)`);
   // 레다 1부를 장 파일로 옮기며(스테이지 7) [U91] 명사형 글은 verificationTail이 내던 꼴 그대로 '…기록: 미확인'(3부 '상점의 고정 해금 날짜: 미확인'과 같음)
   assert.ok(/기록: 미확인$/.test(txt('recruit-all-leda-jester-20261112--renown10-20261114')), '[U46] 제스터–레다 명성 10 미확인 표시(옛 꼴 "아직 확인되지 않았다"는 장 파일에 없음)');
   const { verificationTail } = await import('../lib/display.ts');
-  for (const id of ['theo-recruit-nujo--join', 'recruit-all-leda-nujo-20261114--scout', 'recruit-all-cai-nujo-20261114--scout', 'recruit-all-leda-jester-20261112--renown10-20261114']) { const shown = verificationTail(txt(id)); assert.ok(/미확인/.test(shown) && !/한 곳에서만 확인|확인되지 않았다/.test(shown), `[U46] ${id} 화면 글은 '미확인' 한 낱말: ${shown}`); }
+  for (const id of ['recruit-all-leda-jester-20261112--renown10-20261114']) { const shown = verificationTail(txt(id)); assert.ok(/미확인/.test(shown) && !/한 곳에서만 확인|확인되지 않았다/.test(shown), `[U46] ${id} 화면 글은 '미확인' 한 낱말: ${shown}`); }
   assert.ok(existsSync('docs/reference/unverified.md'), '[U46] 미확인 설명 문서'); }
 
 // [U47] 2026-11-13 요청 화면 기능: 반응형·카드·스크롤 맞춤·작은 움직임·화면 전환(View Transition)·고정·스크롤 연동 움직임. 색종이는 U10.

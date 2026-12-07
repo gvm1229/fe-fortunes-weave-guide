@@ -181,7 +181,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2523,
+      "imageCount": 2524,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -1300,7 +1300,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2302,
+      "imageCount": 2303,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -1672,7 +1672,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 744,
+      "imageCount": 745,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -2191,7 +2191,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2523,
+      "imageCount": 2524,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -3310,7 +3310,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2302,
+      "imageCount": 2303,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -3682,7 +3682,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 744,
+      "imageCount": 745,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -4201,7 +4201,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2523,
+      "imageCount": 2524,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -5320,7 +5320,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2302,
+      "imageCount": 2303,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -5692,7 +5692,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 744,
+      "imageCount": 745,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -6211,7 +6211,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2523,
+      "imageCount": 2524,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -7330,7 +7330,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#0B1A33",
-      "imageCount": 2302,
+      "imageCount": 2303,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -7702,7 +7702,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#170C2B",
-      "imageCount": 744,
+      "imageCount": 745,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8221,7 +8221,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2526,
+      "imageCount": 2527,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8283,7 +8283,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2526,
+      "imageCount": 2527,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8420,7 +8420,7 @@
       "stage": "part3-plan",
       "expected": {
         "portraits": 120,
-        "skills": 87,
+        "skills": 88,
         "gods": 0,
         "classes": 75,
         "guides": 29,
@@ -8428,7 +8428,7 @@
       },
       "actual": {
         "portraits": 120,
-        "skills": 87,
+        "skills": 88,
         "gods": 0,
         "classes": 75,
         "guides": 29,

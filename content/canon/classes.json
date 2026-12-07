@@ -3288,7 +3288,7 @@
     "master": [
      {
       "name": "Hunter's Cross",
-      "effect": "명중·필살이 높습니다. 원문에 구체 수치는 없습니다.",
+      "effect": "명중·필살이 높은 활 전투 기술입니다. 위력 +8·명중 +20·필살 +10·사거리 2입니다.",
       "originalName": "Hunter's Cross",
       "originalEffect": "High Hit/Crit",
       "kind": "마스터 보상"

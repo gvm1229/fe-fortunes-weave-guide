@@ -487,7 +487,7 @@
               "id": "support-talks-theodora-part2-20261112--order",
               "inheritLegacy": false,
               "cat": "순서 잠금",
-              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 보기. 두 {c:theodora} B 중 하나라도 먼저 보면 {c:lysander}·{c:lilian} C·B 막힘({c:theodora}·{c:lilian} B는 Game8, 둘 다는 Anna's Notebook 초안). {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열림. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저, {c:bonaventure}·{c:lilian} A는 그 뒤. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤(이 둘과 두 {c:theodora} B 조건은 Anna's Notebook 초안, 미검증). 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
+              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 보기. {c:theodora}·{c:lilian} B를 먼저 보면 {c:lysander}·{c:lilian} C·B 막힘. {c:theodora}·{c:lysander} B를 먼저 보면 한 공략은 C·B, 다른 공략은 B만 막힘. {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열림. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저, {c:bonaventure}·{c:lilian} A는 그 뒤. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
             }
           ],
           "notes": [

@@ -7152,7 +7152,7 @@
               "id": "recruit-all-theodora-tialla-plan-20261112--support",
               "inheritLegacy": false,
               "cat": "지원",
-              "text": "{c:tialla}가 다그시온에 보이면 바로 선물과 식사로 {c:theodora}와 {n:지원 3} 만들기. 남은 날이 적어 하루도 미루지 않음"
+              "text": "{c:tialla}가 다그시온에 보이면(1부 5장 3월부터) 선물 뒤 식사({c:theodora} 함께)로 {c:theodora}와 {n:지원 3} 미리 만들기. 스카우트 전에도 선물·식사로 지원 상승. 11장이 끝나기 전에 {n:지원 3} 확인"
             },
             {
               "id": "recruit-all-theodora-tialla-plan-20261112--scout",
@@ -7175,7 +7175,7 @@
             {
               "type": "caution",
               "items": [
-                "{n:지원 3}을 며칠 안에 채우기 필요. {c:tialla}의 대화 가능 명단 등장은 1부 5장 3월부터(조건 {n:지원 3}·{renown:10}·{c:cai} 외전 클리어)"
+                "등장: 1부 5장 3월부터 다그시온(먼저 선물 하나를 주면 스카우트 열림) · 스카우트 조건: {n:지원 3}·{renown:10}·{c:cai} 외전 클리어 · {c:cai} 외전 마감 {date:10/22}를 넘기면 영입 불가"
               ],
               "category": "기한 위험"
             }
@@ -8031,14 +8031,14 @@
               "id": "theo-recruit-nujo--join",
               "inheritLegacy": false,
               "cat": "등장·조건 뒤 영입",
-              "text": "12장에 {c:nuzzuo}가 활동 명단에 있는지 확인. \n{renown:6}·{c:theodora}와 {n:지원 1}·{mat:iron-bow:철의 활| 3개}를 갖추고, 지참품에 {item:선더 소드}가 있는지 본 뒤 스카우트해 합류 확인. \n다른 루트의 {mat:iron-bow:철의 활|} 수량을 가져오지 않음. {item:선더 소드|plain} 지참(원래 공략 한 곳에서만 확인). 지참품에 없으면 영입은 그대로 하고 {item:선더 소드|plain}는 반다르 상회 교환으로 마련"
+              "text": "12장에 {c:nuzzuo}가 활동 명단에 있는지 확인. \n{renown:6}·{c:theodora}와 {n:지원 1}·{mat:iron-bow:철의 활| 3개}를 갖추고, 지참품에 {item:선더 소드}가 있는지 본 뒤 스카우트해 합류 확인. \n다른 루트의 {mat:iron-bow:철의 활|} 수량을 가져오지 않음. 12장 무렵 영입이면 {item:선더 소드|plain} 지참. 지참품에 없으면 영입은 그대로 하고 {item:선더 소드|plain}는 반다르 상회 교환으로 마련"
             }
           ],
           "notes": [
             {
               "type": "caution",
               "items": [
-                "12장 무렵 영입하면 {item:선더 소드|plain}를 들고 온다는 정보(원래 공략 한 곳에서만 확인). 일찍 영입하면 없음. 영입 전에 지참품 확인. 영입만. 출격·시험·훈련에 쓰지 않음"
+                "12장 무렵 영입하면 {item:선더 소드|plain}를 들고 옴. 일찍 영입하면 없음. 영입 전에 지참품 확인. 영입만. 출격·시험·훈련에 쓰지 않음"
               ],
               "category": "지참품"
             }
@@ -8315,7 +8315,7 @@
               "id": "support-talks-theodora-part1-20261112--order",
               "inheritLegacy": false,
               "cat": "순서 잠금",
-              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 보기. 두 {c:theodora} B 중 하나라도 먼저 보면 {c:lysander}·{c:lilian} C·B 막힘({c:theodora}·{c:lilian} B는 Game8, 둘 다는 Anna's Notebook 초안). {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열림. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저, {c:bonaventure}·{c:lilian} A는 그 뒤. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤(이 둘과 두 {c:theodora} B 조건은 Anna's Notebook 초안, 미검증). 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
+              "text": "{c:lysander}·{c:lilian} C·B를 {c:theodora}·{c:lilian} B와 {c:theodora}·{c:lysander} B보다 먼저 보기. {c:theodora}·{c:lilian} B를 먼저 보면 {c:lysander}·{c:lilian} C·B 막힘. {c:theodora}·{c:lysander} B를 먼저 보면 한 공략은 C·B, 다른 공략은 B만 막힘. {c:lysander}·{c:lilian} A는 두 {c:theodora} B를 본 뒤 열림. {c:bonaventure}·{c:lilian} C(1부 한정)도 {c:theodora}·{c:lilian} B보다 먼저, {c:bonaventure}·{c:lilian} A는 그 뒤. {c:tialla}·{c:bonaventure} C는 {c:theodora}·{c:bonaventure} B 뒤. 막혔다면 지금 부를 끝낸 뒤 앞 장을 다시 해서 순서대로 보기"
             }
           ],
           "notes": [
