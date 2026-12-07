@@ -70,8 +70,8 @@
   - 화면 글 스냅숏 `content/snapshot/*.txt`(`scripts/render-text.mjs`): 화면마다 보이는 글·그림 경로·단추·링크. 정적 HTML(할 일 탭·첫 화면·팀 최종 25인)과 브라우저(인물·준비·재료 탭, 인물 서랍, 시험 안내 서랍, 팀 백마술·루트 편성 탭, 팀 인물 창, 1단계부터 병종 문서 서랍 전부·팀 인물 창에서 여는 문서·병종 고르기 창). 일부러 바꾼 화면 글은 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이 `.tmp/complete-preview/out`)으로 새로 쓰고 diff를 함께 커밋한다. 루트 예산 문서·병종 문서 밖의 참고 문서 서랍은 범위 밖.
   - 체크 ID 기준 목록 `content/canon/ids-baseline.json`(`scripts/ids-check.mjs`): 더하기만. 새 ID는 `--add`. `--live`는 관문 밖에서 실제 진행 기록을 읽기만 해 열쇠가 자료에 모두 있는지 본다.
   - `check`는 브라우저 검사 12개를 4개씩 동시에 돌리고 단계별 시간을 `release-gate.json`의 `timings`에 남긴다. 한 번 쓰고 끝난 고치기 스크립트는 `scripts/archive/`(관문 해시 제외).
-  - 루트판(2026-12-04, 2단계): 인물 육성 자료(경로·기능 목표·준비도·편성 역할·전차병)의 정본은 `content/canon/builds/<루트>.json`이다. 옛 phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons(인물 칸)는 7단계까지 남지만 고치지 않는다(루트판을 고친다). 글 속 이름은 참조(`{c:id}`·`{class:id}`, 경로 밖 병종은 `{class:id:other}`)로만 쓴다. 옛 파일과 다른 곳은 `content/canon/migration-allow.json`에 적어야 canon-check가 통과한다. 틀이 만드는 문장은 명사형([U91]).
-  - 팀·영입(2026-12-04, 3단계): 팀 화면(최종 25인·후보·편성안·체험·손익·백마술 강조·지양·인물 설명)의 정본은 `content/canon/team.json`, 영입 배정·영입만 카드·영입 조건은 `content/canon/recruits.json`, 인물 탭 카드 순서·정렬 열쇠·루트 사본 설명은 루트판(`cards`·`order`·`description`)이다. 옛 final-roster·recruit-all-plan(assignments)·recruit-only-cards·recruitment-gates·character-copy·display-parity team은 7단계까지 남지만 고치지 않는다. 팀 루트 편성은 `lib/canon/views.ts` routeRosterView가 루트판에서 만든다. 새 스냅숏 파일은 배포 전까지 `migration-allow.json` snapshotAdded 사본(`content/canon/snapshot-added/`)과 비교한다.
+  - 루트판(2026-12-04, 2단계): 인물 육성 자료(경로·기능 목표·준비도·편성 역할·전차병)의 정본은 `content/canon/builds/<루트>.json`이다. 옛 phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer 파일은 7단계에 지웠다(검사는 `scripts/lib/canon-read.mjs`가 같은 이름으로 정본에서 만든 옛 모양을 읽는다). class-path-reasons는 남지만 고치지 않는다(루트판을 고친다). 글 속 이름은 참조(`{c:id}`·`{class:id}`, 경로 밖 병종은 `{class:id:other}`)로만 쓴다. 화면 글이 바뀌면 `content/canon/migration-allow.json` `snapshot`에 이유를 적어야 canon-check가 통과한다(옛 파일 재생성 대조 `regen`은 7단계에 지움). 틀이 만드는 문장은 명사형([U91]).
+  - 팀·영입(2026-12-04, 3단계): 팀 화면(최종 25인·후보·편성안·체험·손익·백마술 강조·지양·인물 설명)의 정본은 `content/canon/team.json`, 영입 배정·영입만 카드·영입 조건은 `content/canon/recruits.json`, 인물 탭 카드 순서·정렬 열쇠·루트 사본 설명은 루트판(`cards`·`order`·`description`)이다. 옛 final-roster·recruit-only-cards·recruitment-gates·character-copy·display-parity는 7단계에 지웠다. recruit-all-plan.json은 pairCoverage·duplicates 때문에 남고 assignments는 정본에서 만든다. 팀 루트 편성은 `lib/canon/views.ts` routeRosterView가 루트판에서 만든다. 새 스냅숏 파일은 배포 전까지 `migration-allow.json` snapshotAdded 사본(`content/canon/snapshot-added/`)과 비교한다.
 - **진행 기록 데이터베이스(2026-11-28, U75):**
   - 체크·내 상태·인물 육성 기록은 MongoDB Atlas(데이터베이스 `fefw`, 문서 `progress/main`)에 있다. 누구나 보고, 고치기는 로그인(아이디 gvm1229) 뒤에만.
   - API: `netlify/functions/api.ts`(`/api/progress`·`/api/session`·`/api/login`·`/api/logout`·`/api/history`). 비밀 값은 Netlify 환경 변수 `MONGODB_URI`·`AUTH_USER`·`AUTH_PASS_HASH`·`SESSION_SECRET`에만 있다. 비밀번호를 바꾸려면 `scripts/hash-password.mjs`로 해시를 만들어 `AUTH_PASS_HASH`를 바꾼다.
@@ -149,8 +149,7 @@
 - 사용자 결정(12-04) 반영 완료: 카이 1·2부 우선 전력(part1Core·part2Core)·인계 명단·롱 보우 사용자에서 누조를 뺐다. 카드는 "영입만 · 육성 없음" 그대로(U42 줄·[U42] 검사).
 - 5단계(할 일) 진행 중:
   - 배포한 스테이지: 공통 기반과 스테이지 1 `leda-war-plan`(44), 스테이지 2 `theodora-war-plan`(45), 스테이지 3 `dietrich-war-plan`(46), 스테이지 4 `cai-war-plan`(47), 스테이지 5 `part3-plan`(48), 사용자 결정 반영(49), 손 글 명사형(50), 스테이지 6 `cai-plan`(51), 사용자 결정 12-07(52), 스테이지 7 `leda-plan`(53). 각 docs/fable-review-NN.md. 다음 스테이지 시작 전: `migration-allow.json`의 `snapshot`·`snapshotAdded`를 비우고 `content/canon/snapshot-added/`를 지우고 `snapshotBase`를 이 배포 커밋으로 옮긴다.
-  - 옮긴 스테이지는 `content/canon/chapters/<stage>.json`만 고친다. 옛 세 파일(`playbook.json`·`content/derived/checklist.json`·`display-overrides.json`)의 그 스테이지 사본은 얼어 있고 7단계에 지운다.
-  - 옮긴 스테이지의 글을 고치면 옛 사본과 달라지므로 그 줄을 `migration-allow.json` `regen`에 이유와 함께 적는다(화면 글이 바뀌면 `snapshot`에도). 인계 정본(`roster.handoff`)·훈련 표 대조는 옮긴 스테이지에서 장 정본 쪽을 본다.
+  - 할 일은 `content/canon/chapters/<stage>.json`만 고친다(옛 `playbook.json`·`content/derived/checklist.json`·`display-overrides.json`은 7단계에 지움). 화면 글이 바뀌면 `migration-allow.json` `snapshot`에 이유를 적는다. 할 일·묶음을 지울 때는 ID를 `content/canon/retired-ids.json`에 옮긴다.
   - 스냅숏 `task-labels.txt`(체크 칸 글 = '다음 할 일' 원문)를 더했다(스테이지 1 배포부터 커밋된 스냅숏).
   - 사용자 결정 12-05 반영 배포(49, docs/fable-review-49.md): 카이 2부 로레타·피터르·그자람·미카엘라는 자격만·출격은 전차병([U13]), 3부 로레타 궁수 묶음은 2구간 융합 뒤([U40]), 훈련 표 묶음 머리에 모든 줄 얼굴([U92]). 화면의 장은 장 파일이 정한다(`block.chapter`).
   - 2부·3부 장 파일 손 글 명사형 배포(50, docs/fable-review-50.md). 장 파일 손 글은 canon-chapters-check가 [U91] 끝맺음을 검사한다.
@@ -158,8 +157,9 @@
   - 스테이지 7 `leda-plan` 배포(53): 틀 6개 + 새 틀 `service-sunday`(일요일 갱신 봉사 꼴), 손 글 명사형, [U93] 1~3장 표 꼴·5장 예시 줄 삭제, 지원 집중 줄 `bare` 없음([U94], 막타 배분 `bare` 목록은 있음). 결과는 계획 문서 "5단계 스테이지 7(leda-plan) 결과".
   - 스테이지 8 `theodora-plan`(커밋 48e25d8·04a4475, Fable 검토 54 지적 반영, 배포 안 함 — 아래 새 방식대로 마지막에 한 번 배포): 틀 4개(`service-sunday` 인자 `pass`로 세오도라 봉사 꼴), 손 글 명사형, [U93] 1~3장 표 꼴, 1부 골드 꼴 표식은 `gold.json`에(줄 나눔은 그리는 쪽 규칙 한 벌), 점검 표 앞 문단 `lead`, 선물 꼴 표식 `|gift`. 결과·질문 8은 계획 문서 "5단계 스테이지 8(theodora-plan) 결과".
   - 스테이지 9 `dietrich-plan` 옮김(계획 문서 "5단계 스테이지 9 결과", 배포 안 함). 5단계 끝. 다음: 6단계. 루트판 손 글·hand-text.ts는 6단계까지 예외. 순서·스테이지마다 할 일은 계획 문서 "5단계 작업 계획", 1부 골드·틀·메모 자리 처리는 "5단계 스테이지 6(cai-plan) 결과"·"스테이지 7(leda-plan) 결과"·"스테이지 8(theodora-plan) 결과".
-- 남은 단계: 6(준비·재료·시험·예산·백마술 책) → 7(옛 파일·react-content 삭제) → 1.2 업데이트·안나·신 영입(아래). 5단계는 2198ce6에서 끝(배포 안 함).
+- 남은 단계: 1.2 업데이트·안나·신 영입(아래). 6·7단계 끝. 5단계는 2198ce6에서 끝(배포 안 함).
 - **6단계 끝(2026-12-07, 배포 안 함):** 계획 문서 "6단계 작업 계획"·"6단계 결과". 봉사 순서는 루트판 `service`, '교대·투자' 줄은 루트판 `summaries['1']`, 준비·재료 글은 `content/canon/prep.json`, 시험 안내·백마술 책 트리는 `content/canon/docs.json`, 루트판·gold·training·prep 글은 [U91] 명사형(`checkCanonNoun`). 다음: 7단계(계획 문서 4절 7단계 줄과 '마지막에 지울 것', 6-9 예산 문서 포함). 옛 파일을 읽는 곳 표는 세션 메모 폴더 `stage6-7-map-20261207.md`(저장소 밖)·계획 문서 4절.
+- **7단계 끝(2026-12-07, 배포 안 함):** 계획 문서 "7단계 작업 계획"·"7단계 결과". 앱·검사는 `content/canon/`만 읽고 옛 파일 27개(react-content·display-overrides·display-parity·derived/checklist·presentation·옛 content/data 사본 등)와 대조 스크립트를 지웠다. 검사가 옛 모양이 필요하면 `scripts/lib/canon-read.mjs`가 정본에서 만든다. 은퇴 ID는 `content/canon/retired-ids.json`, 문서 서랍 생성물(documents·reference-documents·final25)은 `node scripts/derive-documents.mjs`. 다음: 아래 '맨 뒤 할 일'(1.2 업데이트·안나·신 영입).
 - 배포 전 마지막 묶음(새 방식): 스테이지 8·9와 6·7단계·1.2 반영을 모두 끝낸 뒤 한 번 `check` → Fable 검토 → 배포. 허용 목록 `snapshotBase`는 ab874f9(마지막 배포) 그대로 두고 항목을 쌓는다.
 - **진행 방식 바뀜(2026-12-07 사용자 결정, AGENTS.md P11·P12, docs/user-rules.md P11·P12):** 묶음·단계마다 Fable 검토도 배포도 하지 않는다. 할 일마다 `node scripts/release.mjs fast`와 커밋만 한다. 남은 일을 모두 끝낸 뒤 한 번 `check` → Fable 검토 1회 → 지적을 한 번에 모두 고침 → 재검토 없이 직접 확인(fast·check)한 내용을 docs/fable-review-NN.md에 적고 "남은 지적(낮음 포함): 0" → 커밋 → `deploy`(fable-review-40~42 형식). Fable 재검토는 높음 지적이 있을 때만. 지금 배포된 것은 ab874f9(스테이지 7)까지이며, 스테이지 8부터는 마지막 배포에 함께 나간다. 하위 에이전트·Fable 지시문과 읽는 파일은 꼭 필요한 범위로 줄인다. 차례는 배포 완료·사용자 결정이 필요한 막힘·단계 완료 때만 끝낸다.
 - **맨 뒤 할 일(재구성 5~7단계 뒤, 사용자 선택 "재구성 끝난 뒤"):** 1.2 업데이트 내용(https://m.ruliweb.com/news/board/1001/read/2367770)을 공략 정본에 반영한다. 원본 공략으로 확인되는 것만 반영하고 확인 안 되면 "미확인"(P09). 사용자 결정(12-07): 안나와 신들은 모든 루트에서 반드시 영입 명단에 넣는다(최종 25인일 필요는 없음) — 그 작업에서 docs/user-rules.md에 U95 줄과 [U95] 검사를 함께 더한다(검사 없는 줄은 verify가 막음). 계획은 실행 전에 계획 문서에 적는다.
@@ -221,7 +221,6 @@
 - **여관 짝 식사**: 아직 영입하지 않은 두 사람도 식사로 서로 지원이 오른다(사용자 게임 확인) → 확인·대안 문구 제거.
 - **확인 안 됨 표시**: 누조 12장 선더 소드(세오도라·레다·카이 영입 줄), 제스터–레다 C(레다 합류 줄). `mark-unverified-20261115.mjs`.
 - **화면**: 휴대폰(600px 미만) 머리 128→104px·바닥 날짜 56→40px, 묶음 제목 초상화를 누르면 인물 서랍(접기는 그대로), 「이 장의 인물」 아래 「루트별 지원 대화」 단추.
-- 표시 나무 글자가 원본 HTML과 다르면 `scripts/regen-parity-20261115.mjs`로 그 항목만 다시 만든다.
 
 ### 2026-11-15 이름 되풀이 오류 · Fable 검토 10 반영
 

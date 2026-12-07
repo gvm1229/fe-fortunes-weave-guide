@@ -900,3 +900,15 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 | 7-5 | HANDOFF·AGENTS·계획 문서 갱신 |
 
 - 할 일 하나마다 `node scripts/release.mjs fast`·커밋. 스크립트를 지울 때 `release.mjs` 관문 목록·`package.json` scripts도 함께.
+
+## 7단계 결과 (2026-12-07)
+
+- 7-0(7dbea16, 세 갈래를 커밋 하나로): [U94] 지원 단추 수는 장 파일 `support[].targets` 합(50), 그림·위치 수 기준은 `scripts/lib/image-counts.mjs` 고정 값(옛 `expected`는 새 블록 3개에 없어 NaN이 나던 것도 함께 해결), 스냅숏은 줄 개수에 더해 같은 줄의 순서도 비교(일부러 바꾼 순서는 허용 목록 `snapshotOrder`). 장마다 옆 칸 스냅숏 `*.rail.txt` 9개를 새로 더함(`snapshotAdded`).
+- 7-1(0290df1): `lib/content.ts`는 `chapterView`만, `lib/secondary.ts` 재료 정보는 `recruit-materials.json`을 `readableRecord`로, 예산 문서 삭제(여는 곳 0). `people-display.json`은 `lib/people-display.ts`(정본 `characters.json`에서 초상화 표)로 바꿈 — 브라우저 묶음 +32.6KB. 계획과 다른 점: `lib/final25.ts`를 `team.json`에서 만들면 +58KB(기준 50KB 넘음)라 `derived/final25.json`을 남기고 7-2 생성물로 돌림.
+- 7-2(684afc1): `derive-checklist.mjs`를 지우고 `scripts/derive-documents.mjs`(documents·reference-documents·final25, `--check`)로 줄임. 결과 바이트 같음. verify가 `staleDocuments()` 0을 확인.
+- 7-3: 옛 파일 재생성 대조(`migration-allow.json` regen 8,597줄, canon-* 검사의 regen·deepDiff·옛 트리·옛 ID 비교)를 지움. `canon-read.mjs`는 옛 파일을 읽지 않고 같은 경로 이름으로 정본에서 옛 모양을 만듦(남은 검사가 그대로 씀). 은퇴 ID 255개는 새 파일 `content/canon/retired-ids.json`(옛 playbook retiredGroups·retiredActions). rules-check·verify·verify-readability·verify-feature-parity·verify-design-assets·yuphas-links-check를 정본·화면 자료·스냅숏으로 바꿈. 계획과 다른 점: 골드 순서 비교는 지움(스냅숏 순서 비교가 맡음), 옛 원본 HTML(react-content) 대조 단언(인물 카드 data-role·팀 편성 HTML·같은 말 되풀이 대상)은 화면 자료·스냅숏 대조로 바꿈, `sentence-preservation.json` 수치가 바뀜(대상이 정본 화면 자료). 옛 파일을 치운 상태에서 fast 통과를 먼저 확인함.
+- 7-4: 옛 파일 27개(`content/source/react-content.json`·`display-overrides`·`display-parity`·`derived/checklist`·`derived/presentation`·`check-ids`·`cai-charioteer`·`character-copy`, `content/data`의 phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·starter-handoffs·weekly-training·chapter-gold·playbook·class-details·people-display·recruit-only-cards·action-migration·army-actions·chapter-progression·checklist-display-names·final-roster·recruitment-gates·purchase-plan)와 스크립트 3개(`verify-image-parity`·`checklist-source`·`lib/route-teams-legacy`)를 지움. `transfer-manifest.json`에서 19개 항목과 `generatedSourceSha256`을 뺌. 한 번 쓴 스크립트 3개(`regen-parity-20261115`·`add-recruit-only-cards-20261115`·`fetch-ability-icons-20261130`)는 `scripts/archive/`로 옮김(7-3 커밋).
+- 남긴 것: `GameText` 이름 추측·`nameStops` — 이름 추측을 빼 보니 스냅숏이 20,000줄 넘게 바뀜(맨글 인물 이름의 얼굴 칩이 사라짐). 화면 글이 모두 참조 글이 되기 전에는 지울 수 없어 그대로 둠. `content/derived/documents`·`reference-documents`·`final25`(문서 서랍·최종 25 생성물), `recruit-all-plan.json`(pairCoverage·duplicates는 정본에 없음), `class-path-reasons.json`, `lib/canon/legacy-*.ts`(canon-read가 옛 모양을 만드는 데 씀).
+- 남은 것(일회용, 실행하지 않음): `scripts/yuphas/match.mjs`·`images-map.mjs`·`reference-docs.mjs`와 `scripts/transfer.mjs`는 지운 파일을 읽는 코드가 남아 있어 다시 돌리면 실패한다. 검사·빌드는 읽지 않는다.
+- 스냅숏 바뀜: 0(7-0의 새 옆 칸 스냅숏 9개 더함만).
+- 7-5: 이 결과와 HANDOFF 6절(7단계 끝 줄·옛 파일 글)을 고침. AGENTS.md에는 옛 파일 글이 없어 그대로.
