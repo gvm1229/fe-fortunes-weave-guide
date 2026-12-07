@@ -689,7 +689,7 @@ Napier Woods↗
 확인
 3부 이스마르 A·S 대화 준비용. 2·3부 합류 인물과 트로이아·세테스·키로이카·누조는 이스마르 A 없음
 루트별 지원 대화
-열리는 장은 미확인
+흰 까마귀 먹이 주기 해금: 4장 군단병 훈련 뒤 · 주 1회
 6장0/394/1 · 4/5 · 4/6 · 4/8 · 4/10 · 4/15
 6장 · 시험 직전 부족한 기능만 던전에서 보충
 0/2
@@ -2957,7 +2957,7 @@ Megaira↗
 10/24 전에 스카우트. 못 하면 티아라·보나파르트 대화는 다른 루트로 대신할 수 없음
 티아라
 루트별 지원 대화
-지원 3을 며칠 안에 채우기 필요. 티아라가 언제 대화 가능 명단에 나타나는지는 미확인
+지원 3을 며칠 안에 채우기 필요. 티아라의 대화 가능 명단 등장은 1부 5장 3월부터(조건 지원 3·명성 10·카이 외전 클리어)
 12장0/6910/16 ~ 10/24 · 10/18 ~ 10/24
 12장, 10/16~10/24
 0/8
@@ -3376,7 +3376,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2523)
+## 그림 (2524)
 /assets/portraits/c06.webp | 
 /yuphas/emblems/megairas-beacon.webp | 
 /assets/portraits/pre-timeskip/large/theodora.webp | 
@@ -5510,6 +5510,7 @@ World Map↗
 /assets/portraits/c08.webp | 
 /assets/portraits/c14.webp | 
 /assets/portraits/c08.webp | 
+/assets/portraits/c04.webp | 
 /assets/portraits/c05.webp | 디트리히 초상화
 /assets/portraits/c04.webp | 카이 초상화
 /assets/portraits/c06.webp | 세오도라

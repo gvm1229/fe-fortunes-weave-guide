@@ -2516,7 +2516,7 @@
             {
               "type": "caution",
               "items": [
-                "Anna’s Notebook·allthings.how · 열리는 장은 미확인"
+                "흰 까마귀 먹이 주기 해금: 3장 {c:guzran} 스카우트 뒤 · 주 1회"
               ],
               "category": "근거"
             }
@@ -6031,7 +6031,7 @@
               "id": "team-cai-noctula-claw--inspect",
               "inheritLegacy": false,
               "cat": "지참품",
-              "text": "{c:noctula}를 영입하기 전에 실제 지참품에서 {item:큰 곰의 오른 발톱|plain} 확인. \n고레벨 영입 시 지참한다는 공략이며 미확인 최소 레벨은 임의로 정하지 않음. \n이미 영입했으면 소지품·수송대부터 확인"
+              "text": "{c:noctula}는 8장 이후 스카우트하면 {item:큰 곰의 오른 발톱|plain} 지참(한 공략은 {lv:20} 이상). \n영입 전 실제 지참품에서 확인. \n이미 영입했으면 소지품·수송대부터 확인"
             },
             {
               "id": "team-cai-noctula-claw--store",

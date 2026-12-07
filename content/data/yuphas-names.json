@@ -1993,7 +1993,7 @@
         "slug": "death",
         "status": 200
       },
-      "note": "도감 한국어 제목은 \"데스Γ\"(우리 표기 \"데스\"와 글자 Γ가 다름). 같은 마법인지 미확인",
+      "note": "도감 한국어 제목은 \"데스Γ\"(우리 표기 \"데스\"와 글자 Γ만 다름). 같은 마법(확인)",
       "usedIn": [
         "assets/items/manifest.json",
         "content/data/team-signature-weapons.json"
@@ -2011,7 +2011,7 @@
         "slug": "luna",
         "status": 200
       },
-      "note": "도감 한국어 제목은 \"루나Λ\"(우리 표기 \"루나\"와 글자 Λ가 다름). 같은 마법인지 미확인",
+      "note": "도감 한국어 제목은 \"루나Λ\"(우리 표기 \"루나\"와 글자 Λ만 다름). 같은 마법(확인)",
       "usedIn": [
         "assets/items/manifest.json",
         "content/data/team-signature-weapons.json"
@@ -6519,7 +6519,7 @@
         "slug": "orichaldia",
         "status": 200
       },
-      "note": "우리 슬러그 orichalda는 yuphastemple에 없음. yuphastemple Orichaldia, 도감 한국어 오리할디어. 같은 병종인지 미확인",
+      "note": "우리 슬러그 orichalda는 yuphastemple에 없음. yuphastemple Orichaldia, 도감 한국어 오리할디어. 같은 병종(확인)",
       "usedIn": [
         "content/data/class-details.json"
       ]

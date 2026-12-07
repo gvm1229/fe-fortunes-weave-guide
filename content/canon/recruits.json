@@ -1227,15 +1227,16 @@
       "gold": 0,
       "prerequisite": "2부 3장 게스트로 생존 → 3부 5구간 자동 합류",
       "deadline": {
-        "chapter": "로컬은 {c:theodora} 2부 3장. Game8은 {c:cai}/{c:leda} 루트 필요 가능성 표기 · 미확인",
+        "chapter": "{c:theodora} 2부 3장 게스트 생존 · 한 공략은 {c:cai}·{c:leda}편 2부 완료 필요(3부 4구간), 다른 공략은 루트 조건 없음(3부 5구간)",
         "dates": ""
       },
       "role": "수집",
       "avoid": false,
-      "reason": "별도 합류: 로컬은 {c:theodora} 2부 3장. Game8은 {c:cai}/{c:leda} 루트 필요 가능성 표기 · 미확인",
+      "reason": "별도 합류: {c:theodora} 2부 3장 게스트 생존 · 한 공략은 {c:cai}·{c:leda}편 2부 완료 필요(3부 4구간), 다른 공략은 루트 조건 없음(3부 5구간)",
       "sources": [
         "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
-        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838",
+        "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/aswan/"
       ]
     },
     {
@@ -1247,15 +1248,16 @@
       "gold": 0,
       "prerequisite": "{c:aswan}과 같음",
       "deadline": {
-        "chapter": "{c:aswan}과 같음 · 미확인",
+        "chapter": "{c:aswan}과 같음(한 공략은 {c:cai}·{c:leda}편 2부 완료 필요, 다른 공략은 루트 조건 없음)",
         "dates": ""
       },
       "role": "수집",
       "avoid": true,
-      "reason": "별도 합류: {c:aswan}과 같음 · 미확인",
+      "reason": "별도 합류: {c:aswan}과 같음(한 공략은 {c:cai}·{c:leda}편 2부 완료 필요, 다른 공략은 루트 조건 없음)",
       "sources": [
         "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
-        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838",
+        "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/tahonia/"
       ]
     },
     {
@@ -1288,12 +1290,12 @@
       "gold": 0,
       "prerequisite": "3부 5구간 게스트(마하두전)로 생존 → 6구간 자동 합류",
       "deadline": {
-        "chapter": "3부 · {c:theodora} 루트 관련 가능성(Game8) · 미확인. 로컬 도감에 없음",
+        "chapter": "3부 · 한 공략은 {c:theodora}편 2부 완료 필요, 다른 공략은 조건 없음 · 도감 이름 '크라프카'",
         "dates": ""
       },
       "role": "수집",
       "avoid": false,
-      "reason": "별도 합류: 3부 · {c:theodora} 루트 관련 가능성(Game8) · 미확인. 로컬 도감에 없음",
+      "reason": "별도 합류: 3부 · 한 공략은 {c:theodora}편 2부 완료 필요, 다른 공략은 조건 없음 · 도감 이름 '크라프카'",
       "sources": [
         "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
         "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838",
@@ -4281,7 +4283,7 @@
         "name": "클라프카",
         "routes": {},
         "gates": [],
-        "join": "3부 5구간 게스트로 생존 → 6구간 자동 합류(Game8·RPG Site) · {c:theodora} 2부 완료 필요(altema·한국어 도감) · 로컬 도감에 없음",
+        "join": "3부 5구간 게스트로 생존 → 6구간 자동 합류 · 한 공략은 {c:theodora}편 2부 완료 필요, 다른 공략은 조건 없음 · 도감 이름 '크라프카'",
         "sources": [
           "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618838"
         ]

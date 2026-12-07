@@ -10,5 +10,5 @@ export const IMAGE_COUNTS = {
   'leda-war-plan': {portraits: 34, skills: 0, gods: 0, classes: 3, guides: 4, locations: 3},
   'dietrich-war-plan': {portraits: 31, skills: 1, gods: 0, classes: 5, guides: 2, locations: 2},
   'cai-war-plan': {portraits: 26, skills: 3, gods: 0, classes: 14, guides: 0, locations: 0},
-  'part3-plan': {portraits: 120, skills: 87, gods: 0, classes: 75, guides: 29, locations: 45},
+  'part3-plan': {portraits: 120, skills: 88, gods: 0, classes: 75, guides: 29, locations: 45},
 };
