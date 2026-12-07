@@ -17,12 +17,10 @@ export function documentsFor(route:Route|'all',part:Part):ReferenceDoc[]{
     const scoped=scopeMarkdown(body,route,part),title=body.match(/^#\s+(.+)/m)?.[1]||path.basename(rel,'.md');
     if(route==='all'||!Object.entries(names).some(([r,n])=>r!==route&&title.includes(n)))result.push({path:rel,title,body:displayText(stripSourceLists(plainDocLinks(evidenceSections(rangeTildes(scoped)))))});
   }
-  const parity=json<{parity:{budgets:Record<string,Tree[]>}}>('derived/presentation').parity;
   // 시험 안내 서랍은 문서 트리 정본(content/canon/docs.json exam, 6단계 6-4)
   const exam=loadCanon().docs.exam;
   const references=json<Record<string,{title:string;tree:Tree[]}>>('derived/reference-documents');
   for(const [rel,doc] of Object.entries(references))result.push({path:rel,title:doc.title,body:'',tree:route==='all'?doc.tree:scopeTree(doc.tree,route,part)});
   result.push({path:'notes/exam.md',title:'시험 안내',body:'',tree:route==='all'?exam:scopeTree(exam,route,part)});
-  for(const [owner,tree] of Object.entries(parity.budgets))if(route==='all'||route===owner)result.push({path:`notes/${owner}-budget.md`,title:`${names[owner]} 경험치·육성 예산`,body:'',tree:route==='all'?tree:scopeTree(tree,route,part)});
   return result;
 }

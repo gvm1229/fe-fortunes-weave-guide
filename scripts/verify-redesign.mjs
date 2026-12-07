@@ -10,7 +10,7 @@ import { load } from 'cheerio';
 import { canonRead } from './lib/canon-read.mjs';
 mkdirSync('.tmp',{recursive:true});
 const source=readFileSync('components/game-text.tsx','utf8')
- .replace("import people from '@/content/data/people-display.json';",'const people='+readFileSync('content/data/people-display.json','utf8')+';')
+ .replace("import { people } from '@/lib/people-display';",'const people='+JSON.stringify(Object.fromEntries(JSON.parse(readFileSync('content/canon/characters.json','utf8')).characters.map(c=>[c.ko,{portrait:c.portrait}])))+';')
  .replace("import classes from '@/assets/classes/manifest.json';",'const classes='+readFileSync('assets/classes/manifest.json','utf8')+';')
  .replace("import items from '@/assets/items/manifest.json';",'const items='+readFileSync('assets/items/manifest.json','utf8')+';')
  .replace("import abilities from '@/assets/abilities/manifest.json';",'const abilities='+readFileSync('assets/abilities/manifest.json','utf8')+';')

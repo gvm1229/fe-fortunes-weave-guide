@@ -1,4 +1,4 @@
-import people from '@/content/data/people-display.json';
+import { people } from '@/lib/people-display';
 import classes from '@/assets/classes/manifest.json';
 import { personPortrait } from '@/lib/portraits';
 import items from '@/assets/items/manifest.json';

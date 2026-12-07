@@ -15,7 +15,7 @@ import { GameText } from './game-text';
 import classManifest from '@/assets/classes/manifest.json';
 import { Semantic } from './records';
 import { pairNames, filterPairs } from '@/lib/pair-filter';
-import people from '@/content/data/people-display.json';
+import { people } from '@/lib/people-display';
 import { personPortrait } from '@/lib/portraits';
 import { SupportLink } from './yuphas';
 import abilities from '@/assets/abilities/manifest.json';
