@@ -5030,12 +5030,6 @@
           "notes": [
             {
               "type": "handoff",
-              "support": [
-                {
-                  "targets": [],
-                  "text": "이미 영입한 {c:dante|read}·{c:ninae|read}·{c:sirocco|read}·{c:loretta|read}는 제외"
-                }
-              ],
               "finish": true
             },
             {
@@ -6434,12 +6428,6 @@
             },
             {
               "type": "handoff",
-              "support": [
-                {
-                  "targets": [],
-                  "text": "이미 영입한 {c:dante|read}·{c:ninae|read}·{c:sirocco|read}·{c:loretta|read}는 제외"
-                }
-              ],
               "finish": true
             }
           ]

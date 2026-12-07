@@ -35,8 +35,6 @@ export function* handTexts(canon, stage) {
   yield* walk(canon.chapters[stage].chapters, 'chapters');
 }
 
-/** 지원 집중 줄의 '이미 영입한 {c:…}·…는 제외' 절(대상이 아니라 뺄 인물, 스테이지 8 세오도라 1부 9장 theo-08·11장 theo-10). */
-const EXCLUDED_ONLY = /이미 영입한 (?:\{c:[^}]+\}·?)+는 제외/g;
 export function checkChapters(canon) {
   // 0. 등록
   assert.deepEqual([...CHAPTER_FILES], [...CHAPTER_STAGES], 'schema.ts CHAPTER_FILES와 load.ts CHAPTER_STAGES가 다르다');
@@ -61,7 +59,7 @@ export function checkChapters(canon) {
     if (n.tag === 'tr' && kids[0]?.tag === 'th') { const t = treeText(kids[0].children); if (t === '막타 배분') finish++; if (t === '지원 집중') support++; }
     rows(n.children); } };
   for (const st of ck.stages) for (const ch of st.chapters) for (const b of ch.blocks) { if (/^gold-/.test(b.id)) gold++; rows(b.notes); }
-  assert.ok(groups >= 748 && actions >= 1966 && gold >= 55 && finish >= 109 && support >= 24, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
+  assert.ok(groups >= 748 && actions >= 1966 && gold >= 55 && finish >= 109 && support >= 22 /* 사용자 결정 12-07 질문 9: 세오도라 9·11장 대상 없는 줄 2개 지움 */, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
   // 5. 스테이지마다
   const baseline = read('content/canon/ids-baseline.json').ids, links = read('content/action-links.json');
   let lines = 0, refs = 0, gens = 0, hand = 0;
@@ -77,8 +75,8 @@ export function checkChapters(canon) {
     }
     for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상 칸에 얼굴 없음 표시(bare) 금지(화면 얼굴은 scripts/render-text.mjs [U94]가 봄)`);
     // 지원 집중 줄 빈 대상 칸(레다 1부 5장 leda-03, 스테이지 7, Fable 검토 53 L2): 줄 글에 인물 참조가 없을 때만(인물을 말하면서 대상 단추를 빼지 않게)
-    //   예외(스테이지 8 세오도라 1부 9장 theo-08·11장 theo-10): '이미 영입한 {c:…}·{c:…}는 제외' 절의 인물은 대상이 아니라 뺄 인물이라 세지 않는다(EXCLUDED_ONLY)
-    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text.replace(EXCLUDED_ONLY, '')), `${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
+    //   (세오도라 1부 9장 theo-08·11장 theo-10의 '이미 영입한 …는 제외'만 있던 빈 대상 줄은 사용자 결정 12-07 질문 9로 지움)
+    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text),`${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);

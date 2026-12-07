@@ -2,7 +2,7 @@
 // 전에는 옛 HTML(react-content.json) 값에 정본이 바꾼 만큼을 더해 계산했다(scripts/lib/canon-read.mjs shifted). 옛 파일을 지우므로 그때 값(= 정적 빌드에서 센 값)을 고정한다.
 // 정본을 고쳐 그림·위치 단추 수가 일부러 바뀌면 이 값을 함께 고친다(바뀐 이유를 커밋에 적는다). 검사: render-text.mjs(정적 HTML, fast)·browser-check.mjs·design-lead-browser-check.mjs.
 export const IMAGE_COUNTS = {
-  'theodora-plan': {portraits: 522, skills: 361, gods: 178, classes: 55, guides: 45, locations: 70},
+  'theodora-plan': {portraits: 514, skills: 361, gods: 178, classes: 55, guides: 45, locations: 70},
   'leda-plan': {portraits: 567, skills: 468, gods: 235, classes: 25, guides: 42, locations: 55},
   'dietrich-plan': {portraits: 536, skills: 413, gods: 184, classes: 50, guides: 57, locations: 83},
   'cai-plan': {portraits: 485, skills: 481, gods: 109, classes: 69, guides: 36, locations: 58},

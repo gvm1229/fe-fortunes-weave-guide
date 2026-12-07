@@ -1,6 +1,6 @@
 # theodora 1부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (3379)
+## 글 (3375)
 첫 화면팀 25인
 세오도라
 1부2부
@@ -1971,8 +1971,6 @@ Lv19・34 전후에 닿은 인물만 실제 명성부터 확인
 미리 준비
 로카는 에일 산지(エール山地), 사막기장은 토바린 시장 구입도 대조
 World Map↗
-지원 집중
-이미 영입한 단테·리네·시로코·로레타는 제외
 막타 배분
 세오도라·토비아스·녹투라·릴리안·보나파르트의 현재 공격 역할 유지 · 소피아 회복 · 신규 동료 때문에 강제 교체하지 않음
 무기·필요 기능
@@ -2426,9 +2424,9 @@ Fallen General's Barrows↗
 미영입·목표 달성 시세오도라라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -2503,9 +2501,9 @@ World Map↗
 미영입·목표 달성 시세오도라라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -2645,8 +2643,6 @@ Lv19・34 전후에 닿은 인물만 실제 명성부터 확인
 부족분이 남았으면 실제 10/24 기한을 우선해 보완, 권장 시점을 놓쳤다는 이유만으로 실패 처리하지 않음
 World Map↗
 베르트랑타리문
-지원 집중
-이미 영입한 단테·리네·시로코·로레타는 제외
 막타 배분
 세오도라·토비아스·녹투라·릴리안·보나파르트의 현재 공격 역할 유지 · 소피아 회복 · 신규 동료 때문에 강제 교체하지 않음
 9/17 베르트랑 외전→타리문 수락창 확인→군비증강 마지막 두 건 보고 순으로 제도에서 처리
@@ -2717,9 +2713,9 @@ Lv20에서 실전을 멈추고 중급 시험 · 기능 부족이면 레벨 대�
 미영입·목표 달성 시녹투라라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -2781,9 +2777,9 @@ World Map↗
 미영입·목표 달성 시녹투라라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -2848,9 +2844,9 @@ World Map↗
 미영입·목표 달성 시녹투라라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -3240,9 +3236,9 @@ OFF는 추가 보너스만 0%로 낮추는 설정. 기본 경험치는 계속 �
 미영입·목표 달성 시토비아스라이선더알렉산드라
 마법병
 흑마술백마술지휘술
-리네세오도라
+세오도라소피아스승 소피아
 단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
-미영입·목표 달성 시보나파르트단테소피아
+미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
 릴리안단테
@@ -3380,7 +3376,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2539)
+## 그림 (2523)
 /assets/portraits/c06.webp | 
 /yuphas/emblems/megairas-beacon.webp | 
 /assets/portraits/pre-timeskip/large/theodora.webp | 
@@ -4735,10 +4731,6 @@ World Map↗
 /assets/portraits/c45.webp | 
 /yuphas/icons/items/sword.webp | 
 /assets/portraits/c39.webp | 
-/assets/portraits/c24.webp | 단테
-/assets/portraits/c30.webp | 리네
-/assets/portraits/c19.webp | 시로코
-/assets/portraits/c45.webp | 로레타
 /assets/portraits/c06.webp | 세오도라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c41.webp | 녹투라
@@ -4760,10 +4752,6 @@ World Map↗
 /yuphas/icons/items/ore_common-v2.png | 
 /yuphas/icons/items/vegetable_common-v2.png | 
 /yuphas/icons/items/vegetable_common-v2.png | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
-/assets/portraits/c19.webp | 
-/assets/portraits/c45.webp | 
 /assets/portraits/c06.webp | 
 /assets/portraits/c15.webp | 
 /assets/portraits/c41.webp | 
@@ -5052,10 +5040,10 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c06.webp | 세오도라
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5092,11 +5080,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5116,10 +5104,10 @@ World Map↗
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c06.webp | 세오도라
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5160,11 +5148,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5217,10 +5205,6 @@ World Map↗
 /assets/portraits/c39.webp | 
 /assets/portraits/c22.webp | 베르트랑 초상화
 /assets/portraits/c25.webp | 타리문 초상화
-/assets/portraits/c24.webp | 단테
-/assets/portraits/c30.webp | 리네
-/assets/portraits/c19.webp | 시로코
-/assets/portraits/c45.webp | 로레타
 /assets/portraits/c06.webp | 세오도라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c41.webp | 녹투라
@@ -5237,10 +5221,6 @@ World Map↗
 /assets/classes/dragoon.webp | 
 /assets/portraits/c22.webp | 
 /assets/portraits/c25.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
-/assets/portraits/c19.webp | 
-/assets/portraits/c45.webp | 
 /assets/portraits/c06.webp | 
 /assets/portraits/c15.webp | 
 /assets/portraits/c41.webp | 
@@ -5271,10 +5251,10 @@ World Map↗
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5311,11 +5291,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5340,10 +5320,10 @@ World Map↗
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5380,11 +5360,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5405,10 +5385,10 @@ World Map↗
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c41.webp | 녹투라
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5447,11 +5427,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5695,10 +5675,10 @@ World Map↗
 /assets/portraits/c06.webp | 세오도라
 /assets/portraits/c15.webp | 토비아스
 /assets/portraits/c17.webp | 라이선더
-/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
 /assets/portraits/c14.webp | 보나파르트
 /assets/portraits/c24.webp | 단테
-/assets/portraits/c42.webp | 소피아
+/assets/portraits/c30.webp | 리네
 /assets/gods/credna.png | 
 /assets/gods/kalla.png | 
 /assets/gods/credna.png | 
@@ -5735,11 +5715,11 @@ World Map↗
 /assets/skills/black-magic.webp | 
 /assets/skills/white-magic.webp | 
 /assets/skills/authority.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c06.webp | 
-/assets/portraits/c24.webp | 
-/assets/portraits/c14.webp | 
 /assets/portraits/c42.webp | 
+/assets/portraits/c24.webp | 
+/assets/portraits/c30.webp | 
+/assets/portraits/c14.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5920,7 +5900,7 @@ World Map↗
 /assets/portraits/c24.webp | 단테
 /assets/portraits/c39.webp | 알렉산드라
 /assets/portraits/c26.webp | 우술라
-## 단추 (901)
+## 단추 (893)
 할 일할 일 [할 일]
 인물인물 [인물]
 준비준비 [준비]
@@ -6430,10 +6410,6 @@ World Map↗
  [누조 인물 보기]
  [로레타 인물 보기]
 명성별 정확한 시험 기준
- [단테 인물 보기]
- [리네 인물 보기]
- [시로코 인물 보기]
- [로레타 인물 보기]
  [세오도라 인물 보기]
  [토비아스 인물 보기]
  [녹투라 인물 보기]
@@ -6554,10 +6530,10 @@ World Map↗
  [녹투라 인물 보기]
  [세오도라 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [투기장 주간 훈련 메뉴 예시. 실제 열린 훈련과 보상 목록을 확인하고 필요한 병종·무기 먼저 챙기기 원본 크기 보기]
  [릴리안 인물 보기]
  [루루디아 인물 보기]
@@ -6568,10 +6544,10 @@ World Map↗
  [녹투라 인물 보기]
  [세오도라 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [하르빈 인물 보기]
 루트별 지원 대화
  [11장 · 9/28 18:00 이후 제도 귀환 장면 · 위치 화면 원본 크기 보기]
@@ -6593,10 +6569,6 @@ World Map↗
  [피아나 인물 보기]
  [자스민 인물 보기]
 명성별 정확한 시험 기준
- [단테 인물 보기]
- [리네 인물 보기]
- [시로코 인물 보기]
- [로레타 인물 보기]
  [세오도라 인물 보기]
  [토비아스 인물 보기]
  [녹투라 인물 보기]
@@ -6624,10 +6596,10 @@ World Map↗
  [토비아스 인물 보기]
  [녹투라 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [투기장 주간 훈련 메뉴 예시. 실제 열린 훈련과 보상 목록을 확인하고 필요한 병종·무기 먼저 챙기기 원본 크기 보기]
  [우술라 인물 보기]
  [시로코 인물 보기]
@@ -6639,10 +6611,10 @@ World Map↗
  [토비아스 인물 보기]
  [녹투라 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [투기장 주간 훈련 메뉴 예시. 실제 열린 훈련과 보상 목록을 확인하고 필요한 병종·무기 먼저 챙기기 원본 크기 보기]
  [우술라 인물 보기]
  [시로코 인물 보기]
@@ -6654,10 +6626,10 @@ World Map↗
  [토비아스 인물 보기]
  [녹투라 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [우술라 인물 보기]
 우술라
 드래군 [드래군 시험 조건, 병과 스킬, 마스터 보상]
@@ -6761,10 +6733,10 @@ World Map↗
  [세오도라 인물 보기]
  [토비아스 인물 보기]
  [라이선더 인물 보기]
- [리네 인물 보기]
+ [소피아 인물 보기]
  [보나파르트 인물 보기]
  [단테 인물 보기]
- [소피아 인물 보기]
+ [리네 인물 보기]
  [티아라 인물 보기]
 루트별 지원 대화
  [디에고 인물 보기]

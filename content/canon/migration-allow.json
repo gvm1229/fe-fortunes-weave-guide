@@ -13985,6 +13985,13 @@
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "· 1부 종료 전·2부 평준화 전",
+      "after": "· 8장 종료 전",
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
       "before": "상급 시험은2부 지급 증서까지 보류 가능 · 중급은1부Lv20에서 취득 · 보유한 상위 자격의 이미 얻은 병종의 낮은 단계 시험은 다시 보지 않습니다 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다",
       "after": "상급 시험은2부 지급 증서까지 보류 가능 · 중급은1부Lv20에서 취득 · 보유한 상위 자격의 이미 얻은 병종의 낮은 단계 시험은 다시 보지 않음 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않음",
       "count": 2,
@@ -14015,6 +14022,13 @@
       "before": "실제 합류 병과가 더 높으면 선행 하급 자격·마스터 생략 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않습니다",
       "after": "실제 합류 병과가 더 높으면 선행 하급 자격·마스터 생략 · Lv20 도달 즉시 중급 자격 · 이후 실전 레벨업은 목표 성장 병과 · 2부 평준화 전 미전직 초급직 방치 금지 · 이야기 출격과 던전 보충 구별 · 중급/목표 기능 준비 후 불필요한 반복 중단 · 늦은 상위 합류 자격은 다시 준비하지 않음",
       "reason": "[U91] 6단계 6-7(2026-12-07): 루트판·gold.json·training.json·prep.json 손 글과 손 글 낱말 바꾸기(lib/canon/hand-text.ts) 명사형 — 인물 카드·준비·재료와 구매·할 일 골드 칸(뜻·숫자 그대로)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.sheets.txt",
+      "before": "· 1부 종료 전·2부 평준화 전",
+      "after": "· 9장 종료 전",
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.sheets.txt",
@@ -14394,8 +14408,8 @@
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 글 (3367)",
-      "after": "## 글 (3379)",
-      "reason": "[U93] 사용자 결정 12-07(스테이지 8 theodora-plan): 세오도라 1부 1~3장 골드 칸을 3부와 같은 표 꼴로(gold.json, \"지출 전 권장 최소 0G\"·빈 표·안내 두 문단, 목표 0G라 유지 줄 없음). 옛 \"추가 돈벌이 목표 0G\"·안내 한 문단 대체 — 화면 글 줄 수"
+      "after": "## 글 (3375)",
+      "reason": "[U93] 사용자 결정 12-07(스테이지 8 theodora-plan): 세오도라 1부 1~3장 골드 칸을 3부와 같은 표 꼴로(gold.json, \"지출 전 권장 최소 0G\"·빈 표·안내 두 문단, 목표 0G라 유지 줄 없음). 옛 \"추가 돈벌이 목표 0G\"·안내 한 문단 대체 — 화면 글 줄 수 · 함께: 사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
@@ -16817,6 +16831,20 @@
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "지원 집중",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "이미 영입한 단테·리네·시로코·로레타는 제외",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "해로가 열려 있는 동안 남은 장의 물고기·해성석을 확보하거나 파견합니다.",
       "after": "해로가 열려 있는 동안 남은 장의 물고기·해성석 확보 또는 파견",
       "reason": "[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(스테이지 8 theodora-plan)"
@@ -17079,6 +17107,20 @@
       "before": "8/26 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다.",
       "after": "8/26 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사.",
       "reason": "[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(스테이지 8 theodora-plan)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "리네세오도라",
+      "after": "세오도라소피아스승 소피아",
+      "count": 6,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "미영입·목표 달성 시보나파르트단테소피아",
+      "after": "미영입·목표 달성 시보나파르트단테리네",
+      "count": 6,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
@@ -17859,8 +17901,8 @@
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 그림 (2538)",
-      "after": "## 그림 (2539)",
-      "reason": "옛 HTML 고침(스테이지 8 theodora-plan): prep-boons 그림 없는 기능 칩 '백마술'(사이트 전체에 하나뿐)을 그림 있는 기능 칩 {skill:white_magic}으로(글 같음, 기능 그림 +1 — 보이는 바뀜) — 그림 수"
+      "after": "## 그림 (2523)",
+      "reason": "옛 HTML 고침(스테이지 8 theodora-plan): prep-boons 그림 없는 기능 칩 '백마술'(사이트 전체에 하나뿐)을 그림 있는 기능 칩 {skill:white_magic}으로(글 같음, 기능 그림 +1 — 보이는 바뀜) — 그림 수 · 함께: 사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
@@ -17960,6 +18002,62 @@
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c24.webp | 단테",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c30.webp | 리네",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c19.webp | 시로코",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c45.webp | 로레타",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c24.webp | ",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c30.webp | ",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c19.webp | ",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "/assets/portraits/c45.webp | ",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "/assets/guide/sailing-map.png | 세오도라의 해상 이동 화면. 배를 빌려주는 8/25~9/21에는 해상 채집을 할 수 없으므로 먼저 준비합니다.",
       "after": "/assets/guide/sailing-map.png | 세오도라의 해상 이동 화면. 배를 빌려주는 8/25~9/21에는 해상 채집을 할 수 없으므로 먼저 준비",
       "reason": "[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(스테이지 8 theodora-plan)"
@@ -17969,6 +18067,12 @@
       "before": "/assets/guide/carriage-ui.png | 마차의 목적지 목록. 현재 열린 다른 지역의 역을 골라 진입하고, 같은 지역 안 이동은 도로를 이용합니다.",
       "after": "/assets/guide/carriage-ui.png | 마차의 목적지 목록. 현재 열린 다른 지역의 역을 골라 진입, 같은 지역 안 이동은 도로 이용",
       "reason": "[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(스테이지 8 theodora-plan)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "## 단추 (901)",
+      "after": "## 단추 (893)",
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
@@ -18059,6 +18163,34 @@
       "after": " [세계지도 상인 메뉴 예시. 제도의 반다르 상회에서는 실제 교환 목록의 선더 소드 재고와 재료 따로 확인 원본 크기 보기]",
       "count": 2,
       "reason": "[U91] 사용자 결정 12-05 손 글·1부 틀 명사형(스테이지 8 theodora-plan)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": " [단테 인물 보기]",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": " [리네 인물 보기]",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": " [시로코 인물 보기]",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": " [로레타 인물 보기]",
+      "after": null,
+      "count": 2,
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 인물 카드 중급 마감 8·9장 종료 전, 그에 따른 훈련 표 10~12장 마법병 줄, 9·11장 대상 없는 지원 집중 줄 삭제"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
@@ -18644,6 +18776,12 @@
       "before": "2부는 1부에서 물품을 준비하고 지급 증서를 쓰는 기본안입니다. 아래 6장 표는 네 루트에 공통 적용합니다.",
       "after": "2부는 1부에서 물품을 준비하고 지급 증서를 쓰는 기본안. 아래 6장 표는 네 루트에 공통 적용",
       "reason": "[U91] 6단계 6-7(2026-12-07): 루트판·gold.json·training.json·prep.json 손 글과 손 글 낱말 바꾸기(lib/canon/hand-text.ts) 명사형 — 인물 카드·준비·재료와 구매·할 일 골드 칸(뜻·숫자 그대로)"
+    }
+  ],
+  "snapshotOrder": [
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "reason": "사용자 결정 12-07 질문 8·9: 세오도라 1부 10~12장 주간 훈련 마법병 줄의 짝·대기 인물이 바뀌어(리네 중급 마감 9장) 같은 개수의 얼굴 그림·인물 단추 줄 차례가 바뀜"
     }
   ],
   "snapshotBase": "ab874f9",
