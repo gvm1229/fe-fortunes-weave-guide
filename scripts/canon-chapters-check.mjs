@@ -185,11 +185,8 @@ export function checkChapters(canon, diffs = []) {
       const { labels, title } = groupLines(g, canon, stageRoute(stage)), written = g.actions.filter(a => a.line !== undefined).map(a => a.line);
       assert.deepEqual([...written].sort(), [...labels].sort(), `${where} ${g.id}: 틀 ${g.gen} 이름표 집합(${labels})과 적힌 이름표(${written})가 다르다`);
       if (title) nounOnly(title, `${where} ${g.id} 제목`); }
-    // 봉사 신 순서(Fable 검토 53 M1): 정본 자리가 아직 없어 틀 인자로 적으므로, 한 스테이지 안 같은 틀 묶음의 순서 인자는 모두 같아야 한다
-    //   (service: first·rest, service-sunday: gods. 봉사 줄이 없는 묶음은 인자가 없어 뺌). 6단계에 루트판 봉사 순서 칸으로 옮긴다.
-    for (const [gen, keys] of [['service', ['first', 'rest']], ['service-sunday', ['gods']]]) for (const k of keys) {
-      const vals = file.chapters.flatMap(ch => ch.blocks).filter(g => g.kind === 'group' && g.gen === gen && g.args?.[k] !== undefined).map(g => [g.id, JSON.stringify(g.args[k])]);
-      for (const [id, v] of vals) assert.equal(v, vals[0][1], `${where} ${id}: 틀 ${gen} 인자 ${k}(봉사 신 순서)가 같은 스테이지의 ${vals[0][0]}와 다르다`); }
+    // 봉사 신 순서는 루트판 service 한 칸(6단계 6-1)이라 장 파일 묶음끼리 같은지 볼 필요가 없다. 장 파일에 옛 순서 인자가 남으면 실패.
+    for (const g of file.chapters.flatMap(ch => ch.blocks)) if (g.kind === 'group' && /^service/.test(g.gen || '')) for (const k of ['first', 'rest', 'gods', 'left']) assert.ok(g.args?.[k] === undefined, `${where} ${g.id}: 봉사 신 순서 인자 ${k}는 루트판 service 칸에 둔다(6단계 6-1)`);
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh0 = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon);

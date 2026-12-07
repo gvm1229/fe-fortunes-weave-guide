@@ -139,6 +139,8 @@ export const Build = z.object({
   /** 이 루트 사본의 인물 설명(없으면 팀 정본 descriptions의 인물 설명). 손 글. */
   description: Ref.optional(),
 }).strict();
+/** 봉사 신 한 칸(6단계 6-1): [신 이름, 목표 수 1~3, 'bare'?]. */
+const GodStep = z.union([z.tuple([z.string(), z.number().int().min(1).max(3)]), z.tuple([z.string(), z.number().int().min(1).max(3), z.literal('bare')])]);
 export const BuildFile = z.object({
   note: z.string(), route: z.enum(['theodora', 'leda', 'dietrich', 'cai']),
   roster: z.object({
@@ -154,6 +156,10 @@ export const BuildFile = z.object({
     handoff: z.object({ bridge: z.array(id), extraSlots: z.array(id), dungeonAndPart2: z.array(id), text: Ref, finish: Ref, part2: Ref, /** 2부 군행동 장의 막타 배분 글(그 루트 2부 화면에 메모가 있을 때만, 레다). */ warFinish: Ref.optional(), checks: z.array(z.string().regex(/--deployment-budget$/)).length(12) }).strict(),
   }).strict(),
   /** 카이 루트 전차병 공통 글(content/cai-charioteer.json의 인물 밖 칸). */
+  /** 1부 주간 봉사 신 순서(6단계 6-1, 옛 장 파일 틀 인자 service.first·rest · service-sunday.gods·left와 준비 탭 god-service-plan.json queue 글). [신, 수, 'bare'?] — bare = 그림 없는 신 이름.
+   *  카이: first(첫 주 전체 순서)·rest(남은 순서, 틀 service). 그 밖: gods(틀 service-sunday), left = 순서 앞에 '남은 '(디트리히). */
+  service: z.object({ gods: z.array(GodStep).min(1).optional(), left: z.literal(true).optional(), first: z.array(GodStep).min(1).optional(), rest: z.array(GodStep).min(1).optional() }).strict()
+    .refine((v) => (v.gods !== undefined) !== (v.first !== undefined && v.rest !== undefined), 'gods 또는 first·rest 중 하나'),
   charioteer: z.object({ decided: Ref, source: z.string(), reason: Ref, excluded: z.array(id), skills: z.array(z.object({ skill: id, target: z.string(), kind: z.string(), when: Ref, why: Ref }).strict()), research: z.string(), part3: Ref, weaponNote: Ref, alexandra: Ref }).strict().optional(),
   /** 인물 탭 카드 순서(3단계). 같은 정렬 열쇠끼리는 이 순서. */
   cards: z.array(id),

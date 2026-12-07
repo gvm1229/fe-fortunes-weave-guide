@@ -54,7 +54,7 @@
     {
       "source": "data/god-service-plan.json",
       "target": "content/data/god-service-plan.json",
-      "sha256": "5e841573bb13d5a7a7cacd629c8cadaebbcb055f6c307e05b577fcc90580f6ec"
+      "sha256": "1fe6e56b41d2bd0b773b11f53f8bc5ec827aa735851ad25008dc31b665be93e5"
     },
     {
       "source": "data/missable-events.json",

@@ -3,7 +3,7 @@ import godPlan from '@/content/data/god-service-plan.json';
 import boonCatalog from '@/content/data/boon-catalog.json';
 import godManifest from '@/assets/gods/manifest.json';
 import weekly from '@/content/data/weekly-support.json';
-import { indexCanon } from './canon/load';
+import { indexCanon, loadCanon } from './canon/load';
 import { personPortrait } from './portraits';
 import { yuphasItem } from './yuphas';
 import type { Tree } from './content';
@@ -41,6 +41,8 @@ function section(nodes: Tree[], title: (h: string) => boolean): Exclude<Tree, st
 const lis = (s: Exclude<Tree, string>) => [...kids(s, 'ul'), ...kids(s, 'ol')].flatMap((l) => kids(l, 'li')).map((li) => text(li).replace(/\s+/g, ' ').trim()).filter(Boolean);
 /** 얼굴 그림: 정본 인물 사전(content/canon/characters.json, 2026-12-04 1단계). */
 const face = (name: string, part: string): PrepFace => ({ name, portrait: '/' + personPortrait(indexCanon().characterByKo.get(name)?.portrait || '', part, name) });
+/** 이번 루트 봉사 순서 글(6단계 6-1): 루트판 service.gods(·left)에서 '크레르1 → 칼라3' 꼴로. 카이는 순서가 first·rest 둘이라 god-service-plan.json queue 글('미달 목표부터 → …')을 그대로 쓴다. */
+const serviceQueue = (route: string) => { const sv = loadCanon().builds[route as 'cai']?.service; return sv?.gods ? `${sv.left ? '남은 ' : ''}${sv.gods.map(([g, n]) => `${g}${n}`).join(' → ')}` : undefined; };
 export function prepPanels(route: string, part: string, prepTree: Tree[]): PrepPanels {
   const plan = (godPlan.routes as unknown as Record<string, { queue?: string; end?: string; boons?: [string, number][] }>)[route];
   const target = (god: string) => Math.max(0, ...godPlan.priority.filter((p) => p.god === god).map((p) => p.level));
@@ -62,7 +64,7 @@ export function prepPanels(route: string, part: string, prepTree: Tree[]): PrepP
   const withItem = (e: PrepExam): PrepExam => { const y = yuphasItem(e.item); return { ...e, en: y?.en || null, slug: y?.slug || null }; };
   return {
     chain: godPlan.priority,
-    queue: part === '1' ? plan?.queue || null : null, end: part === '1' && plan?.end ? displayText(plan.end) : null,
+    queue: part === '1' ? serviceQueue(route) ?? plan?.queue ?? null : null, end: part === '1' && plan?.end ? displayText(plan.end) : null,
     boons: part === '1' ? (plan?.boons || []).map(([name, price]) => ({ name, price })) : [],
     gods: boonCatalog.gods.map((g) => ({ name: g.name, file: '/' + (godManifest.portraits as Record<string, { file: string }>)[g.name].file, max: g.max, target: target(g.name) })),
     meals,

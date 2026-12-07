@@ -121,6 +121,19 @@
       ]
     }
   },
+  "service": {
+    "left": true,
+    "gods": [
+      [
+        "마스",
+        3
+      ],
+      [
+        "스미르노스",
+        3
+      ]
+    ]
+  },
   "cards": [
     "dietrich",
     "fabio",

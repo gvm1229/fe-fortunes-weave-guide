@@ -115,6 +115,45 @@
       ]
     }
   },
+  "service": {
+    "first": [
+      [
+        "크레르",
+        1
+      ],
+      [
+        "칼라",
+        3
+      ],
+      [
+        "크레르",
+        3,
+        "bare"
+      ],
+      [
+        "주라",
+        3
+      ],
+      [
+        "마스",
+        3
+      ],
+      [
+        "스미르노스",
+        3
+      ]
+    ],
+    "rest": [
+      [
+        "마스",
+        3
+      ],
+      [
+        "스미르노스",
+        3
+      ]
+    ]
+  },
   "charioteer": {
     "decided": "2026-11-14 사용자 지시: {c:cai} 루트는 마법·회복 담당을 뺀 전원을 {class:charioteer}으로 육성",
     "source": "choops, Mounts Make SUPER SOLDIERS in Fortune's Weave (https://youtu.be/9W0Hb75BKUA) · 원어 자동 자막",

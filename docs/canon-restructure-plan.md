@@ -874,3 +874,8 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 스냅숏: 6-1~6-6·6-8은 0줄 목표(같은 트리). 6-7은 [U91] 바뀜만(허용 목록 `snapshot`에 이유).
 - 범위 밖(그대로 둠): `recruit-materials.json`·`boon-catalog.json`·`weekly-support.json`·`yuphas-classes.json`(정본 사전 밖 공용 자료, 7단계 삭제 목록에 없음).
 - 7단계로 넘김: `derived/documents`·`reference-documents`·`final25`·`people-display`(앱 부품이 읽음, 대체 필요 여부는 7단계 시작 때 확인).
+
+## 6단계 결과 (2026-12-07, 진행 중)
+
+- 6-8: `lib/secondary.ts`의 쓰지 않는 `materialsTree` 제거(b47bbbb).
+- 6-1: 루트판 `builds/<루트>.json`에 `service`(세오도라·레다·디트리히 `gods`(디트리히 `left`), 카이 `first`·`rest`) — zod `GodStep`·gods 또는 first·rest 하나. 틀 `service`·`service-sunday`가 루트판 칸을 읽고 장 파일 인자 108개를 지움. 틀 갈래 인자에 `route`를 적음(루트판이 정함). 스테이지 7 '같은 순서' 검사는 '장 파일에 순서 인자가 남으면 실패'로 바꿈. 준비 탭 이번 루트 순서 글은 세 루트를 루트판에서 그림('크레르1 → 칼라3' 꼴), 카이는 순서가 둘이라 `god-service-plan.json` queue 글('미달 목표부터 → 스미르노스3') 그대로(세 루트 queue 줄 지움, `transfer-manifest.json` 해시 갱신). 스냅숏 바뀜 0.
