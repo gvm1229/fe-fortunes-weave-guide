@@ -145,6 +145,8 @@ export function checkChapters(canon, diffs = []) {
       for (const c of [1, 2, 3]) assert.ok(golds.some(([, n]) => n.chapter === c), `[U93] ${where}: 1부 ${c}장 골드 블록(gold.json 표 꼴)이 없다`);
     }
     for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상 칸에 얼굴 없음 표시(bare) 금지(화면 얼굴은 scripts/render-text.mjs [U94]가 봄)`);
+    // 지원 집중 줄 빈 대상 칸(레다 1부 5장 leda-03, 스테이지 7, Fable 검토 53 L2): 줄 글에 인물 참조가 없을 때만(인물을 말하면서 대상 단추를 빼지 않게)
+    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text), `${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
@@ -180,6 +182,11 @@ export function checkChapters(canon, diffs = []) {
       const { labels, title } = groupLines(g, canon, stageRoute(stage)), written = g.actions.filter(a => a.line !== undefined).map(a => a.line);
       assert.deepEqual([...written].sort(), [...labels].sort(), `${where} ${g.id}: 틀 ${g.gen} 이름표 집합(${labels})과 적힌 이름표(${written})가 다르다`);
       if (title) nounOnly(title, `${where} ${g.id} 제목`); }
+    // 봉사 신 순서(Fable 검토 53 M1): 정본 자리가 아직 없어 틀 인자로 적으므로, 한 스테이지 안 같은 틀 묶음의 순서 인자는 모두 같아야 한다
+    //   (service: first·rest, service-sunday: gods. 봉사 줄이 없는 묶음은 인자가 없어 뺌). 6단계에 루트판 봉사 순서 칸으로 옮긴다.
+    for (const [gen, keys] of [['service', ['first', 'rest']], ['service-sunday', ['gods']]]) for (const k of keys) {
+      const vals = file.chapters.flatMap(ch => ch.blocks).filter(g => g.kind === 'group' && g.gen === gen && g.args?.[k] !== undefined).map(g => [g.id, JSON.stringify(g.args[k])]);
+      for (const [id, v] of vals) assert.equal(v, vals[0][1], `${where} ${id}: 틀 ${gen} 인자 ${k}(봉사 신 순서)가 같은 스테이지의 ${vals[0][0]}와 다르다`); }
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon), plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));

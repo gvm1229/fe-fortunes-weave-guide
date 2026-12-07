@@ -19564,13 +19564,13 @@
       "path": "content/derived/checklist.json(leda-plan)#[0].blocks[2].notes[0].children[0].children[2].children[0].children[0].children[1]",
       "before": null,
       "after": "검술",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): 이름 없는 기능 칩(검 그림만) + 뒤 맨글 '검술'을 칩 하나 {skill:sword}로(화면 글 같음, 그림 수 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): 이름 없는 기능 칩(검 그림만) + 뒤 맨글 '검술'을 칩 하나 {skill:sword}로(화면 글 같음, 그림 수 같음. 이름이 칩 안에 들어가 기존 기능 칩 모양이 됨 — 조금 보이는 바뀜) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[0].blocks[2].notes[0].children[0].children[2].children[0].children[1]",
       "before": "검술·격투술을 포함한 7기능+1과 병과+1은 세오도라 시작 전 구매 목록이다. 산 단계는 레다에서 다시 사지 않는다.",
       "after": "·격투술을 포함한 7기능+1과 병과+1은 세오도라 시작 전 구매 목록. 산 단계는 레다에서 다시 사지 않음",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): 이름 없는 기능 칩(검 그림만) + 뒤 맨글 '검술'을 칩 하나 {skill:sword}로(화면 글 같음, 그림 수 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): 이름 없는 기능 칩(검 그림만) + 뒤 맨글 '검술'을 칩 하나 {skill:sword}로(화면 글 같음, 그림 수 같음. 이름이 칩 안에 들어가 기존 기능 칩 모양이 됨 — 조금 보이는 바뀜) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[0].blocks[2].notes[0].children[0].children[2].children[1].children",
@@ -19580,7 +19580,7 @@
       "after": [
         "크레르 할인·기능 7종·인물 경험치 추가 구매는 레다 1부 첫 보상 수령 뒤에 진행"
       ],
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): 이름 없는 기능 칩(검 그림만) + 뒤 맨글 '검술'을 칩 하나 {skill:sword}로(화면 글 같음, 그림 수 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[0].blocks[3].actions.leda-01--6db764631a[0].children",
@@ -22292,7 +22292,7 @@
       "after": [
         "교환소·대장간 확인"
       ],
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].actions.leda-04--15e00ebf89[0].children[5]",
@@ -22332,7 +22332,7 @@
       "after": [
         "같은 지역 공연이 열려 있으면 함께 처리"
       ],
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].actions.leda-04--739e3a3951[0].children[0].children",
@@ -22342,13 +22342,13 @@
       "after": [
         "선더 소드"
       ],
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].actions.leda-04--739e3a3951[0].children[1]",
       "before": null,
       "after": " 교환은 8장부터 열림. 그 전에는 재료만 모으고 8장에 목록 확인",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].actions.leda-04--levin-plus1-inline[0].children[1]",
@@ -22378,13 +22378,13 @@
         ]
       },
       "after": "태양 열매 10",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[1]",
       "before": "·",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[2]",
@@ -22396,13 +22396,13 @@
         ]
       },
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[3]",
       "before": "·",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[4]",
@@ -22414,13 +22414,13 @@
         ]
       },
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[5]",
       "before": "를 ",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[6]",
@@ -22432,19 +22432,19 @@
         ]
       },
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[0].children[7]",
       "before": " 두 자루용으로 구분한다.",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[1]",
       "before": null,
       "after": "·",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[2]",
@@ -22456,13 +22456,13 @@
           "유나메이 1"
         ]
       },
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[3]",
       "before": null,
       "after": "·",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[4]",
@@ -22474,13 +22474,13 @@
           "뇌석 4"
         ]
       },
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[5]",
       "before": null,
       "after": "는 ",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[6]",
@@ -22492,61 +22492,61 @@
           "선더 소드"
         ]
       },
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[2].children[0].children[7]",
       "before": null,
       "after": " 두 자루용으로 구분",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].tag",
       "before": "strong",
       "after": "a",
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].attrs.aria-label",
       "before": null,
       "after": "그림 크게 보기",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].attrs.href",
       "before": null,
       "after": "assets/guide/search-ui.png",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].tag",
       "before": "a",
       "after": "img",
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].attrs.aria-label",
       "before": "그림 크게 보기",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].attrs.href",
       "before": "assets/guide/search-ui.png",
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].attrs.alt",
       "before": null,
       "after": "재료 지점의 탐색 명령. 채집 수량은 무작위라 보유량을 보고 필요한 수량까지만 수집",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].attrs.src",
       "before": null,
       "after": "assets/guide/search-ui.png",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[0].children[0]",
@@ -22559,7 +22559,7 @@
         "children": []
       },
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[0].children[1]",
@@ -22571,7 +22571,7 @@
         ]
       },
       "after": null,
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[0].children[0].children[1]",
@@ -22583,13 +22583,13 @@
           "재료 지점의 탐색 명령."
         ]
       },
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[1].children[0].children[0].tag",
       "before": "strong",
       "after": "figcaption",
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[1].children[0].children[0].children[0]",
@@ -22601,13 +22601,13 @@
         ]
       },
       "after": " 채집 수량은 무작위라 보유량을 보고 필요한 수량까지만 수집.",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[2].children[0].children[0].tag",
       "before": "strong",
       "after": "figcaption",
-      "reason": "[U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[2].children[0].children[0].children[0]",
@@ -22628,7 +22628,7 @@
         ]
       },
       "after": " ",
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[8].notes[0].children[0].children[3].children[0].children[2].children[0].children[0].children[1]",
@@ -22642,7 +22642,7 @@
           "그림 출처"
         ]
       },
-      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
+      "reason": "옛 HTML 고침(스테이지 7 leda-plan): leda-04 '선더 소드 교환은…' 줄의 닫히지 않은 물품 굵은 글이 뒤 할 일·주의·그림까지 굵은 글로 감쌌던 것을 물품 이름 뒤에서 닫음(화면 글 같음, 그 할 일 글·재료 주의 줄·탐색 그림의 굵기 풀림) · [U91] 사용자 결정 12-05 손 글 명사형(스테이지 7 leda-plan, 뜻·숫자 그대로)"
     },
     {
       "path": "content/derived/checklist.json(leda-plan)#[6].blocks[9].actions.recruit-leda-esmeralda-battle--accept[0].children[4]",
