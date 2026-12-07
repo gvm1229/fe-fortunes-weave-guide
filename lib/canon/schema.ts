@@ -259,6 +259,9 @@ const Boon = z.object({ name: z.string(), price: z.number(), taskId: z.string(),
 /** 준비 탭 글(6단계 6-3): '장을 넘기기 전' 세 줄과 2·3부 식사 칸. */
 const PrepMeal = z.object({ title: Ref, lines: z.array(Ref).min(1) }).strict();
 export const PrepFile = z.object({ note: z.string(), before: z.array(Ref).length(3), meals: z.object({ '2': PrepMeal, '3': PrepMeal }).strict(), goldNotice: Ref }).strict();
+/** 문서 트리 정본(6단계 6-4·6-6): 시험 안내 서랍·백마술 책. 화면 트리(tag·attrs·children) 그대로. */
+const DocTree: z.ZodType<unknown> = z.lazy(() => z.union([z.string(), z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()), children: z.array(DocTree) }).strict()]));
+export const DocsFile = z.object({ note: z.string(), exam: z.array(DocTree).min(1), spells: z.object({ tree: z.array(DocTree).min(1) }).strict() }).strict();
 export const GoldFile = z.object({
   note: z.string(), reviewed: z.string(), mode: z.string(), unit: z.string(), meaning: Ref, rule: Ref,
   /** 루트 4개(1부 장)·war(2부)·part3(3부 구간). */
@@ -362,8 +365,9 @@ export type RecruitsFile = z.infer<typeof RecruitsFile>;
 export type TrainingFile = z.infer<typeof TrainingFile>;
 export type GoldFile = z.infer<typeof GoldFile>;
 export type PrepFile = z.infer<typeof PrepFile>;
+export type DocsFile = { note: string; exam: import('../content').Tree[]; spells: { tree: import('../content').Tree[] } };
 export type GoldChapter = z.infer<typeof GoldChapter>;
-export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile; training: TrainingFile; gold: GoldFile; prep: PrepFile; chapters: Partial<Record<(typeof STAGES)[number], ChapterFile>> };
+export type Canon = { skills: SkillsFile; classes: ClassesFile; items: ItemsFile; characters: CharactersFile; builds: Record<BuildRouteId, BuildFile>; team: TeamFile; recruits: RecruitsFile; training: TrainingFile; gold: GoldFile; prep: PrepFile; docs: DocsFile; chapters: Partial<Record<(typeof STAGES)[number], ChapterFile>> };
 export type ChapterFile = z.infer<typeof ChapterFile>;
 export type ChapterGroup = z.infer<typeof ChapterGroup>;
 export type NoteBlock = z.infer<typeof NoteBlock>;

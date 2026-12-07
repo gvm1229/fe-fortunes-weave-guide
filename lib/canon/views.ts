@@ -173,8 +173,8 @@ export function teamView(canon: Canon = loadCanon(), root: string = process.cwd(
       route: fusionBase(canon, u.character) }];
   }));
   const proposal = { scenarios: d.proposal.scenarios.map((s) => ({ id: s.id, title: s.title as string, swaps: s.swaps })), trials: d.proposal.trials.map((x) => ({ id: x.id, outgoing: x.outgoing, incoming: x.incoming, label: x.label as string })), roleTradeoffs: d.proposal.roleTradeoffs as Record<string, string> };
-  // 백마술 책(팀 화면 '백마술' 탭)은 아직 옛 표시 자료의 문서 트리(6단계 블록 전환 때 옮김).
-  const sections = json<{ parity: { teamSections: { spells: { tree: Tree[] } } } }>(root, 'derived/presentation').parity.teamSections;
+  // 백마술 책(팀 화면 '백마술' 탭)은 문서 트리 정본(content/canon/docs.json spells, 6단계 6-6).
+  const sections = { spells: canon.docs.spells };
   const routeParts = Object.fromEntries(ROUTES.map((r) => { const one = routeRosterView(r, '1', canon), two = routeRosterView(r, '2', canon); return [r, { intro: one.intro, parts: { 1: one.part, 2: two.part } }]; }));
   return { baseline: d.baseline, units, proposal, sections: { spells: sections.spells }, white: teamWhiteFile(canon, true), routeParts };
 }

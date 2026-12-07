@@ -27,6 +27,8 @@ export function loadCanon(root: string = process.cwd()): Canon {
   canon.gold = read('gold');
   // 준비 탭 글 정본(6단계 6-3)
   canon.prep = read('prep');
+  // 문서 트리 정본(6단계 6-4·6-6)
+  canon.docs = read('docs');
   // 할 일 장 정본(5단계): 옮긴 스테이지만
   canon.chapters = Object.fromEntries(CHAPTER_STAGES.map((st) => [st, read('chapters/' + st)])) as Canon['chapters'];
   // 1부 '교대·투자' 주의 줄(6단계 6-2): 장 파일에는 빈 글("")만 두고 루트판 명단 요약 summaries['1']에서 채운다(' · ' 뒤 줄 나눔, 옛 화면 자리).

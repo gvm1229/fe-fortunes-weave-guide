@@ -1,0 +1,5761 @@
+{
+ "note": "문서 트리 정본(6단계 6-4·6-6, 옛 derived/presentation.json parity.exam·parity.teamSections.spells에서 그대로 옮김). 그림·표·단추가 섞인 드문 모양이라 블록으로 나누지 않고 화면 트리 그대로 둔다(같은 트리, 계획 문서 6단계 결과). exam = 시험 안내 서랍(notes/exam.md, lib/documents.ts, 루트·부 scopeTree), spells = 팀 백마술 탭 백마술 책(lib/canon/views.ts teamView).",
+ "exam": [
+  {
+   "tag": "h3",
+   "attrs": {},
+   "children": [
+    "필요한 자격만 바로"
+   ]
+  },
+  {
+   "tag": "ol",
+   "attrs": {},
+   "children": [
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      "실제 가입 병종·합격한 자격부터 확인."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      "목표 시험의 기능·",
+      {
+       "tag": "span",
+       "attrs": {},
+       "children": [
+        "명성"
+       ]
+      },
+      "·해금·합격률 확인."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      "합격률 100%에서 증서 1장 사용."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      "기본치 ▲는 합격만으로 영구 상승. 성장 보정은 그 병종에서 레벨업할 때 적용."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      "이미 가진 자격으로 바꾸는 것은 무료. 하급직 마스터를 먼저 요구하지 않습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "h3",
+   "attrs": {},
+   "children": [
+    "부별 해금"
+   ]
+  },
+  {
+   "tag": "ul",
+   "attrs": {
+    "data-sentence-list": "true",
+    "data-readable-group": "prose"
+   },
+   "children": [
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      {
+       "tag": "b",
+       "attrs": {},
+       "children": [
+        "2부:"
+       ]
+      },
+      " 상급 성장과 기능 A 준비."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      {
+       "tag": "br",
+       "attrs": {},
+       "children": []
+      },
+      {
+       "tag": "b",
+       "attrs": {},
+       "children": [
+        "3부:"
+       ]
+      },
+      " 최상급 해금, 4구간부터 신장직."
+     ]
+    },
+    {
+     "tag": "li",
+     "attrs": {},
+     "children": [
+      " 신장직은 병종마다 동시에 1명입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "p",
+   "attrs": {
+    "data-readable-group": "prose"
+   },
+   "children": [
+    "최상급을 2부에서 기본 해금한다고 안내한 자료는 확인하지 못했습니다. ",
+    {
+     "tag": "a",
+     "attrs": {
+      "data-reference-doc": "true",
+      "href": "notes/phase-goals-review.html"
+     },
+     "children": [
+      "부별 목표·근거"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "h3",
+   "attrs": {},
+   "children": [
+    {
+     "tag": "span",
+     "attrs": {
+      "data-face-row": "true"
+     },
+     "children": [
+      {
+       "tag": "img",
+       "attrs": {
+        "alt": "",
+        "src": "assets/portraits/c39.webp"
+       },
+       "children": []
+      },
+      {
+       "tag": "b",
+       "attrs": {},
+       "children": [
+        "알렉산드라"
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "span",
+     "attrs": {},
+     "children": [
+      " 예외"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "attrs": {},
+   "children": [
+    {
+     "tag": "table",
+     "attrs": {
+      "data-gold-table": "true"
+     },
+     "children": [
+      {
+       "tag": "thead",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "th",
+           "attrs": {
+            "data-editorial": "true"
+           },
+           "children": [
+            "용도"
+           ]
+          },
+          {
+           "tag": "th",
+           "attrs": {
+            "data-editorial": "true"
+           },
+           "children": [
+            "금액"
+           ]
+          },
+          {
+           "tag": "th",
+           "attrs": {
+            "data-editorial": "true"
+           },
+           "children": [
+            "조건"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "tbody",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "td",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "section",
+             "attrs": {
+              "data-readable-group": "true"
+             },
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-class": "천익병"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/classes/wing-soldier.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "span",
+                 "attrs": {},
+                 "children": [
+                  {
+                   "tag": "button",
+                   "attrs": {
+                    "aria-label": "천익병 시험 조건, 병과 스킬, 마스터 보상",
+                    "data-reference-doc": "true",
+                    "data-reference-url": "/notes/classes/wing-soldier.html"
+                   },
+                   "children": [
+                    "천익병"
+                   ]
+                  },
+                  {
+                   "tag": "small",
+                   "attrs": {},
+                   "children": [
+                    "중급직"
+                   ]
+                  }
+                 ]
+                }
+               ]
+              },
+              " 유지. 첫 탈것 보관용 비탑승 중급이 없을 때만 중급 증서 1장·"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "td",
+           "attrs": {
+            "data-amount": "true"
+           },
+           "children": [
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "500G"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "td",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "section",
+             "attrs": {
+              "data-readable-group": "true"
+             },
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                ". 상급 합격은 전용 탈것 수령 확인까지 보류합니다."
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "a",
+   "attrs": {
+    "data-reference-doc": "true",
+    "href": "notes/late-recruit-review.html"
+   },
+   "children": [
+    "가입 병종·시험 검토"
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "gifts"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      "선물과 관계를 준비하는 법"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ol",
+     "attrs": {},
+     "children": [
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c06.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "세오도라"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                " 5장:"
+               ]
+              }
+             ]
+            },
+            " 메가이라에서 ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/gifts/gift-1.png"
+               },
+               "children": []
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "소립 커피"
+               ]
+              }
+             ]
+            },
+            "를 우선 3~4개 준비합니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c30.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "리네"
+               ]
+              }
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c24.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "단테"
+               ]
+              }
+             ]
+            },
+            "에게 한 번씩 줘 식사 관계를 엽니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 커피는 ",
+            {
+             "tag": "b",
+             "attrs": {},
+             "children": [
+              "단테"
+             ]
+            },
+            "의 선호품이며, ",
+            {
+             "tag": "b",
+             "attrs": {},
+             "children": [
+              "리네"
+             ]
+            },
+            "에게는 싼 첫 선물입니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c30.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "리네"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "+"
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c24.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "단테"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                ":"
+               ]
+              }
+             ]
+            },
+            " 다그시온 중층 여관에서 주인공과 함께 열린 메뉴로 식사합니다(메뉴마다 주 1회)."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 초반 메뉴가 두 개면 두 개만 씁니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "같은 메뉴는 주 1회입니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "가능하면 일요일 할인에 맞추고, 영입 지원을 채우면 반복을 멈춥니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "\n",
+        {
+         "tag": "strong",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "span",
+           "attrs": {
+            "data-face-row": "true"
+           },
+           "children": [
+            {
+             "tag": "img",
+             "attrs": {
+              "alt": "",
+              "src": "assets/portraits/c39.webp"
+             },
+             "children": []
+            },
+            {
+             "tag": "b",
+             "attrs": {},
+             "children": [
+              "알렉산드라"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            ":"
+           ]
+          }
+         ]
+        },
+        " 등장하면 말 손질 키트·새끼고양이 조각상, 여유가 있으면 ",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/gifts/gift-1.png"
+           },
+           "children": []
+          },
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            "동양식 귀걸이"
+           ]
+          }
+         ]
+        },
+        "·",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/gifts/gift-1.png"
+           },
+           "children": []
+          },
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            "군략서 사본"
+           ]
+          }
+         ]
+        },
+        "·",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/gifts/gift-1.png"
+           },
+           "children": []
+          },
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            "모험 이야기"
+           ]
+          }
+         ]
+        },
+        "를 줍니다. ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        {
+         "tag": "span",
+         "attrs": {
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/portraits/c06.webp"
+           },
+           "children": []
+          },
+          {
+           "tag": "b",
+           "attrs": {},
+           "children": [
+            "세오도라"
+           ]
+          }
+         ]
+        },
+        "는 ",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          "지원 1"
+         ]
+        },
+        ", ",
+        {
+         "tag": "span",
+         "attrs": {
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/portraits/c07.webp"
+           },
+           "children": []
+          },
+          {
+           "tag": "b",
+           "attrs": {},
+           "children": [
+            "레다"
+           ]
+          }
+         ]
+        },
+        "·",
+        {
+         "tag": "span",
+         "attrs": {
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/portraits/c05.webp"
+           },
+           "children": []
+          },
+          {
+           "tag": "b",
+           "attrs": {},
+           "children": [
+            "디트리히"
+           ]
+          }
+         ]
+        },
+        "는 ",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          "지원 3"
+         ]
+        },
+        "이 필요합니다."
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c26.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "우술라"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                ":"
+               ]
+              }
+             ]
+            },
+            " ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/gifts/gift-1.png"
+               },
+               "children": []
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "소립 커피"
+               ]
+              }
+             ]
+            },
+            "를 주고, ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c05.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "디트리히"
+               ]
+              }
+             ]
+            },
+            " ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "지원 3"
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "명성 7"
+             ]
+            },
+            "에 맞춰 교섭합니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "기존 지원이 남았으면 다시 쌓지 않습니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c25.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "타리문"
+               ]
+              }
+             ]
+            },
+            " 완료가 인정되지 않으면 ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "9/17"
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "10/1"
+             ]
+            },
+            " 수락창을 이용합니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "table",
+         "attrs": {
+          "data-gold-table": "true"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "용도"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "금액"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "조건"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  "\n",
+                  {
+                   "tag": "strong",
+                   "attrs": {},
+                   "children": [
+                    {
+                     "tag": "span",
+                     "attrs": {
+                      "data-face-row": "true"
+                     },
+                     "children": [
+                      {
+                       "tag": "img",
+                       "attrs": {
+                        "alt": "",
+                        "src": "assets/portraits/c35.webp"
+                       },
+                       "children": []
+                      },
+                      {
+                       "tag": "b",
+                       "attrs": {},
+                       "children": [
+                        "이오"
+                       ]
+                      }
+                     ]
+                    },
+                    {
+                     "tag": "span",
+                     "attrs": {},
+                     "children": [
+                      ":"
+                     ]
+                    }
+                   ]
+                  },
+                  " 각 루트"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {
+                "data-amount": "true"
+               },
+               "children": [
+                " ",
+                {
+                 "tag": "span",
+                 "attrs": {},
+                 "children": [
+                  "800G"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  {
+                   "tag": "ul",
+                   "attrs": {
+                    "data-sentence-list": "true"
+                   },
+                   "children": [
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      "와 요구 지원을 준비합니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      {
+                       "tag": "span",
+                       "attrs": {
+                        "data-face-row": "true"
+                       },
+                       "children": [
+                        {
+                         "tag": "img",
+                         "attrs": {
+                          "alt": "",
+                          "src": "assets/portraits/c06.webp"
+                         },
+                         "children": []
+                        },
+                        {
+                         "tag": "b",
+                         "attrs": {},
+                         "children": [
+                          "세오도라"
+                         ]
+                        }
+                       ]
+                      },
+                      " ",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "명성 10"
+                         ]
+                        }
+                       ]
+                      },
+                      "·",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "지원 3"
+                         ]
+                        }
+                       ]
+                      },
+                      " / ",
+                      {
+                       "tag": "span",
+                       "attrs": {
+                        "data-face-row": "true"
+                       },
+                       "children": [
+                        {
+                         "tag": "img",
+                         "attrs": {
+                          "alt": "",
+                          "src": "assets/portraits/c07.webp"
+                         },
+                         "children": []
+                        },
+                        {
+                         "tag": "b",
+                         "attrs": {},
+                         "children": [
+                          "레다"
+                         ]
+                        }
+                       ]
+                      },
+                      " ",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "명성 6"
+                         ]
+                        }
+                       ]
+                      },
+                      "·",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "지원 1"
+                         ]
+                        }
+                       ]
+                      },
+                      " / ",
+                      {
+                       "tag": "span",
+                       "attrs": {
+                        "data-face-row": "true"
+                       },
+                       "children": [
+                        {
+                         "tag": "img",
+                         "attrs": {
+                          "alt": "",
+                          "src": "assets/portraits/c05.webp"
+                         },
+                         "children": []
+                        },
+                        {
+                         "tag": "b",
+                         "attrs": {},
+                         "children": [
+                          "디트리히"
+                         ]
+                        }
+                       ]
+                      },
+                      " ",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "명성 3"
+                         ]
+                        }
+                       ]
+                      },
+                      "·",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "지원 2"
+                         ]
+                        }
+                       ]
+                      },
+                      " / ",
+                      {
+                       "tag": "span",
+                       "attrs": {
+                        "data-face-row": "true"
+                       },
+                       "children": [
+                        {
+                         "tag": "img",
+                         "attrs": {
+                          "alt": "",
+                          "src": "assets/portraits/c04.webp"
+                         },
+                         "children": []
+                        },
+                        {
+                         "tag": "b",
+                         "attrs": {},
+                         "children": [
+                          "카이"
+                         ]
+                        }
+                       ]
+                      },
+                      " ",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "명성 10"
+                         ]
+                        }
+                       ]
+                      },
+                      "·",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "지원 3"
+                         ]
+                        }
+                       ]
+                      },
+                      "입니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      "새끼고양이 조각상을 선물 후보로 씁니다."
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c23.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "게이츠"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                ":"
+               ]
+              }
+             ]
+            },
+            " ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c05.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "디트리히"
+               ]
+              }
+             ]
+            },
+            " 전용입니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 4장부터 커피 등으로 관계를 열고 ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "명성 10"
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "지원 3"
+             ]
+            },
+            "을 준비합니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "9/17"
+             ]
+            },
+            " 외전과 클랜 탈락 뒤 12장에 교섭합니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "table",
+         "attrs": {
+          "data-gold-table": "true"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "용도"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "금액"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "조건"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  "\n",
+                  {
+                   "tag": "strong",
+                   "attrs": {},
+                   "children": [
+                    "영입 재료:"
+                   ]
+                  },
+                  " 리네용 ",
+                  {
+                   "tag": "button",
+                   "attrs": {
+                    "data-recruit-material": "paradise-fish",
+                    "data-reference-doc": "true",
+                    "data-reference-url": "notes/recruitment/paradise-fish.html"
+                   },
+                   "children": [
+                    {
+                     "tag": "span",
+                     "attrs": {},
+                     "children": [
+                      "반짝반짝어 1"
+                     ]
+                    },
+                    {
+                     "tag": "small",
+                     "attrs": {},
+                     "children": [
+                      "위치"
+                     ]
+                    }
+                   ]
+                  },
+                  ", 단테용"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {
+                "data-amount": "true"
+               },
+               "children": [
+                " ",
+                {
+                 "tag": "span",
+                 "attrs": {},
+                 "children": [
+                  "8,000G"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  {
+                   "tag": "ul",
+                   "attrs": {
+                    "data-sentence-list": "true"
+                   },
+                   "children": [
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      "는 영입할 각 루트에서 따로 확보합니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      "한 루트의 소지품이 다른 1부로 넘어간다고 보지 않습니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      "선물 개수만으로 ",
+                      {
+                       "tag": "span",
+                       "attrs": {},
+                       "children": [
+                        {
+                         "tag": "span",
+                         "attrs": {
+                          "data-condition-chip": "true"
+                         },
+                         "children": [
+                          "지원 3"
+                         ]
+                        }
+                       ]
+                      },
+                      " 도달을 보장하지 않습니다."
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      "\n",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "characters.html"
+       },
+       "children": [
+        "도감의 상세 선호·조건"
+       ]
+      },
+      " · ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "units.html"
+       },
+       "children": [
+        "선물·마법 표"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n"
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "weapons"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      {
+       "tag": "strong",
+       "attrs": {},
+       "children": [
+        "선더 소드"
+       ]
+      },
+      " · 두 자루부터 확보"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ol",
+     "attrs": {},
+     "children": [
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "6장부터 매 장 교환소 목록 확인"
+             ]
+            },
+            "  반다르 상회에서 ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "선더 소드"
+             ]
+            },
+            "가 보이면 ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "strong",
+               "attrs": {},
+               "children": [
+                "태양 열매 10"
+               ]
+              },
+              "+",
+              {
+               "tag": "strong",
+               "attrs": {},
+               "children": [
+                "유나메이 1"
+               ]
+              }
+             ]
+            },
+            "로 교환합니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "태양 열매"
+             ]
+            },
+            "(지도 표기 태양 열매)는 발레리 협곡, ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "유나메이"
+             ]
+            },
+            "는 다마센 곶으로 나누어 모읍니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "둘 다 다마센 곶에서 나온다고 생각하고 같은 곳만 반복 탐색하지 않습니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "목록은 진행에 따라 열리므로 6장에 반드시 있다고 가정하지 않습니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "재고 한 번을 무한 반복 가능한 수급처로 세지 않습니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "두 번째는 늦은 "
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c57.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "누조"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                " 영입을 우선"
+               ]
+              }
+             ]
+            },
+            "  지역 공략상 12장 무렵의 ",
+            {
+             "tag": "b",
+             "attrs": {},
+             "children": [
+              "누조"
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c46.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "제스터"
+               ]
+              }
+             ]
+            },
+            "가 ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "선더 소드"
+             ]
+            },
+            "를 가져옵니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "실제 영입 소지품에서 확인하고 수량에 더합니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            {
+             "tag": "b",
+             "attrs": {},
+             "children": [
+              "누조"
+             ]
+            },
+            "의 ",
+            {
+             "tag": "button",
+             "attrs": {
+              "data-recruit-material": "iron-bow",
+              "data-reference-doc": "true",
+              "data-reference-url": "notes/recruitment/iron-bow.html"
+             },
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "철의 활"
+               ]
+              },
+              {
+               "tag": "small",
+               "attrs": {},
+               "children": [
+                "위치"
+               ]
+              }
+             ]
+            },
+            "과 지원을 미리 준비하면 불필요한 상자 반복을 줄일 수 있습니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "span",
+               "attrs": {
+                "data-face-row": "true"
+               },
+               "children": [
+                {
+                 "tag": "img",
+                 "attrs": {
+                  "alt": "",
+                  "src": "assets/portraits/c46.webp"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "b",
+                 "attrs": {},
+                 "children": [
+                  "제스터"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "는 수집과 세 번째 "
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "검"
+               ]
+              },
+              {
+               "tag": "span",
+               "attrs": {},
+               "children": [
+                "을 함께 챙길 때"
+               ]
+              }
+             ]
+            },
+            "  전용 의뢰 세 개를 완료하고 지원·",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              "명성 조건"
+             ]
+            },
+            "을 봅니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "이미 필요한 두 자루를 구했다면 네 자루를 맞추려고 상자 뽑기까지 추가하지 않습니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "동료·대화를 원한다면 검 개수와 별개로 영입합니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "table",
+         "attrs": {
+          "data-gold-table": "true"
+         },
+         "children": [
+          {
+           "tag": "thead",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "용도"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "금액"
+               ]
+              },
+              {
+               "tag": "th",
+               "attrs": {
+                "data-editorial": "true"
+               },
+               "children": [
+                "조건"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "tbody",
+           "attrs": {},
+           "children": [
+            {
+             "tag": "tr",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  "\n",
+                  {
+                   "tag": "strong",
+                   "attrs": {},
+                   "children": [
+                    "12장에도 두 번째가 없을 때만 상자 대안"
+                   ]
+                  },
+                  "  메가이라·브레스턴 도구점의 고급 무기 상자(지역 공략상"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {
+                "data-amount": "true"
+               },
+               "children": [
+                " ",
+                {
+                 "tag": "span",
+                 "attrs": {},
+                 "children": [
+                  "2,000G"
+                 ]
+                }
+               ]
+              },
+              {
+               "tag": "td",
+               "attrs": {},
+               "children": [
+                {
+                 "tag": "section",
+                 "attrs": {
+                  "data-readable-group": "true"
+                 },
+                 "children": [
+                  {
+                   "tag": "ul",
+                   "attrs": {
+                    "data-sentence-list": "true"
+                   },
+                   "children": [
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      ")를 확인합니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      "지역 공략은 구매 전 저장→열기→원하는 검이 아니면 불러오기를 안내하지만, 재고·난수·DLC 적용 상태를 버전 1.1.0에서 직접 확인하지는 못했습니다."
+                     ]
+                    },
+                    {
+                     "tag": "li",
+                     "attrs": {},
+                     "children": [
+                      " ",
+                      {
+                       "tag": "br",
+                       "attrs": {},
+                       "children": []
+                      },
+                      "무한 확정 수급으로 예산을 짜지 않습니다."
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "쓸 두 자루부터 +1로"
+             ]
+            },
+            "  기본 강화 재료는 자루당 ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "뇌석 2"
+             ]
+            },
+            ", 두 자루면 4입니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "먼저 ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c19.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "시로코"
+               ]
+              }
+             ]
+            },
+            "/",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c39.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "알렉산드라"
+               ]
+              }
+             ]
+            },
+            " 등 ",
+            {
+             "tag": "span",
+             "attrs": {},
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/skills/sword.webp"
+               },
+               "children": []
+              },
+              "검",
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "C"
+               ]
+              }
+             ]
+            },
+            "를 채운 실제 사용자에게 줍니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c05.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "디트리히"
+               ]
+              }
+             ]
+            },
+            "에게도 좋지만 힘이 높은 현재 역할을 버리고 마법검만 들 필요는 없습니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "첫 2부 완료 전 물품을 정리"
+             ]
+            },
+            " ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c06.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "세오도라"
+               ]
+              }
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c07.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "레다"
+               ]
+              }
+             ]
+            },
+            "·",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c04.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "카이"
+               ]
+              }
+             ]
+            },
+            " 첫 완료의 여유 검은 팔지 않습니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "새 ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c05.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "디트리히"
+               ]
+              }
+             ]
+            },
+            "도 첫 2부 완료 전에 새 검을 넣어 둡니다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "br",
+             "attrs": {},
+             "children": []
+            },
+            "3부 남쪽 통로의 +3 상자와 항구의 +2 판매라는 추가 입수 경로도 있어, 루트당 3~4개 미달만으로 진행이 막히는 것은 아닙니다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      "\n",
+      {
+       "tag": "a",
+       "attrs": {
+        "data-reference-doc": "true",
+        "href": "notes/sword-xp-review.html"
+       },
+       "children": [
+        "수량·입수 조사"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "figure",
+     "attrs": {},
+     "children": [
+      {
+       "tag": "a",
+       "attrs": {
+        "aria-label": "그림 크게 보기",
+        "href": "assets/guide/valeri-map.jpg"
+       },
+       "children": [
+        {
+         "tag": "img",
+         "attrs": {
+          "alt": "태양 열매 10: 발레리 협곡 · 아말테아. 지도 채집 표의 Thry Fruit(태양 열매)를 확인하고 군비증강용 30개와 검 교환용 10개를 따로 셉니다.",
+          "src": "assets/guide/valeri-map.jpg"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "figcaption",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "strong",
+         "attrs": {},
+         "children": [
+          "태양 열매 10"
+         ]
+        },
+        ": 발레리 협곡 · 아말테아. 지도 채집 표의 Thry Fruit(태양 열매)를 확인하고 군비증강용 30개와 검 교환용 10개를 따로 셉니다. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624208"
+         },
+         "children": [
+          "그림 출처"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "figure",
+     "attrs": {},
+     "children": [
+      {
+       "tag": "a",
+       "attrs": {
+        "aria-label": "그림 크게 보기",
+        "href": "assets/guide/damasen-map.jpg"
+       },
+       "children": [
+        {
+         "tag": "img",
+         "attrs": {
+          "alt": "유나메이 1: 다마센곶 · 카스탈리아. 지도 채집 표의 Yuna Mei(유나메이)를 확인합니다. 태양 열매와 다른 장소입니다.",
+          "src": "assets/guide/damasen-map.jpg"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "figcaption",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "strong",
+         "attrs": {},
+         "children": [
+          "유나메이 1"
+         ]
+        },
+        ": 다마센곶 · 카스탈리아. 지도 채집 표의 Yuna Mei(유나메이)를 확인합니다. ",
+        {
+         "tag": "strong",
+         "attrs": {},
+         "children": [
+          "태양 열매"
+         ]
+        },
+        "와 다른 장소입니다. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624208"
+         },
+         "children": [
+          "그림 출처"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "preserve"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      "기존 능력치와 새 장비를 둘 다 살릴 수 있나?"
+     ]
+    },
+    "\n",
+    {
+     "tag": "div",
+     "attrs": {},
+     "children": [
+      "\n",
+      {
+       "tag": "table",
+       "attrs": {},
+       "children": [
+        "\n",
+        {
+         "tag": "thead",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "tr",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "th",
+             "attrs": {},
+             "children": [
+              "방법"
+             ]
+            },
+            "\n",
+            {
+             "tag": "th",
+             "attrs": {},
+             "children": [
+              "얻는 것과 비용"
+             ]
+            },
+            "\n"
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tbody",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "tr",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "방법"
+             },
+             "children": [
+              "2부 먼저 완료→새 1부"
+             ]
+            },
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "얻는 것과 비용"
+             },
+             "children": [
+              "기존 능력 자료를 남기지만, 기존 물품 묶음도 고정. 새 검이 첫 반입 묶음에 무료로 추가되지 않는다."
+             ]
+            },
+            "\n"
+           ]
+          },
+          "\n",
+          {
+           "tag": "tr",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "방법"
+             },
+             "children": [
+              "12장만 다시 준비→첫 2부"
+             ]
+            },
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "얻는 것과 비용"
+             },
+             "children": [
+              "12장 시작 부대를 바탕으로 추가 구입 가능한 검을 챙길 여지는 있음. 2부 군행동 뒤 수치를 그대로 합치는 방법은 아니며 조기 영입·놓친 외전은 해결 못 함."
+             ]
+            },
+            "\n"
+           ]
+          },
+          "\n",
+          {
+           "tag": "tr",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "방법"
+             },
+             "children": [
+              "\n",
+              {
+               "tag": "strong",
+               "attrs": {},
+               "children": [
+                "새 1부→그 자료로 첫 2부"
+               ]
+              },
+              "\n"
+             ]
+            },
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "얻는 것과 비용"
+             },
+             "children": [
+              "\n새 1부에서 만든 능력·장비로 첫 반입을 확정한다. 등록하지 않은 이전 육성 자료는 덮어써진다."
+             ]
+            },
+            "\n"
+           ]
+          },
+          "\n",
+          {
+           "tag": "tr",
+           "attrs": {},
+           "children": [
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "방법"
+             },
+             "children": [
+              "일반 아이템·전용 탈것"
+             ]
+            },
+            "\n",
+            {
+             "tag": "td",
+             "attrs": {
+              "data-label": "얻는 것과 비용"
+             },
+             "children": [
+              "일반 아이템은 능력 융합 대상 아님. 전용 탈것은 보관 묶음과 인물의 장착 자료를 따로 준비해야 함."
+             ]
+            },
+            "\n"
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      "\n",
+      {
+       "tag": "a",
+       "attrs": {
+        "data-reference-doc": "true",
+        "href": "notes/inventory-mount-review.html"
+       },
+       "children": [
+        "원문과 후속 답글 상세 검토"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n"
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "unit-builds"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      "전투가 편해지는 공통 습관"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ul",
+     "attrs": {
+      "data-sentence-list": "true",
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "위험한 아군 공격은 ",
+        {
+         "tag": "strong",
+         "attrs": {},
+         "children": [
+          "공격 전에 아우로라"
+         ]
+        },
+        "를 켭니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        "아군 행동 끝에 켜면 이미 맞은 반격은 줄이지 못합니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        {
+         "tag": "span",
+         "attrs": {
+          "data-god": "주라",
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/gods/jurah.png"
+           },
+           "children": []
+          },
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            "주라 2"
+           ]
+          }
+         ]
+        },
+        "는 추격 방지이며 필살 방지는 3입니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        "예비 소지품을 실제 장착품으로 더하지 마세요."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      "\n",
+      {
+       "tag": "a",
+       "attrs": {
+        "data-reference-doc": "true",
+        "href": "notes/combat-review.html"
+       },
+       "children": [
+        "공격 속도 점검"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n"
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "travel-reference"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      "지도와 마차 이용"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ol",
+     "attrs": {},
+     "children": [
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "Game8 지도에서 현재 주인공 루트를 고른다. ",
+        {
+         "tag": "b",
+         "attrs": {},
+         "children": [
+          "탐색 Target"
+         ]
+        },
+        "에 블록의 괄호 속 영문 지명을 넣고 해당 핀의 지역·채집 표를 확인한다."
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "실제 게임에서는 이미 열린 역으로 이동한다. 도로 이동은 파란 범위 안에서 목적에 맞는 최대 세 노드를 묶고, 꼭 채집·대화할 곳에서 멈춘다."
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "다른 지역 역으로 가는 마차는 1턴을 사용한다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 같은 지역의 두 역 사이를 마차로 옮길 수 있다고 계산하지 않는다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 신의 문은 실제 명령이 열려 있을 때만 쓴다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "ul",
+         "attrs": {
+          "data-sentence-list": "true"
+         },
+         "children": [
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            "목적지와 복귀 날짜를 먼저 정한다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " 채집은 무작위이므로 필요한 수량을 채웠으면 같은 노드를 더 돌지 않는다."
+           ]
+          },
+          {
+           "tag": "li",
+           "attrs": {},
+           "children": [
+            " ",
+            {
+             "tag": "span",
+             "attrs": {
+              "data-face-row": "true"
+             },
+             "children": [
+              {
+               "tag": "img",
+               "attrs": {
+                "alt": "",
+                "src": "assets/portraits/c06.webp"
+               },
+               "children": []
+              },
+              {
+               "tag": "b",
+               "attrs": {},
+               "children": [
+                "세오도라"
+               ]
+              }
+             ]
+            },
+            "는 탐색 파견을 먼저 보내고 지원·전투를 진행한다."
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "\n",
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        {
+         "tag": "span",
+         "attrs": {
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/portraits/c04.webp"
+           },
+           "children": []
+          },
+          {
+           "tag": "b",
+           "attrs": {},
+           "children": [
+            "카이"
+           ]
+          }
+         ]
+        },
+        "는 마차 기능이 열리는 7장 조건을 따로 확인한다. 앞 루트의 역 표시가 남아 있다는 이유만으로 기능도 바로 열린다고 생각하지 않는다."
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "table",
+     "attrs": {},
+     "children": [
+      "\n",
+      {
+       "tag": "tbody",
+       "attrs": {},
+       "children": [
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "th",
+           "attrs": {},
+           "children": [
+            "지역"
+           ]
+          },
+          "\n",
+          {
+           "tag": "th",
+           "attrs": {},
+           "children": [
+            "진입에 쓸 역 · 지도 검색어"
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "제도·아말테아"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "동아말테아 / 서아말테아 · East / West Amalthea Posthouse"
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "사베일론"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "살라키아 · Salacia Posthouse. 브론테스호·메가이라 쪽 외출의 진입점."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "카스탈리아"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "에오카이드 · 오하드역. 다마센 곶 목표를 함께 확인."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "에렉트라"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "페로니아 · Feronia Posthouse. 노어의 동굴 등 육상 광석 목표 확인."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "멜리아스"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "칼리스토 · Callisto Posthouse. ",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "독석"
+             ]
+            },
+            "·",
+            {
+             "tag": "strong",
+             "attrs": {},
+             "children": [
+              "뇌석"
+             ]
+            },
+            " 채집 외출 확인."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "탈레이아"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "아라고나 · Aragona Posthouse. 바이나 오아시스는 남쪽 타르보스 북쪽 길에서 서쪽 사막·용골의 숲을 거침."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n",
+        {
+         "tag": "tr",
+         "attrs": {},
+         "children": [
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "지역"
+           },
+           "children": [
+            "파시테아"
+           ]
+          },
+          "\n",
+          {
+           "tag": "td",
+           "attrs": {
+            "data-label": "진입에 쓸 역 · 지도 검색어"
+           },
+           "children": [
+            "키론 · Chiron Posthouse. 브레스턴 쪽 방문 확인."
+           ]
+          },
+          "\n"
+         ]
+        },
+        "\n"
+       ]
+      },
+      "\n"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ul",
+     "attrs": {
+      "data-sentence-list": "true",
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "역의 한글 이름은 게임 화면 표기를 우선한다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " 위 표는 목적 지역 진입점이며 모든 지점의 최단 경로·왕복 턴을 실측한 표는 아니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624208"
+         },
+         "children": [
+          {
+           "tag": "span",
+           "attrs": {},
+           "children": [
+            "지도 보기"
+           ]
+          }
+         ]
+        },
+        " · ",
+        {
+         "tag": "a",
+         "attrs": {
+          "data-reference-doc": "true",
+          "href": "notes/chapter-route-plan.html"
+         },
+         "children": [
+          "48장 동선·재료·육성 기록"
+         ]
+        },
+        "\n"
+       ]
+      }
+     ]
+    },
+    "\n"
+   ]
+  },
+  {
+   "tag": "article",
+   "attrs": {
+    "data-modal-all-only": "true",
+    "id": "sources"
+   },
+   "children": [
+    "\n",
+    {
+     "tag": "h3",
+     "attrs": {},
+     "children": [
+      "근거·미확인"
+     ]
+    },
+    "\n",
+    {
+     "tag": "ul",
+     "attrs": {
+      "data-sentence-list": "true",
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "날짜·재료는 기존 공략과 ",
+        {
+         "tag": "a",
+         "attrs": {
+          "data-reference-doc": "true",
+          "href": "notes/personalized-evidence.html"
+         },
+         "children": [
+          "개인화 근거"
+         ]
+        },
+        "를 따릅니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        "이번 보존 절차는 ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://forums.serenesforest.net/topic/108432-functions-and-features-when-clearingreclearing-part-1-and-2-for-part-3/"
+         },
+         "children": [
+          "Serenes Forest 본문"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://forums.serenesforest.net/topic/108432-functions-and-features-when-clearingreclearing-part-1-and-2-for-part-3/page/2/"
+         },
+         "children": [
+          "2쪽 답글"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://forums.serenesforest.net/topic/108432-functions-and-features-when-clearingreclearing-part-1-and-2-for-part-3/page/3/"
+         },
+         "children": [
+          "3쪽의 병종 자동 승급 관찰"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "https://forums.serenesforest.net/topic/108421-drifting-reliquary-feature-for-part-3-part-1-item-catalog/"
+         },
+         "children": [
+          "성궤·탈것 글"
+         ]
+        },
+        "을 대조했습니다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "br",
+         "attrs": {},
+         "children": []
+        },
+        "연결된 실험 영상의 게임 내 재현과 버전 1.1.0의 개체 수는 미검증이다."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "ul",
+     "attrs": {
+      "data-sentence-list": "true",
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        "전 루트 하드·캐주얼로 진행한다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "a",
+         "attrs": {
+          "data-reference-doc": "true",
+          "href": "notes/carry-hard-review.html"
+         },
+         "children": [
+          "이월 상태·축복 구매 기준"
+         ]
+        },
+        "을 먼저 확인한다."
+       ]
+      },
+      {
+       "tag": "li",
+       "attrs": {},
+       "children": [
+        " ",
+        {
+         "tag": "span",
+         "attrs": {
+          "data-face-row": "true"
+         },
+         "children": [
+          {
+           "tag": "img",
+           "attrs": {
+            "alt": "",
+            "src": "assets/portraits/c07.webp"
+           },
+           "children": []
+          },
+          {
+           "tag": "b",
+           "attrs": {},
+           "children": [
+            "레다"
+           ]
+          }
+         ]
+        },
+        " 외전 ",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          "9/8"
+         ]
+        },
+        "·",
+        {
+         "tag": "span",
+         "attrs": {},
+         "children": [
+          "9/9"
+         ]
+        },
+        " 자료 차이는 조기 수락 후 실제 의뢰창 날짜를 따른다."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "attrs": {
+        "data-reference-doc": "true",
+        "href": "notes/personalized-fact-check.html"
+       },
+       "children": [
+        "전체 로컬 대조 결과"
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "p",
+     "attrs": {
+      "data-readable-group": "prose"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "attrs": {
+        "data-reference-doc": "true",
+        "href": "notes/timed-checklist-review.html"
+       },
+       "children": [
+        "시점별 체크·무기 37종 대조"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "spells": {
+  "tree": [
+   {
+    "tag": "section",
+    "attrs": {
+     "id": "white-spell-book"
+    },
+    "children": [
+     {
+      "tag": "h2",
+      "attrs": {},
+      "children": [
+       "백마법 효과"
+      ]
+     },
+     {
+      "tag": "ul",
+      "attrs": {
+       "data-sentence-list": "true",
+       "data-readable-group": "prose"
+      },
+      "children": [
+       {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+         "표는 기본 효과와 사거리입니다."
+        ]
+       },
+       {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+         " 실제 회복량·사거리·횟수는 시전자와 병종의 보정을 받은 선택창을 우선합니다."
+        ]
+       },
+       {
+        "tag": "li",
+        "attrs": {},
+        "children": [
+         " 이름을 배워도 현재 병종이 백마법을 못 쓰면 사용할 수 없습니다."
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "section",
+      "attrs": {},
+      "children": [
+       {
+        "tag": "h3",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/portraits/c19.webp"
+          },
+          "children": []
+         },
+         "시로코 학습표"
+        ]
+       },
+       {
+        "tag": "table",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "caption",
+          "attrs": {},
+          "children": [
+           "기능 등급별로 배우는 마법"
+          ]
+         },
+         {
+          "tag": "thead",
+          "attrs": {},
+          "children": [
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "등급"
+              ]
+             },
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               {
+                "tag": "img",
+                "attrs": {
+                 "alt": "",
+                 "src": "assets/skills/black-magic.webp"
+                },
+                "children": []
+               },
+               "흑마술"
+              ]
+             },
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               {
+                "tag": "img",
+                "attrs": {
+                 "alt": "",
+                 "src": "assets/skills/white-magic.webp"
+                },
+                "children": []
+               },
+               "백마술"
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "tbody",
+          "attrs": {},
+          "children": [
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "D"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "윈드"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "라이브"
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "C"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "선더"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "레스트"
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "B"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "셰이버"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "리커버"
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "A"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "트론"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "리저브"
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "tr",
+            "attrs": {},
+            "children": [
+             {
+              "tag": "th",
+              "attrs": {},
+              "children": [
+               "S"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "엑스칼리버"
+              ]
+             },
+             {
+              "tag": "td",
+              "attrs": {},
+              "children": [
+               "워프"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "h3",
+      "attrs": {},
+      "children": [
+       "회복·해제"
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-physic"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "리브로"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "원거리 회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "떨어진 아군 한 명의 HP를 회복한다. 기본 회복 위력은 8이며 실제 회복량은 시전자 보정을 반영한다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625353"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-fortify"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "리저브"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~5"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "범위 회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "범위 안의 여러 아군 HP를 함께 회복한다. 기본 회복 위력은 20이다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625771"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-restore"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "레스트"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~3"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "상태 해제"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "아군의 상태 이상을 해제한다. HP를 크게 회복하는 리커버와 다르다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625347"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-recover"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "리커버"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "대회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "인접한 아군 한 명을 크게 회복한다. 기본 회복 위력은 30이다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625348"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-heal"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "라이브"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "아군 한 명의 HP를 회복한다. 기본 회복 위력은 10이다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625344"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-laia"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "라이아"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "소회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "ul",
+        "attrs": {
+         "data-sentence-list": "true",
+         "data-readable-group": "prose"
+        },
+        "children": [
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           "아군 한 명의 HP를 조금 회복한다."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 기본 위력은 3이다."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 공개 설명에 확률 추가 회복도 있으나 발동률은 미확인이다."
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625350"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-regenera"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "리제네라"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "지속 회복"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "대상에게 5턴 동안 자기 페이즈 시작 시 조금씩 회복하는 효과를 준다. 즉시 대회복용은 아니다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629256"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "h3",
+      "attrs": {},
+      "children": [
+       "이동·구조"
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-warp"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "워프"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 대상 1 · 도착 5칸 이내"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "아군 이동"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "인접한 아군을 주위 5칸 안으로 옮긴다. 먼 아군을 자기 옆으로 끌어오는 레스큐와 구별한다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "units.html"
+        },
+        "children": [
+         "로컬 효과 근거 ↗"
+        ]
+       },
+       " · ",
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625772"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-rescue"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "레스큐"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 2~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "아군 구조"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "떨어진 아군 한 명을 시전자 옆으로 끌어온다. 고립되거나 위험한 아군을 구할 때 쓴다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629257"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-resquia"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "레스키아"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 2~3"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "단거리 구조"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "2~3칸 떨어진 아군을 시전자 옆으로 끌어온다. 레스큐보다 짧은 거리에서 쓰는 구조 마법이다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://yuphastemple.com/?item=resquia"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "h3",
+      "attrs": {},
+      "children": [
+       "제어·보호"
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-silence"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사일런스"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "침묵"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "적에게 침묵 상태를 건다. 적의 마법 사용을 막는 용도이며 명중 여부를 확인한다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625346"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-freeze"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "프리즈"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "이동 불가"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "적에게 이동 불가 상태를 건다. 적을 그 자리에 묶는 용도이며 명중 여부를 확인한다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625761"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-berserk"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "버서크"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "혼란"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "적에게 혼란 상태를 건다. 적 행동을 교란하는 용도이며 명중 여부를 확인한다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625773"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-emergis"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "이머지스"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~10"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "필살 회피 +30"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "다음 자기 페이즈까지 아군의 필살 회피를 30 올린다. 일반 회피나 방어력을 올리는 마법은 아니다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625349"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-ward"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "매직 실드"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "마방 +10"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "다음 자기 페이즈까지 아군의 마방을 10 올린다. 강한 마법을 맞아야 할 동료에게 쓴다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625769"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-barrier"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "배리어"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "다음 전투 피해 반감"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "대상이 다음 한 번의 전투에서 받는 피해를 절반으로 줄인다. 여러 전투 내내 유지되는 효과로 계산하지 않는다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629903"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-torch"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "토치"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 자신"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "시야 +3"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "다음 자기 페이즈까지 시야를 3 늘린다. 안개 때문에 주변이 보이지 않을 때 쓴다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625345"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "h3",
+      "attrs": {},
+      "children": [
+       "공격"
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-seraphim"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "엔젤"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~2"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           {
+            "tag": "img",
+            "attrs": {
+             "alt": "",
+             "src": "assets/traits/undead.png"
+            },
+            "children": []
+           },
+           "명마 유효"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "ul",
+        "attrs": {
+         "data-sentence-list": "true",
+         "data-readable-group": "prose"
+        },
+        "children": [
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           "명마(Undead)에게 유효한 백마법 공격이다."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 기본 위력 10·명중 75."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 특효 대상 표시와 공격 예측을 확인한다."
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625352"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-starlight"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "스타라이트"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~3"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           {
+            "tag": "img",
+            "attrs": {
+             "alt": "",
+             "src": "assets/traits/undead.png"
+            },
+            "children": []
+           },
+           "명마 유효"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "ul",
+        "attrs": {
+         "data-sentence-list": "true",
+         "data-readable-group": "prose"
+        },
+        "children": [
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           "명마 유효가 있는 3칸 백마법 공격이다."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 기본 위력 13·명중 90."
+          ]
+         },
+         {
+          "tag": "li",
+          "attrs": {},
+          "children": [
+           " 무거운 마법이므로 사용 시 공격 속도도 확인한다."
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625354"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-nosferatu"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "리자이어"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~2"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "피해량의 절반 흡수"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "공격으로 준 피해의 절반만큼 자기 HP를 회복한다. 피해가 적으면 회복도 적다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625351"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "article",
+      "attrs": {
+       "id": "spell-aura"
+      },
+      "children": [
+       "\n",
+       {
+        "tag": "h4",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "img",
+          "attrs": {
+           "alt": "",
+           "src": "assets/skills/white-magic.webp"
+          },
+          "children": []
+         },
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "오라"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "사거리 1~2"
+          ]
+         },
+         "\n",
+         {
+          "tag": "span",
+          "attrs": {},
+          "children": [
+           "고위력 공격"
+          ]
+         }
+        ]
+       },
+       "\n",
+       {
+        "tag": "p",
+        "attrs": {
+         "data-readable-group": "prose"
+        },
+        "children": [
+         "기본 위력 22·명중 70인 강한 백마법 공격이다. 명마 특효 마법으로 표시된 것은 아니다."
+        ]
+       },
+       {
+        "tag": "a",
+        "attrs": {
+         "href": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/625770"
+        },
+        "children": [
+         "공개 자료 ↗"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

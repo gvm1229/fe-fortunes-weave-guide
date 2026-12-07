@@ -9,7 +9,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { load } from 'cheerio';
-import { GoldFile, PrepFile } from '../lib/canon/schema.ts';
+import { GoldFile, PrepFile, DocsFile } from '../lib/canon/schema.ts';
 import { chapterGoldFile, purchasePlanFile } from '../lib/canon/legacy-gold.ts';
 import { readableRecord } from '../lib/canon/readable.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
@@ -29,6 +29,8 @@ export function checkGold(canon, diffs = []) {
   const r = GoldFile.safeParse(g);
   // 준비 탭 글 정본(6단계 6-3) 모양
   { const p = PrepFile.safeParse(canon.prep); assert.ok(p.success, `content/canon/prep.json 모양 오류: ${p.success ? '' : p.error.issues.slice(0, 20).map(i => `${i.path.join('.')}: ${i.message}`).join(' / ')}`); }
+  // 문서 트리 정본(6단계 6-4·6-6) 모양
+  { const p = DocsFile.safeParse(canon.docs); assert.ok(p.success, `content/canon/docs.json 모양 오류: ${p.success ? '' : p.error.issues.slice(0, 20).map(i => `${i.path.join('.')}: ${i.message}`).join(' / ')}`); }
   assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
   const people = new Set(canon.characters.characters.map(c => c.id));
   for (const [route, list] of Object.entries(g.purchases.routes)) for (const x of list) for (const id of x.users) assert.ok(people.has(id), `${where} 구매 계획 ${route} 사용 인물 id 없음: ${id}`);
