@@ -10,6 +10,7 @@
 // 스테이지 7(leda-plan, 2026-12-07): 준비도 틀 인자는 who(+heal·deadline)만(역할 글 = 루트판 lane일 때만)·주간 봉사 일요일 갱신 꼴(service-sunday)·이름 없는 기능 칩 합치기·leda-04 닫히지 않은 굵은 글 고침(HTML_FIX)·지원 대상 얼굴 섞임도 모두 얼굴·--allow를 묶음에도·--samples=all.
 // 스테이지 8(theodora-plan, 2026-12-07): service-sunday 넘김 문장 없는 꼴(pass:false)·점검 표 앞 문단(progression.lead)·그림 없는 기능 칩(prep-boons 백마술 → 그림 있는 기능 칩)·선물 표식(theo-03 → {item:id|gift}, 사전 이름)·
 //   다른 이름 물품 굵은 글(theo-08 '코샤루가' → 사전 이름 코샬루 가아)·--gold-markup(옛 1부 골드 HTML의 꼴 표식을 gold.json 글에 옮김, 띄어쓰기는 gold.json 그대로).
+// 스테이지 9(dietrich-plan, 2026-12-07): service-sunday 봉사 신 순서 앞 '남은 ' 꼴(left:true).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { load } from 'cheerio';
 import { loadCanon } from '../../lib/canon/load.ts';
@@ -129,7 +130,9 @@ function groupOf(block, g, ctx) {
         if (label === '지원 집중') b.support = dd.children('.support-focus-row').toArray().map(r => { const as = $(r).find('.support-targets > a').toArray();
           // [U94] 12-07: 얼굴 섞임도 모두 얼굴 단추(스테이지 7 레다 하르빈)
           return { targets: as.map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id || miss('지원 대상', $.html(a))), text: inline($, $(r).children('p'), ctx) }; }); // [U94] 12-07: 얼굴 없던 대상도 얼굴 단추(bare 없음, --dry-run에서 그 블록은 다름 → --allow)
-        else if (label === '막타 배분') { b.finish = true; if (g.stage.includes('-war-')) b.war = true; const bare = dd.children('a.inline-person').toArray().filter(a => !$(a).children('img').length).map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id); if (bare.length) b.bare = [...new Set(bare)]; }
+        else if (label === '막타 배분') { b.finish = true; if (g.stage.includes('-war-')) b.war = true; const ps = dd.children('a.inline-person').toArray(), idOf = a => byKo(canon.characters.characters, $(a).children('span').text())?.id, withImg = new Set(ps.filter(a => $(a).children('img').length).map(idOf));
+          // 스테이지 9(dietrich-plan): 같은 인물이 그림 있는 링크로도 나오면 bare에 넣지 않는다(옛 HTML 파비오 첫 링크만 그림 없음 → 둘 다 얼굴, 그림 +1 → --allow·regen)
+          const bare = ps.filter(a => !$(a).children('img').length).map(idOf).filter(id => !withImg.has(id)); if (bare.length) b.bare = [...new Set(bare)]; }
         else miss('메모', label); }
       notes.push(b);
     }
@@ -242,14 +245,16 @@ const SUNDAY_TRAINING = P1.service[3][0];
 P1['service-sunday'] = [
   [RE('이 장 첫날, 이번 주 봉사를 이미 했는지 확인한다. 아직 안 했으면 현재 목표 신의 길일 또는 일요일에 1회를 쓴다. 장이 바뀌어도 일요일 전에는 새 횟수가 아니다.'), (m, A) => { A.opening = true; return 'opening'; }],
   [RE('{date:@@} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다. \n@@ 중 첫 미달 목표를 고른다. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터다. \n별표 인물 2명·의욕 1씩을 확인한다. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인하고 봉사를 실행한 횟수에 더하지 않는다.'),
-    (m, A) => { const g = gods(m[2]); if (A.gods && JSON.stringify(A.gods) !== JSON.stringify(g)) return; A.gods = g; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
+    (m, A) => { const [g, left] = leftGods(m[2]); if (A.gods && (JSON.stringify(A.gods) !== JSON.stringify(g) || !!A.left !== left)) return; A.gods = g; if (left) A.left = true; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
   // 스테이지 8(theodora-plan): 끝의 '자유행동 없으면 넘김' 문장이 없는 꼴(pass:false). 한 묶음 안 봉사 줄은 같은 꼴이어야 한다.
   [RE('{date:@@} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다. \n@@ 중 첫 미달 목표를 고른다. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터다. \n별표 인물 2명·의욕 1씩을 확인한다.'),
-    (m, A) => { const g = gods(m[2]); if (A.gods && JSON.stringify(A.gods) !== JSON.stringify(g)) return; if ((A.temples || []).length && A.pass !== false) return; A.gods = g; A.pass = false; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
+    (m, A) => { const [g, left] = leftGods(m[2]); if (A.gods && (JSON.stringify(A.gods) !== JSON.stringify(g) || !!A.left !== left)) return; if ((A.temples || []).length && A.pass !== false) return; A.gods = g; if (left) A.left = true; A.pass = false; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
   [SUNDAY_TRAINING, (m, A) => { if (!(A.temples || []).includes(m[1])) return; (A.trainings ||= []).push(m[1]); return `training-${A.trainings.length - 1}`; }],
 ];
-const P1_FINAL = { 'service-sunday': A => { const o = { opening: A.opening ?? false, temples: A.temples ?? [], trainings: A.trainings ?? [], ...(A.gods ? { gods: A.gods } : {}), ...(A.pass === false ? { pass: false } : {}) }; for (const k of Object.keys(A)) delete A[k]; Object.assign(A, o); } };
+const P1_FINAL = { 'service-sunday': A => { const o = { opening: A.opening ?? false, temples: A.temples ?? [], trainings: A.trainings ?? [], ...(A.gods ? { gods: A.gods } : {}), ...(A.left ? { left: true } : {}), ...(A.pass === false ? { pass: false } : {}) }; for (const k of Object.keys(A)) delete A[k]; Object.assign(A, o); } };
 const gods = t => t.split(' → ').map(x => { const m = x.match(/^\{god:([^:}]+):(\d)(\|bare)?\}$/); if (!m) throw new Miss(`봉사 신 순서: ${t}`); return [m[1], +m[2], ...(m[3] ? ['bare'] : [])]; });
+// 스테이지 9(dietrich-plan): 봉사 신 순서 앞 '남은 '(디트리히 1부 봉사 줄 꼴) → service-sunday 인자 left
+const leftGods = t => t.startsWith('남은 ') ? [gods(t.slice(3)), true] : [gods(t), false];
 const week = (A, w) => { (A.weeks ||= []).push(w); return `temple-${A.weeks.length - 1}`; };
 const P1_KIND = id => (id.match(/^(xp-review|ready|calendar|holiday|watch|service)-/) || [])[1] || (/^sequential-dungeon-/.test(id) ? 'exam-dungeon' : undefined);
 /** 1부 틀: 줄마다 꼴을 알아보고 인자·이름표를 뽑는다(같은 이름표·다른 인자면 그 줄은 손 글). 뽑힌 줄이 없으면 undefined. */
@@ -325,7 +330,7 @@ if (args.includes('--gold-markup')) {
     const rows = $('tbody tr').toArray(), lis = $('ul.gold-extras > li').toArray(), notes = $('p.gold-note').toArray().slice(0, -1);
     if (rows.length !== c.items.length || lis.length !== c.extras.length || notes.length !== c.notes.length) throw new Error(`${b.id}: 골드 줄 수가 gold.json과 다르다`);
     const set = (o, k, el, where) => { const v = merge(o[k], inline($, el, ctx), where); if (v !== o[k]) { o[k] = v; n++; } };
-    rows.forEach((tr, i) => { set(c.items[i], 'label', $(tr).find('span.gold-purpose')[0], `${b.id} items[${i}].label`); set(c.items[i], 'note', $(tr).find('small')[0], `${b.id} items[${i}].note`); });
+    rows.forEach((tr, i) => { set(c.items[i], 'label', $(tr).find('span.gold-purpose')[0], `${b.id} items[${i}].label`); set(c.items[i], 'note', $(tr).find('small.gold-item-note')[0], `${b.id} items[${i}].note`); });
     lis.forEach((li, i) => { const lab = $(li).clone(); lab.children('b,small').remove(); set(c.extras[i], 'label', lab[0], `${b.id} extras[${i}].label`); c.extras[i].label = c.extras[i].label.replace(/\s+$/, ''); set(c.extras[i], 'note', $(li).children('small')[0], `${b.id} extras[${i}].note`); });
     notes.forEach((p, i) => { const v = merge(c.notes[i], inline($, p, ctx), `${b.id} notes[${i}]`); if (v !== c.notes[i]) { c.notes[i] = v; n++; } });
   }

@@ -840,3 +840,16 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
   - L1 자리 id·묶음 자리 이유(위 '장 안 묶음 자리', regen 이유, `canon-chapters-check` 주석). L2 빈 대상 줄은 9장 theo-08·11장 theo-10 둘(주석·문서), 후보 질문 9. L3 봉사 신 `bare`는 셋째만. L4 장소 이름 '코샤루 호수' → '코샬루 호수'(영입 정본 `recruits.json`·옛 자료 다수와 같은 표기, 5장 할 일 한 칸, regen 2·스냅숏 2). L5 티아라 영입 주의 "…{gold:3000} 모두 필요".
   - `node scripts/release.mjs fast` 통과(230.6초).
 - 다음 1부 스테이지(`dietrich-plan`)에서 쓸 것: 1부 골드는 `--gold-markup`으로 꼴 표식을 gold.json에 옮긴다(줄 나눔은 그리는 쪽 규칙). 봉사 줄 꼴이 또 다르면 `service`·`service-sunday` 인자를 넓히거나 손 글. 점검 표 앞 문단은 `lead`.
+
+## 5단계 스테이지 9(dietrich-plan) 결과 (2026-12-07)
+
+- 시작 전 정리 없음(새 방식: 스테이지 8과 함께 마지막에 한 번 배포, `snapshotBase` ab874f9 그대로, 허용 목록에 스테이지 8 항목이 남아 있음). 커밋·Fable 검토 전.
+- 옮긴 것: `content/canon/chapters/dietrich-plan.json`(이전 스크립트가 씀, 장 13개). 묶음 175·할 일 440줄(틀 줄 155·손 글 285, 그중 표시 대체 `plain` 17)·묶음 제목 대체 2·묶음 밖 블록 27·`tree` 블록 5. `CHAPTER_STAGES`·`CHAPTER_FILES`에 더함. 새 ID 0, ID 바뀜 0.
+- 이전 스크립트 `--dry-run`: 알고 쓰는 다른 블록 7개만 `--allow` — `gold-dietrich-01~03`([U93] 1~3장 표 꼴), `di-02`([U94] 이오 얼굴, 화면은 12-07부터 이미 얼굴), `miss-di05-fabio-chain`·`miss-di10-fabio-chain`·`miss-di12-answerer`(막타 배분: 옛 HTML은 파비오 첫 링크만 그림이 없고 같은 줄 다른 링크는 그림 — 그림 있는 링크로도 나오는 인물은 `bare`에 넣지 않아 둘 다 얼굴, 인물 그림 +1). `--gold-markup`의 메모 칸 고르기를 `small.gold-item-note`로 고침(디트리히 6장 재료 단추 안 '위치' small을 메모로 잘못 집음).
+- 틀: 있던 틀 7개 — `xp-review` 12묶음 12줄 · `ready` 21묶음 21줄 · `exam-dungeon` 9묶음 18줄 · `calendar` 9묶음 9줄 · `service-sunday` 20묶음 69줄 · `holiday` 10묶음 20줄 · `watch` 6묶음 6줄. 디트리히 봉사 줄은 봉사 신 순서 앞에 '남은 '이 붙어 **넷째 봉사 틀 대신** `service-sunday` 인자 `left`(참 = '남은 ')를 더함. 갈래 조건 opening·pass·left 셋(조건 3개 한도 안).
+- 손 글 [U91] 명사형: 335가지 글(칸 482개). 그중 60가지는 앞 스테이지 쌍 파일의 새 글을 그대로 썼다. 표 `scripts/archive/u91-dietrich-plan-rewrite-20261207.tsv`, 쌍 `u91-dietrich-plan-pairs-20261207.json`. 앞 스테이지와 같은 옛 문장 꼴은 같은 새 꼴(어긋남 0 확인). 표시 대체 줄 '지원3'·'끝냈으면11/27'·'{c:dietrich}1부'·'보상5,000'은 숫자 앞을 띄어 적음.
+- 고친 검사: `canon-chapters-check` 표시 대체 줄 대조가 금액 뒤 조사 앞 빈칸('8,000G 로' ⇄ '8,000G로')을 빼고 비교(옛 변환이 금액 span 뒤에 넣는 빈칸, 화면은 대체 글 그대로).
+- 1부 골드: 4~12장 9곳은 `--gold-markup`이 꼴 표식을 `gold.json` 디트리히 글에 옮김(옛 HTML에 메모 줄 나눔 없음). 맨글 바뀜은 '궁술C'→'궁술 C'·'지원3'→'지원 3'(regen 31).
+- 허용 목록: `regen` 합 7,116(스테이지 9 이유: [U91] 손 글 908·1부 틀 391·옛 사본 띄어쓰기 109·인계 메모 자리 89·[U93] 36·gold.json 꼴 표식 31·옛 블록 title 20·묶음 자리 1·자리 id 1). `snapshot` 1,835항목(스테이지 9: [U91] 1,198·옛 사본 띄어쓰기 52·[U93] 16). 도구 `scripts/archive/dietrich-plan-allow-20261207.mjs regen|snapshot`(스테이지 8 항목은 이유를 그대로 둠).
+- 사용자 규칙 대조는 Fable 마지막 검토 때 함께 본다(바뀐 뜻 없음: 명사형·띄어쓰기·꼴 표식만).
+- `node scripts/release.mjs fast` 통과(148.9초).

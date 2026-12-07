@@ -1020,7 +1020,7 @@
         "anchor": "miss-di04-south",
         "items": [
           {
-            "label": "{c:io} 영입용",
+            "label": "{c:io|chip} 영입용",
             "amount": 800,
             "kind": "due",
             "note": ""
@@ -1041,17 +1041,17 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           }
@@ -1085,7 +1085,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:fianna} 영입 적립",
+            "label": "{c:fianna|chip} 영입 적립",
             "amount": 3000,
             "kind": "carry",
             "note": "계획 적립금. 이미 영입·보유했으면 전액 해제. 철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선."
@@ -1093,17 +1093,17 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           }
@@ -1117,16 +1117,16 @@
         "anchor": "miss-di06-alexandra",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}2개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|2개} 적립",
             "kind": "carry",
             "note": "이 루트는2개. 리베이라 기본750G×2. 이미 확보했으면 제외.",
             "unit": 750,
             "count": 2
           },
           {
-            "label": "실전 {item:선더 소드}2자루 +1 강화용",
+            "label": "실전 {item:선더 소드|+2자루} +1 강화용",
             "kind": "due",
-            "note": "자루당 {item:뇌석}2·기본500G. 이미 +1 이상인 자루는 제외.",
+            "note": "자루당 {item:뇌석|+2}·기본500G. 이미 +1 이상인 자루는 제외.",
             "unit": 500,
             "count": 2
           },
@@ -1137,7 +1137,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:fianna} 영입 적립",
+            "label": "{c:fianna|chip} 영입 적립",
             "amount": 3000,
             "kind": "carry",
             "note": "계획 적립금. 이미 영입·보유했으면 전액 해제. 철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선."
@@ -1145,17 +1145,17 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           }
@@ -1169,7 +1169,7 @@
         "anchor": "di-08",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}2개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|2개} 적립",
             "kind": "carry",
             "note": "이 루트는2개. 리베이라 기본750G×2. 이미 확보했으면 제외.",
             "unit": 750,
@@ -1189,7 +1189,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:fianna} 영입 적립",
+            "label": "{c:fianna|chip} 영입 적립",
             "amount": 3000,
             "kind": "carry",
             "note": "계획 적립금. 이미 영입·보유했으면 전액 해제. 철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선."
@@ -1197,22 +1197,22 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1231,7 +1231,7 @@
         "anchor": "miss-di08-night",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}2개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|2개} 적립",
             "kind": "carry",
             "note": "이 루트는2개. 리베이라 기본750G×2. 이미 확보했으면 제외.",
             "unit": 750,
@@ -1251,7 +1251,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:fianna} 영입 적립",
+            "label": "{c:fianna|chip} 영입 적립",
             "amount": 3000,
             "kind": "carry",
             "note": "계획 적립금. 이미 영입·보유했으면 전액 해제. 철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선."
@@ -1259,22 +1259,22 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1284,7 +1284,7 @@
             "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 800,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           }
@@ -1298,7 +1298,7 @@
         "anchor": "di-12",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}2개 적립",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|2개} 적립",
             "kind": "carry",
             "note": "이 루트는2개. 리베이라 기본750G×2. 이미 확보했으면 제외.",
             "unit": 750,
@@ -1318,7 +1318,7 @@
             "note": "회복·수리·훈련·이동을 위한 권장 여유금."
           },
           {
-            "label": "{c:fianna} 영입 적립",
+            "label": "{c:fianna|chip} 영입 적립",
             "amount": 3000,
             "kind": "carry",
             "note": "계획 적립금. 이미 영입·보유했으면 전액 해제. 철검 여유금은 확정 단가가 아니며 실제 미보유분 가격을 우선."
@@ -1326,22 +1326,22 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1351,24 +1351,24 @@
             "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 800,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           },
           {
-            "label": "{c:simon} 영입금(「앞」이면 재도전마다 추가)",
+            "label": "{c:simon|chip} 영입금(「앞」이면 재도전마다 추가)",
             "amount": 500,
-            "note": "지원 대화를 위한 수집 영입. 이미 영입했으면 제외."
+            "note": "{em:지원 대화}를 위한 수집 영입. 이미 영입했으면 제외."
           },
           {
-            "label": "{c:zarcone} 영입금(거절 반복 뒤)",
+            "label": "{c:zarcone|chip} 영입금(거절 반복 뒤)",
             "amount": 10,
-            "note": "지원 대화를 위한 수집 영입. 이미 영입했으면 제외."
+            "note": "{em:지원 대화}를 위한 수집 영입. 이미 영입했으면 제외."
           }
         ],
         "notes": [
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
-          "{c:sofia} 지원3 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
+          "{c:sofia} {n:지원 3} 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
         ]
       },
       {
@@ -1376,7 +1376,7 @@
         "anchor": "miss-di10-fabio-chain",
         "items": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}2개 구입",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|2개} 구입",
             "kind": "due",
             "note": "리베이라 기본750G×2. 기존 리베이라 방문과 묶거나 이미 확보했으면 제외.",
             "unit": 750,
@@ -1390,9 +1390,9 @@
             "count": 1
           },
           {
-            "label": "{c:ultand} {class:wing-soldier} 중급 시험 증서 1장용",
+            "label": "{c:ultand|chip} {class:wing-soldier} 중급 시험 증서 1장용",
             "kind": "due",
-            "note": "10장 종료 전 {class:wing-soldier} 시험. 이미 합격했거나 증서를 보유하면 제외.",
+            "note": "10장 종료 전 {class:wing-soldier|plain} 시험. 이미 합격했거나 증서를 보유하면 제외.",
             "unit": 500,
             "count": 1
           },
@@ -1405,22 +1405,22 @@
         ],
         "extras": [
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1430,14 +1430,14 @@
             "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 800,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           }
         ],
         "notes": [
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
-          "{c:sofia} 지원3 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
+          "{c:sofia} {n:지원 3} 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
         ]
       },
       {
@@ -1453,27 +1453,27 @@
         ],
         "extras": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}이 아직 없으면",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|}이 아직 없으면",
             "amount": 3000,
             "note": "Game8 다그시온 기본1,500G×2개 예산. 로컬 리베이라750G 표기와 차이가 있어 실제 상점·할인 적용 가격을 우선. 이미 보유하면 제외."
           },
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1483,19 +1483,19 @@
             "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 800,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           },
           {
-            "label": "{c:lilian} 영입금",
+            "label": "{c:lilian|chip} 영입금",
             "amount": 5000,
-            "note": "지원 대화를 위한 수집 영입. 이미 영입했으면 제외."
+            "note": "{em:지원 대화}를 위한 수집 영입. 이미 영입했으면 제외."
           }
         ],
         "notes": [
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
-          "{c:sofia} 지원3 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
+          "{c:sofia} {n:지원 3} 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
         ]
       },
       {
@@ -1503,16 +1503,16 @@
         "anchor": "miss-di12-answerer",
         "items": [
           {
-            "label": "{c:alexandra}·{c:io} 비탑승 중급 자격용",
+            "label": "{c:alexandra|chip}·{c:io|chip} 비탑승 중급 자격용",
             "kind": "due",
             "note": "중급 증서2장 기준. 이미 가진 자격은 무료 변경. {c:io}가 상급 자격까지 가졌다면 같은 등급 비탑승용으로2,500G 추가.",
             "unit": 500,
             "count": 2
           },
           {
-            "label": "{c:ultand} {class:dragoon} 상급 시험 증서 1장용",
+            "label": "{c:ultand|chip} {class:dragoon} 상급 시험 증서 1장용",
             "kind": "due",
-            "note": "{skill:spear:B}·{skill:flying:C}·Lv35와 {class:dragoon} 해금 뒤 1부 안에 시험. 이미 합격했거나 증서를 보유하면 제외.",
+            "note": "{skill:spear:B}·{skill:flying:C}·{lv:35}와 {class:dragoon|plain} 해금 뒤 1부 안에 시험. 이미 합격했거나 증서를 보유하면 제외.",
             "unit": 3000,
             "count": 1
           },
@@ -1525,27 +1525,27 @@
         ],
         "extras": [
           {
-            "label": "{c:nuzzuo} 영입용 {item:철의 활}이 아직 없으면",
+            "label": "{c:nuzzuo|chip} 영입용 {mat:iron-bow:철의 활|}이 아직 없으면",
             "amount": 3000,
             "note": "Game8 다그시온 기본1,500G×2개 예산. 로컬 리베이라750G 표기와 차이가 있어 실제 상점·할인 적용 가격을 우선. 이미 보유하면 제외."
           },
           {
-            "label": "{c:dante}가 아직 미영입이면",
+            "label": "{c:dante|chip}가 아직 미영입이면",
             "amount": 8000,
             "note": "이미 지급했으면 제외."
           },
           {
-            "label": "{c:fianna}가 아직 미영입이면",
+            "label": "{c:fianna|chip}가 아직 미영입이면",
             "amount": 3000,
             "note": "이미 영입한 경우 제외."
           },
           {
-            "label": "{item:롱 보우}1자루를 사야 하면",
+            "label": "{item:롱 보우|+1자루}를 사야 하면",
             "amount": 2000,
-            "note": "현재 {skill:bow}C 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
+            "note": "현재 {skill:bow:C} 담당에게 없고 실제 판매 중일 때만. 이미 보유하면 제외."
           },
           {
-            "label": "{item:재계의 검}1자루를 구매하면",
+            "label": "{item:재계의 검|+1자루}를 구매하면",
             "amount": 3000,
             "note": "확정 판매품을 사기로 했을 때만. 무료 회수·교환으로 마련했다면 제외."
           },
@@ -1555,19 +1555,19 @@
             "note": "이미 합격·증서 보유면 제외.2부 무료 지급으로 미룰 인원은1부 구매하지 않음."
           },
           {
-            "label": "이번 표의 {c:io} 영입비가 없는데 아직 미영입이면",
+            "label": "이번 표의 {c:io|chip} 영입비가 없는데 아직 미영입이면",
             "amount": 800,
             "note": "이미 표에 포함돼 있으면 중복으로 더하지 않음."
           },
           {
-            "label": "{c:io} 보관용 자격이 상급이어야 하면",
+            "label": "{c:io|chip} 보관용 자격이 상급이어야 하면",
             "amount": 2500,
             "note": "기본 중급500 대신 상급3,000이 필요할 때의 차액. 이미 비탑승 상급 자격이 있으면0G."
           }
         ],
         "notes": [
           "실제 출격할 인물의 미보유 자격만 산다. 교대해 빠진 동료·수집 인물·스킵만 할 부대의 증서와 유료 훈련비는 이 예산에서 뺀다.",
-          "{c:sofia} 지원3 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
+          "{c:sofia} {n:지원 3} 선물은 싼 선호품으로 첫 인연만 · 고정 영입금 없음 · {skill:white_magic:B}·{class:bishop} 미보유 시험은 기존 증서 예산 우선"
         ]
       }
     ],

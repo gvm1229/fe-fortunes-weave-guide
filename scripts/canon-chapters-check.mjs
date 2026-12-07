@@ -208,8 +208,9 @@ export function checkChapters(canon, diffs = []) {
     const fileSeq = file.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id || ''}`)), viewSeq = view.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id.startsWith(`${stage}-source-`) ? '' : b.id}`));
     assert.deepEqual(viewSeq, fileSeq, `${where}: 화면 장·블록 순서가 장 파일과 다르다(장은 장 파일 위치가 정한다)`);
     // 표시 대체 줄: 새 트리 글 = 대체 글(맨글)
-    const plainText0 = new Map(made.flatMap(g => g.actions.filter(a => a.plain).map(a => [a.id, a.text])));
-    for (const ch of view.chapters) for (const blk of ch.blocks) for (const [id, nodes] of Object.entries(blk.actions)) if (plainText0.has(id)) assert.equal(treeText(nodes).replace(/\s+/g, ' ').trim(), plainText0.get(id).replace(/\s+/g, ' ').trim(), `${where} ${id}: 표시 대체 줄의 새 트리 글이 대체 글과 다르다`);
+    // 금액 뒤 조사 앞 빈칸은 옛 변환이 금액 span 뒤에 넣는 것이라 비교에서 뺀다(스테이지 9 dietrich-plan '8,000G로', 화면은 대체 글 그대로)
+    const plainText0 = new Map(made.flatMap(g => g.actions.filter(a => a.plain).map(a => [a.id, a.text]))), norm = t => t.replace(/\s+/g, ' ').replace(/(\d[\d,]*G) (?=[가-힣])/g, '$1').trim();
+    for (const ch of view.chapters) for (const blk of ch.blocks) for (const [id, nodes] of Object.entries(blk.actions)) if (plainText0.has(id)) assert.equal(norm(treeText(nodes)), norm(plainText0.get(id)), `${where} ${id}: 표시 대체 줄의 새 트리 글이 대체 글과 다르다`);
     const strip = chs => comparable(chs).map(ch => ({ ...ch, blocks: ch.blocks.map(b => ({ ...b, actions: Object.fromEntries(Object.entries(b.actions).filter(([id]) => !plainIds.has(id))) })) }));
     // 장 사이로 옮긴 블록(사용자 결정 12-05 로레타 3부 묶음): 블록마다 #chapterOf 한 항목(옛 장 → 새 장)으로 적고, 트리 비교는 새 장 배치에 맞춘 옛 블록과 한다(자리 밀림으로 뒤 블록 모든 칸이 다르게 보이지 않게)
     const oldBlock = new Map(oldCh.flatMap(ch => ch.blocks.map(b => [b.id, [ch.title, b]])));
