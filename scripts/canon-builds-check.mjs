@@ -12,7 +12,7 @@ import { BuildFile, BUILD_FILES } from '../lib/canon/schema.ts';
 import { BUILD_ROUTE_FILES, CHAPTER_STAGES } from '../lib/canon/load.ts';
 import { chapterView } from '../lib/canon/views.ts';
 import { playbookGroups } from '../lib/canon/legacy-chapters.ts';
-import { parseRefs, missingRefs } from '../lib/canon/refs.ts';
+import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
 import { bareNames } from '../lib/canon/names.ts';
 import { pathClasses, floorLabel, goalWhen, examSkills } from '../lib/canon/templates/path.ts';
 import { PHRASES, personSummary, cautionAlexandra, joinChapter, joinFromTasks, recruitOnlyReason, charioteerGoal, charioteerSkills, examLine } from '../lib/canon/templates/person.ts';
@@ -62,6 +62,17 @@ export function checkRefText(canon, where, at, text, allowed) {
 /** 노드 안의 모든 글(열쇠·경로와 함께). */
 export { strings };
 
+/** [U91] 정본 손 글 끝맺음(6단계 6-7): 루트판·gold.json·training.json·prep.json의 한글 글 칸 전부(파일 머리 note·출처·이름표 칸 뺌). 6단계 전에는 예외였다. */
+const NOUN_SKIP = new Set(['source', 'nameSource', 'listSource', 'imageSource', 'reviewUrl', 'japanese', 'decision', 'slug', 'icon', 'portrait', 'reviewed', 'sources']);
+export function checkCanonNoun(canon) {
+  let n = 0;
+  const files = { ...Object.fromEntries(Object.entries(canon.builds).map(([r, j]) => [`builds/${r}`, j])), gold: canon.gold, training: canon.training, prep: canon.prep };
+  for (const [f, j] of Object.entries(files)) {
+    const walk = (v, at) => { if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${at}[${i}]`)); else if (v && typeof v === 'object') { for (const [k, x] of Object.entries(v)) if (!NOUN_SKIP.has(k) && `${at}.${k}` !== '.note') walk(x, `${at}.${k}`); }
+      else if (typeof v === 'string' && /[가-힣]/.test(v)) { n++; let t; try { t = plainText(parseRefs(v, at), canon); } catch { t = v; } for (const s of notNoun(t)) assert.fail(`[U91] 정본 손 글이 명사형이 아니다(content/canon/${f}.json${at}): ${JSON.stringify(s)}`); } };
+    walk(j, ''); }
+  return n;
+}
 export function checkBuilds(canon, diffs = []) {
   const before = diffs.length;
   // 1. 모양·id

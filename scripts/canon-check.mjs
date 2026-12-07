@@ -23,7 +23,7 @@ import { loadCanon } from '../lib/canon/load.ts';
 import { classDetailsFile, classManifestFile, yuphasClassesFile, peopleDisplayFile, itemManifestFile, affordableGiftsFile, yuphasLinkSections, yuphasNameSections } from '../lib/canon/legacy.ts';
 import { parseRefs, missingRefs, plainText } from '../lib/canon/refs.ts';
 import { SKILL_IDS } from '../lib/check-state.ts';
-import { checkBuilds, checkRefText } from './canon-builds-check.mjs';
+import { checkBuilds, checkRefText, checkCanonNoun } from './canon-builds-check.mjs';
 import { checkTeam } from './canon-team-check.mjs';
 import { checkTraining } from './canon-training-check.mjs';
 import { checkGold } from './canon-gold-check.mjs';
@@ -113,6 +113,8 @@ else {
   const training = checkTraining(canon, diffs);
   // 9. 골드 정본(4단계): scripts/canon-gold-check.mjs
   const gold = checkGold(canon, diffs);
+  // 9-1. [U91] 정본 손 글 끝맺음(6단계 6-7)
+  const nounCells = checkCanonNoun(canon);
   // 10. 할 일 장 정본(5단계): scripts/canon-chapters-check.mjs
   const chapters = checkChapters(canon, diffs);
   // 11. 허용 목록(regen·snapshot): 모든 재생성 비교를 모은 뒤 한 번(scripts/lib/migration-allow.mjs)

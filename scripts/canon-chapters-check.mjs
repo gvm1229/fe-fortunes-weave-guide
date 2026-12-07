@@ -59,7 +59,7 @@ const CANON_CALL = /canon(?:Read|Text)\(\s*['"`][^'"`\n]*['"`]\s*\)/g;
 const dropShared = nodes => nodes.filter(n => typeof n === 'string' || !n.attrs['data-shared-notice']).map(n => typeof n === 'string' ? n : { ...n, children: dropShared(n.children) });
 const comparable = chapters => chapters.map(ch => ({ title: ch.title, event: ch.event, blocks: ch.blocks.map(({ raw, expected, ...b }) => ({ ...b, notes: dropShared(b.notes) })) }));
 /** 글 속 참조 묶음과 숫자 묶음([U91] 바뀜 확인). 맨글이면 이름을 이름 사전으로 찾는다. */
-function meaning(text, canon) {
+export function meaning(text, canon) {
   const refs = bareNames(text, canon).map(h => h.ref).sort();
   const nums = (text.match(/\d[\d,]*/g) || []).map(n => n.replace(/,/g, '')).sort();
   return JSON.stringify({ refs, nums });
