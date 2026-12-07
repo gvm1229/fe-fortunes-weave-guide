@@ -5,7 +5,7 @@
 //   글자 { } 자체는 {{ }}로 적는다.
 //   5단계(할 일, 2026-12-04): 옛 할 일 HTML 표식을 같은 꼴로 다시 만들기 위한 것.
 //     값 {date:4/6} 날짜 · {n:글} 그 밖의 숫자 표식(글 그대로, 숫자가 있어야 함) · {em:글} 숫자 없는 같은 꼴 강조 · {god:칼라:1} 신 봉사 수 · {a:주소|글} 바깥 링크 · {mat:slug:물품 id|뒤 글} 영입 재료 단추 · {term:문서 주소|글} 용어 설명 단추(스테이지 6)
-//     꼴 표식(이름 뒤 |): 인물 |link·|link0(얼굴 없는 링크)·|chip·|chip0·|read·|read0 · 병종 |plain · 기능 |short·|plain · 물품 |plain·|+뒤 글(굵은 글 안 뒤 글) · 신 |bare
+//     꼴 표식(이름 뒤 |): 인물 |link·|link0(얼굴 없는 링크)·|chip·|chip0·|read·|read0 · 병종 |plain · 기능 |short·|plain · 물품 |plain·|+뒤 글(굵은 글 안 뒤 글)·|gift(선물 그림+이름, 스테이지 8 세오도라 1부 theo-03) · 신 |bare
 //     줄바꿈 글자(\n)는 옛 줄 나눔(br)이다.
 // 가져오기 없는 순수 함수(타입만)라 node가 바로 읽는다.
 import type { Canon } from './schema';
@@ -33,7 +33,7 @@ export type RefToken =
 const RANK = /^[SABCDE]\+?$/, NUM = /^\d+$/, SUPPORT = /^[1-3]$/;
 /** 참조 하나({ } 안 글)를 토큰으로. 모양이 틀리면 던진다. */
 /** 꼴 표식(5단계): 종류마다 받는 값. 물품의 +뒤 글은 따로 본다. */
-export const FORMS: Record<string, readonly string[]> = { person: ['link', 'link0', 'chip', 'chip0', 'read', 'read0'], class: ['plain'], skill: ['short', 'plain'], item: ['plain'], god: ['bare'] };
+export const FORMS: Record<string, readonly string[]> = { person: ['link', 'link0', 'chip', 'chip0', 'read', 'read0'], class: ['plain'], skill: ['short', 'plain'], item: ['plain', 'gift'], god: ['bare'] };
 function one(full: string, where: string): RefToken {
   const need = (ok: boolean) => { if (!ok) throw new Error(`참조 모양이 틀렸다: {${full}} (${where})`); };
   const head = full.slice(0, full.indexOf(':') + 1);

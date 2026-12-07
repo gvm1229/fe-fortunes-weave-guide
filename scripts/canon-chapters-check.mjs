@@ -82,6 +82,8 @@ export function chapterOrderMismatch(file, oldGroups) {
     return oldOrder.filter(id => set.has(id)).join() !== mine.join(); }).map(ch => ch.title);
 }
 
+/** 지원 집중 줄의 '이미 영입한 {c:…}·…는 제외' 절(대상이 아니라 뺄 인물, 스테이지 8 theo-08). */
+const EXCLUDED_ONLY = /이미 영입한 (?:\{c:[^}]+\}·?)+는 제외/g;
 export function checkChapters(canon, diffs = []) {
   const before = diffs.length;
   // 0. 등록
@@ -146,7 +148,8 @@ export function checkChapters(canon, diffs = []) {
     }
     for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상 칸에 얼굴 없음 표시(bare) 금지(화면 얼굴은 scripts/render-text.mjs [U94]가 봄)`);
     // 지원 집중 줄 빈 대상 칸(레다 1부 5장 leda-03, 스테이지 7, Fable 검토 53 L2): 줄 글에 인물 참조가 없을 때만(인물을 말하면서 대상 단추를 빼지 않게)
-    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text), `${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
+    //   예외(스테이지 8 세오도라 1부 9장 theo-08): '이미 영입한 {c:…}·{c:…}는 제외' 절의 인물은 대상이 아니라 뺄 인물이라 세지 않는다(EXCLUDED_ONLY)
+    for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text.replace(EXCLUDED_ONLY, '')), `${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
     assert.equal(file.stage, stage, `${where}: stage 칸이 파일 이름과 다르다`);
@@ -188,8 +191,19 @@ export function checkChapters(canon, diffs = []) {
       const vals = file.chapters.flatMap(ch => ch.blocks).filter(g => g.kind === 'group' && g.gen === gen && g.args?.[k] !== undefined).map(g => [g.id, JSON.stringify(g.args[k])]);
       for (const [id, v] of vals) assert.equal(v, vals[0][1], `${where} ${id}: 틀 ${gen} 인자 ${k}(봉사 신 순서)가 같은 스테이지의 ${vals[0][0]}와 다르다`); }
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
-    const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
-    const view = chapterView(stage, canon), plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));
+    const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh0 = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
+    const view = chapterView(stage, canon);
+    // 이름 없는 블록의 자리 id(`<stage>-source-N`, N = 스테이지 블록 자리)는 장 파일 블록 순서가 옛 HTML 블록 순서와 다르면 밀린다(스테이지 8 세오도라 1부: 옛 HTML에서 8장 뒤에 있던
+    // ready-theodora-dante를 옛 화면처럼 7장에 두어 8·12장 점검 블록 79→80·148→149). 같은 장·같은 제목의 이름 없는 블록 하나로만 짝짓고 regen #sourceId에 옛·새 id를 적는다.
+    const newSource = new Map(view.chapters.flatMap(ch => ch.blocks.filter(b => b.id.startsWith(`${stage}-source-`)).map(b => [b.id, `${ch.title}|${b.title}`])));
+    const oldCh = oldCh0.map(ch => ({ ...ch, blocks: ch.blocks.map(b => {
+      if (!b.id.startsWith(`${stage}-source-`) || newSource.has(b.id)) return b;
+      const hits = [...newSource].filter(([id, key]) => key === `${ch.title}|${b.title}` && !oldCh0.some(c => c.blocks.some(x => x.id === id)));
+      if (hits.length !== 1) return b;
+      diffs.push({ path: `content/derived/checklist.json(${stage})#sourceId.${b.id}`, before: b.id, after: hits[0][0] });
+      return { ...b, id: hits[0][0] };
+    }) }));
+    const plainIds = new Set(made.flatMap(g => g.actions.filter(a => a.plain).map(a => a.id)));
     // 화면 장 = 장 파일 장(블록마다, 2026-12-05): 묶음 제목의 'N구간'·'N장'이 아니라 장 파일 위치가 장을 정한다(장 사이로 옮긴 묶음이 제목 때문에 옛 장에 남지 않게)
     const fileSeq = file.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id || ''}`)), viewSeq = view.chapters.flatMap(ch => ch.blocks.map(b => `${ch.title}|${b.id.startsWith(`${stage}-source-`) ? '' : b.id}`));
     assert.deepEqual(viewSeq, fileSeq, `${where}: 화면 장·블록 순서가 장 파일과 다르다(장은 장 파일 위치가 정한다)`);

@@ -8,12 +8,14 @@
 // 묶음 밖 블록: 빈 블록·빈 자리표시(span id)·골드 규칙 문장(para)·2부 공통 골드(gold war)·장별 성장 점검(progression)·시작 요약(carry). 1부 골드(루트·장)는 그 스테이지에서 더한다.
 // 스테이지 6(cai-plan, 2026-12-07): 1부 골드(gold chapter, 12-07부터 1~3장·5장 예시도 장 번호만 [U93])·점검 표 뒤 문단(text)·지원 집중 대상(12-07부터 모두 얼굴 [U94])·용어 단추({term:})·1부 틀(part1Template: 줄 꼴 정규식 → 인자, 같은 분류·참조·숫자 묶음일 때만)·--allow=<블록>.
 // 스테이지 7(leda-plan, 2026-12-07): 준비도 틀 인자는 who(+heal·deadline)만(역할 글 = 루트판 lane일 때만)·주간 봉사 일요일 갱신 꼴(service-sunday)·이름 없는 기능 칩 합치기·leda-04 닫히지 않은 굵은 글 고침(HTML_FIX)·지원 대상 얼굴 섞임도 모두 얼굴·--allow를 묶음에도·--samples=all.
+// 스테이지 8(theodora-plan, 2026-12-07): service-sunday 넘김 문장 없는 꼴(pass:false)·점검 표 앞 문단(progression.lead)·그림 없는 기능 칩(prep-boons 백마술 → 그림 있는 기능 칩)·선물 표식(theo-03 → {item:id|gift}, 사전 이름)·
+//   다른 이름 물품 굵은 글(theo-08 '코샤루가' → 사전 이름 코샬루 가아)·--gold-markup(옛 1부 골드 HTML의 꼴 표식을 gold.json 글에 옮김, 띄어쓰기는 gold.json 그대로).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { load } from 'cheerio';
 import { loadCanon } from '../../lib/canon/load.ts';
 import { bareNames } from '../../lib/canon/names.ts';
 import { deriveStages, chapterTitle } from '../../lib/canon/derive.mjs';
-import { parseRefs } from '../../lib/canon/refs.ts';
+import { parseRefs, plainText } from '../../lib/canon/refs.ts';
 import { groupHtml, blockHtml } from '../../lib/canon/chapter-html.ts';
 import { TASK_TEMPLATES } from '../../lib/canon/templates/tasks.ts';
 import { htmlCtx, stageRoute } from '../../lib/canon/legacy-chapters.ts';
@@ -67,11 +69,17 @@ function inline($, el, ctx) {
       // 스테이지 7(leda-plan): 이름 없는 기능 칩(그림만) 바로 뒤 맨글이 그 기능 이름으로 시작하면 칩 하나로 합친다(화면 글 같음, 트리는 다름 → --allow·regen)
       if (!name && !rank && n.next?.type === 'text') { const s0 = canon.skills.skills.find(x => x.icon === $n.children('img').attr('src')); if (s0 && n.next.data.startsWith(s0.ko)) { out += `{skill:${s0.id}}`; strip = s0.ko; continue; } }
       const s = canon.skills.skills.find(x => x.ko === name || x.short === name);
+      // 스테이지 8(theodora-plan): 그림 없는 기능 칩(prep-boons '백마술' 하나뿐)은 다른 기능 칩과 같은 그림 있는 칩으로(그림 +1 → --allow·regen)
+      if (s && !$n.children('img').length && !rank && STAGE8_FIX.skillNoIcon.includes(s.id)) { out += `{skill:${s.id}}`; continue; }
       if (!s || !$n.children('img').length) miss('기능', $.html(n));
       out += `{skill:${s.id}${rank ? ':' + rank : ''}${s.ko === name ? '' : '|short'}}`; continue;
     }
+    // 스테이지 8(theodora-plan): 선물 표식(theo-03 한 곳, 그림+이름)은 물품 꼴 표식 |gift(같은 그림·모양), 다른 이름(두 자루 생선칼)은 사전 이름으로(--allow·regen)
+    if (n.name === 'span' && cls === 'gift-token') { const nm = $n.children('span').text(), i = canon.items.items.find(x => x.kind === 'gift' && (x.ko === nm || (x.aliases || []).includes(nm))); if (!i || !STAGE8_FIX.gift) miss('선물', $.html(n)); out += `{item:${i.id}|gift}`; continue; }
     if (n.name === 'strong' && cls === 'item-token') {
       if ($n.children().length) miss('물품 겹침', $.html(n));
+      const alias = STAGE8_FIX.alias.find(([a]) => text.startsWith(a));
+      if (alias) { out += `{item:${alias[1]}|+${text.slice(alias[0].length)}}`; continue; }
       const i = canon.items.items.filter(x => x.ko && text.startsWith(x.ko)).sort((a, b) => b.ko.length - a.ko.length)[0];
       if (!i) miss('물품', text);
       out += `{item:${i.id}${text === i.ko ? '' : '|+' + text.slice(i.ko.length)}}`; continue;
@@ -98,6 +106,8 @@ function figureOf($, f, ctx) {
 }
 /** 묶음 블록 HTML → 장 파일 묶음. */
 // 스테이지 7(leda-plan): 옛 HTML의 닫히지 않은 물품 굵은 글(leda-04 '선더 소드 교환은…')은 뒤 할 일·주의·그림까지 굵은 글로 감쌌다. 물품 이름 뒤에서 닫는다(화면 글 같음, 트리는 다름 → --allow·regen).
+// 스테이지 8: 다른 이름 물품 굵은 글('코샤루가 10개' → 사전 이름 '코샬루 가아 10개')·그림 없는 기능 칩·선물 표식 고침을 켬(theodora-plan만)
+const STAGE8_FIX = { alias: args.includes('theodora-plan') ? [['코샤루가', '코샬루 가아']] : [], skillNoIcon: args.includes('theodora-plan') ? ['white_magic'] : [], gift: args.includes('theodora-plan') };
 const HTML_FIX = { 'leda-04': [['<strong class="item-token">선더 소드 교환은', '<strong class="item-token">선더 소드</strong> 교환은']] };
 function groupOf(block, g, ctx) {
   let html = block.html;
@@ -184,8 +194,10 @@ function blockOf(block, ctx) {
     // 같은 글이 이어지는 장은 heads로 묶는다(Fable 검토 44 M5)
     const rows = [];
     for (const tr of $k.find('tbody tr').toArray()) { const head = inline($, $(tr).children('th'), ctx), text = inline($, $(tr).children('td'), ctx), last = rows.at(-1); if (last && last.text === text) last.heads.push(head); else rows.push({ heads: [head], text }); }
-    const paras = $k.children('p').toArray(); if (paras.length > 1 || (paras.length && paras[0].prev?.name !== 'table')) miss('점검 문단', block.title);
-    out.notes.push({ type: 'progression', rows, ...(paras.length ? { text: inline($, paras[0], ctx) } : {}), docs: docs() });
+    // 표 앞 문단(스테이지 8 세오도라 1부 5~12장)은 lead, 표 뒤 문단은 text. 그 밖의 자리·여러 개는 멈춘다.
+    const paras = $k.children('p').toArray(), table = $k.children('table')[0], lead = paras.filter(p => p.next === table), after = paras.filter(p => p.prev === table);
+    if (paras.length !== lead.length + after.length || lead.length > 1 || after.length > 1 || (lead.length && $k.children()[1] !== lead[0])) miss('점검 문단', block.title);
+    out.notes.push({ type: 'progression', ...(lead.length ? { lead: inline($, lead[0], ctx) } : {}), rows, ...(after.length ? { text: inline($, after[0], ctx) } : {}), docs: docs() });
     return out;
   }
   if (k.name === 'section' && cls === 'carry-summary') {
@@ -231,9 +243,12 @@ P1['service-sunday'] = [
   [RE('이 장 첫날, 이번 주 봉사를 이미 했는지 확인한다. 아직 안 했으면 현재 목표 신의 길일 또는 일요일에 1회를 쓴다. 장이 바뀌어도 일요일 전에는 새 횟수가 아니다.'), (m, A) => { A.opening = true; return 'opening'; }],
   [RE('{date:@@} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다. \n@@ 중 첫 미달 목표를 고른다. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터다. \n별표 인물 2명·의욕 1씩을 확인한다. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인하고 봉사를 실행한 횟수에 더하지 않는다.'),
     (m, A) => { const g = gods(m[2]); if (A.gods && JSON.stringify(A.gods) !== JSON.stringify(g)) return; A.gods = g; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
+  // 스테이지 8(theodora-plan): 끝의 '자유행동 없으면 넘김' 문장이 없는 꼴(pass:false). 한 묶음 안 봉사 줄은 같은 꼴이어야 한다.
+  [RE('{date:@@} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다. \n@@ 중 첫 미달 목표를 고른다. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터다. \n별표 인물 2명·의욕 1씩을 확인한다.'),
+    (m, A) => { const g = gods(m[2]); if (A.gods && JSON.stringify(A.gods) !== JSON.stringify(g)) return; if ((A.temples || []).length && A.pass !== false) return; A.gods = g; A.pass = false; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
   [SUNDAY_TRAINING, (m, A) => { if (!(A.temples || []).includes(m[1])) return; (A.trainings ||= []).push(m[1]); return `training-${A.trainings.length - 1}`; }],
 ];
-const P1_FINAL = { 'service-sunday': A => { const o = { opening: A.opening ?? false, temples: A.temples ?? [], trainings: A.trainings ?? [], ...(A.gods ? { gods: A.gods } : {}) }; for (const k of Object.keys(A)) delete A[k]; Object.assign(A, o); } };
+const P1_FINAL = { 'service-sunday': A => { const o = { opening: A.opening ?? false, temples: A.temples ?? [], trainings: A.trainings ?? [], ...(A.gods ? { gods: A.gods } : {}), ...(A.pass === false ? { pass: false } : {}) }; for (const k of Object.keys(A)) delete A[k]; Object.assign(A, o); } };
 const gods = t => t.split(' → ').map(x => { const m = x.match(/^\{god:([^:}]+):(\d)(\|bare)?\}$/); if (!m) throw new Miss(`봉사 신 순서: ${t}`); return [m[1], +m[2], ...(m[3] ? ['bare'] : [])]; });
 const week = (A, w) => { (A.weeks ||= []).push(w); return `temple-${A.weeks.length - 1}`; };
 const P1_KIND = id => (id.match(/^(xp-review|ready|calendar|holiday|watch|service)-/) || [])[1] || (/^sequential-dungeon-/.test(id) ? 'exam-dungeon' : undefined);
@@ -280,6 +295,43 @@ function applyTemplate(cg, route) {
 }
 
 const stages = args.filter(a => !a.startsWith('--'));
+// --gold-markup <stage>(스테이지 8): 옛 1부 골드 블록(4~12장) HTML의 꼴 표식(인물 칩·명성·지원·강조·물품 뒤 글·기능 등급·재료 단추)을 gold.json 그 루트 장 글에 옮긴다.
+//   글자·띄어쓰기는 gold.json 글 그대로(준비 화면·옛 chapter-gold.json 맨글이 바뀌지 않게), 표식만 옛 HTML에서. 줄 나눔(br)은 그리는 쪽 규칙(chapter-html goldBreaks)이 내므로 적지 않는다.
+if (args.includes('--gold-markup')) {
+  const st = rc.stages.find(s => s.id === stages[0]), ctx = htmlCtx(canon, st.id), route = stageRoute(st.id), G = read('content/canon/gold.json');
+  const ws = c => /\s/.test(c);
+  // S(gold.json 글)의 맨글에 R(옛 HTML 참조 글)의 토큰을 공백 빼고 맞춰, 글 조각은 S 맨글 그대로·참조는 R 것으로
+  function merge(S, R, where) {
+    const PS = plainText(parseRefs(S, where), canon);
+    let c = 0, out = '';
+    const take = n => { const s0 = c; let k = 0; while (c < PS.length && ws(PS[c])) c++; const f = c; while (k < n) { if (c >= PS.length) throw new Miss(`골드 글 맞추기(${where}): ${S} ⇄ ${R}`); if (!ws(PS[c])) k++; c++; } return [PS.slice(s0, f), PS.slice(f, c)]; };
+    // 참조 글 조각 그대로 다시 쓰기 위해 R을 토큰 단위로 잘라 둔다
+    const pieces = R.replace(/\n/g, '').split(/(\{(?!\{)[^{}]*\})/).filter(x => x !== '');
+    for (const pc of pieces) {
+      if (!pc.startsWith('{') || pc.startsWith('{{')) { const t = pc.replace(/\{\{/g, '{').replace(/\}\}/g, '}'); const [lead, body] = take(t.replace(/\s/g, '').length); out += (lead + body).replace(/[{}]/g, m => m + m); continue; }
+      const k = parseRefs(pc, where)[0], n = plainText([k], canon).replace(/\s/g, '').length, [lead, body] = take(n);
+      if (k.t === 'gold') { out += lead + body; continue; }
+      if (k.t === 'item' && k.form?.startsWith('+')) { const ko = plainText([{ ...k, form: undefined }], canon); if (!body.startsWith(ko)) throw new Miss(`골드 물품 이름(${where}): ${body}`); out += `${lead}{item:${k.id}|+${body.slice(ko.length)}}`; continue; }
+      if (k.t === 'mat') { const ko = plainText([{ t: 'item', id: k.item }], canon); if (!body.startsWith(ko)) throw new Miss(`골드 재료 이름(${where}): ${body}`); out += `${lead}{mat:${k.slug}:${k.item}|${body.slice(ko.length)}}`; continue; }
+      out += lead + pc;
+    }
+    if (PS.slice(c).trim()) throw new Miss(`골드 글 남음(${where}): ${PS.slice(c)}`);
+    return out + PS.slice(c);
+  }
+  let n = 0;
+  for (const b of st.blocks.filter(b => b.html?.includes('data-gold-route'))) {
+    const $ = load(b.html, null, false), ch = +$('section').attr('data-gold-chapter'), c = G.chapters[route].find(x => x.chapter === ch);
+    if (!c.items.length) continue;
+    const rows = $('tbody tr').toArray(), lis = $('ul.gold-extras > li').toArray(), notes = $('p.gold-note').toArray().slice(0, -1);
+    if (rows.length !== c.items.length || lis.length !== c.extras.length || notes.length !== c.notes.length) throw new Error(`${b.id}: 골드 줄 수가 gold.json과 다르다`);
+    const set = (o, k, el, where) => { const v = merge(o[k], inline($, el, ctx), where); if (v !== o[k]) { o[k] = v; n++; } };
+    rows.forEach((tr, i) => { set(c.items[i], 'label', $(tr).find('span.gold-purpose')[0], `${b.id} items[${i}].label`); set(c.items[i], 'note', $(tr).find('small')[0], `${b.id} items[${i}].note`); });
+    lis.forEach((li, i) => { const lab = $(li).clone(); lab.children('b,small').remove(); set(c.extras[i], 'label', lab[0], `${b.id} extras[${i}].label`); c.extras[i].label = c.extras[i].label.replace(/\s+$/, ''); set(c.extras[i], 'note', $(li).children('small')[0], `${b.id} extras[${i}].note`); });
+    notes.forEach((p, i) => { const v = merge(c.notes[i], inline($, p, ctx), `${b.id} notes[${i}]`); if (v !== c.notes[i]) { c.notes[i] = v; n++; } });
+  }
+  writeFileSync('content/canon/gold.json', JSON.stringify(G, null, 2) + '\n');
+  console.log(`gold.json ${route} 바꾼 칸 ${n}`); process.exit(0);
+}
 const report = {};
 for (const st of rc.stages) {
   if (stages.length && !stages.includes(st.id)) continue;

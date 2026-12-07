@@ -277,7 +277,7 @@ export const GoldFile = z.object({
 /** 할 일 장 정본(5단계, content/canon/chapters/<stage>.json). 글 칸은 참조 글(scripts/canon-chapters-check.mjs가 문법·id·맨이름을 본다). */
 export const STAGES = ['theodora-plan', 'leda-plan', 'dietrich-plan', 'cai-plan', 'theodora-war-plan', 'leda-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan'] as const;
 /** 옮긴 스테이지(장 파일이 정본). lib/canon/load.ts CHAPTER_STAGES와 같아야 한다(canon-check 비교). 여기 없는 스테이지는 옛 경로(react-content·playbook·표시 대체). */
-export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan', 'cai-plan', 'leda-plan'];
+export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan', 'cai-plan', 'leda-plan', 'theodora-plan'];
 type ElT = { tag: string; attrs?: Record<string, string>; children?: (ElT | string)[] };
 const El: z.ZodType<ElT> = z.lazy(() => z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()).optional(), children: z.array(z.union([El, z.string()])).optional() }).strict());
 const Figure = z.object({ src: asset, alt: z.string(), zoom: z.string().optional(), href: z.string().optional(), title: z.string().optional(), bare: z.literal(true).optional(), caption: z.string() }).strict();
@@ -321,8 +321,8 @@ export const OuterNote = z.discriminatedUnion('type', [
   // 골드 규칙 문장(p): war면 gold.json warScreen.rule(2부 네 스테이지 공통 한 벌), 아니면 gold.json screen lead·rule(1부·3부 공통 한 벌)
   z.object({ type: z.literal('gold-rule'), war: z.literal(true).optional() }).strict(),
   // 장별 성장 점검 표(옛 chapter-progression.json에서 만든 글, 정본 자리가 아직 없어 손 글). 같은 글의 장은 heads로 묶어 한 번만 적는다(줄마다 tr 하나)
-  // text: 표 뒤 문단(1부 점검, 스테이지 6)
-  z.object({ type: z.literal('progression'), rows: z.array(z.object({ heads: z.array(z.string()).min(1), text: z.string() }).strict()).min(1), text: z.string().optional(), docs: z.array(DocLink) }).strict(),
+  // text: 표 뒤 문단(1부 점검, 스테이지 6) · lead: 표 앞 문단(세오도라 1부 5~12장, 스테이지 8)
+  z.object({ type: z.literal('progression'), lead: z.string().optional(), rows: z.array(z.object({ heads: z.array(z.string()).min(1), text: z.string() }).strict()).min(1), text: z.string().optional(), docs: z.array(DocLink) }).strict(),
   // 시작 요약: 이야기 주력은 적은 인물, 추가 칸·준비 합류는 루트판 roster.handoff(extraSlots·dungeonAndPart2)
   z.object({ type: z.literal('carry'), intro: z.string(), core: z.array(id).min(1), docs: z.array(DocLink) }).strict(),
 ]);

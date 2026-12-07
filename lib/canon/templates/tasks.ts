@@ -124,21 +124,25 @@ const service: TaskTemplate = {
   },
 };
 /** 주간 봉사·훈련 일요일 갱신 꼴(service-sunday, 스테이지 7 leda-plan): 인자 opening(참이면 장 첫날 봉사 확인 줄), temples = 일요일 갱신 날짜 목록, trainings = 훈련 줄 날짜 목록(temples 안, 같은 순서),
- *  gods = 봉사 신 순서([신, 수, 'bare'?]). 줄 opening · temple-K(K = temples 자리) · training-K(K = trainings 자리). 갈래 조건은 opening 하나(인자 값 검사로 던지는 것은 세지 않음). */
+ *  gods = 봉사 신 순서([신, 수, 'bare'?]). 줄 opening · temple-K(K = temples 자리) · training-K(K = trainings 자리).
+ *  pass(스테이지 8 theodora-plan): 거짓이면 봉사 줄 끝의 '자유행동 없으면 넘김' 문장을 내지 않는다(세오도라 1부 봉사 줄 꼴, 셋째 봉사 틀 대신 인자를 넓힘). 없으면 그 문장을 냄(레다 1부).
+ *  갈래 조건은 opening·pass 둘(인자 값 검사로 던지는 것은 세지 않음). */
 const serviceSunday: TaskTemplate = {
   lines: ['opening', ...Array.from({ length: 8 }, (_, k) => [`temple-${k}`, `training-${k}`]).flat()],
-  branches: [{ opening: true, temples: ['3/25', '4/1'], trainings: [], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }, { opening: false, temples: ['4/29', '5/6'], trainings: ['4/29', '5/6'], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }],
+  branches: [{ opening: true, temples: ['3/25', '4/1'], trainings: [], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }, { opening: false, temples: ['4/29', '5/6'], trainings: ['4/29', '5/6'], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }, { opening: true, temples: ['3/4'], trainings: [], gods: [['크레르', 1], ['칼라', 3], ['크레르', 3]], pass: false }],
   make: (args) => {
     const dates = (v: unknown, what: string) => { if (!Array.isArray(v) || v.length > 8) throw new Error(`주간 봉사(일요일) 틀: ${what} 오류(0~8개 배열)`); return v.map((d) => str(d, what)); };
     const temples = dates(args.temples, 'temples'), trainings = dates(args.trainings, 'trainings');
     if (typeof args.opening !== 'boolean') throw new Error('주간 봉사(일요일) 틀: opening 오류(참·거짓)');
+    if (args.pass !== undefined && args.pass !== false) throw new Error('주간 봉사(일요일) 틀: pass는 없거나 거짓(없으면 넘김 문장을 냄)');
+    if (args.pass === false && !temples.length) throw new Error('주간 봉사(일요일) 틀: 봉사 줄이 없으면 pass 없음');
     if (!temples.length && !args.opening) throw new Error('주간 봉사(일요일) 틀: 줄 없음');
     // 봉사 줄이 없는 묶음(장 첫날 확인만)은 gods를 적지 않는다. 있으면 봉사 줄마다 chain이 검사한다.
     if (!temples.length && args.gods !== undefined) throw new Error('주간 봉사(일요일) 틀: 봉사 줄이 없으면 gods 없음');
     if (new Set(temples).size !== temples.length || trainings.some((d, k) => !temples.includes(d) || (k > 0 && temples.indexOf(d) <= temples.indexOf(trainings[k - 1])))) throw new Error('주간 봉사(일요일) 틀: temples는 겹치지 않는 날짜, trainings는 temples 안 날짜·같은 순서');
     const lines: TaskLine[] = [];
     if (args.opening) lines.push({ line: 'opening', cat: '첫 주 확인', text: '이 장 첫날 이번 주 봉사 여부 확인. 아직 안 했으면 현재 목표 신의 길일 또는 일요일에 1회 사용. 장이 바뀌어도 일요일 전에는 새 횟수 아님' });
-    temples.forEach((d, k) => lines.push({ line: `temple-${k}`, cat: '주간 봉사', text: `{date:${d}} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사. \n${chain(args.gods, 'gods')} 중 첫 미달 목표 선택. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터. \n별표 인물 2명·의욕 1씩 확인. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인, 봉사 실행 횟수에 더하지 않음` }));
+    temples.forEach((d, k) => lines.push({ line: `temple-${k}`, cat: '주간 봉사', text: `{date:${d}} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사. \n${chain(args.gods, 'gods')} 중 첫 미달 목표 선택. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터. \n별표 인물 2명·의욕 1씩 확인${args.pass === false ? '' : '. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인, 봉사 실행 횟수에 더하지 않음'}` }));
     trainings.forEach((d, k) => lines.push(trainingLine(k, `{date:${d}}`)));
     return { lines };
   },

@@ -127,7 +127,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   {const act=id=>playbook.groups.flatMap(g=>g.actions).find(a=>a.id===id),txt=id=>{const g=playbook.groups.find(g=>g.actions.some(a=>a.id===id));return shown(g,act(id));};
    const T='feast-loop-theodora-part1-20261114',order=playbook.groups.find(g=>g.id===T).actions.map(a=>a.id.split('--')[1]);
    assert.deepEqual(order,['save','recruit','inn-pair','gift','spell','feast','skip-week','reset','target','final-pass'],'세오도라 연회 반복 순서');
-   assert.ok(!/티아라·디에고·오르헬 외전/.test(txt(T+'--recruit'))&&/반복 회차에는 외전도 영입도 하지 않는다/.test(txt(T+'--recruit')),'세오도라 반복 회차 외전 제외');
+   assert.ok(!/티아라·디에고·오르헬 외전/.test(txt(T+'--recruit'))&&/반복 회차에는 외전도 영입도 하지 않음/.test(txt(T+'--recruit')),'세오도라 반복 회차 외전 제외');
    assert.ok(/여관/.test(txt(T+'--inn-pair'))&&/자동 활동/.test(txt(T+'--skip-week'))&&/마지막 회차에서만 카이 외전 → 오르헬 외전/.test(txt(T+'--final-pass')),'여관 짝 식사·자동 활동·마지막 회차');
    assert.ok(/마지막 회차/.test(txt('recruit-all-theodora-orchel-side-20261112--order'))&&/마지막 회차/.test(txt('recruit-all-theodora-tialla-plan-20261112--side')),'세오도라 외전 일정은 마지막 회차');
    assert.ok(/디에고/.test(txt('feast-loop-leda-part1-20261114--recruit')),'레다 재영입 목록에 디에고');
