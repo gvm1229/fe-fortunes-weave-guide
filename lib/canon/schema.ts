@@ -277,7 +277,7 @@ export const GoldFile = z.object({
 /** 할 일 장 정본(5단계, content/canon/chapters/<stage>.json). 글 칸은 참조 글(scripts/canon-chapters-check.mjs가 문법·id·맨이름을 본다). */
 export const STAGES = ['theodora-plan', 'leda-plan', 'dietrich-plan', 'cai-plan', 'theodora-war-plan', 'leda-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan'] as const;
 /** 옮긴 스테이지(장 파일이 정본). lib/canon/load.ts CHAPTER_STAGES와 같아야 한다(canon-check 비교). 여기 없는 스테이지는 옛 경로(react-content·playbook·표시 대체). */
-export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan', 'cai-plan'];
+export const CHAPTER_FILES: readonly (typeof STAGES)[number][] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan', 'cai-plan', 'leda-plan'];
 type ElT = { tag: string; attrs?: Record<string, string>; children?: (ElT | string)[] };
 const El: z.ZodType<ElT> = z.lazy(() => z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()).optional(), children: z.array(z.union([El, z.string()])).optional() }).strict());
 const Figure = z.object({ src: asset, alt: z.string(), zoom: z.string().optional(), href: z.string().optional(), title: z.string().optional(), bare: z.literal(true).optional(), caption: z.string() }).strict();
@@ -292,7 +292,8 @@ export const NoteBlock = z.discriminatedUnion('type', [
   z.object({ type: z.literal('doc'), url: z.string(), label: z.string(), aria: z.string().optional() }).strict(),
   // 훈련 표는 자리만(표·얼굴은 정본 계산, Fable 계획 검토 보류 b: 장 파일에 훈련 얼굴 칸을 두지 않는다)
   z.object({ type: z.literal('training') }).strict(),
-  z.object({ type: z.literal('handoff'), support: z.array(z.object({ targets: z.array(id).min(1), text: z.string() }).strict()).optional(), finish: z.boolean().optional(), war: z.boolean().optional(), bare: z.array(id).optional() }).strict(),
+  // 지원 집중 줄 targets는 빈 칸도 있다(레다 1부 5장 leda-03 '필요한 전열·회복 인물…', 옛 HTML 빈 대상 칸 그대로, 스테이지 7)
+  z.object({ type: z.literal('handoff'), support: z.array(z.object({ targets: z.array(id), text: z.string() }).strict()).optional(), finish: z.boolean().optional(), war: z.boolean().optional(), bare: z.array(id).optional() }).strict(),
   // 드문 모양만(Fable 계획 검토 12: 종류를 넓히지 않는다, 맞는 블록이 없으면 멈추고 묻는다)
   z.object({ type: z.literal('tree'), kind: z.enum(['acquisition', 'purchase-links', 'spoiler']), nodes: z.array(z.union([El, z.string()])).min(1) }).strict(),
 ]);

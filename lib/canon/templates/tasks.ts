@@ -105,6 +105,8 @@ const WEEK: Record<'extra' | 'first' | 'rest', { temple: (d: string, reset: numb
   first: { training: true, temple: (d, reset, args) => `자료상 ${d} 주차: 첫 주의 미사용분에 이번 주 1회만 봉사. \n${chain(args.first, 'first')} 중 첫 미달 목표 선택. \n${SKIP}현재 게임의 해당 주차·미사용 여부 우선` },
   rest: { training: true, temple: (d, reset, args) => `자료상 ${d} 주차: ${restText(reset, args)}현재 게임의 해당 주차·미사용 여부 우선` },
 };
+/** 주간 훈련 줄(service·service-sunday 공통). */
+const trainingLine = (k: number, d: string): TaskLine => ({ line: `training-${k}`, cat: '주간 훈련', text: `${d} 주간 갱신 뒤 · \n아래 5종 중 이번 주 메뉴에 열린 훈련에서 목표 미달인 종류만 선택 · \n현재 영입·의욕·기능 등급 확인 후 실행 · \n이미 목표 이상인 종류는 생략` });
 const service: TaskTemplate = {
   lines: Array.from({ length: 8 }, (_, k) => [`temple-${k}`, `training-${k}`]).flat(),
   branches: [{ weeks: [{ date: '3/15', reset: 0 }, { date: '3/18', reset: 1 }, { reset: 7 }], first: [['크레르', 1], ['칼라', 3], ['크레르', 3, 'bare']], rest: [['마스', 3], ['스미르노스', 3]] }],
@@ -116,13 +118,33 @@ const service: TaskTemplate = {
     weeks.forEach((w, k) => {
       const reset = int(w.reset, 'reset'), d = `{date:${w.date}}`, kind = w.date === undefined ? 'extra' : reset === 0 ? 'first' : 'rest';
       temples.push({ line: `temple-${k}`, cat: '주간 봉사', text: WEEK[kind].temple(d, reset, args) });
-      if (WEEK[kind].training) trainings.push({ line: `training-${k}`, cat: '주간 훈련', text: `${d} 주간 갱신 뒤 · \n아래 5종 중 이번 주 메뉴에 열린 훈련에서 목표 미달인 종류만 선택 · \n현재 영입·의욕·기능 등급 확인 후 실행 · \n이미 목표 이상인 종류는 생략` });
+      if (WEEK[kind].training) trainings.push(trainingLine(k, d));
     });
     return { lines: [...temples, ...trainings] };
   },
 };
+/** 주간 봉사·훈련 일요일 갱신 꼴(service-sunday, 스테이지 7 leda-plan): 인자 opening(참이면 장 첫날 봉사 확인 줄), temples = 일요일 갱신 날짜 목록, trainings = 훈련 줄 날짜 목록(temples 안, 같은 순서),
+ *  gods = 봉사 신 순서([신, 수, 'bare'?]). 줄 opening · temple-K(K = temples 자리) · training-K(K = trainings 자리). 갈래 조건은 opening 하나(인자 값 검사로 던지는 것은 세지 않음). */
+const serviceSunday: TaskTemplate = {
+  lines: ['opening', ...Array.from({ length: 8 }, (_, k) => [`temple-${k}`, `training-${k}`]).flat()],
+  branches: [{ opening: true, temples: ['3/25', '4/1'], trainings: [], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }, { opening: false, temples: ['4/29', '5/6'], trainings: ['4/29', '5/6'], gods: [['크레르', 3], ['주라', 3], ['마스', 3]] }],
+  make: (args) => {
+    const dates = (v: unknown, what: string) => { if (!Array.isArray(v) || v.length > 8) throw new Error(`주간 봉사(일요일) 틀: ${what} 오류(0~8개 배열)`); return v.map((d) => str(d, what)); };
+    const temples = dates(args.temples, 'temples'), trainings = dates(args.trainings, 'trainings');
+    if (typeof args.opening !== 'boolean') throw new Error('주간 봉사(일요일) 틀: opening 오류(참·거짓)');
+    if (!temples.length && !args.opening) throw new Error('주간 봉사(일요일) 틀: 줄 없음');
+    // 봉사 줄이 없는 묶음(장 첫날 확인만)은 gods를 적지 않는다. 있으면 봉사 줄마다 chain이 검사한다.
+    if (!temples.length && args.gods !== undefined) throw new Error('주간 봉사(일요일) 틀: 봉사 줄이 없으면 gods 없음');
+    if (new Set(temples).size !== temples.length || trainings.some((d, k) => !temples.includes(d) || (k > 0 && temples.indexOf(d) <= temples.indexOf(trainings[k - 1])))) throw new Error('주간 봉사(일요일) 틀: temples는 겹치지 않는 날짜, trainings는 temples 안 날짜·같은 순서');
+    const lines: TaskLine[] = [];
+    if (args.opening) lines.push({ line: 'opening', cat: '첫 주 확인', text: '이 장 첫날 이번 주 봉사 여부 확인. 아직 안 했으면 현재 목표 신의 길일 또는 일요일에 1회 사용. 장이 바뀌어도 일요일 전에는 새 횟수 아님' });
+    temples.forEach((d, k) => lines.push({ line: `temple-${k}`, cat: '주간 봉사', text: `{date:${d}} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사. \n${chain(args.gods, 'gods')} 중 첫 미달 목표 선택. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터. \n별표 인물 2명·의욕 1씩 확인. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인, 봉사 실행 횟수에 더하지 않음` }));
+    trainings.forEach((d, k) => lines.push(trainingLine(k, `{date:${d}}`)));
+    return { lines };
+  },
+};
 /** 틀 등록부. 이름 → 틀. */
-export const TASK_TEMPLATES: Record<string, TaskTemplate> = { army, 'xp-review': xpReview, ready, calendar, 'exam-dungeon': examDungeon, holiday, watch, service };
+export const TASK_TEMPLATES: Record<string, TaskTemplate> = { army, 'xp-review': xpReview, ready, calendar, 'exam-dungeon': examDungeon, holiday, watch, service, 'service-sunday': serviceSunday };
 
 /** 묶음의 할 일 줄을 푼다: 이름표 줄은 틀 결과에서, 손 글 줄은 그대로. 순서는 장 파일 actions 순서. */
 export function groupLines(g: { id: string; gen?: string; args?: Record<string, unknown>; actions: { id: string; inheritLegacy: boolean; cat?: string; text?: string; line?: string; plain?: boolean }[] }, canon: Canon, route: string) {

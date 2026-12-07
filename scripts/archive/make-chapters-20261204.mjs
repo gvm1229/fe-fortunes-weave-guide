@@ -7,6 +7,7 @@
 // 틀(gen): 틀 줄이 낸 참조 글·분류가 옛 줄과 글자까지 같을 때만 그 줄을 {id, line}으로 적는다. 틀의 줄이 하나라도 안 맞으면 그 묶음은 손 글 그대로(군행동 틀은 스테이지 1, 2026-12-04).
 // 묶음 밖 블록: 빈 블록·빈 자리표시(span id)·골드 규칙 문장(para)·2부 공통 골드(gold war)·장별 성장 점검(progression)·시작 요약(carry). 1부 골드(루트·장)는 그 스테이지에서 더한다.
 // 스테이지 6(cai-plan, 2026-12-07): 1부 골드(gold chapter, 12-07부터 1~3장·5장 예시도 장 번호만 [U93])·점검 표 뒤 문단(text)·지원 집중 대상(12-07부터 모두 얼굴 [U94])·용어 단추({term:})·1부 틀(part1Template: 줄 꼴 정규식 → 인자, 같은 분류·참조·숫자 묶음일 때만)·--allow=<블록>.
+// 스테이지 7(leda-plan, 2026-12-07): 준비도 틀 인자는 who(+heal·deadline)만(역할 글 = 루트판 lane일 때만)·주간 봉사 일요일 갱신 꼴(service-sunday)·이름 없는 기능 칩 합치기·leda-04 닫히지 않은 굵은 글 고침(HTML_FIX)·지원 대상 얼굴 섞임도 모두 얼굴·--allow를 묶음에도·--samples=all.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { load } from 'cheerio';
 import { loadCanon } from '../../lib/canon/load.ts';
@@ -19,6 +20,7 @@ import { htmlCtx, stageRoute } from '../../lib/canon/legacy-chapters.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const args = process.argv.slice(2), DRY = args.includes('--dry-run'), ALLOW = args.filter(a => a.startsWith('--allow=')).map(a => a.slice(8));
+const SAMPLE_MAX = args.includes('--samples=all') ? Infinity : 3;
 const rc = read('content/source/react-content.json'), pb = read('content/data/playbook.json'), ov = read('content/display-overrides.json');
 const canon = loadCanon();
 const byKo = (list, ko) => list.find(x => x.ko === ko);
@@ -38,9 +40,9 @@ function textRefs(t) {
 }
 /** 옛 글 속 표식 HTML(요소의 자식들) → 참조 글. */
 function inline($, el, ctx) {
-  let out = '';
+  let out = '', strip = '';
   for (const n of $(el).contents().toArray()) {
-    if (n.type === 'text') { out += textRefs(n.data); continue; }
+    if (n.type === 'text') { out += textRefs(n.data.slice(strip.length)); strip = ''; continue; }
     if (n.type !== 'tag') continue;
     const $n = $(n), cls = ($n.attr('class') || '').split(' ')[0], text = $n.text();
     if (n.name === 'br') { if (cls !== 'copy-break') miss('br', $.html(n)); out += '\n'; continue; }
@@ -61,7 +63,10 @@ function inline($, el, ctx) {
     }
     if (n.name === 'span' && cls === 'class-token') { const c = canon.classes.classes.find(x => x.ko === $n.attr('data-class') && x.local); if (!c) miss('병종', $.html(n)); out += `{class:${c.id}}`; continue; }
     if (n.name === 'span' && cls === 'skill-token') {
-      const name = $n.contents().toArray().filter(x => x.type === 'text').map(x => x.data).join(''), rank = $n.children('b').text(), s = canon.skills.skills.find(x => x.ko === name || x.short === name);
+      const name = $n.contents().toArray().filter(x => x.type === 'text').map(x => x.data).join(''), rank = $n.children('b').text();
+      // 스테이지 7(leda-plan): 이름 없는 기능 칩(그림만) 바로 뒤 맨글이 그 기능 이름으로 시작하면 칩 하나로 합친다(화면 글 같음, 트리는 다름 → --allow·regen)
+      if (!name && !rank && n.next?.type === 'text') { const s0 = canon.skills.skills.find(x => x.icon === $n.children('img').attr('src')); if (s0 && n.next.data.startsWith(s0.ko)) { out += `{skill:${s0.id}}`; strip = s0.ko; continue; } }
+      const s = canon.skills.skills.find(x => x.ko === name || x.short === name);
       if (!s || !$n.children('img').length) miss('기능', $.html(n));
       out += `{skill:${s.id}${rank ? ':' + rank : ''}${s.ko === name ? '' : '|short'}}`; continue;
     }
@@ -92,8 +97,12 @@ function figureOf($, f, ctx) {
   return { ...(bare ? { bare: true } : {}), src: img.attr('src'), alt: img.attr('alt') || '', ...(a.attr('aria-label') ? { zoom: a.attr('aria-label') } : {}), ...(!bare && a.attr('href') !== img.attr('src') ? { href: a.attr('href') } : {}), ...(img.attr('title') ? { title: img.attr('title') } : {}), caption: inline($, cap, ctx) };
 }
 /** 묶음 블록 HTML → 장 파일 묶음. */
+// 스테이지 7(leda-plan): 옛 HTML의 닫히지 않은 물품 굵은 글(leda-04 '선더 소드 교환은…')은 뒤 할 일·주의·그림까지 굵은 글로 감쌌다. 물품 이름 뒤에서 닫는다(화면 글 같음, 트리는 다름 → --allow·regen).
+const HTML_FIX = { 'leda-04': [['<strong class="item-token">선더 소드 교환은', '<strong class="item-token">선더 소드</strong> 교환은']] };
 function groupOf(block, g, ctx) {
-  const $ = load(block.html, null, false), sec = $('section.action-group').first();
+  let html = block.html;
+  for (const [a, b] of HTML_FIX[g.id] || []) { if (html.split(a).length !== 2) miss('HTML 고침 자리', g.id); html = html.replace(a, b); }
+  const $ = load(html, null, false), sec = $('section.action-group').first();
   const head = sec.children('.group-heading'), tools = head.children('.group-tools');
   const map = tools.children('a.map-button');
   if (tools.children().length - map.length !== 1) miss('묶음 도구', $.html(tools));
@@ -107,8 +116,8 @@ function groupOf(block, g, ctx) {
     else if (cls === 'chapter-memo') {
       const b = { type: 'handoff' };
       for (const dt of $k.children('dt').toArray()) { const label = $(dt).text(), dd = $(dt).next('dd');
-        if (label === '지원 집중') b.support = dd.children('.support-focus-row').toArray().map(r => { const as = $(r).find('.support-targets > a').toArray(), imgs = as.filter(a => $(a).children('img').length).length;
-          if (imgs && imgs !== as.length) miss('지원 대상 얼굴 섞임', g.id);
+        if (label === '지원 집중') b.support = dd.children('.support-focus-row').toArray().map(r => { const as = $(r).find('.support-targets > a').toArray();
+          // [U94] 12-07: 얼굴 섞임도 모두 얼굴 단추(스테이지 7 레다 하르빈)
           return { targets: as.map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id || miss('지원 대상', $.html(a))), text: inline($, $(r).children('p'), ctx) }; }); // [U94] 12-07: 얼굴 없던 대상도 얼굴 단추(bare 없음, --dry-run에서 그 블록은 다름 → --allow)
         else if (label === '막타 배분') { b.finish = true; if (g.stage.includes('-war-')) b.war = true; const bare = dd.children('a.inline-person').toArray().filter(a => !$(a).children('img').length).map(a => byKo(canon.characters.characters, $(a).children('span').text())?.id); if (bare.length) b.bare = [...new Set(bare)]; }
         else miss('메모', label); }
@@ -201,8 +210,9 @@ const START_TAIL = ' · \n실제 합류 뒤 역할 수행 가능 여부 확인 �
 const SKIP_OLD = ' \n이미 이번 주 봉사했거나 이야기 진행으로 해당 리셋까지 가지 않았으면 이 줄은 생략한다. \n모두 3이면 추가 봉사를 하지 않는다. \n';
 const P1 = {
   'xp-review': [[RE('주력이 권장 {lv:##}을 넘기기 전, {renown:##}·기능·해금이 모자라 이 시점의 목표 성장 병과로 전직하지 못했다면 보유한 인물 경험치 축복을 끈다(OFF). 전직 후에는 원래 쓰던 보너스(ON)를 복구하며, 이미 목표 병과인 주력은 ON 상태만 확인한다.'), (m, A) => { A.level = +m[1]; A.renown = +m[2]; return 'setting'; }]],
-  ready: [[RE('@@' + START_TAIL), (m, A, a) => { A.role = m[1]; if (a.cat === '회복 준비') A.heal = true; return 'start'; }],
-    [RE('##장 종료 전까지 {c:@@}의 {lv:##}·{class:@@} 확인 · 이미 중급 이상·{lv:##}이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음'), (m, A) => { if (m[3] !== m[5]) return; Object.assign(A, { who: m[2], cls: m[4], chapter: +m[1], level: +m[3] }); return 'deadline'; }]],
+  // 준비도 인자는 who(+heal·deadline)만(Fable 검토 51 M2). 역할 글·마감 장·중급 병종·Lv20은 틀이 루트판에서 읽으므로 옛 글과 글자까지 같을 때만 틀 줄(스테이지 7에서 이 꼴로 고침).
+  ready: [[RE('@@' + START_TAIL), (m, A, a, cg, route) => { const who = cg.id.match(/^ready-[a-z]+-(.+)$/)?.[1]; if (!who || readyPart(route, who)?.lane !== m[1]) return; A.who = who; if (a.cat === '회복 준비') A.heal = true; return 'start'; }],
+    [RE('##장 종료 전까지 {c:@@}의 {lv:##}·{class:@@} 확인 · 이미 중급 이상·{lv:##}이면 이 단계 추가 육성 생략 · 늦은 합류의 이미 지난 레벨은 되돌리지 않음'), (m, A) => { if (m[3] !== m[5] || m[3] !== '20') return; Object.assign(A, { who: m[2], deadline: true }); return 'deadline'; }]],
   calendar: [[RE('자유행동이 열리면 이 루트 달력의 관전·공휴일·행사·생일·아직 안 본 선택 장면을 확인한다. \n날짜별 귀환·참가 체크를 먼저 보고 원정 시간을 잡는다. \n실제 달력과 자료의 날짜·시간이 다르면 현재 표시를 우선한다.'), () => 'open']],
   'exam-dungeon': [[RE('목표 병과의 시험 화면을 확인한다. 해당 인물이 시험 권장 레벨에 가까우면서 필수 기능 등급이 부족할 때만 던전 반복을 준비한다.'), () => 'check'],
     [RE('조건을 충족한 인물만 던전에서 쓸 수 있는 부족한 기능을 올린다. 필요한 등급에 닿으면 귀환해 시험을 확인한다.'), () => 'dungeon']],
@@ -214,15 +224,28 @@ const P1 = {
     [RE('실제 달력의 추가 주차가 있을 때만: ##번째 일요일 리셋 뒤에 이번 주 1회만 봉사한다. \n남은 @@이 기본 목표이며 앞 목표가 미달이면 그 신부터다.' + SKIP_OLD + '해당 주차가 없으면 넘김으로 확인하고 실제 봉사 횟수에 더하지 않는다.'), (m, A) => { A.rest = gods(m[2]); return week(A, { reset: +m[1] }); }],
     [RE('{date:@@} 주간 갱신 뒤 · \n아래 5종 중 이번 주 메뉴에 열린 훈련에서 목표 미달인 종류만 선택 · \n현재 영입·의욕·기능 등급 확인 후 실행 · \n이미 목표 이상인 종류는 생략'), (m, A) => { const k = (A.weeks || []).findIndex(w => w.date === m[1]); return k < 0 ? undefined : `training-${k}`; }]],
 };
+const readyPart = (route, who) => canon.builds[route]?.records.find(r => r.character === who)?.parts?.['1'];
+// 주간 봉사 일요일 갱신 꼴(스테이지 7 레다 1부, 틀 service-sunday): 장 첫날 확인 줄·일요일 봉사 줄·훈련 줄(훈련 줄 꼴은 service와 같음)
+const SUNDAY_TRAINING = P1.service[3][0];
+P1['service-sunday'] = [
+  [RE('이 장 첫날, 이번 주 봉사를 이미 했는지 확인한다. 아직 안 했으면 현재 목표 신의 길일 또는 일요일에 1회를 쓴다. 장이 바뀌어도 일요일 전에는 새 횟수가 아니다.'), (m, A) => { A.opening = true; return 'opening'; }],
+  [RE('{date:@@} 일요일 갱신 후 신전 접수에서 이번 주 1회 봉사한다. \n@@ 중 첫 미달 목표를 고른다. \n앞 루트 목표가 밀렸다면 전체 우선순위의 첫 미달부터다. \n별표 인물 2명·의욕 1씩을 확인한다. \n이야기 진행으로 이날 자유행동이 없으면 이 줄을 넘김으로 확인하고 봉사를 실행한 횟수에 더하지 않는다.'),
+    (m, A) => { const g = gods(m[2]); if (A.gods && JSON.stringify(A.gods) !== JSON.stringify(g)) return; A.gods = g; (A.temples ||= []).push(m[1]); return `temple-${A.temples.length - 1}`; }],
+  [SUNDAY_TRAINING, (m, A) => { if (!(A.temples || []).includes(m[1])) return; (A.trainings ||= []).push(m[1]); return `training-${A.trainings.length - 1}`; }],
+];
+const P1_FINAL = { 'service-sunday': A => { const o = { opening: A.opening ?? false, temples: A.temples ?? [], trainings: A.trainings ?? [], ...(A.gods ? { gods: A.gods } : {}) }; for (const k of Object.keys(A)) delete A[k]; Object.assign(A, o); } };
 const gods = t => t.split(' → ').map(x => { const m = x.match(/^\{god:([^:}]+):(\d)(\|bare)?\}$/); if (!m) throw new Miss(`봉사 신 순서: ${t}`); return [m[1], +m[2], ...(m[3] ? ['bare'] : [])]; });
 const week = (A, w) => { (A.weeks ||= []).push(w); return `temple-${A.weeks.length - 1}`; };
 const P1_KIND = id => (id.match(/^(xp-review|ready|calendar|holiday|watch|service)-/) || [])[1] || (/^sequential-dungeon-/.test(id) ? 'exam-dungeon' : undefined);
 /** 1부 틀: 줄마다 꼴을 알아보고 인자·이름표를 뽑는다(같은 이름표·다른 인자면 그 줄은 손 글). 뽑힌 줄이 없으면 undefined. */
-function part1Template(cg) {
-  const kind = P1_KIND(cg.id); if (!kind) return;
-  const A = {}, labels = new Map();
-  for (const a of cg.actions) { if (a.plain) continue; for (const [re, f] of P1[kind]) { const m = a.text.match(re); if (!m) continue; const l = f(m, A, a); if (l && ![...labels.values()].includes(l)) labels.set(a.id, l); break; } }
-  return labels.size ? { gen: kind, args: A, labels } : undefined;
+function part1Template(cg, route) {
+  const kind0 = P1_KIND(cg.id); if (!kind0) return;
+  // 주간 봉사는 카이 꼴(service)과 일요일 갱신 꼴(service-sunday, 스테이지 7) 중 줄이 맞는 쪽
+  for (const kind of kind0 === 'service' ? ['service', 'service-sunday'] : [kind0]) {
+    const A = {}, labels = new Map();
+    for (const a of cg.actions) { if (a.plain) continue; for (const [re, f] of P1[kind]) { const m = a.text.match(re); if (!m) continue; const l = f(m, A, a, cg, route); if (l && ![...labels.values()].includes(l)) labels.set(a.id, l); break; } }
+    if (labels.size) { P1_FINAL[kind]?.(A); return { gen: kind, args: A, labels }; }
+  }
 }
 const meaningOf = t => JSON.stringify([parseRefs(t).filter(k => k.t !== 'text').map(k => JSON.stringify(k)).sort(), (t.match(/\d/g) || []).sort()]);
 /** 묶음 메모(playbook notes) 분류·순서를 옛 묶음에 맞춘다: 주의 줄의 분류(기본 '주의'와 다르면 category, 줄마다 다르면 배열),
@@ -240,7 +263,7 @@ function matchNotes(cg, g) {
   return cg;
 }
 function applyTemplate(cg, route) {
-  const p = part1Template(cg);
+  const p = part1Template(cg, route);
   if (p) {
     // 틀 줄: 이름표가 붙은 줄은 같은 분류·같은 참조·숫자 묶음일 때만. 틀이 낸 줄을 모두 쓰지 못하면 묶음 전체를 손 글로 둔다.
     let made; try { made = TASK_TEMPLATES[p.gen].make(p.args, canon, route).lines; } catch { return { cg, lines: 0, unmatched: ['인자'] }; }
@@ -272,7 +295,7 @@ for (const st of rc.stages) {
         r.blocks++;
         const cb = blockOf(b, ctx), same = sameBlock(st.id, b, blockHtml(cb, ctx), false);
         // --allow=<블록 id 또는 제목>: 다름을 알고 쓰는 블록(트리 차이는 canon-chapters-check가 regen으로 요구, 스테이지 6 카이 1부 시작 요약의 두 칸 빈칸)
-        if (same === true || ALLOW.includes(b.id || b.title)) { r.blocksSame++; if (same !== true) r.allowed.push(b.id || b.title); } else { r.diff++; if (r.samples.length < 3) r.samples.push({ id: b.id || b.title, ...same }); }
+        if (same === true || ALLOW.includes(b.id || b.title)) { r.blocksSame++; if (same !== true) r.allowed.push(b.id || b.title); } else { r.diff++; if (r.samples.length < SAMPLE_MAX) r.samples.push({ id: b.id || b.title, ...same }); }
         ch.blocks.push(cb); continue;
       }
       r.groups++;
@@ -283,16 +306,16 @@ for (const st of rc.stages) {
       r.trees += cg.notes.filter(x => x.type === 'tree').length;
       const lines = cg0.actions.map(a => ({ id: a.id, cat: a.cat, text: a.text, inheritLegacy: a.inheritLegacy, plain: a.plain }));
       const html = groupHtml(cg0, lines, ctx), same = sameBlock(st.id, b, html, true, new Set(cg.actions.filter(a => a.plain).map(a => a.id)), cg.notes.some(n => n.type === 'training'));
-      if (same === true) r.same++; else { r.diff++; if (r.samples.length < 3) r.samples.push({ id: b.id, ...same }); }
+      if (same === true || ALLOW.includes(b.id)) { r.same++; if (same !== true) r.allowed.push(b.id); } else { r.diff++; if (r.samples.length < SAMPLE_MAX) r.samples.push({ id: b.id, ...same }); }
       ch.blocks.push(cg);
-    } catch (e) { if (!(e instanceof Miss)) throw e; r.miss++; const k = e.message.split(':')[0]; r.missKinds[k] = (r.missKinds[k] || 0) + 1; if (r.samples.length < 3) r.samples.push({ id: b.id, miss: e.message }); }
+    } catch (e) { if (!(e instanceof Miss)) throw e; r.miss++; const k = e.message.split(':')[0]; r.missKinds[k] = (r.missKinds[k] || 0) + 1; if (r.samples.length < SAMPLE_MAX) r.samples.push({ id: b.id, miss: e.message }); }
   }
   r.file = { stage: st.id, label: st.label, chapters };
 }
 let failed = false;
 for (const [id, r] of Object.entries(report)) {
   console.log(`${id}: 묶음 ${r.groups} → 같음 ${r.same} · 묶음 밖 블록 ${r.blocks} → 같음 ${r.blocksSame} · 다름 ${r.diff} · 모르는 표식·블록 ${r.miss} ${JSON.stringify(r.missKinds)} · 틀 묶음 ${r.genGroups}(틀 줄 ${r.genLines}) · tree 블록 ${r.trees}${r.allowed.length ? ` · 알고 쓰는 다른 블록 ${r.allowed.join(' / ')}` : ''}${r.unmatched.length ? ` · 틀 안 맞음 ${r.unmatched.join(' / ')}` : ''}`);
-  if (process.argv.includes('--samples')) for (const s of r.samples) { if (s.miss) { console.log('   ', s.id, s.miss); continue; } let i = 0; while (i < s.old.length && s.old[i] === s.now[i]) i++; console.log('   ', s.id, i < s.old.length || i < s.now.length ? `
+  if (process.argv.some(a => a.startsWith('--samples'))) for (const s of r.samples) { if (s.miss) { console.log('   ', s.id, s.miss); continue; } let i = 0; while (i < s.old.length && s.old[i] === s.now[i]) i++; console.log('   ', s.id, i < s.old.length || i < s.now.length ? `
       옛: …${s.old.slice(Math.max(0, i - 120), i + 160)}
       새: …${s.now.slice(Math.max(0, i - 120), i + 160)}` : `그림 수 ${JSON.stringify(s.raw)}`); }
   if (r.diff || r.miss) failed = true;
