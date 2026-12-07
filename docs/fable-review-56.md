@@ -1,6 +1,8 @@
 # Fable 검토 56 · 미확인 재조사 반영 (2026-12-08)
 
-검토 대상 해시: XXXX
+검토 대상 해시: 34ce23227046542c
+
+(Fable 검토는 원본 해시 722db1f94f4ab20a에서 받았고, 지적 고침 뒤 마지막 check 해시가 위 값이다. 고침 중 [U46] 규칙 줄이 바뀐 까닭(누조 선더 소드가 두 공략에서 확인됨)은 계획 문서 결과 절.)
 
 (Fable 검토는 원본 해시 722db1f94f4ab20a에서 받았고, 지적 고침 뒤 마지막 check 해시가 위 값이다.)
 
@@ -19,6 +21,7 @@
 
 ## 한 확인 (Windows 11, 이 PC)
 
-(배포 전 check·ids-check --live 결과를 채움)
+- `node scripts/release.mjs check` 통과(원본 해시 34ce23227046542c)
+- `node scripts/ids-check.mjs --live` 통과(읽기만, revision 242)
 
 남은 지적(낮음 포함): 0
