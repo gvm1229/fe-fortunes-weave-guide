@@ -13,6 +13,7 @@
 //   - 3단계 전에 더함(2026-12-04, 계획 4절 3단계): 편성안·체험 교체·시간 경과 초상화를 바꾼 뒤의 팀 '최종 25인' 격자(→ team.scenarios.txt),
 //     팀 '루트 편성' 탭의 루트 4개 × 1·2부 전부(→ team.route-parts.txt, 전에는 처음 보이는 세오도라 1부만 team.routes.txt에 있었다).
 //   - 5단계 스테이지 1 뒤에 더함(2026-12-04, Fable 검토 44 M2): 루트×부 9개 할 일 탭의 체크 칸 글(aria-label, 정적 HTML → task-labels.txt). '다음 할 일' 상자가 그리는 글의 원문이다.
+//   - 7단계 7-0에 더함(2026-12-07, Fable 검토 49-3 L2): 루트×부 9개 할 일 탭 옆 칸(이 장의 정보)을 '장 선택'으로 장마다 바꿔 읽음(→ <루트>-<부>.rail.txt). 정적 HTML에는 첫 장만 있다.
 //   - 포함하지 않음: 루트 예산 문서(notes/<루트>-budget.md, 화면에 여는 단추가 없음), 병종 문서 밖의 참고 문서 서랍.
 //   BROWSER_BASE_URL을 주면 그 서버를 쓰고, 없으면 out 폴더를 직접 띄운다.
 import { load } from 'cheerio';
@@ -20,6 +21,7 @@ import { chromium } from '@playwright/test';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
+import { IMAGE_COUNTS } from './lib/image-counts.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const OUT = arg('--out', '.tmp/complete-preview/out'), CHECK = process.argv.includes('--check');
@@ -123,6 +125,20 @@ async function scopeTabs(browser, base, [route, part], out, extra, addJob) {
   } finally { await page.context().close(); }
 }
 
+/** 할 일 탭 옆 칸(이 장의 정보: 장 날짜·인물·골드 목표·재료)을 '장 선택'으로 장마다 바꿔 읽는다(7단계 7-0, Fable 검토 49-3 L2: 정적 HTML에는 첫 장만 있다). */
+async function railViews(browser, base, [route, part]) {
+  const page = await newPage(browser);
+  try {
+    await page.goto(`${base}/${route}/${part}/`); await page.locator('.context-rail').first().waitFor(); await settle(page);
+    const select = page.locator('select#chapter'), titles = await select.locator('option').evaluateAll(os => os.map(o => o.value)), lines = [`# ${route} ${part}부 · 할 일 옆 칸(이 장의 정보) · 장 ${titles.length}개`];
+    for (const t of titles) {
+      await select.selectOption(t); await page.locator('.context-rail h2').first().filter({ hasText: t }).waitFor(); await page.waitForTimeout(50);
+      lines.push('', ...sub(render(t, await grab(page.locator('.context-rail').first()))));
+    }
+    return lines;
+  } finally { await page.context().close(); }
+}
+
 /** 인물 탭 카드 from~to-1번의 서랍을 차례로 열어(접기를 모두 연 뒤) 읽는다. */
 async function scopeSheets(browser, url, names, from, to) {
   const page = await newPage(browser), lines = [], pickers = [];
@@ -222,11 +238,20 @@ async function main() {
   files.set('task-labels', [`# 할 일 체크 칸 글(aria-label = '다음 할 일' 글의 원문) · 루트×부 ${SCOPES.length}개`, ...SCOPES.flatMap(([r, p]) => { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8')), rows = $('input[type=checkbox][id]').map((_, e) => `${$(e).attr('id')} | ${squash($(e).attr('aria-label') || '')}`).get(); return ['', `## ${r} ${p}부 (${rows.length})`, ...rows]; })]);
 
   // [U94] 지원 집중 대상 단추는 모두 얼굴 단추(사용자 결정 12-07): 정적 할 일 화면의 대상 단추(data-support-target)마다 얼굴 그림이 정확히 하나,
-  // 단추 수 = 옛 HTML(content/source/react-content.json)의 지원 대상 링크(support-person) 수. 단추를 고르는 규칙과 따로 센 수와 맞춰 빠진 줄을 잡는다.
-  { const want = (readFileSync('content/source/react-content.json', 'utf8').match(/class=\\"support-person\\"/g) || []).length, bad = []; let got = 0;
+  // 단추 수 = 장 파일(content/canon/chapters/*.json) 인계 묶음의 지원 대상(support[].targets) 합(7단계 7-0, 옛 HTML의 support-person 링크 수 50과 같았다). 단추를 고르는 규칙과 따로 센 수와 맞춰 빠진 줄을 잡는다.
+  { const targets = v => Array.isArray(v) ? v.reduce((n, x) => n + targets(x), 0) : v && typeof v === 'object' ? (v.type === 'handoff' ? (v.support || []).reduce((n, s) => n + s.targets.length, 0) : 0) + Object.values(v).reduce((n, x) => n + targets(x), 0) : 0;
+    const want = readdirSync('content/canon/chapters').filter(f => f.endsWith('.json')).reduce((n, f) => n + targets(JSON.parse(readFileSync(join('content/canon/chapters', f), 'utf8'))), 0), bad = []; let got = 0;
     for (const [r, p] of SCOPES) { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8'));
       $('[data-support-target]').each((_, e) => { got++; const n = $(e).find('img').length; if (n !== 1) bad.push(`${r} ${p}부 ${squash($(e).text())}: 얼굴 ${n}개`); }); }
-    if (bad.length || got !== want) throw new Error(`[U94] 지원 집중 대상 단추는 모두 얼굴 하나(단추 ${got}개 · 옛 HTML 대상 ${want}개): ${bad.join(' / ')}`); }
+    if (bad.length || got !== want) throw new Error(`[U94] 지원 집중 대상 단추는 모두 얼굴 하나(단추 ${got}개 · 장 파일 대상 ${want}개): ${bad.join(' / ')}`); }
+  // 할 일 화면 그림·위치 단추 수 = 고정 기준(scripts/lib/image-counts.mjs, 7단계 7-0). 브라우저 검사(browser-check)와 같은 셈을 정적 HTML로 한다(fast에서도 돈다).
+  { const bad = [];
+    for (const [r, p] of SCOPES) { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8')), root = $('[data-checklist-source]'), n = { portraits: 0, skills: 0, gods: 0, classes: 0, guides: 0, locations: 0 };
+      root.find('[data-source-image]').each((_, e) => { const s = $(e).attr('src') || ''; n[s.includes('/portraits/') ? 'portraits' : s.includes('/skills/') ? 'skills' : s.includes('/gods/') ? 'gods' : s.includes('/classes/') ? 'classes' : 'guides']++; });
+      n.locations = root.find('[data-source-location]').length;
+      const stage = r === 'part3' ? 'part3-plan' : `${r}${p === '2' ? '-war' : ''}-plan`;
+      if (JSON.stringify(n) !== JSON.stringify(IMAGE_COUNTS[stage])) bad.push(`${stage}: 화면 ${JSON.stringify(n)} · 기준 ${JSON.stringify(IMAGE_COUNTS[stage])}`); }
+    if (bad.length) throw new Error(`할 일 그림·위치 단추 수가 고정 기준(scripts/lib/image-counts.mjs)과 다르다:\n${bad.join('\n')}`); }
 
   let base = process.env.BROWSER_BASE_URL, server;
   if (!base) {
@@ -237,9 +262,10 @@ async function main() {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   try {
     // 화면 묶음을 PAGES개씩 동시에 연다. 결과는 정해진 자리에 넣으므로 순서는 실행 순서와 상관없다.
-    const scopes = SCOPES.map(() => ({})), extras = SCOPES.map(() => ({})), team = {}, teamExtra = {}, jobs = [];
+    const scopes = SCOPES.map(() => ({})), extras = SCOPES.map(() => ({})), rails = SCOPES.map(() => []), team = {}, teamExtra = {}, jobs = [];
     const addJob = fn => jobs.push(fn);
     SCOPES.forEach((s, i) => addJob(() => scopeTabs(browser, base, s, scopes[i], extras[i], addJob)));
+    SCOPES.forEach((s, i) => addJob(async () => { rails[i] = await railViews(browser, base, s); }));
     addJob(async () => Object.assign(team, await teamViews(browser, base)));
     addJob(async () => Object.assign(teamExtra, await teamOptions(browser, base)));
     let next = 0, running = 0;
@@ -249,7 +275,7 @@ async function main() {
         else if (running) await new Promise(r => setTimeout(r, 50)); else break;
       }
     }));
-    SCOPES.forEach(([r, p], i) => { const v = scopes[i]; v.sheets = v.sheets.flat(); for (const [k, lines] of Object.entries(v)) files.set(`${r}-${p}.${k}`, lines); });
+    SCOPES.forEach(([r, p], i) => { const v = scopes[i]; v.sheets = v.sheets.flat(); for (const [k, lines] of Object.entries(v)) files.set(`${r}-${p}.${k}`, lines); files.set(`${r}-${p}.rail`, rails[i]); });
     const teamDocs = team.docs; delete team.docs;
     for (const [k, lines] of Object.entries({ ...team, ...teamExtra })) files.set(`team.${k}`, lines);
     files.set('class-docs', variants('병종 문서 서랍(notes/classes/*)', [...SCOPES.map((s, i) => [scopeName(s), extras[i].docs]), [scopeName(['all']), teamDocs]]));

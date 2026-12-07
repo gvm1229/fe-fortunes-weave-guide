@@ -1,4 +1,5 @@
 import { canonRead } from './lib/canon-read.mjs';
+import { IMAGE_COUNTS } from './lib/image-counts.mjs';
 import { chromium } from '@playwright/test';
 import { mkdirSync, writeFileSync, copyFileSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -9,8 +10,8 @@ const base=process.env.BROWSER_BASE_URL||'http://localhost:3000';
 const staging='.tmp/design-lead-screens',destination='docs/screens/design-lead';
 mkdirSync(staging,{recursive:true});mkdirSync(destination,{recursive:true});
 const rows=[],interactions=[],errors=[],screens=[];
-const expectedSources={portraits:0,skills:0,gods:0,classes:0,guides:0,locations:0};
-for(const c of canonRead('content/derived/checklist.json').stages.find(s=>s.id==='theodora-plan').chapters)for(const b of c.blocks)for(const k in expectedSources)expectedSources[k]+=b.expected[k];
+// 그림·위치 단추 수 기준은 고정 값(scripts/lib/image-counts.mjs, 7단계 7-0)
+const expectedSources={...IMAGE_COUNTS['theodora-plan']};
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 
 async function ready(page){

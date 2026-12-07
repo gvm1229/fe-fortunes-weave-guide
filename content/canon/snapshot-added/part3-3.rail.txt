@@ -1,0 +1,245 @@
+# part3 3부 · 할 일 옆 칸(이 장의 정보) · 장 7개
+
+## 시작 전
+### 글 (9)
+시작 전
+이 장 완료 0/1
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+미확인
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)
+
+## 1구간
+### 글 (8)
+1구간
+이 장 완료 0/16
+이 장의 인물
+루트별 지원 대화
+골드 목표
+58,000G
+이 장의 재료
+0개
+### 그림 (2)
+/assets/portraits/post-timeskip/theodora.png | 세오도라
+/assets/portraits/post-timeskip/leda.png | 레다
+### 단추 (3)
+ [세오도라 인물 보기]
+ [레다 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 2구간
+### 글 (9)
+2구간
+2/10 · 2/15
+이 장 완료 0/125
+이 장의 인물
+루트별 지원 대화
+골드 목표
+53,000G
+이 장의 재료
+0개
+### 그림 (25)
+/assets/portraits/post-timeskip/theodora.png | 세오도라
+/assets/portraits/post-timeskip/lilian.png | 릴리안
+/assets/portraits/post-timeskip/sofia.png | 소피아
+/assets/portraits/post-timeskip/sirocco.png | 시로코
+/assets/portraits/post-timeskip/loretta.png | 로레타
+/assets/portraits/c30.webp | 리네
+/assets/portraits/post-timeskip/dante.png | 단테
+/assets/portraits/post-timeskip/alexandra.png | 알렉산드라
+/assets/portraits/post-timeskip/ursula.png | 우술라
+/assets/portraits/post-timeskip/leda.png | 레다
+/assets/portraits/post-timeskip/mu.png | 무우
+/assets/portraits/post-timeskip/olympia.png | 올림피아
+/assets/portraits/post-timeskip/catania.png | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/post-timeskip/esmeralda.png | 에스메랄다
+/assets/portraits/post-timeskip/inyoni.png | 이니오니
+/assets/portraits/post-timeskip/fianna.png | 피아나
+/assets/portraits/post-timeskip/dietrich.png | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/post-timeskip/mikaela.png | 미카엘라
+/assets/portraits/post-timeskip/io.png | 이오
+/assets/portraits/post-timeskip/ultand.png | 울턴드
+/assets/portraits/post-timeskip/cai.png | 카이
+/assets/portraits/post-timeskip/tialla.png | 티아라
+/assets/portraits/post-timeskip/peter.png | 피터르
+### 단추 (26)
+ [세오도라 인물 보기]
+ [릴리안 인물 보기]
+ [소피아 인물 보기]
+ [시로코 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+ [단테 인물 보기]
+ [알렉산드라 인물 보기]
+ [우술라 인물 보기]
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [피아나 인물 보기]
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [미카엘라 인물 보기]
+ [이오 인물 보기]
+ [울턴드 인물 보기]
+ [카이 인물 보기]
+ [티아라 인물 보기]
+ [피터르 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 3구간
+### 글 (9)
+3구간
+2/25 · 3/6
+이 장 완료 0/18
+이 장의 인물
+루트별 지원 대화
+골드 목표
+7,000G
+이 장의 재료
+0개
+### 그림 (9)
+/assets/portraits/post-timeskip/theodora.png | 세오도라
+/assets/portraits/post-timeskip/lilian.png | 릴리안
+/assets/portraits/post-timeskip/sofia.png | 소피아
+/assets/portraits/post-timeskip/loretta.png | 로레타
+/assets/portraits/c30.webp | 리네
+/assets/portraits/post-timeskip/ursula.png | 우술라
+/assets/portraits/post-timeskip/dietrich.png | 디트리히
+/assets/portraits/post-timeskip/cai.png | 카이
+/assets/portraits/post-timeskip/peter.png | 피터르
+### 단추 (10)
+ [세오도라 인물 보기]
+ [릴리안 인물 보기]
+ [소피아 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+ [우술라 인물 보기]
+ [디트리히 인물 보기]
+ [카이 인물 보기]
+ [피터르 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 4구간
+### 글 (9)
+4구간
+3/21 · 4/5
+이 장 완료 0/22
+이 장의 인물
+루트별 지원 대화
+골드 목표
+5,000G
+이 장의 재료
+0개
+### 그림 (6)
+/assets/portraits/post-timeskip/sofia.png | 소피아
+/assets/portraits/c30.webp | 리네
+/assets/portraits/post-timeskip/leda.png | 레다
+/assets/portraits/post-timeskip/olympia.png | 올림피아
+/assets/portraits/post-timeskip/dietrich.png | 디트리히
+/assets/portraits/post-timeskip/tialla.png | 티아라
+### 단추 (7)
+ [소피아 인물 보기]
+ [리네 인물 보기]
+ [레다 인물 보기]
+ [올림피아 인물 보기]
+ [디트리히 인물 보기]
+ [티아라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 5구간
+### 글 (9)
+5구간
+4/25 · 5/15
+이 장 완료 0/48
+이 장의 인물
+루트별 지원 대화
+골드 목표
+10,000G
+이 장의 재료
+0개
+### 그림 (24)
+/assets/portraits/post-timeskip/theodora.png | 세오도라
+/assets/portraits/post-timeskip/lilian.png | 릴리안
+/assets/portraits/post-timeskip/sofia.png | 소피아
+/assets/portraits/post-timeskip/sirocco.png | 시로코
+/assets/portraits/post-timeskip/loretta.png | 로레타
+/assets/portraits/c30.webp | 리네
+/assets/portraits/post-timeskip/dante.png | 단테
+/assets/portraits/post-timeskip/alexandra.png | 알렉산드라
+/assets/portraits/post-timeskip/ursula.png | 우술라
+/assets/portraits/post-timeskip/leda.png | 레다
+/assets/portraits/post-timeskip/mu.png | 무우
+/assets/portraits/post-timeskip/olympia.png | 올림피아
+/assets/portraits/post-timeskip/catania.png | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/post-timeskip/esmeralda.png | 에스메랄다
+/assets/portraits/post-timeskip/inyoni.png | 이니오니
+/assets/portraits/post-timeskip/fianna.png | 피아나
+/assets/portraits/post-timeskip/dietrich.png | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/post-timeskip/mikaela.png | 미카엘라
+/assets/portraits/post-timeskip/ultand.png | 울턴드
+/assets/portraits/post-timeskip/cai.png | 카이
+/assets/portraits/post-timeskip/tialla.png | 티아라
+/assets/portraits/post-timeskip/peter.png | 피터르
+### 단추 (25)
+ [세오도라 인물 보기]
+ [릴리안 인물 보기]
+ [소피아 인물 보기]
+ [시로코 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+ [단테 인물 보기]
+ [알렉산드라 인물 보기]
+ [우술라 인물 보기]
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [피아나 인물 보기]
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [미카엘라 인물 보기]
+ [울턴드 인물 보기]
+ [카이 인물 보기]
+ [티아라 인물 보기]
+ [피터르 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 6구간
+### 글 (10)
+6구간
+6/6
+이 장 완료 0/10
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+10,000G
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)

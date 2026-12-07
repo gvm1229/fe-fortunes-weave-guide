@@ -78828,5 +78828,42 @@
     }
   ],
   "snapshotBase": "ab874f9",
-  "snapshotAdded": {}
+  "snapshotAdded": {
+    "content/snapshot/cai-1.rail.txt": {
+      "base": "content/canon/snapshot-added/cai-1.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/cai-2.rail.txt": {
+      "base": "content/canon/snapshot-added/cai-2.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/dietrich-1.rail.txt": {
+      "base": "content/canon/snapshot-added/dietrich-1.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/dietrich-2.rail.txt": {
+      "base": "content/canon/snapshot-added/dietrich-2.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/leda-1.rail.txt": {
+      "base": "content/canon/snapshot-added/leda-1.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/leda-2.rail.txt": {
+      "base": "content/canon/snapshot-added/leda-2.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/part3-3.rail.txt": {
+      "base": "content/canon/snapshot-added/part3-3.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/theodora-1.rail.txt": {
+      "base": "content/canon/snapshot-added/theodora-1.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    },
+    "content/snapshot/theodora-2.rail.txt": {
+      "base": "content/canon/snapshot-added/theodora-2.rail.txt",
+      "reason": "7단계 7-0(2026-12-07, Fable 검토 49-3 L2): 할 일 탭 옆 칸(이 장의 정보)을 장마다 읽는 새 스냅숏. 화면 코드·자료를 바꾸기 전(20c0293) 빌드로 만든 사본이 기준(배포 뒤 사본과 함께 비운다)"
+    }
+  }
 }

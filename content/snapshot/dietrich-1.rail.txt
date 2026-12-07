@@ -1,0 +1,718 @@
+# dietrich 1부 · 할 일 옆 칸(이 장의 정보) · 장 13개
+
+## 시작 전
+### 글 (8)
+시작 전
+이 장 완료 0/4
+이 장의 인물
+루트별 지원 대화
+골드 목표
+미확인
+이 장의 재료
+0개
+### 그림 (11)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+### 단추 (12)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 1장
+### 글 (8)
+1장
+이 장 완료 0/17
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (7)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c50.webp | 피아나
+### 단추 (8)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [소피아 인물 보기]
+ [피아나 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 2장
+### 글 (8)
+2장
+이 장 완료 0/6
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (7)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c50.webp | 피아나
+### 단추 (8)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [소피아 인물 보기]
+ [피아나 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 3장
+### 글 (8)
+3장
+이 장 완료 0/4
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (7)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c50.webp | 피아나
+### 단추 (8)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [소피아 인물 보기]
+ [피아나 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 4장
+### 글 (9)
+4장
+4/10 · 4/1 ~ 4/8
+이 장 완료 0/30
+이 장의 인물
+루트별 지원 대화
+골드 목표
+3,700G
+이 장의 재료
+0개
+### 그림 (15)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c40.webp | 양계
+### 단추 (16)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [제스터 인물 보기]
+ [양계 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 5장
+### 글 (15)
+5장
+4/11 ~ 4/30 · 4/15 ~ 4/15 · 4/17 · 4/22 ~ 4/22 · 4/24 · 4/29 ~ 4/29
+이 장 완료 0/37
+이 장의 인물
+루트별 지원 대화
+골드 목표
+8,900G
+이 장의 재료
+선물 상자
+1개
+Gift Box
+↗
+Map
+↗
+울턴드 영입
+### 그림 (11)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+### 단추 (12)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [피아나 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=gift-box | Gift Box ↗
+https://yuphastemple.com/map/dietrich/?q=Gift%20Box | Map ↗
+
+## 6장
+### 글 (22)
+6장
+5/4 ~ 5/28 · 5/6 ~ 5/6 · 5/7 · 5/11 · 5/13 ~ 5/13 · 5/17 · 5/20 ~ 5/27
+이 장 완료 0/36
+이 장의 인물
+루트별 지원 대화
+골드 목표
+7,500G
+이 장의 재료
+반짝반짝어
+1마리
+Paradise Fish
+↗
+Map
+↗
+리네 영입
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+### 그림 (15)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c57.webp | 누조
+/yuphas/icons/items/fish_rare-v2.png | 
+/yuphas/icons/items/bow.webp | 
+### 단추 (14)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [피아나 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [제스터 인물 보기]
+ [누조 인물 보기]
+루트별 지원 대화
+### 링크 (4)
+https://yuphastemple.com/?item=paradise-fish | Paradise Fish ↗
+https://yuphastemple.com/map/dietrich/?q=Paradise%20Fish | Map ↗
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+
+## 7장
+### 글 (22)
+7장
+5/30 ~ 6/15 · 6/3 ~ 6/10 · 6/14
+이 장 완료 0/35
+이 장의 인물
+루트별 지원 대화
+골드 목표
+12,500G
+이 장의 재료
+반짝반짝어
+1마리
+Paradise Fish
+↗
+Map
+↗
+리네 영입
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+### 그림 (15)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c57.webp | 누조
+/yuphas/icons/items/fish_rare-v2.png | 
+/yuphas/icons/items/bow.webp | 
+### 단추 (14)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [누조 인물 보기]
+루트별 지원 대화
+### 링크 (4)
+https://yuphastemple.com/?item=paradise-fish | Paradise Fish ↗
+https://yuphastemple.com/map/dietrich/?q=Paradise%20Fish | Map ↗
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+
+## 8장
+### 글 (15)
+8장
+6/15 ~ 7/21 · 6/17 ~ 7/8 · 7/9 · 7/10 · 7/15 ~ 7/15 · 7/17
+이 장 완료 0/38
+이 장의 인물
+루트별 지원 대화
+골드 목표
+13,500G
+이 장의 재료
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+### 그림 (14)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c57.webp | 누조
+/yuphas/icons/items/bow.webp | 
+### 단추 (14)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [제스터 인물 보기]
+ [누조 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+
+## 9장
+### 글 (29)
+9장
+8/10 · 8/12 ~ 8/12 · 8/17 · 8/19 ~ 8/26 · 9/1 · 9/2 · 9/2 ~ 9/2 · 9/3 ~ 9/8 · 9/9 ~ 9/9 · 9/16 · 9/16 ~ 9/16 · 9/17 · 9/17 ~ 9/19
+이 장 완료 0/75
+이 장의 인물
+루트별 지원 대화
+골드 목표
+13,500G
+이 장의 재료
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+철의 창
+5개
+Iron Spear
+↗
+Map
+↗
+라이선더 영입
+거대 고기
+3개
+Giants' Meat
+↗
+Map
+↗
+골라이어스 영입
+### 그림 (23)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c57.webp | 누조
+/assets/portraits/c27.webp | 시몬
+/assets/portraits/c52.webp | 자코네
+/assets/portraits/c47.webp | 골라이어스
+/assets/portraits/c38.webp | 밴디츠
+/assets/portraits/c17.webp | 라이선더
+/assets/portraits/c41.webp | 녹투라
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/meat_rare-v2.png | 
+### 단추 (21)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [누조 인물 보기]
+ [시몬 인물 보기]
+ [자코네 인물 보기]
+ [골라이어스 인물 보기]
+ [밴디츠 인물 보기]
+ [라이선더 인물 보기]
+ [녹투라 인물 보기]
+루트별 지원 대화
+### 링크 (6)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+https://yuphastemple.com/?item=iron-spear | Iron Spear ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Spear | Map ↗
+https://yuphastemple.com/?item=giants-meat | Giants' Meat ↗
+https://yuphastemple.com/map/dietrich/?q=Giants'%20Meat | Map ↗
+
+## 10장
+### 글 (22)
+10장
+9/29 ~ 10/4 · 9/30 ~ 9/30 · 10/1
+이 장 완료 0/32
+이 장의 인물
+루트별 지원 대화
+골드 목표
+8,000G
+이 장의 재료
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+글루마오사
+3개
+Glirmosa
+↗
+Map
+↗
+무우 영입
+### 그림 (17)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c57.webp | 누조
+/assets/portraits/c21.webp | 무우
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/vegetable_uncommon-v2.png | 
+### 단추 (16)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [누조 인물 보기]
+ [무우 인물 보기]
+루트별 지원 대화
+### 링크 (4)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+https://yuphastemple.com/?item=glirmosa | Glirmosa ↗
+https://yuphastemple.com/map/dietrich/?q=Glirmosa | Map ↗
+
+## 11장
+### 글 (29)
+11장
+10/5 · 10/7 ~ 10/14 · 10/15 · 10/16 · 10/17 · 10/18 · 10/21 ~ 10/28 · 11/3 · 10/5 ~ 10/17
+이 장 완료 0/44
+이 장의 인물
+루트별 지원 대화
+골드 목표
+3,000G
+이 장의 재료
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+대추야자
+10개
+Dates
+↗
+Map
+↗
+하르빈 영입
+환상의 긴지
+1개
+Phantom Ginji
+↗
+Map
+↗
+피터르 영입
+### 그림 (23)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c57.webp | 누조
+/assets/portraits/c09.webp | 피터르
+/assets/portraits/c16.webp | 릴리안
+/assets/portraits/c48.webp | 루루디아
+/assets/portraits/c51.webp | 하르빈
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/vegetable_common-v2.png | 
+/yuphas/icons/items/quest_item.png | 
+### 단추 (21)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [제스터 인물 보기]
+ [누조 인물 보기]
+ [피터르 인물 보기]
+ [릴리안 인물 보기]
+ [루루디아 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (6)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+https://yuphastemple.com/?item=dates | Dates ↗
+https://yuphastemple.com/map/dietrich/?q=Dates | Map ↗
+https://yuphastemple.com/?item=phantom-ginji | Phantom Ginji ↗
+https://yuphastemple.com/map/dietrich/?q=Phantom%20Ginji | Map ↗
+
+## 12장
+### 글 (22)
+12장
+11/4 · 11/4 ~ 11/11 · 11/17 · 11/18 ~ 11/25 · 11/4 ~ 11/24 · 11/24 · 11/27
+이 장 완료 0/82
+이 장의 인물
+루트별 지원 대화
+골드 목표
+9,000G
+이 장의 재료
+철의 활
+2개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+코샬루 가아
+2마리
+Kothar Gar
+↗
+Map
+↗
+대도 영입
+### 그림 (31)
+/assets/portraits/c05.webp | 디트리히
+/assets/portraits/c11.webp | 파비오
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c13.webp | 미카엘라
+/assets/portraits/c26.webp | 우술라
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c23.webp | 게이츠
+/assets/portraits/c35.webp | 이오
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c57.webp | 누조
+/assets/portraits/c40.webp | 양계
+/assets/portraits/c27.webp | 시몬
+/assets/portraits/c52.webp | 자코네
+/assets/portraits/c47.webp | 골라이어스
+/assets/portraits/c38.webp | 밴디츠
+/assets/portraits/c17.webp | 라이선더
+/assets/portraits/c41.webp | 녹투라
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c09.webp | 피터르
+/assets/portraits/c16.webp | 릴리안
+/assets/portraits/c48.webp | 루루디아
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c49.webp | 대도
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/fish_common-v2.png | 
+### 단추 (30)
+ [디트리히 인물 보기]
+ [파비오 인물 보기]
+ [에스메랄다 인물 보기]
+ [미카엘라 인물 보기]
+ [우술라 인물 보기]
+ [리네 인물 보기]
+ [알렉산드라 인물 보기]
+ [소피아 인물 보기]
+ [게이츠 인물 보기]
+ [이오 인물 보기]
+ [피아나 인물 보기]
+ [카타냐 인물 보기]
+ [울턴드 인물 보기]
+ [단테 인물 보기]
+ [제스터 인물 보기]
+ [누조 인물 보기]
+ [양계 인물 보기]
+ [시몬 인물 보기]
+ [자코네 인물 보기]
+ [골라이어스 인물 보기]
+ [밴디츠 인물 보기]
+ [라이선더 인물 보기]
+ [녹투라 인물 보기]
+ [무우 인물 보기]
+ [피터르 인물 보기]
+ [릴리안 인물 보기]
+ [루루디아 인물 보기]
+ [하르빈 인물 보기]
+ [대도 인물 보기]
+루트별 지원 대화
+### 링크 (4)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/dietrich/?q=Iron%20Bow | Map ↗
+https://yuphastemple.com/?item=kothar-gar | Kothar Gar ↗
+https://yuphastemple.com/map/dietrich/?q=Kothar%20Gar | Map ↗

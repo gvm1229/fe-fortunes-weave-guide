@@ -1,0 +1,589 @@
+# leda 1부 · 할 일 옆 칸(이 장의 정보) · 장 13개
+
+## 시작 전
+### 글 (8)
+시작 전
+이 장 완료 0/3
+이 장의 인물
+루트별 지원 대화
+골드 목표
+미확인
+이 장의 재료
+0개
+### 그림 (11)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+### 단추 (12)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 1장
+### 글 (8)
+1장
+이 장 완료 0/8
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (9)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c51.webp | 하르빈
+### 단추 (10)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 2장
+### 글 (8)
+2장
+이 장 완료 0/7
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (9)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c51.webp | 하르빈
+### 단추 (10)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 3장
+### 글 (8)
+3장
+이 장 완료 0/6
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (9)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c51.webp | 하르빈
+### 단추 (10)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 4장
+### 글 (9)
+4장
+3/21 ~ 4/4 · 3/25 ~ 4/1
+이 장 완료 0/23
+이 장의 인물
+루트별 지원 대화
+골드 목표
+8,900G
+이 장의 재료
+0개
+### 그림 (13)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c32.webp | 사란
+/assets/portraits/c39.webp | 알렉산드라
+### 단추 (14)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [사란 인물 보기]
+ [알렉산드라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 5장
+### 글 (9)
+5장
+4/7 ~ 5/7 · 4/8 ~ 4/8 · 4/10 · 4/15 ~ 4/15 · 4/17 · 4/22 ~ 4/22 · 4/24 · 4/29 ~ 5/6
+이 장 완료 0/30
+이 장의 인물
+루트별 지원 대화
+골드 목표
+13,400G
+이 장의 재료
+0개
+### 그림 (11)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+### 단추 (12)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 6장
+### 글 (15)
+6장
+5/9 ~ 5/28 · 5/11 · 5/13 ~ 5/13 · 5/17 · 5/20 ~ 5/27
+이 장 완료 0/34
+이 장의 인물
+루트별 지원 대화
+골드 목표
+6,000G
+이 장의 재료
+성수
+3개
+Pure Water
+↗
+Map
+↗
+키로이카 영입
+### 그림 (13)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c55.webp | 키로이카
+### 단추 (14)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [알렉산드라 인물 보기]
+ [키로이카 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=pure-water | Pure Water ↗
+https://yuphastemple.com/map/leda/?q=Pure%20Water | Map ↗
+
+## 7장
+### 글 (22)
+7장
+5/29 ~ 6/28 · 6/3 ~ 6/10 · 6/14 · 6/15 · 6/17 ~ 6/17 · 6/17 · 6/24 ~ 6/24
+이 장 완료 0/33
+이 장의 인물
+루트별 지원 대화
+골드 목표
+5,500G
+이 장의 재료
+철의 검
+3개
+Iron Sword
+↗
+Map
+↗
+로레타 영입
+대추야자
+10개
+Dates
+↗
+Map
+↗
+하르빈 영입
+### 그림 (16)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c45.webp | 로레타
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/vegetable_common-v2.png | 
+### 단추 (15)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [알렉산드라 인물 보기]
+ [로레타 인물 보기]
+루트별 지원 대화
+### 링크 (4)
+https://yuphastemple.com/?item=iron-sword | Iron Sword ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Sword | Map ↗
+https://yuphastemple.com/?item=dates | Dates ↗
+https://yuphastemple.com/map/leda/?q=Dates | Map ↗
+
+## 8장
+### 글 (9)
+8장
+6/30 ~ 7/9 · 7/1 ~ 7/8
+이 장 완료 0/25
+이 장의 인물
+루트별 지원 대화
+골드 목표
+12,000G
+이 장의 재료
+0개
+### 그림 (13)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c39.webp | 알렉산드라
+### 단추 (14)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [알렉산드라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 9장
+### 글 (15)
+9장
+7/12 · 7/12 ~ 9/1 · 7/15 ~ 7/15 · 7/17 · 7/22 ~ 8/12 · 8/17 · 8/19 ~ 8/26
+이 장 완료 0/52
+이 장의 인물
+루트별 지원 대화
+골드 목표
+13,500G
+이 장의 재료
+대추야자
+10개
+Dates
+↗
+Map
+↗
+하르빈 영입
+### 그림 (14)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c39.webp | 알렉산드라
+/yuphas/icons/items/vegetable_common-v2.png | 
+### 단추 (14)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [알렉산드라 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=dates | Dates ↗
+https://yuphastemple.com/map/leda/?q=Dates | Map ↗
+
+## 10장
+### 글 (15)
+10장
+9/28 ~ 10/15 · 9/30 ~ 9/30 · 10/4 · 10/5 · 10/7 ~ 10/14
+이 장 완료 0/40
+이 장의 인물
+루트별 지원 대화
+골드 목표
+9,000G
+이 장의 재료
+거대 고기
+3개
+Giants' Meat
+↗
+Map
+↗
+골라이어스 영입
+### 그림 (16)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c47.webp | 골라이어스
+/assets/portraits/c10.webp | 울턴드
+/yuphas/icons/items/meat_rare-v2.png | 
+### 단추 (16)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [제스터 인물 보기]
+ [골라이어스 인물 보기]
+ [울턴드 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=giants-meat | Giants' Meat ↗
+https://yuphastemple.com/map/leda/?q=Giants'%20Meat | Map ↗
+
+## 11장
+### 글 (9)
+11장
+10/16 · 10/17 · 10/18 · 10/21 ~ 10/21 · 10/22 · 10/27 · 10/28 ~ 10/28 · 11/1 · 11/3 · 11/4 ~ 11/4 · 11/6
+이 장 완료 0/33
+이 장의 인물
+루트별 지원 대화
+골드 목표
+13,500G
+이 장의 재료
+0개
+### 그림 (14)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c32.webp | 사란
+/assets/portraits/c39.webp | 알렉산드라
+### 단추 (15)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [사란 인물 보기]
+ [알렉산드라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 12장
+### 글 (15)
+12장
+11/7 ~ 11/27 · 11/11 ~ 11/11 · 11/17 · 11/18 ~ 11/25
+이 장 완료 0/70
+이 장의 인물
+루트별 지원 대화
+골드 목표
+5,500G
+이 장의 재료
+철의 활
+디트리히 2개 · 세오도라/레다/카이 3개
+Iron Bow
+↗
+Map
+↗
+누조 영입
+### 그림 (22)
+/assets/portraits/c07.webp | 레다
+/assets/portraits/c21.webp | 무우
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c20.webp | 올림피아
+/assets/portraits/c36.webp | 카타냐
+/assets/portraits/c34.webp | 그자람
+/assets/portraits/c12.webp | 에스메랄다
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c58.webp | 이니오니
+/assets/portraits/c18.webp | 버커니어
+/assets/portraits/c50.webp | 피아나
+/assets/portraits/c51.webp | 하르빈
+/assets/portraits/c57.webp | 누조
+/assets/portraits/c32.webp | 사란
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c55.webp | 키로이카
+/assets/portraits/c45.webp | 로레타
+/assets/portraits/c46.webp | 제스터
+/assets/portraits/c47.webp | 골라이어스
+/assets/portraits/c10.webp | 울턴드
+/assets/portraits/c29.webp | 디에고
+/yuphas/icons/items/bow.webp | 
+### 단추 (22)
+ [레다 인물 보기]
+ [무우 인물 보기]
+ [시로코 인물 보기]
+ [올림피아 인물 보기]
+ [카타냐 인물 보기]
+ [그자람 인물 보기]
+ [에스메랄다 인물 보기]
+ [소피아 인물 보기]
+ [이니오니 인물 보기]
+ [버커니어 인물 보기]
+ [피아나 인물 보기]
+ [하르빈 인물 보기]
+ [누조 인물 보기]
+ [사란 인물 보기]
+ [알렉산드라 인물 보기]
+ [키로이카 인물 보기]
+ [로레타 인물 보기]
+ [제스터 인물 보기]
+ [골라이어스 인물 보기]
+ [울턴드 인물 보기]
+ [디에고 인물 보기]
+루트별 지원 대화
+### 링크 (2)
+https://yuphastemple.com/?item=iron-bow | Iron Bow ↗
+https://yuphastemple.com/map/leda/?q=Iron%20Bow | Map ↗

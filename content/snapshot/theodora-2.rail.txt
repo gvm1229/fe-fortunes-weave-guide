@@ -1,0 +1,162 @@
+# theodora 2부 · 할 일 옆 칸(이 장의 정보) · 장 7개
+
+## 시작 전
+### 글 (7)
+시작 전
+이 장의 인물
+루트별 지원 대화
+골드 목표
+미확인
+이 장의 재료
+0개
+### 그림 (12)
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c15.webp | 토비아스
+/assets/portraits/c16.webp | 릴리안
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c41.webp | 녹투라
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c45.webp | 로레타
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c26.webp | 우술라
+### 단추 (13)
+ [세오도라 인물 보기]
+ [보나파르트 인물 보기]
+ [토비아스 인물 보기]
+ [릴리안 인물 보기]
+ [소피아 인물 보기]
+ [녹투라 인물 보기]
+ [시로코 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+ [단테 인물 보기]
+ [알렉산드라 인물 보기]
+ [우술라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 1장
+### 글 (8)
+1장
+이 장 완료 0/10
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (14)
+/assets/portraits/c06.webp | 세오도라
+/assets/portraits/c14.webp | 보나파르트
+/assets/portraits/c15.webp | 토비아스
+/assets/portraits/c16.webp | 릴리안
+/assets/portraits/c42.webp | 소피아
+/assets/portraits/c41.webp | 녹투라
+/assets/portraits/c17.webp | 라이선더
+/assets/portraits/c19.webp | 시로코
+/assets/portraits/c45.webp | 로레타
+/assets/portraits/c30.webp | 리네
+/assets/portraits/c24.webp | 단테
+/assets/portraits/c39.webp | 알렉산드라
+/assets/portraits/c48.webp | 루루디아
+/assets/portraits/c26.webp | 우술라
+### 단추 (15)
+ [세오도라 인물 보기]
+ [보나파르트 인물 보기]
+ [토비아스 인물 보기]
+ [릴리안 인물 보기]
+ [소피아 인물 보기]
+ [녹투라 인물 보기]
+ [라이선더 인물 보기]
+ [시로코 인물 보기]
+ [로레타 인물 보기]
+ [리네 인물 보기]
+ [단테 인물 보기]
+ [알렉산드라 인물 보기]
+ [루루디아 인물 보기]
+ [우술라 인물 보기]
+루트별 지원 대화
+### 링크 (0)
+
+## 2장
+### 글 (9)
+2장
+이 장 완료 0/2
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)
+
+## 3장
+### 글 (9)
+3장
+이 장 완료 0/3
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)
+
+## 4장
+### 글 (9)
+4장
+이 장 완료 0/3
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)
+
+## 5장
+### 글 (8)
+5장
+이 장의 인물
+0명
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (0)
+### 단추 (1)
+루트별 지원 대화
+### 링크 (0)
+
+## 6장
+### 글 (8)
+6장
+이 장 완료 0/14
+이 장의 인물
+루트별 지원 대화
+골드 목표
+0G
+이 장의 재료
+0개
+### 그림 (1)
+/assets/portraits/c39.webp | 알렉산드라
+### 단추 (2)
+ [알렉산드라 인물 보기]
+루트별 지원 대화
+### 링크 (0)

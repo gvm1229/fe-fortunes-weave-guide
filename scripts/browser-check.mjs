@@ -1,9 +1,8 @@
-import { canonRead } from './lib/canon-read.mjs';
+import { IMAGE_COUNTS } from './lib/image-counts.mjs';
 import { readFileSync, mkdirSync, writeFileSync, copyFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { chromium } from '@playwright/test';
 import assert from 'node:assert/strict';
-import { emptyCounts } from './checklist-source.mjs';
 
 process.env.TEMP = process.env.TMP = resolve('.tmp');
 const base = process.env.BROWSER_BASE_URL || 'http://localhost:3000';
@@ -11,7 +10,6 @@ const screenshots = 'docs/screens';
 const staging = '.tmp/design-screens';
 mkdirSync(screenshots, { recursive:true });
 mkdirSync(staging, { recursive:true });
-const derived = canonRead('content/derived/checklist.json');
 const routeNames = {theodora:'세오도라',leda:'레다',dietrich:'디트리히',cai:'카이',part3:'3부'};
 const sizes = [[1440,900],[1920,1080],[375,812],[768,1024]];
 const results = [], parity = [], functionality = [], errors = [], failures = [], recoveries = [];
@@ -146,9 +144,8 @@ async function stickyCheck(page,route,width,theme){
 
 async function compareImages(page,route,part='1') {
   const stageId=route==='part3'?'part3-plan':`${route}${part==='2'?'-war':''}-plan`;
-  const stage=derived.stages.find(s=>s.id===stageId);
-  const expected=emptyCounts(),old=emptyCounts();
-  for(const chapter of stage.chapters)for(const b of chapter.blocks)for(const key in expected){expected[key]+=b.expected[key];old[key]+=b.raw[key];}
+  // 그림·위치 단추 수 기준은 고정 값(scripts/lib/image-counts.mjs, 7단계 7-0: 옛 HTML 기준 값 계산을 지움)
+  const expected={...IMAGE_COUNTS[stageId]};
   const actual=await page.locator('[data-checklist-source]').evaluate(root=>{
     const counts={portraits:0,skills:0,gods:0,classes:0,guides:0,locations:0};
     for(const img of root.querySelectorAll('[data-source-image]')){
@@ -156,7 +153,7 @@ async function compareImages(page,route,part='1') {
     }
     counts.locations=root.querySelectorAll('[data-source-location]').length;return counts;
   });
-  parity.push({stage:stageId,old,expected,actual,passed:JSON.stringify(expected)===JSON.stringify(actual)});
+  parity.push({stage:stageId,expected,actual,passed:JSON.stringify(expected)===JSON.stringify(actual)});
   try{assert.deepEqual(actual,expected,`${stageId} 원본 그림·위치 버튼`);}catch(e){failures.push(e.message);}
 }
 
