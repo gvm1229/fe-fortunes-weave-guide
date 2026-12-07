@@ -25,5 +25,5 @@ export function nameIndex(canon: Canon) {
 export function bareNames(text: string, canon: Canon): NameHit[] {
   const { re, ref } = nameIndex(canon);
   // 동사 "나타나다"의 '나타'는 인물 나타가 아니다(레다 1부 "나타난"·"나타나면", Fable 검토 53 L5)
-  return [...text.matchAll(re)].filter((m) => !(m[1] === '나타' && /^[나난낸났내날]/.test(text.slice((m.index ?? 0) + 2)))).map((m) => ({ name: m[1], ref: ref.get(m[1]) as string }));
+  return [...text.matchAll(re)].filter((m) => !(m[1] === '나타' && /^[나난낸났내날냈]/.test(text.slice((m.index ?? 0) + 2)))).map((m) => ({ name: m[1], ref: ref.get(m[1]) as string }));
 }
