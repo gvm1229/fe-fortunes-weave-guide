@@ -1,12 +1,11 @@
 {
   "status": "passed",
-  "host": "Codex / Windows / Node.js",
-  "trees": 3988,
-  "sentenceCount": 10504,
-  "recordSentences": 8285,
+  "host": "Windows / Node.js",
+  "trees": 3736,
+  "recordSentences": 3619,
   "documentCount": 317,
   "documentSentences": 16642,
-  "paragraphs": 3463,
+  "paragraphs": 934,
   "paragraphViolations": 0,
-  "method": "원문과 파생 자료의 공백 제외 문자·숫자·문장 수를 각각 대조. 표의 새 머리글과 파생 금액 행 복사본은 대조에서 제외. 원문 파일은 수정하지 않음."
+  "method": "할 일 화면 자료(장 정본)의 문단 문장 수, 화면이 읽는 표시 자료 records(골드·구매 계획·재료)와 문서 서랍의 원문 대비 공백 제외 문자·문장 수를 대조. 옛 HTML 대조는 7단계에 지움. 원문 파일은 수정하지 않음."
 }

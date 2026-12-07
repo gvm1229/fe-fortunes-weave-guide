@@ -2,19 +2,9 @@
   "schemaVersion": 1,
   "sourceFiles": [
     {
-      "source": "data/action-migration.json",
-      "target": "content/data/action-migration.json",
-      "sha256": "a1c4fc468ddcc4082729e1dae28f013db537ceb5682ae37151ae829609202882"
-    },
-    {
       "source": "data/affordable-gifts.json",
       "target": "content/data/affordable-gifts.json",
       "sha256": "3f15eb306235b4bda605b37b8b8bf831ea5c305db7f9a79c76198102eea8bcf1"
-    },
-    {
-      "source": "data/army-actions.json",
-      "target": "content/data/army-actions.json",
-      "sha256": "3028d3627e252323b14b030974a2df921f0cad6172737605bdcc6bf7de2bfeb9"
     },
     {
       "source": "data/boon-price-sources.json",
@@ -22,34 +12,9 @@
       "sha256": "d55bffd05235377fa45984c68f6bbccd365ca73afb90c7a6cb8185e4061546c7"
     },
     {
-      "source": "data/chapter-gold.json",
-      "target": "content/data/chapter-gold.json",
-      "sha256": "90181bfcaf6cb41ed87a7f34d8ad4f651340c20efa50911318c32c409f8f5b44"
-    },
-    {
-      "source": "data/chapter-progression.json",
-      "target": "content/data/chapter-progression.json",
-      "sha256": "e3418eac1cf99887815832ba59aee7bb6b98ab7dea5bedb7902ca32678e29b15"
-    },
-    {
-      "source": "data/checklist-display-names.json",
-      "target": "content/data/checklist-display-names.json",
-      "sha256": "b01dae7d7382a65b78bcfaeaf52bea273a13d708ce20c333284ffae5132a557b"
-    },
-    {
-      "source": "data/class-details.json",
-      "target": "content/data/class-details.json",
-      "sha256": "bde9d8971abd44d716062892818a6e40d59ea01ef885aca434f2b50a3d0b73ce"
-    },
-    {
       "source": "data/class-path-reasons.json",
       "target": "content/data/class-path-reasons.json",
       "sha256": "54e895ad7d3dab473792640713b4e9d0dcab0398731b57aca4e39a798f094be0"
-    },
-    {
-      "source": "data/final-roster.json",
-      "target": "content/data/final-roster.json",
-      "sha256": "a466c67d328afd4bdaab3046ded7bcb0f0204b44c65d5bd4de790d151b7d8a31"
     },
     {
       "source": "data/god-service-plan.json",
@@ -82,26 +47,6 @@
       "sha256": "52725c6ab293ef4447b39d11ef18e89d3782245423f1fa26defc42b509ced1b9"
     },
     {
-      "source": "data/people-display.json",
-      "target": "content/data/people-display.json",
-      "sha256": "88cbc8cef26776ede49468e13c7807a471a205841b0338a91e58172283ebce6e"
-    },
-    {
-      "source": "data/phase-goals.json",
-      "target": "content/data/phase-goals.json",
-      "sha256": "5e5155d6ce4f27df528072f59715eed11a36abdc09cc2b731a373e26c88b49c8"
-    },
-    {
-      "source": "data/playbook.json",
-      "target": "content/data/playbook.json",
-      "sha256": "83b112339c977fcfae95fe5449fd0b706ebb629eee72dd470fc0820b34e27ed7"
-    },
-    {
-      "source": "data/purchase-plan.json",
-      "target": "content/data/purchase-plan.json",
-      "sha256": "a884986b0510944351505cf718d72e0464ff6a6c1b3a4551621b62662727482f"
-    },
-    {
       "source": "data/readiness-profile-sources.json",
       "target": "content/data/readiness-profile-sources.json",
       "sha256": "e2012f84cd59e9ac74f0aeacc542652fe6aaecb8c265af4cf783429fca4e6521"
@@ -122,29 +67,9 @@
       "sha256": "d0b3a4fa7e929bfc4eda4b989f63f68ac61f151d4cb6ac1a54f21cf3530a452c"
     },
     {
-      "source": "data/recruitment-gates.json",
-      "target": "content/data/recruitment-gates.json",
-      "sha256": "d1d7d4a3ffde1bf5a0e2ec1184b3f0375d9c710f90be8b923fd241a18fbf96a5"
-    },
-    {
-      "source": "data/roster-plan.json",
-      "target": "content/data/roster-plan.json",
-      "sha256": "99a26a084c658f58a6edddd9ef17b4dde6f93f35097bb108e095966dbf83db8c"
-    },
-    {
       "source": "data/roster-selection-sources.json",
       "target": "content/data/roster-selection-sources.json",
       "sha256": "987a688577b52f5f6006df1a1b60ac1e815519180d0cd6698a8d5446fe662175"
-    },
-    {
-      "source": "data/roster-selection.json",
-      "target": "content/data/roster-selection.json",
-      "sha256": "5150346727fa731cb9a068b5f8f7133b71d4bdb4cdf7b0e98b09d8d78037a3a7"
-    },
-    {
-      "source": "data/starter-handoffs.json",
-      "target": "content/data/starter-handoffs.json",
-      "sha256": "cd3c78736c9d3d93f7318c3071f2986e735c40e905a1bf0427317c4c7edb4f9e"
     },
     {
       "source": "data/team-korean-name-sources.json",
@@ -197,19 +122,9 @@
       "sha256": "42e7e4ce695a4ca8ce9823f6a0595b89ac8384cc3148c05d26afeb6bfe579c64"
     },
     {
-      "source": "data/training-priorities.json",
-      "target": "content/data/training-priorities.json",
-      "sha256": "b9e41f907530c9e868c536be67ec3ffd72bcd81fbc56e0952aafd4b69ccab9f9"
-    },
-    {
       "source": "data/training-sources.json",
       "target": "content/data/training-sources.json",
       "sha256": "aa2be133c16d4e25f95aada4be5027c17e0db4b354133f03c42f125b17e45def"
-    },
-    {
-      "source": "data/unit-readiness.json",
-      "target": "content/data/unit-readiness.json",
-      "sha256": "0b0cc883086ecead18d9ec8c682542fd26be29fb4096059349fb8408d8ee02ff"
     },
     {
       "source": "data/weapon-buy-sources.json",
@@ -220,11 +135,6 @@
       "source": "data/weekly-support.json",
       "target": "content/data/weekly-support.json",
       "sha256": "3cf8eb18169184c8522e27879a01d2d751d4d36140ff5cf35dc0939e3590974e"
-    },
-    {
-      "source": "data/weekly-training.json",
-      "target": "content/data/weekly-training.json",
-      "sha256": "0ccbae6d5d83242b81d8f16cfc8985fb8ae042e5409ae44899047c6e6be5295c"
     },
     {
       "source": "notes/arena-training-review.md",
@@ -1802,11 +1712,6 @@
       "sha256": "81113747e9cf2a1fa4d76f9bebd2f0cef9ebfd8e53011ce88a0ef921ed63b1e9"
     },
     {
-      "source": "personalized-app/src/content.json",
-      "target": "content/source/react-content.json",
-      "sha256": "2c1e6f7546accbe438c2f249f9358718634ac13b2856f547d77850013e3d3a38"
-    },
-    {
       "source": "personalized-app/src/timeskip-portraits.json",
       "target": "content/source/timeskip-portraits.json",
       "sha256": "8935448677a9f5365a67ae8da37db4a2ee76b6f5a86ca340c90bbabe8c230912"
@@ -1977,7 +1882,6 @@
       "sha256": "b6601f69a8318359991d5fadc11c27348b0df451ecddba9df142e5f979e508ca"
     }
   ],
-  "generatedSourceSha256": "2c1e6f7546accbe438c2f249f9358718634ac13b2856f547d77850013e3d3a38",
   "activeActions": 1961,
   "checkIds": 2954,
   "peopleByRoute": {

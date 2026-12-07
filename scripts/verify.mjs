@@ -7,12 +7,12 @@ import { trainingView } from '../lib/canon/views.ts';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 // 사용자 규칙(docs/user-rules.md) 중 이 파일이 검사하는 것: [U16] 장 묶음은 그 장 할 일만(장 제목 검사) · [U21] 12장 연회 반복·외전 반복 없음 · [U23] 이오는 탈것 보존 루트만(이오 없음) · [U25] 사이트에 개인 진행 없음 · [U26] 영입만 카드 싼 선물 6개 · [U29] 바닥 날짜 계산 · [U31] 같은 말 되풀이 · [U32] 지원 대화 인물 거르기. 나머지 자료 규칙은 rules-check.mjs.
 import { createHash } from 'node:crypto';
+import { chapterTitle } from '../lib/canon/derive.mjs';
 import assert from 'node:assert/strict';
 import { checked, validateChecks, sanitizeStatus } from '../lib/check-state.ts';
 import { scopeTree, scopeMarkdown } from '../lib/scope.ts';
 import { pairNames, filterPairs } from '../lib/pair-filter.ts';
 import { currentGameDate } from '../lib/game-date.ts';
-import './verify-image-parity.mjs';
 import './verify-readability.mjs';
 import './verify-design-assets.mjs';
 // 「루트별 지원 대화」(2026-11-15): 루트 표의 줄은 첫 칸(루트)으로만 고른다. 주의 칸에 다른 주인공 이름이 있어도 줄이 빠지지 않는다. 인물 거르기는 고른 인물이 든 줄만 남긴다.
@@ -28,26 +28,23 @@ import './verify-character-data.mjs';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const manifest=read('content/transfer-manifest.json');
 const playbook=canonRead('content/data/playbook.json');
-const overrides=canonRead('content/display-overrides.json');
-for(const id of Object.keys(overrides.actions))assert.ok(playbook.groups.some(g=>g.actions.some(a=>a.id===id)),`없는 수정 ID ${id}`);
-const parity=read('content/display-parity.json');
-const ids=read('content/check-ids.json');
+// 체크 ID 목록은 정본 기준 목록(content/canon/ids-baseline.json, 더하기만), 은퇴 ID는 content/canon/retired-ids.json(7단계, 옛 check-ids·playbook 은퇴 목록 대체).
+const ids=Object.keys(read('content/canon/ids-baseline.json').ids),retired=read('content/canon/retired-ids.json');
+const people=canonRead('content/derived/presentation.json').parity.people,checklistNow=canonRead('content/derived/checklist.json');
 const hash=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
 assert.equal(playbook.groups.flatMap(g=>g.actions).length,1966);// 2026-12-03 +1: 디트리히 2부 울턴드 드래군 줄
-assert.equal(new Set(ids).size,2969);// 2026-12-03 +1: team-war-dietrich--ultand-dragoon ·// 2026-12-01 +10: 자코네 디트리히·마지데 세오도라 새 영입 묶음(옛 ID는 은퇴로 보존)
+assert.ok(new Set(ids).size>=2969);// 2026-12-03 +1: team-war-dietrich--ultand-dragoon ·// 2026-12-01 +10: 자코네 디트리히·마지데 세오도라 새 영입 묶음(옛 ID는 은퇴로 보존)
 assert.equal(canonRead('content/data/recruit-all-plan.json').assignments.length,63);
 assert.equal(playbook.stages.length,9);
-{const old=read('content/source/react-content.json');assert.deepEqual(new Set(ids),new Set(old.allTaskIds));const actionIds=[...old.stages.flatMap(s=>s.blocks.flatMap(b=>[...b.html.matchAll(/data-task-id="([^"]+)"/g)].map(m=>m[1])))];assert.deepEqual(new Set(actionIds),new Set(playbook.groups.flatMap(g=>g.actions.map(a=>a.id))));}
 assert.equal(canonRead('content/data/final-roster.json').final25Example.length,25);
 assert.equal(manifest.referenceDocs,318);
 for(const f of manifest.sourceFiles){assert.ok(existsSync(f.target),f.target);assert.equal(hash(f.target),f.sha256,`이전 파일 변경: ${f.target}`);}
-assert.equal(hash('content/source/react-content.json'),manifest.generatedSourceSha256,'생성 화면 대조 사본 변경');
 // 개인 체크 기록은 저장소 밖(git 무시) progress/checklist.json에만 있다. 있으면 검사하고, 없으면(다른 컴퓨터) 건너뛴다.
 const progressFile='progress/checklist.json',progress=existsSync(progressFile)?read(progressFile):null;
 assert.ok(!existsSync('content/checklist-seed.json')&&!existsSync('content/data/checklist.json')&&!existsSync('content/theodora-progress-import.json'),'체크 기록이 content/에 있음');
-for(const [route,count]of Object.entries(manifest.peopleByRoute))assert.equal(parity.people.filter(p=>p.route===route).length,count,route);
-for(const [stage,count]of Object.entries(manifest.peopleByStage)){const part=stage.includes('-war-')?'2':stage==='part3-plan'?'3':'1';assert.equal(parity.people.filter(p=>(part==='3'||p.route===stage.split('-')[0])&&p.roles[part]).length,count,stage);}
-for(const [stage,count]of Object.entries(manifest.oldBlockCounts))assert.equal(parity.stages.find(s=>s.id===stage).blocks.length+playbook.groups.filter(g=>g.stage===stage).length,count,`표시 블록 ${stage}`);
+for(const [route,count]of Object.entries(manifest.peopleByRoute))assert.equal(people.filter(p=>p.route===route).length,count,route);
+for(const [stage,count]of Object.entries(manifest.peopleByStage)){const part=stage.includes('-war-')?'2':stage==='part3-plan'?'3':'1';assert.equal(people.filter(p=>(part==='3'||p.route===stage.split('-')[0])&&p.roles[part]).length,count,stage);}
+for(const [stage,count]of Object.entries(manifest.oldBlockCounts))assert.equal(checklistNow.stages.find(s=>s.id===stage).chapters.flatMap(c=>c.blocks).length,count,`표시 블록 ${stage}`);
 for(const g of playbook.groups)for(const a of g.actions){assert.ok(ids.includes(a.id),a.id);assert.equal(typeof a.inheritLegacy,'boolean',a.id);}
 const files=[];
 function walk(dir){for(const e of readdirSync(dir,{withFileTypes:true})){const p=`${dir}/${e.name}`;if(e.isDirectory())walk(p);else if(/\.(json|md)$/.test(p))files.push(p);}}
@@ -82,8 +79,8 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  const pp=JSON.stringify(canonRead('content/data/purchase-plan.json'));for(const k of ['"purchased"','purchasedPackageCount','purchasedDiscountsUserConfirmed','currentPercent'])assert.ok(!pp.includes(k),'구매 계획에 개인 구매 기록 '+k);
  const mine='progress/my-progress.json';if(existsSync(mine)){const m=JSON.parse(readFileSync(mine,'utf8'));/* 사이트 가져오기와 같은 엄격 검사(육성 기록 포함, Fable 검토 21 지적 8) */assert.deepEqual(validateChecks(m,lim,true),m);}}
 // 원래 이름을 한국어로 바꾸며 생긴 "X(X)"·"X가 X다" 같은 말 되풀이 금지(2026-11-15 사용자 지적: "반짝반짝어가 반짝반짝어 위치입니다").
-{const rcT=read('content/source/react-content.json'),strip=h=>h.replace(/<svg.*?<\/svg>/gs,'').replace(/<small class="recruit-material-hint">위치<\/small>/g,'').replace(/<[^>]+>/g,'');
- const texts=[...rcT.stages.flatMap(s=>s.blocks.map(b=>[s.id+':'+b.id,strip(b.html)+' '+[...b.html.matchAll(/(?:alt|aria-label)="([^"]*)"/g)].map(m=>m[1]).join(' ')])),['prep',strip(rcT.prep)],['materials',strip(rcT.materials)]];
+// 7단계: 옛 생성 화면 사본(react-content) 대신 화면 글 스냅숏(content/snapshot/)을 본다.
+{const texts=readdirSync('content/snapshot').filter(f=>f.endsWith('.txt')).map(f=>[f,readFileSync('content/snapshot/'+f,'utf8')]);
  for(const [w,t] of texts){const a=t.match(/([가-힣][가-힣 ]{0,15}[가-힣])\(\1\)/),b=t.match(/([가-힣][가-힣 ]{1,12}?)(?:가|이|는|은) \1(?:이?다|입니다)/);assert.ok(!a,`${w} 같은 말 괄호: ${a?.[0]}`);assert.ok(!b,`${w} 같은 말 되풀이: ${b?.[0]}`);}}
 // 사이트에는 체크 기록을 넣지 않는다(2026-11-14 사용자 지시). 앱 코드는 체크 원본·진행 가져오기 파일을 읽지 않고, 공개 폴더로도 복사하지 않는다.
 {const {readdirSync}=await import('node:fs');const walkSrc=d=>readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walkSrc(`${d}/${e.name}`):/\.(tsx?|mjs|js)$/.test(e.name)?[`${d}/${e.name}`]:[]);
@@ -91,8 +88,9 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
  const run=readFileSync('scripts/run.mjs','utf8');assert.ok(!run.includes("cpSync('content/theodora-progress-import.json'")&&run.includes("rmSync('public/reference-data/checklist.json'"),'run.mjs가 체크 기록을 공개함');}
 // 2026-11-14 전원 영입 필수 · 1부 연회 반복 필수(docs/fable-plan-recruit-feast.md 3판 C.2).
 {
-  const ov=canonRead('content/display-overrides.json'),plan=canonRead('content/data/recruit-all-plan.json'),checklist=canonRead('content/derived/checklist.json');
-  const shown=(g,a)=>Object.hasOwn(ov.actions,a.id)?ov.actions[a.id]:a.text, title=g=>Object.hasOwn(ov.groups,g.id)?ov.groups[g.id]:g.title;
+  // 정본 할 일 글은 이미 화면 글이다(옛 display-overrides 덮어쓰기 없음, 7단계).
+  const plan=canonRead('content/data/recruit-all-plan.json'),checklist=checklistNow;
+  const shown=(g,a)=>a.text, title=g=>g.title;
   const banned=['선택 영입','영입을 생략','추가 영입하기로 골랐으면','우리가 확인하지 않았다','식당 식사를 반복'];
   for(const g of playbook.groups){for(const w of banned){assert.ok(!title(g).includes(w),g.id+' 제목 '+w);for(const a of g.actions){assert.ok(!shown(g,a).includes(w),a.id+' '+w);assert.ok(!a.category.includes(w),a.id+' 칩 '+w);}}}
   const chapterOf=(stage,id)=>checklist.stages.find(s=>s.id===stage).chapters.find(c=>c.blocks.some(b=>b.id===id))?.title;
@@ -100,7 +98,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
     const fg=playbook.groups.find(g=>g.id===`feast-loop-${r}-part1-20261114`);assert.ok(fg&&fg.actions.length===(r==='theodora'?10:7),r+' 연회 묶음');// 세오도라는 여관 짝 식사·주 넘기기·마지막 회차 3개 더(2026-11-14)
     assert.equal(chapterOf(r+'-plan',fg.id),'12장',r+' 연회 묶음 12장');assert.equal(chapterOf(r+'-plan',`support-talks-${r}-part1-20261112`),'12장',r+' 지원 대화 묶음 12장');
     for(const g of playbook.groups.filter(g=>g.stage===r+'-war-plan'))for(const a of g.actions)assert.ok(!/연회를 반복|식사를 반복/.test(shown(g,a)),a.id+' 2부 연회');
-    const audit=playbook.groups.flatMap(g=>g.actions).find(a=>a.id===`team-${r}-recruit-audit--1`);const text=ov.actions[audit.id]||audit.text;
+    const audit=playbook.groups.flatMap(g=>g.actions).find(a=>a.id===`team-${r}-recruit-audit--1`);const text=audit.text;
     for(const name of plan.pairCoverage.routeRoster[r])assert.ok(text.includes(name),`${r} 합류 확인에 ${name}`);
     assert.ok(plan.pairCoverage.routeRoster[r].includes('울턴드'),r+' 울턴드');
   }
@@ -112,7 +110,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   assert.ok(order.indexOf('p3-merge')>=0&&order.indexOf('team-p3-lilian-bow-knight-20261107')>order.indexOf('p3-merge')&&order.indexOf('loretta-p3-archer')>order.indexOf('team-p3-lilian-bow-knight-20261107'),'[U40] 로레타 3부 궁수 묶음은 융합·릴리안 보우 나이트 묶음 뒤');
   // 주의 글·골드 블록도 본다(검토 6 M2: 묶음 글만 보면 놓친다).
   const flat=t=>Array.isArray(t)?t.map(flat).join(''):typeof t==='string'?t:t?flat(t.children):'';
-  for(const st of checklist.stages)for(const c of st.chapters)for(const b of c.blocks){const t=flat(b.notes)+(Object.hasOwn(ov.groups,b.id)?ov.groups[b.id]:flat(b.heading));for(const w of [...banned,'추가 영입을 고른','선택 편성할 때만','이번 영입을 생략','만찬'])assert.ok(!t.includes(w),`${st.id} ${b.id} 글에 ${w}`);}
+  for(const st of checklist.stages)for(const c of st.chapters)for(const b of c.blocks){const t=flat(b.notes)+flat(b.heading);for(const w of [...banned,'추가 영입을 고른','선택 편성할 때만','이번 영입을 생략','만찬'])assert.ok(!t.includes(w),`${st.id} ${b.id} 글에 ${w}`);}
   // 덮개: 1·2부 한정 쌍(해결·위험)은 routes 중 한 루트의 명단(+외전 동석)에 두 인물이 모두 있다.
   const pc=plan.pairCoverage,inRoute=(r,n)=>pc.routeRoster[r].includes(n)||(pc.paralogues[r]||[]).includes(n);
   for(const p of pc.pairs.filter(p=>['해결','위험'].includes(p.status))){const [a,b]=p.pair.split('–');assert.ok(p.routes.some(r=>inRoute(r,a)&&inRoute(r,b)),'덮개 '+p.pair);}
@@ -142,16 +140,16 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
   // 골드 표: 항목 합 = 목표, 목표 − 이번 장 지출 = 지출 뒤. 정본 계산끼리의 확인이다. 옛 chapter-gold.json·할 일 저장 골드 블록과 계산의 실제 비교는 7단계까지 canon-check(scripts/canon-gold-check.mjs)가 맡는다(Fable 검토 43 L11).
   for(const [r,chs] of Object.entries(canonRead('content/data/chapter-gold.json').routes))for(const ch of chs){assert.equal(ch.items.reduce((s,i)=>s+i.amount,0),ch.target,`${r} ${ch.chapter}장 골드 합`);assert.equal(ch.target-ch.items.filter(i=>i.kind==='due').reduce((s,i)=>s+i.amount,0),ch.afterScheduledSpend,`${r} ${ch.chapter}장 지출 뒤`);}
   // 은퇴한 행동 ID도 체크 ID 목록에 남는다(체크 기록 보존).
-  for(const a of [...playbook.retiredActions,...playbook.retiredGroups.flatMap(g=>g.actions)])assert.ok(ids.includes(a.id),'은퇴 ID 보존 '+a.id);
+  for(const a of [...retired.actions,...retired.groups.flatMap(g=>g.actions)])assert.ok(ids.includes(a.id),'은퇴 ID 보존 '+a.id);
   const checkedIds=Object.entries(progress?.checks||{}).filter(([,v])=>v).map(([k])=>k);
   for(const id of checkedIds)assert.ok(ids.includes(id),'체크 보존 '+id);
 }
 // 장 묶음에는 그 장의 할 일만(2026-11-14 사용자 지시). 제목이 "현재 9장", "레다 2부 3장", "3부 2구간"처럼 장으로 시작하면 그 장에 있어야 한다.
-{const {chapterTitle}=await import('./checklist-source.mjs');for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
-for(const st of canonRead('content/derived/checklist.json').stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
+{for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
+for(const st of checklistNow.stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
 // 2026-11-15: 그 루트 카드가 없던 영입 동료(처음 13명 18장 + 다른 루트 주 카드가 있는 18장 = 36장)에 싼 선물이 있고, 할 일 목록에서 그 루트에 영입한다.
 {const cards=canonRead('content/data/recruit-only-cards.json').cards,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
- const have=new Set(read('content/source/react-content.json').people.map(p=>p.route+':'+p.name));for(const c of cards){assert.ok(!have.has(c.route+':'+c.name),'카드 중복 '+c.name);const g=gifts.people[c.name];assert.ok(g?.cheap?.length===6&&g.cheap.every(id=>gifts.items[id]&&gifts.items[id].cost<=500),c.name+' 싼 선물 6개');}}
+ const have=new Set(people.map(p=>p.route+':'+p.name));for(const c of cards){assert.ok(!have.has(c.route+':'+c.name),'카드 중복 '+c.name);const g=gifts.people[c.name];assert.ok(g?.cheap?.length===6&&g.cheap.every(id=>gifts.items[id]&&gifts.items[id].cost<=500),c.name+' 싼 선물 6개');}}
 // 2026-11-15: 진행 기록 문서(progress.md, git 무시)는 사이트에 없다.
 // 2026-11-28 사용자 결정(U25 수정): 개인 진행 문장 금지 검사를 없앴다. 개인화 공략이라 개인 사정(예: 진행 중인 디트리히 2부 먼저 완료)을 글로 써도 된다.
 {const documents=read('content/derived/documents.json');assert.ok(!Object.keys(documents).some(d=>/(^|\/)progress\.md$/.test(d)),'진행 문서가 사이트에 있음');}
@@ -165,4 +163,4 @@ for(const st of canonRead('content/derived/checklist.json').stages)for(const ch 
 // 2026-11-15: 문서의 Markdown 표는 머리줄이 있고, 줄마다 칸 수가 같다(진행 글을 지우다 표가 깨지지 않게).
 {const walkMd=d=>readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walkMd(d+'/'+e.name):e.name.endsWith('.md')?[d+'/'+e.name]:[]);
  for(const f of [...walkMd('content/notes'),...walkMd('content/routes')]){const L=readFileSync(f,'utf8').split(/\r?\n/);L.forEach((l,i)=>{const t=l.trim();if(/^\|?\s*:?-{3,}/.test(t)&&t.includes('|'))assert.ok((L[i-1]||'').trim().startsWith('|'),f+':'+(i+1)+' 표 머리줄 없음');if(t.startsWith('|')&&(L[i-1]||'').trim().startsWith('|'))assert.equal(l.split('|').length,L[i-1].split('|').length,f+':'+(i+1)+' 표 칸 수');});}}
-console.log(JSON.stringify({status:'passed',host:'Windows / Node.js',activeActions:1966,checkIds:2969,recruitAssignments:63,referenceDocs:318,peopleByStage:manifest.peopleByStage,sourceFiles:manifest.sourceFiles.length,referencedMedia:media.size,sourceCompared:'content/source 사본',checks:'개별 false 우선·상속 거부·형식 검사·JSON 왕복 통과'},null,2));
+console.log(JSON.stringify({status:'passed',host:'Windows / Node.js',activeActions:1966,checkIds:ids.length,recruitAssignments:63,referenceDocs:318,peopleByStage:manifest.peopleByStage,sourceFiles:manifest.sourceFiles.length,referencedMedia:media.size,checks:'개별 false 우선·상속 거부·형식 검사·JSON 왕복 통과'},null,2));

@@ -38,7 +38,7 @@ for (const g of groups) for (const [key, r] of Object.entries(T[g] || {})) {
 
 // 2. 우리 글에 나오는 이름이 모두 이름표에 있다(링크가 있거나, 슬러그 null로 미확인이 드러나 있거나)
 const need = (g, ko, src) => { if (!byKo[g]?.[ko]) fail(`이름표에 없음: ${g} "${ko}" (${src})`); };
-const people = read('content/data/people-display.json');
+const people = canonRead('content/data/people-display.json');
 for (const [ko, v] of Object.entries(people)) { need('people', ko, 'people-display'); for (const gift of v.gifts || []) need('items', gift, `people-display ${ko} 선물`); }
 for (const ko of Object.keys(read('content/data/support-pairs-source.json').names)) need('people', ko, 'support-pairs-source');
 for (const [ko] of Object.entries(read('assets/items/manifest.json').items)) need('items', ko, 'assets/items/manifest.json');
@@ -47,7 +47,7 @@ for (const v of read('content/data/team-white-spells.json').items) need('items',
 for (const [ko] of Object.values(read('content/data/team-signature-weapons.json').itemDefinitions)) need('items', ko, 'team-signature-weapons');
 for (const v of Object.values(read('content/data/weapon-buy-sources.json').weapons)) need('items', v.name, 'weapon-buy-sources');
 for (const list of Object.values(read('content/data/team-white-highlights.json').spells)) for (const s of list) need('items', s.name, 'team-white-highlights');
-for (const ko of Object.keys(read('content/data/class-details.json').classes)) need('classes', ko, 'class-details');
+for (const ko of Object.keys(canonRead('content/data/class-details.json').classes)) need('classes', ko, 'class-details');
 
 // 3. 인물 자료(content/data/yuphas-characters.json)의 선물·음식·지원 상대 이름이 이름표와 이어진다
 const C = read('content/data/yuphas-characters.json').characters;

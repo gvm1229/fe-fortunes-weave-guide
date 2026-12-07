@@ -10,7 +10,7 @@ import { canonRead, canonText } from './lib/canon-read.mjs';
 import { routeRosterView, trainingView } from '../lib/canon/views.ts';
 import { spaced } from '../lib/canon/templates/team.ts';
 import { treeText } from '../lib/canon/derive.mjs';
-// 루트판이 맡은 옛 파일(phase-goals·training-priorities·unit-readiness·roster-selection·roster-plan·cai-charioteer·class-path-reasons)은 루트판에서 만든 자료를 읽는다(2026-12-04 2단계, scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
+// 정본이 맡은 옛 파일 경로(phase-goals·playbook·weekly-training 등, 7단계에 파일은 지움)는 정본에서 만든 옛 모양 자료를 읽는다(scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
 const read = f => canonRead(f);
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
 
@@ -18,7 +18,7 @@ const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.
 for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', ['.ts', '.tsx']), ...walk('lib', ['.ts', '.tsx']), ...walk('content/data', ['.json']), ...walk('content/canon', ['.json']), 'content/derived/presentation.json', '할 일 화면 자료']) {
   if (f === 'lib/check-state.ts') continue;
   // 할 일 화면 자료는 화면이 읽는 것(5단계: 옮긴 스테이지는 장 정본에서 만든 것, scripts/lib/canon-read.mjs)
-  const t = (f === '할 일 화면 자료' ? canonText('content/derived/checklist.json') : readFileSync(f, 'utf8')).replace(/\(Kai 아님\)/g, '');
+  const t = (f === '할 일 화면 자료' ? canonText('content/derived/checklist.json') : f === 'content/derived/presentation.json' ? canonText(f) : readFileSync(f, 'utf8')).replace(/\(Kai 아님\)/g, '');
   const m = t.match(/.{0,30}(?:\bKai\b|["'/]kai["'/-]|\bkai-(?:plan|part|route)).{0,30}/);
   assert.ok(!m, `[U01] ${f}: Kai/kai 남음 «${m?.[0]}»`);
 }
@@ -26,8 +26,8 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
 // [U03] 세오도라 최종 병종 홀리 랜서, 그 앞은 가디언. 두 병종 모두 백마술 숙련이 필요하다고 적혀 있다.
 { const manifest = read('assets/classes/manifest.json').classes;
   for (const c of ['홀리 랜서', '가디언']) assert.ok(manifest[c]?.weapons?.includes('백마술'), `[U03] ${c} 무기에 백마술`);
-  const paths = JSON.stringify(read('content/source/react-content.json').people.filter(p => p.name === '세오도라'));
-  assert.ok(paths.includes('가디언') && paths.includes('홀리 랜서'), '[U03] 세오도라 경로에 가디언·홀리 랜서'); }
+  const paths = Object.values(read('content/canon/builds/theodora.json').records.find(r => r.character === 'theodora').parts).flatMap(p => p.path);
+  assert.ok(paths.includes('guardian') && paths.includes('sentinel'), '[U03] 세오도라 경로에 가디언·홀리 랜서'); }
 
 // [U07] 팀 화면 탭은 정확히 이 셋, 이 순서다(2026-11-27: 비교 근거 탭은 docs/reference/team-comparison.md로).
 { const t = readFileSync('components/team.tsx', 'utf8').match(/const tabs=\[(.*?)\] as const/)?.[1] || '';
@@ -61,9 +61,9 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   assert.ok(!/post-timeskip/.test(gen.replace(/\/post-timeskip\/\.test\(p\)/, '')) && /pre-timeskip/.test(gen), '[U30] 생성기는 시간 경과 전 그림만');
   assert.ok(gen.includes("['cai', 'dietrich', 'theodora', 'leda']") && /카이·디트리히·세오도라·레다/.test(lay), '[U30] 공유 그림 순서 = 오벨리스크 순서'); }
 
-// [U31] "X가 X 위치입니다"·"X(X)" 같은 말 되풀이 금지. 할 일·표시·덮어쓰기·문서 전부.
+// [U31] "X가 X 위치입니다"·"X(X)" 같은 말 되풀이 금지. 할 일·표시·문서 전부(옛 덮어쓰기 파일은 7단계에 지움).
 { const text = t => Array.isArray(t) ? t.map(text).join(' ') : typeof t === 'string' ? t : t && typeof t === 'object' ? ('tag' in t ? text(t.children) : Object.values(t).map(text).join(' ¦ ')) : '';
-  const places = { 할일: canonRead('content/derived/checklist.json'), 표시: read('content/derived/presentation.json'), 덮어쓰기: canonRead('content/display-overrides.json'), 문서: Object.values(read('content/derived/documents.json')).map(v => v.body) };
+  const places = { 할일: canonRead('content/derived/checklist.json'), 표시: read('content/derived/presentation.json'), 문서: Object.values(read('content/derived/documents.json')).map(v => v.body) };
   for (const [k, v] of Object.entries(places)) { const t = text(v);
     const a = t.match(/([가-힣][가-힣 ]{0,15}[가-힣])\(\1\)/), b = t.match(/(?<![가-힣])([가-힣][가-힣 ]{1,12}?)(?:가|이|는|은) \1(?:이?다|입니다)/);
     assert.ok(!a, `[U31] ${k} 같은 말 괄호: ${a?.[0]}`); assert.ok(!b, `[U31] ${k} 같은 말 되풀이: ${b?.[0]}`); } }
@@ -99,7 +99,7 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   for (const r of ['theodora', 'leda', 'dietrich', 'cai']) { const h = JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')).roster.handoff; for (const [k, list] of [['core', handoffCore(JSON.parse(readFileSync(`content/canon/builds/${r}.json`, 'utf8')))], ['bridge', h.bridge], ['extraSlots', h.extraSlots]]) assert.ok(!list.includes('nuzzuo'), `[U42] ${r} 인계 ${k}에 누조`); assert.ok(!h.text.includes('{c:nuzzuo}'), `[U42] ${r} 인계 글에 누조`); }
   for (const [r, list] of Object.entries(JSON.parse(readFileSync('content/canon/gold.json', 'utf8')).purchases.routes)) for (const x of list) assert.ok(!x.users.includes('nuzzuo'), `[U42] 구매 계획 사용자에 누조 없음: ${r} ${x.weapon}`);
   // 화면에 나가는 자료(파생 표시·문서)에도 카이 누조를 전력으로 적지 않는다. 카드 화면은 rules-browser-check.mjs.
-  for (const n of ['presentation', 'documents', 'checklist']) assert.ok(!readFileSync(`content/derived/${n}.json`, 'utf8').includes('카이의 실제 활 전력'), `[U42] ${n}: 카이 누조를 전력으로 적음`); }
+  for (const n of ['presentation', 'documents', 'checklist']) assert.ok(!canonText(`content/derived/${n}.json`).includes('카이의 실제 활 전력'), `[U42] ${n}: 카이 누조를 전력으로 적음`); }
 
 // [U46] 사용자가 확인한 사실은 사실로(여관 식사는 영입 전 두 사람끼리도 지원이 오른다), 한 곳에서만 나온 사실은 자료에 그 꼬리말을 두고(누조 선더 소드 지참·제스터–레다 명성 10),
 //       화면에는 한 낱말 '미확인'만 보인다(2026-11-27, lib/display.ts verificationTail). 설명은 docs/reference/unverified.md.
@@ -153,8 +153,9 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   assert.ok(md.includes(`전체 190쌍 중 ${pc.counts.prePart3}쌍은 1·2부에만 열리는 단계가 있다. ${pc.counts.covered}쌍은`), '[U39] 문서 첫머리 수');
   // 자료·할 일 글에 나오는 모든 'A–B' 쌍 이름도('주인공–X·Y의 지원'처럼 가운뎃점으로 이어지는 인물 목록은 뺀다) 190쌍 안에 있다(지운 쌍이 글에 남지 않게). 검토 기록(checkedAgainst)은 뺀다.
   const texts = { 'recruit-all-plan': JSON.stringify({ ...read('content/data/recruit-all-plan.json'), pairCoverage: { ...pc, checkedAgainst: null } }) };
-  for (const n of ['playbook', 'multi-route-audit', 'recruit-only-cards', 'roster-plan', 'recruitment-build-audit']) if (existsSync(`content/data/${n}.json`)) texts[n] = canonText(`content/data/${n}.json`);
-  texts['display-overrides'] = canonText('content/display-overrides.json'); texts.checklist = canonText('content/derived/checklist.json');
+  for (const n of ['playbook', 'recruit-only-cards', 'roster-plan']) texts[n] = canonText(`content/data/${n}.json`);
+  for (const n of ['multi-route-audit', 'recruitment-build-audit']) if (existsSync(`content/data/${n}.json`)) texts[n] = canonText(`content/data/${n}.json`);
+  texts.checklist = canonText('content/derived/checklist.json');
   for (const [n, s] of Object.entries(texts)) { for (const m of s.matchAll(/([가-힣]+)–([가-힣]+)(?!·)/g)) if (ko[m[1]] && ko[m[2]] && m[1] !== m[2]) assert.ok(full.has(key(ko[m[1]], ko[m[2]])), `[U39] ${n}: 없는 지원 쌍 ${m[0]}`);
     // 'A·B C·B'처럼 가운뎃점 쌍 뒤에 바로 단계(C·B·A)가 오는 꼴도 쌍이다(지웠던 '세오도라·피아나 C·B' 꼴).
     for (const m of s.matchAll(/([가-힣]+)·([가-힣]+) [CBA](?![a-zA-Z])/g)) if (ko[m[1]] && ko[m[2]] && m[1] !== m[2]) assert.ok(full.has(key(ko[m[1]], ko[m[2]])), `[U39] ${n}: 없는 지원 쌍 ${m[0]}`); } }
@@ -165,10 +166,10 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
     assert.equal(u['그자람'].class, '소드 마스터', `[U57] ${f} 그자람 소드 마스터`); } }
 
 // [U59] 3부 기준판은 카이판이 먼저다. 다른 루트판은 카이판에 합친다(할 일·덮어쓰기·3부 문서).
-{ const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), ids = pb.groups.flatMap(g => g.actions.map(a => a.id));
+{ const pb = canonRead('content/data/playbook.json'), ids = pb.groups.flatMap(g => g.actions.map(a => a.id));
   for (const id of ['p3-import-base-safety--cai-list', 'p3-import-base-safety--cai-merge', 'p3-merge--20261125-cai-base']) assert.ok(ids.includes(id), '[U59] ' + id);
-  // 화면 글: 옛 표시 대체. 옮긴 스테이지(3부, 5단계 스테이지 5)는 canonRead 대체 파일에서 빠지므로 playbook 글(plain 줄은 대체 글)
-  const shown = id => ov.actions[id] ?? pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text ?? '';
+  // 화면 글 = 정본 할 일 글(옛 표시 대체 파일은 7단계에 지움)
+  const shown = id => pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text ?? '';
   assert.ok(shown('p3-import-base-safety--compare-first').includes('카이판을 기준판'), '[U59] 기준판 고르기 글');
   assert.ok(readFileSync('content/notes/part3-gates-freetime.md', 'utf8').includes('카이판이 있으면 언제나 카이판을 고른다'), '[U59] 3부 문서');
   const plan = read('content/data/recruit-all-plan.json'), routes = {}; for (const x of plan.assignments) (routes[x.name] ??= new Set()).add(x.route); for (const d of plan.duplicates) for (const r of d.routes) (routes[d.name] ??= new Set()).add(r);
@@ -178,7 +179,7 @@ for (const f of [...walk('app', ['.ts', '.tsx', '.css']), ...walk('components', 
   for (const [route, people] of Object.entries(read('content/data/unit-readiness.json').routes)) for (const [n, v] of Object.entries(people)) if (cai.includes(n) && route !== 'cai') assert.ok(!/^(현재 루트 기준판|기준 (세오도라|레다|디트리히)판)/.test(v.merge || ''), '[U59] 육성판 글 ' + route + ' ' + n); }
 
 // [U60] 융합은 최종 25명만 한다. 25명 밖 동료에게 융합을 권하지 않는다(할 일·인물 카드·3부 문서 표).
-{ const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), text = id => ov.actions[id] || pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
+{ const pb = canonRead('content/data/playbook.json'), text = id => pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
   for (const id of ['p3-import-base-safety--cai-merge', 'p3-merge--20261125-cai-base', 'p3-merge--20261125-limited']) assert.ok(text(id).includes('최종 25명'), '[U60] ' + id);
   assert.ok(text('p3-io-pick--b8ae039641').includes('최종 25명 밖이라 디트리히판을 합치지 않음'), '[U60] 이오 기준판 글'); // 2026-12-07 [U91] 손 글 명사형('합치지 않는다' → '합치지 않음')
   const final = new Set(read('content/data/final-roster.json').final25Example.map(x => x.name));
@@ -258,10 +259,10 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   assert.ok(!/\.sheet-close[^{]*\{[^}]*(rotate|transform)/.test(css), '[U77] ' + f + ': 닫기 단추 회전'); }
 
 // [U74] 디트리히 1부를 1장부터 다시 하기 전에 진행 중인 디트리히 2부를 먼저 완료한다. 새 디트리히 2부는 다시 완료(첫 보관 스킵 없음).
-{ const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), text = id => ov.actions[id] || pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
+{ const pb = canonRead('content/data/playbook.json'), text = id => pb.groups.flatMap(g => g.actions).find(a => a.id === id)?.text || '';
   const gi = id => pb.groups.findIndex(g => g.id === id);
-  // 화면 묶음 제목: 표시 대체가 있으면 그 글. 옮긴 스테이지(5단계)의 대체 제목은 canonRead 대체 파일에서 빠지고 playbook 묶음 title(plainTitle)로 온다
-  const shownTitle = id => ov.groups[id] ?? pb.groups[gi(id)]?.title ?? '';
+  // 화면 묶음 제목 = 정본 묶음 제목
+  const shownTitle = id => pb.groups[gi(id)]?.title ?? '';
   assert.ok(gi('old-dietrich-war-clear-20261128') >= 0 && gi('old-dietrich-war-clear-20261128') < gi('start-dietrich-route'), '[U74] 먼저 하는 디트리히 2부 묶음이 1장 새로 시작 앞');
   assert.ok(text('old-dietrich-war-clear-20261128--why').includes('직접 완료'), '[U74] 먼저 한 2부 완료 글');
   assert.ok(text('leda-post-clear-boons-20261110--start-dietrich-part1').includes('진행 중인 디트리히 2부 저장을 먼저 완료'), '[U74] 레다 뒤 이동 글');
@@ -281,7 +282,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     assert.ok(text(id), '[U74] 글 없음 ' + id); assert.ok(!oldWords.test(text(id)), '[U74] 옛 첫 보관 절차 글 ' + id); }
   for (const g of pb.groups.filter(g => g.stage === 'dietrich-plan' || g.stage === 'dietrich-war-plan')) {
     assert.ok(!/첫 반입|첫 보관 뒤/.test(shownTitle(g.id)), '[U74] 옛 첫 보관 제목 ' + g.id);
-    for (const n of ov.notes[g.id] || g.notes) assert.ok(!/먼저 스킵하지 않는다|보관판/.test(n.text), '[U74] 옛 첫 보관 메모 ' + g.id); }
+    for (const n of g.notes) assert.ok(!/먼저 스킵하지 않는다|보관판/.test(n.text), '[U74] 옛 첫 보관 메모 ' + g.id); }
   // 디트리히 2부 묶음 밖 블록(시작 요약)도 첫 보관 스킵 없이 1장부터 직접 진행(Fable 검토 46 M1)
   const di2 = canonRead('content/derived/checklist.json').stages.find(s => s.id === 'dietrich-war-plan').chapters.flatMap(c => c.blocks).filter(b => !b.group).map(b => treeText(b.notes));
   assert.ok(di2.some(t => t.includes('첫 보관 스킵 없이 1장부터 직접 진행')), '[U74] 디트리히 2부 시작 요약 글');
@@ -323,7 +324,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
 
 // 루트판 병종·기능 목표·주간 훈련(2026-12-03, docs/final25-path-review-2026-12-03.md · 배포 전 검토 31차 반영).
 { const pg = read('content/data/phase-goals.json').routes, tp = read('content/data/training-priorities.json').routes, wt = read('content/data/weekly-training.json').chapters, cpr = read('content/data/class-path-reasons.json').routes;
-  const rc = read('content/source/react-content.json'), dp = read('content/display-parity.json');
+  const cards = read('content/derived/presentation.json').parity.people;
   const has = (route, name, part, skill, target) => (tp[route]?.[name]?.[part]?.goals || []).some(g => g.skill === skill && (!target || g.target === target));
   const pair = (key, type) => (wt[key] || []).find(e => e.type === type)?.pair || [];
   const ARMOR = ['중갑술', '중장술'];
@@ -398,13 +399,13 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     // 편성 이유에 옛 병종이 남지 않는다(파비오·단테의 "해금 안 되면 바테스"는 허용).
     for (const n of Object.keys(plan)) for (const p of ['1', '2']) { const t = sel[n].reasons[p]; assert.ok(!t.includes(OLD[n]) || (OLD[n] === '바테스' && t.includes('해금')), `[U90] ${n} 디트리히 편성 이유 ${p}부에 옛 병종 ${OLD[n]}`); }
     assert.ok(!/물리|빈칸일 때만/.test(Object.values(sel['울턴드'].reasons).join(' ')), '[U90] 울턴드 편성 이유 옛 물리판'); }
-  // [U90] 팀 화면 루트 편성(원본 react-content teamSections.routes와 화면 자료 lib/canon/views.ts routeRosterView — 3단계 전에는 표시 display-parity routeTeams HTML)의 디트리히 병종이 부별 목표와 같다.
-  { const sel = read('content/data/roster-selection.json').routes.dietrich.people, h = rc.teamSections.routes, panel = h.slice(h.indexOf('id="panel-dietrich"'), h.indexOf('id="panel-cai"'));
-    for (const p of ['1', '2']) { const s = panel.indexOf(`data-content-phase="${p}"`), part = panel.slice(s, panel.indexOf('</ul></section>', s)), view = routeRosterView('dietrich', p).part;
-      const src = Object.fromEntries([...part.matchAll(/<div class="name-line"><b>([^<]+)<\/b>(?:(?!<\/li>).)*?data-class-name="([^"]+)"/gs)].map(m => [m[1], m[2]])), shown = Object.fromEntries(view.units.map(u => [u.name, u.className]));
-      for (const n of Object.keys(plan)) if (n !== '단테') { assert.equal(src[n], pg.dietrich[n][p].classes.at(-1), `[U90] 팀 원본 디트리히 ${p}부 ${n}`); assert.equal(shown[n], pg.dietrich[n][p].classes.at(-1), `[U90] 팀 화면 디트리히 ${p}부 ${n}`);
+  // [U90] 팀 화면 루트 편성(화면 자료 lib/canon/views.ts routeRosterView. 옛 원본 react-content 대조는 7단계에 지움)의 디트리히 병종이 부별 목표와 같다.
+  { const sel = read('content/data/roster-selection.json').routes.dietrich.people;
+    for (const p of ['1', '2']) { const view = routeRosterView('dietrich', p).part;
+      const shown = Object.fromEntries(view.units.map(u => [u.name, u.className]));
+      for (const n of Object.keys(plan)) if (n !== '단테') { assert.equal(shown[n], pg.dietrich[n][p].classes.at(-1), `[U90] 팀 화면 디트리히 ${p}부 ${n}`);
         // 역할 글은 편성 이유(roster-selection)와 같다.
-        assert.ok(part.includes(`<b>${n}</b></div><p class="unit-role">${sel[n].reasons[p]}</p>`), `[U90] 팀 원본 디트리히 ${p}부 ${n} 역할 글`); assert.equal(view.units.find(u => u.name === n)?.reason, spaced(sel[n].reasons[p]), `[U90] 팀 화면 디트리히 ${p}부 ${n} 역할 글`); } }
+        assert.equal(view.units.find(u => u.name === n)?.reason, spaced(sel[n].reasons[p]), `[U90] 팀 화면 디트리히 ${p}부 ${n} 역할 글`); } }
     assert.ok(!JSON.stringify(routeRosterView('cai', '1')).includes('창 A는 최종 홀리 랜서 전까지 준비'), '[U90] 팀 화면 카이 울턴드 창술은 디트리히판 융합'); }
   // [U90] 2부 본대(roster-selection 2부 역할 본대)는 모두 그 루트 2부 편성 묶음 인물에 있다. 디트리히 2부: 울턴드 본대, 카타냐 예비(사용자 결정).
   { const pbk = canonRead('content/data/playbook.json'), rsel = read('content/data/roster-selection.json').routes, GID = { theodora: 'team-war-theodora', leda: 'team-war-leda', dietrich: 'team-war-dietrich', cai: 'team-cai-war' };
@@ -414,10 +415,10 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
     for (const g of pbk.groups.filter(g => /^dietrich/.test(g.stage))) assert.ok(!JSON.stringify(g).includes('마법 가능 리네'), '[U90] 디트리히 ' + g.id + ' 마법 가능 리네');
     assert.ok(!canonText('content/data/starter-handoffs.json').includes('마법 가능 리네'), '[U90] 1부 시작 인계 자료 마법 가능 리네');
     assert.ok(!readFileSync('content/notes/chapter-route-plan.md', 'utf8').includes('마법 가능 리네'), '[U90] 참고 문서 chapter-route-plan.md 마법 가능 리네');
-    // 인물 카드 원본의 역할 칸(data-role·역할 배지)과 표시 자료 역할이 편성 이유(roster-selection)와 같다: 디트리히 재진행 7명 + 카타냐.
-    for (const [n, slug] of Object.entries({ 디트리히: 'dietrich', 에스메랄다: 'esmeralda', 미카엘라: 'mikaela', 우술라: 'ursula', 파비오: 'fabio', 단테: 'dante', 울턴드: 'ultand', 카타냐: 'catania' })) { const p = rc.people.find(x => x.id === 'person-dietrich-' + slug), q = dp.people.find(x => x.id === p.id), R = rsel.dietrich.people[n].roles;
-      for (const ph of ['1', '2', '3']) { assert.ok(p.html.includes(`data-role${ph}="${R[ph]}"`) && (!p.html.includes('class="unit-role') || p.html.includes(`<strong class="unit-role role-${R[ph]}" data-goal-phase="${ph}">${R[ph]}<`)), `[U90] ${n} 카드 ${ph}부 역할`); assert.equal(q.roles[ph], R[ph], `[U90] ${n} 표시 카드 ${ph}부 역할`); } }
-    for (const st of rc.stages.filter(s => /^dietrich/.test(s.id))) for (const b of st.blocks) assert.ok(!/마법 가능 (<a [^>]*><span>)?리네/.test(b.html.replace(/<img [^>]*>/g, '')), '[U90] 디트리히 원본 ' + b.id + ' 마법 가능 리네'); }
+    // 인물 카드 표시 자료 역할이 편성 이유(roster-selection)와 같다: 디트리히 재진행 7명 + 카타냐(옛 원본 카드 HTML 대조는 7단계에 지움).
+    for (const [n, slug] of Object.entries({ 디트리히: 'dietrich', 에스메랄다: 'esmeralda', 미카엘라: 'mikaela', 우술라: 'ursula', 파비오: 'fabio', 단테: 'dante', 울턴드: 'ultand', 카타냐: 'catania' })) { const q = cards.find(x => x.id === 'person-dietrich-' + slug) || assert.fail(`[U90] ${n} 카드 없음`), R = rsel.dietrich.people[n].roles;
+      for (const ph of ['1', '2', '3']) { assert.equal(q.roles[ph], R[ph], `[U90] ${n} 표시 카드 ${ph}부 역할`); } }
+    for (const st of canonRead('content/derived/checklist.json').stages.filter(s => /^dietrich/.test(s.id))) for (const c of st.chapters) for (const b of c.blocks) assert.ok(!JSON.stringify(b).includes('마법 가능 리네'), '[U90] 디트리히 화면 ' + b.id + ' 마법 가능 리네'); }
   // [U90] 장별 골드의 울턴드 시험비는 기본 항목(이번 장 지출): 10장 천익병 중급, 12장 드래군 상급(옛 물리판·선택 추가 아님).
   { const g = read('content/data/chapter-gold.json').routes.dietrich, has2 = (c, w) => g.find(x => x.chapter === c).items.some(i => i.label.includes('울턴드') && i.label.includes(w)); assert.ok(has2(10, '천익병') && has2(12, '드래군'), '[U90] 울턴드 시험비 기본 항목'); assert.ok(!g.some(c => (c.extras || []).some(x => x.label.includes('울턴드'))), '[U90] 울턴드 시험비가 선택 추가에 남음'); }
   for (const ch of read('content/data/chapter-gold.json').routes.dietrich) for (const x of [...ch.items, ...(ch.extras || [])]) { const t = x.label + ' ' + (x.note || ''); if (t.includes('울턴드')) assert.ok((t.includes('천익병') || t.includes('드래군')) && !/물리판|검B/.test(t) && x.kind === 'due', `[U90] 디트리히 ${ch.chapter}장 골드 울턴드 줄`); } }

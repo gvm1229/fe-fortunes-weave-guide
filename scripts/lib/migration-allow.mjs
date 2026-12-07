@@ -1,26 +1,19 @@
 // 정본 이전 허용 목록 대조(content/canon/migration-allow.json, docs/canon-restructure-plan.md 4절). scripts/canon-check.mjs가 모든 재생성 비교를 모은 뒤 한 번 부른다.
-//   regen: 정본(루트판·팀·영입)에서 다시 만든 옛 파일·칸이 지금 파일과 다른 곳. 다른 줄은 모두 목록에 있고, 목록에 남는 항목도 없어야 한다(정확히 같음).
+//   (regen: 정본에서 다시 만든 옛 파일이 지금 파일과 다른 곳 — 7단계에 옛 파일을 지우며 목록과 비교를 지웠다.)
 //   snapshot: 화면 글 스냅숏(content/snapshot/*.txt)의 바뀐 줄을 snapshotBase 커밋과 줄 묶음(같은 줄의 개수)으로 비교. 바뀐 줄은 모두 목록에 있고, 남는 항목도 없어야 한다(Fable 검토 L4).
 //   snapshotOrder: 개수가 같은 줄의 차례가 바뀐 파일(7단계 7-0). 바뀐 파일은 모두 목록에 있고 남는 항목도 없어야 한다.
 //   snapshotAdded: snapshotBase에 없던 새 스냅숏 파일은 그 단계 바꾸기 전 코드로 만든 사본(base)과 비교한다(3단계에서 팀 격자·루트 편성 전부를 더함).
-//   배포 뒤에는 snapshot·snapshotAdded(와 그 사본)를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다. regen은 옛 파일을 지우는 7단계까지 남는다.
+//   배포 뒤에는 snapshot·snapshotAdded(와 그 사본)를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다. 배포 뒤에도 순서 비교(snapshotOrder)는 같은 방식.
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 
-/** diffs: [{ path, before, after }] 전부. 돌려줌: 요약 글. */
-export function checkAllow(diffs) {
+/** 돌려줌: 요약 글. */
+export function checkAllow() {
   const allow = read('content/canon/migration-allow.json');
-  const key = d => JSON.stringify([d.path, d.before ?? null, d.after ?? null]);
-  const got = new Set(diffs.map(key)), listed = new Set(allow.regen.map(key));
-  assert.equal(listed.size, allow.regen.length, '허용 목록 regen에 같은 항목이 두 번 있다');
-  const missing = diffs.filter(d => !listed.has(key(d))), extra = allow.regen.filter(d => !got.has(key(d)));
-  assert.deepEqual(missing.map(d => d.path), [], `정본 재생성이 옛 파일과 다른데 허용 목록(content/canon/migration-allow.json regen)에 없다:\n${missing.slice(0, 10).map(d => `  ${d.path}: ${JSON.stringify(d.before)} → ${JSON.stringify(d.after)}`).join('\n')}`);
-  assert.deepEqual(extra.map(d => d.path), [], `허용 목록 regen에 있는데 실제로는 다르지 않다(목록을 줄인다):\n${extra.slice(0, 10).map(d => `  ${d.path}`).join('\n')}`);
-  for (const d of allow.regen) assert.ok(typeof d.reason === 'string' && d.reason.length > 5, `허용 목록 이유 없음: ${d.path}`);
-
+  assert.ok(!('regen' in allow), 'migration-allow.json regen은 7단계에 지웠다(옛 파일 재생성 비교 없음)');
   let snapLines = 0;
   const base = allow.snapshotBase, added = allow.snapshotAdded || {};
   const git = base && spawnSync('git', ['rev-parse', '--verify', base + '^{commit}'], { encoding: 'utf8' });
@@ -68,5 +61,5 @@ export function checkAllow(diffs) {
     assert.deepEqual(unused, [], `허용 목록 snapshot에 실제로 바뀌지 않은 항목이 남아 있다(목록을 줄인다):\n${unused.slice(0, 15).join('\n')}`);
     assert.deepEqual([...orderAllowed].filter(p => !orderMoved.has(p)), [], '허용 목록 snapshotOrder에 차례가 바뀌지 않은 파일이 남아 있다(목록을 줄인다)');
   }
-  return `재생성 다른 줄 ${diffs.length}개 = 허용 목록 regen · 스냅숏 바뀐 줄 ${snapLines}개 = 허용 목록 snapshot(기준 ${base || '없음'}${Object.keys(added).length ? ` · 새 파일 ${Object.keys(added).length}개는 snapshotAdded 사본` : ''})`;
+  return `스냅숏 바뀐 줄 ${snapLines}개 = 허용 목록 snapshot(기준 ${base || '없음'}${Object.keys(added).length ? ` · 새 파일 ${Object.keys(added).length}개는 snapshotAdded 사본` : ''})`;
 }

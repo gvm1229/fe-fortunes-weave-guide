@@ -5,7 +5,7 @@
 //      표시가 경로 안 병종에 붙어 있어도 실패(표시가 낡음). 기능 기한 exam:<병종>도 경로 안이어야 한다.
 //   4. 맨이름: 참조 밖 글에 인물·병종·기능·물품 이름이 그대로 있으면 실패(lib/canon/names.ts)
 //   5. [U91] 틀이 새로 만드는 문장은 두괄식 단답형·명사형: lib/canon/templates/*.ts의 글 조각과 틀 결과(모든 갈래를 자리표시 값으로 돌림)가 "~다"·"~함"·"~니다"로 끝나지 않는다
-//   6. 재생성 자체 검사: 루트판에서 옛 파일 8개의 인물 칸(starter-handoffs는 4단계부터 루트·장 칸 전부)을 다시 만들어 지금 파일과 비교한 다른 줄을 diffs에 넣는다(허용 목록 대조는 scripts/lib/migration-allow.mjs, canon-check가 한 번에 한다)
+//   6. (7단계에 지움) 옛 파일 재생성 비교 — 옛 파일을 지웠고 검사는 정본에서 만든 모양을 읽는다(scripts/lib/canon-read.mjs).
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { BuildFile, BUILD_FILES } from '../lib/canon/schema.ts';
@@ -17,10 +17,8 @@ import { bareNames } from '../lib/canon/names.ts';
 import { pathClasses, floorLabel, goalWhen, examSkills } from '../lib/canon/templates/path.ts';
 import { PHRASES, personSummary, cautionAlexandra, joinChapter, joinFromTasks, recruitOnlyReason, charioteerGoal, charioteerSkills, examLine } from '../lib/canon/templates/person.ts';
 import * as L from '../lib/canon/legacy-builds.ts';
-import { deepDiff } from '../lib/canon/diff.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
-const plain = v => JSON.parse(JSON.stringify(v));
 /** 노드 안의 모든 글(열쇠·경로와 함께). */
 function* strings(v, at = '') { if (typeof v === 'string') yield [at, v]; else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* strings(v[i], `${at}[${i}]`); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* strings(x, at ? `${at}.${k}` : k); }
 
@@ -73,8 +71,7 @@ export function checkCanonNoun(canon) {
     walk(j, ''); }
   return n;
 }
-export function checkBuilds(canon, diffs = []) {
-  const before = diffs.length;
+export function checkBuilds(canon) {
   // 1. 모양·id
   assert.deepEqual([...BUILD_FILES], [...BUILD_ROUTE_FILES], 'schema.ts BUILD_FILES와 load.ts BUILD_ROUTE_FILES가 다르다');
   const has = { c: new Set(canon.characters.characters.map(c => c.id)), class: new Set(canon.classes.classes.map(c => c.id)), skill: new Set(canon.skills.skills.map(s => s.id)) };
@@ -143,19 +140,6 @@ export function checkBuilds(canon, diffs = []) {
     const s = personSummary({ name, badge, joinLabel: join.joinLabel, readiness: { investmentLane: lane, final25, joinTargetChapter: join.chapter }, goal: {}, data: { avoid, finalClasses: [], classes: [], skills: [], exams: {}, steps: {} }, reason: '' }, part);
     for (const t of [s.join, s.battle, ...s.goals, ...s.stop, ...s.caution]) out(t, `personSummary ${name}/${part}/${lane}`);
   }
-  // 6. 재생성 자체 검사
-  const cmp = (file, before, after) => { for (const d of deepDiff(before, plain(after))) diffs.push({ path: `${file}#${d.path}`, before: d.before, after: d.after }); };
-  cmp('content/data/phase-goals.json', read('content/data/phase-goals.json').routes, L.phaseGoalsRoutes(canon));
-  cmp('content/data/training-priorities.json', read('content/data/training-priorities.json').routes, L.trainingPrioritiesRoutes(canon));
-  cmp('content/data/unit-readiness.json', read('content/data/unit-readiness.json').routes, L.unitReadinessRoutes(canon));
-  const rs = read('content/data/roster-selection.json'), rsg = L.rosterSelectionParts(canon);
-  cmp('content/data/roster-selection.json', { routes: rs.routes, capacities: rs.capacities }, rsg);
-  cmp('content/data/roster-plan.json', read('content/data/roster-plan.json').map(({ collectOnly, ...x }) => x), L.rosterPlanFile(canon));
-  cmp('content/cai-charioteer.json', read('content/cai-charioteer.json'), L.caiCharioteerFile(canon));
-  cmp('content/data/class-path-reasons.json', L.projectClassPathReasons(read('content/data/class-path-reasons.json').routes), L.classPathReasonParts(canon));
-  // starter-handoffs: 루트·장 칸 전부(4단계, 루트 전체 규칙·근거·지원 순서는 아직 옛 파일만)
-  const sh = read('content/data/starter-handoffs.json');
-  cmp('content/data/starter-handoffs.json', { routes: sh.routes, chapters: sh.chapters }, L.starterHandoffParts(canon));
   // 7. 할 일 저장 글 = 인계 정본(4단계, 5단계에서 할 일 블록이 정본을 그릴 때까지, Fable 검토 43 M3·L16)
   //   할 일 표시 자료(content/derived/checklist.json)의 '막타 배분' 메모 = roster.handoff.finish(2부 군행동은 warFinish). 띄어쓰기와 병종 등급 작은 글(small)은 빼고 비교한다.
   //   playbook.json 묶음 메모: '막타 배분' = finish(2부 warFinish), '교대·투자' = 명단 요약 summaries['1'](장마다 교대 글).
@@ -164,9 +148,9 @@ export function checkBuilds(canon, diffs = []) {
   const squash = t => t.replace(/\s+/g, '');
   const memoOf = (route, war) => { const h = canon.builds[route].roster.handoff, t = war ? h.warFinish : h.finish; return t === undefined ? undefined : L.textOf(canon, t); };
   let memos = 0, notes = 0;
-  //   옮긴 스테이지(5단계)는 옛 사본이 얼어 있으므로 장 정본에서 만든 쪽(chapterView·playbookGroups)을 본다(Fable 검토 44 M4). 최소 수는 그대로.
-  const stagesNow = read('content/derived/checklist.json').stages.map(st => CHAPTER_STAGES.includes(st.id) ? { ...st, chapters: chapterView(st.id, canon).chapters } : st);
-  const groupsNow = read('content/data/playbook.json').groups.flatMap((g, i, all) => !CHAPTER_STAGES.includes(g.stage) ? [g] : all.findIndex(x => x.stage === g.stage) === i ? playbookGroups(canon, g.stage) : []);
+  //   모든 스테이지가 장 정본이다(7단계): 장 정본에서 만든 쪽(chapterView·playbookGroups)을 본다(Fable 검토 44 M4). 최소 수는 그대로.
+  const stagesNow = CHAPTER_STAGES.map(id => ({ id, chapters: chapterView(id, canon).chapters }));
+  const groupsNow = CHAPTER_STAGES.flatMap(st => playbookGroups(canon, st));
   for (const st of stagesNow) { const m = st.id.match(/^(theodora|leda|dietrich|cai)(-war)?-plan$/); if (!m) continue;
     const route = m[1], war = !!m[2], h = canon.builds[route].roster.handoff;
     for (const ch of st.chapters) {
@@ -184,5 +168,5 @@ export function checkBuilds(canon, diffs = []) {
         const sumText = L.textOf(canon, canon.builds[m[1]].roster.summaries['1']);
         assert.equal(n.text.replace(/\n/g, ''), sumText, `playbook.json ${g.id} '교대·투자'가 명단 요약 summaries['1']과 다르다`); notes++; } } }
   assert.ok(memos >= 100 && notes >= 150, `할 일 인계 메모 비교 수가 너무 적다(표시 ${memos}·playbook ${notes})`);
-  return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·할 일 인계 메모 ${memos}+${notes}곳 = 정본·재생성 다른 줄 ${before === undefined ? 0 : diffs.length - before}개`, outputs };
+  return { summary: `루트판 ${BUILD_FILES.length}개·사본 ${records}건·참조 ${refs}개(경로 밖 표시 ${others})·[U91] 틀 결과 ${outputs}개 명사형·할 일 인계 메모 ${memos}+${notes}곳 = 정본`, outputs };
 }

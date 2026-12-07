@@ -1,0 +1,1378 @@
+{
+  "note": "은퇴한 할 일·묶음 ID(옛 content/data/playbook.json retiredGroups·retiredActions를 7단계 7-3에 옮김, 2026-12-07). 화면에 그리지 않는다. 체크 기록 열쇠가 사라지지 않게 scripts/ids-check.mjs가 기준 목록(ids-baseline.json)과 함께 읽는다. 할 일을 지울 때는 장 파일에서 빼고 여기에 더한다(지우거나 부모·inheritLegacy를 바꾸지 않는다).",
+  "groups": [
+    {
+      "id": "di-return-hard",
+      "stage": "dietrich-plan",
+      "title": "12장 뒤 재강림으로 하드 복귀",
+      "reason": "2026-11-04 전 루트 하드·캐주얼 고정 요청으로 현재 동선에서 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "di-return-hard--06fc8c556e",
+          "inheritLegacy": false
+        },
+        {
+          "id": "di-return-hard--06fc8c556e-s2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "di-return-hard--06fc8c556e-s3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "di-return-hard--06fc8c556e-s4",
+          "inheritLegacy": false
+        },
+        {
+          "id": "di-return-hard--5b213c6245",
+          "inheritLegacy": true
+        }
+      ]
+    },
+    {
+      "id": "recruit-theodora-olympia",
+      "stage": "theodora-plan",
+      "title": "올림피아 · 선택 수집 의뢰1→2→3",
+      "reason": "최신 사용자 선택: 올림피아는 레다 자동 합류만 사용.",
+      "actions": [
+        {
+          "id": "recruit-theodora-olympia--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--accept1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--collect1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--report1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--accept2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--collect2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--report2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--accept3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--collect3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-olympia--report3",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-dietrich-olympia",
+      "stage": "dietrich-plan",
+      "title": "올림피아 · 선택 수집 의뢰1→2→3",
+      "reason": "최신 사용자 선택: 올림피아는 레다 자동 합류만 사용.",
+      "actions": [
+        {
+          "id": "recruit-dietrich-olympia--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--accept1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--collect1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--report1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--accept2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--collect2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--report2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--accept3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--collect3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-olympia--report3",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-cai-olympia",
+      "stage": "cai-plan",
+      "title": "올림피아 · 선택 수집 의뢰1→2→3",
+      "reason": "최신 사용자 선택: 올림피아는 레다 자동 합류만 사용.",
+      "actions": [
+        {
+          "id": "recruit-cai-olympia--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--accept1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--collect1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--report1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--accept2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--collect2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--report2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--accept3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--collect3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-olympia--report3",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-theodora-gift-box",
+      "stage": "theodora-plan",
+      "title": "울턴드 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-theodora-gift-box--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-gift-box--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-gift-box--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-gift-box--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-theodora-fabled-ginji",
+      "stage": "theodora-plan",
+      "title": "피터르 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-theodora-fabled-ginji--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-fabled-ginji--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-fabled-ginji--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-theodora-fabled-ginji--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-leda-gift-box",
+      "stage": "leda-plan",
+      "title": "울턴드 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-leda-gift-box--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-gift-box--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-gift-box--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-gift-box--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-leda-fabled-ginji",
+      "stage": "leda-plan",
+      "title": "피터르 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-leda-fabled-ginji--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-fabled-ginji--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-fabled-ginji--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-leda-fabled-ginji--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-dietrich-fabled-ginji",
+      "stage": "dietrich-plan",
+      "title": "피터르 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-dietrich-fabled-ginji--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-fabled-ginji--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-fabled-ginji--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-fabled-ginji--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-dietrich-poet-copy",
+      "stage": "dietrich-plan",
+      "title": "시로코 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-dietrich-poet-copy--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-poet-copy--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-poet-copy--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-dietrich-poet-copy--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-cai-poet-copy",
+      "stage": "cai-plan",
+      "title": "시로코 · 추가 영입을 고르면 수주부터",
+      "reason": "이 루트 인물 육성·영입 명단에 없는 별도 영입 안내. 최신 요청에 따라 활성 체크에서 제외.",
+      "actions": [
+        {
+          "id": "recruit-cai-poet-copy--conditions",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-poet-copy--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-poet-copy--travel",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-poet-copy--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "prep-alex-exams",
+      "stage": "theodora-plan",
+      "title": "알렉산드라 상급 시험은 지금 보류",
+      "reason": "시험 행동은 세오도라8장 알렉산드라 영입 직후로 이동. 옛 묶음ID와 설명을 이력으로 보존.",
+      "actions": []
+    },
+    {
+      "id": "recruit-cai-esmeralda-battle",
+      "stage": "cai-plan",
+      "title": "에스메랄다 · 수주 뒤 전투와 귀환 보고",
+      "reason": "카이 에스메랄다 세 번째 성장판 제외 · 과거 체크 유지",
+      "actions": [
+        {
+          "id": "recruit-cai-esmeralda-battle--accept",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-esmeralda-battle--fight",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-cai-esmeralda-battle--report",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "war-theo-first",
+      "stage": "war-plan",
+      "title": "세오도라 2부 · 군단과 탈것을 전부 해제",
+      "reason": "첫 세오도라2부 직접 완료로 변경 · 기존 첫 스킵 선행은 실행 대상에서 제외 · 체크 이력 보존",
+      "actions": [
+        {
+          "id": "war-theo-first--2dc6ef51f5",
+          "inheritLegacy": true
+        },
+        {
+          "id": "war-theo-first--7170ffa9d3",
+          "inheritLegacy": true
+        },
+        {
+          "id": "war-theo-first--ac0b707eb4",
+          "inheritLegacy": true
+        },
+        {
+          "id": "war-theodora-first-transfer--inventory",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-theo-first--5aa319050a",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-theo-first--5aa319050a-s2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-theo-first--5aa319050a-s3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-theo-first--a988a5aedb",
+          "inheritLegacy": true
+        }
+      ]
+    },
+    {
+      "id": "war-theo-play",
+      "stage": "war-plan",
+      "title": "세오도라2부 · 재장착 후14명 직접 육성",
+      "reason": "첫 세오도라2부 재시작 후14명 육성 전제 폐기 · 주력 유지/마지막 보존/후속 재등록으로 분리",
+      "actions": [
+        {
+          "id": "war-theo-play--05f56c7574",
+          "inheritLegacy": true
+        },
+        {
+          "id": "war-theo-play--30442a1f62",
+          "inheritLegacy": true
+        }
+      ]
+    },
+    {
+      "id": "war-leda-register",
+      "stage": "leda-war-plan",
+      "title": "레다 완료 뒤 · 탑승 자료를 추가 등록",
+      "reason": "세오도라 첫 직접 완료로 스킵 해금 · 레다 첫 보관 스킵 후 재장착 직접 완주에서 이미 장착 자료 등록 · 중복 재등록 강제 제외",
+      "actions": [
+        {
+          "id": "war-leda-register--f501e5ae0f",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s2",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s3",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s4",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s5",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s6",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f501e5ae0f-s7",
+          "inheritLegacy": false
+        },
+        {
+          "id": "war-leda-register--f9cce3aeea",
+          "inheritLegacy": true
+        },
+        {
+          "id": "war-leda-register--ea664bfeb2",
+          "inheritLegacy": true
+        }
+      ]
+    },
+    {
+      "id": "next-theodora-to-leda",
+      "stage": "theodora-war-plan",
+      "title": "세오도라2부 완료·보존 등록 뒤 다음 루트",
+      "reason": "네 1부를 먼저 완료하는 순서로 변경",
+      "actions": [
+        {
+          "id": "next-theodora-to-leda--after-direct-war-20261108",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "next-leda-to-dietrich",
+      "stage": "leda-war-plan",
+      "title": "레다2부 완료·보존 등록 뒤 다음 루트",
+      "reason": "네 1부를 먼저 완료하는 순서로 변경",
+      "actions": [
+        {
+          "id": "next-leda-to-dietrich--after-direct-war-20261108",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-all-theodora-benditz-20261112",
+      "stage": "theodora-plan",
+      "title": "10장 무렵 · 명성8·지원1 뒤 밴디츠 영입(지원 대화)",
+      "reason": "2026-11-14 영입 루트 재배정으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "recruit-all-theodora-benditz-20261112--cond",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-benditz-20261112--scout",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-benditz-20261112--join",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "team-leda-jasmine",
+      "stage": "leda-plan",
+      "title": "명성4 충족 뒤 · 자스민 확보",
+      "reason": "2026-11-14 영입 루트 재배정으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "team-leda-jasmine--1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "team-leda-jasmine--2",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-theodora-io",
+      "stage": "theodora-plan",
+      "title": "실제 명성10·지원3 뒤 · 이오 교섭",
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "prep-mount-recruits--9f6f8e979b",
+          "inheritLegacy": true
+        },
+        {
+          "id": "recruit-theodora-io--join",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "ready-cai-nuzzuo",
+      "stage": "cai-plan",
+      "title": "6장 실제 합류 뒤 · 누조 육성 시작",
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "ready-cai-nuzzuo--readiness-start",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "ready-cai-nuzzuo-middle",
+      "stage": "cai-plan",
+      "title": "8장 주 전투 전 · 누조 준비",
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "ready-cai-nuzzuo--readiness-middle",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "ready-cai-nuzzuo-skills",
+      "stage": "cai-plan",
+      "title": "12장 주 전투 전 · 누조 준비",
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "ready-cai-nuzzuo--readiness-skills",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-all-theodora-zarcone-20261112",
+      "stage": "theodora-plan",
+      "title": "6장 무렵 · 명성4·지원1 뒤 자코네 영입(지원 대화)",
+      "reason": "2026-12-01 지원 대화용 영입 루트 이동(자코네 디트리히·마지데 세오도라)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--cond",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--need1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--scout",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-theodora-zarcone-20261112--join",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "recruit-all-cai-majide-20261112",
+      "stage": "cai-plan",
+      "title": "7장 무렵 · 명성5·지원2 뒤 마지데 영입(지원 대화)",
+      "reason": "2026-12-01 지원 대화용 영입 루트 이동(자코네 디트리히·마지데 세오도라)으로 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "recruit-all-cai-majide-20261112--cond",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--need1",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--scout",
+          "inheritLegacy": false
+        },
+        {
+          "id": "recruit-all-cai-majide-20261112--join",
+          "inheritLegacy": false
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "leda-13--d3effe0617",
+      "parent": "leda-13",
+      "inheritLegacy": true,
+      "reason": "2026-11-04 전 루트 하드·캐주얼 고정 요청으로 현재 동선에서 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "leda-13--af6d7494d4",
+      "parent": "leda-13",
+      "inheritLegacy": true,
+      "reason": "2026-11-04 전 루트 하드·캐주얼 고정 요청으로 현재 동선에서 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "di-01--start-2",
+      "parent": "di-01",
+      "inheritLegacy": false,
+      "reason": "2026-11-04 전 루트 하드·캐주얼 고정 요청으로 현재 동선에서 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "theo-03--9c67a16481",
+      "parent": "theo-03",
+      "inheritLegacy": true,
+      "reason": "2026-11-04 수주 중에만 사본 입수 가능함을 확인. 이월 완료 보상으로 대체한다는 안내를 폐기. 체크 이력만 보존."
+    },
+    {
+      "id": "leda-02--4d201164e9",
+      "parent": "leda-02",
+      "inheritLegacy": true,
+      "reason": "승인한 편성에서 해당 인물의 육성·영입을 제외. ID와 과거 체크는 보존."
+    },
+    {
+      "id": "leda-03--ca3d129a21",
+      "parent": "leda-03",
+      "inheritLegacy": true,
+      "reason": "승인한 편성에서 해당 인물의 육성·영입을 제외. ID와 과거 체크는 보존."
+    },
+    {
+      "id": "leda-03--694c24fc34",
+      "parent": "leda-03",
+      "inheritLegacy": true,
+      "reason": "승인한 편성에서 해당 인물의 육성·영입을 제외. ID와 과거 체크는 보존."
+    },
+    {
+      "id": "di-04--93f08db33c",
+      "parent": "di-04",
+      "inheritLegacy": true,
+      "reason": "승인한 편성에서 해당 인물의 육성·영입을 제외. ID와 과거 체크는 보존."
+    },
+    {
+      "id": "leda-03--d8f2a26bcc",
+      "parent": "leda-03",
+      "inheritLegacy": true,
+      "reason": "레다판 미카엘라 추가 영입은 선택.4장 장면은 원래의 별도 시점 체크를 유지."
+    },
+    {
+      "id": "di-27--b27584db1a",
+      "parent": "di-27",
+      "inheritLegacy": true,
+      "reason": "노멀 전환·하드 복귀 계획 폐기. 하드·캐주얼 저장은 새ID로 확인."
+    },
+    {
+      "id": "cai-route-03--e46933a91c",
+      "parent": "cai-route-03",
+      "inheritLegacy": true,
+      "reason": "비선호 양계의 영입 준비는 현재 기본안에서 제외. 티아라 회복 준비는 새ID로 분리."
+    },
+    {
+      "id": "prep-boons--jurah-discount-optional",
+      "parent": "prep-boons",
+      "inheritLegacy": false,
+      "reason": "13개 구매 목록에 주라 할인이 없음. 기존 선택 체크는 이력으로 보존하고 실제 구매로 해석하지 않음. 이후 디트리히 조건부 구매로 안내."
+    },
+    {
+      "id": "entry-leda--swordfist",
+      "parent": "entry-leda-boons",
+      "inheritLegacy": false,
+      "reason": "검술·격투술+1은 세오도라 시작 전 구매 목록에 있음. 이후 루트 중복 구매 행동을 활성 체크에서 제외."
+    },
+    {
+      "id": "entry-leda-boons--sword-exp",
+      "parent": "entry-leda-boons",
+      "inheritLegacy": false,
+      "reason": "검술·격투술+1은 세오도라 시작 전 구매 목록에 있음. 이후 루트 중복 구매 행동을 활성 체크에서 제외."
+    },
+    {
+      "id": "prep-mount-recruits--8a3772ed94",
+      "parent": "prep-mount-recruits",
+      "inheritLegacy": true,
+      "reason": "실행이 아닌 이유 설명이므로12장 보관용 병종 메모에 표시."
+    },
+    {
+      "id": "cai-04--2bc15de626",
+      "parent": "cai-04",
+      "inheritLegacy": true,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "leda-04--0111d48d1a",
+      "parent": "leda-04",
+      "inheritLegacy": true,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-theodora-loretta--1",
+      "parent": "team-theodora-loretta",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-theodora-loretta--2",
+      "parent": "team-theodora-loretta",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-cai-loretta--1",
+      "parent": "team-cai-loretta",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-cai-loretta--2",
+      "parent": "team-cai-loretta",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--6",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--8",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--10",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--14",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--16",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--18",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--20",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--22",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-p3-final25--25",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-dietrich-healing--3",
+      "parent": "team-dietrich-healing",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "team-cai-war--rine-heal",
+      "parent": "team-cai-war",
+      "inheritLegacy": false,
+      "reason": "2026-11-06 승인된 병과·중복 영입 정리로 실행 목록에서 제외 · 과거 체크 이력 유지"
+    },
+    {
+      "id": "army-leda-5--readiness-none",
+      "parent": "army-leda-5",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-leda-6--readiness-none",
+      "parent": "army-leda-6",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-dietrich-5--readiness-none",
+      "parent": "army-dietrich-5",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-dietrich-6--readiness-none",
+      "parent": "army-dietrich-6",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-theodora-5--readiness-none",
+      "parent": "army-theodora-5",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-theodora-6--readiness-none",
+      "parent": "army-theodora-6",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-cai-5--readiness-none",
+      "parent": "army-cai-5",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "army-cai-6--readiness-none",
+      "parent": "army-cai-6",
+      "inheritLegacy": false,
+      "reason": "시설 없음은 참고 정보 · 별도 실행 행동이 아니므로 완료 과제에서 제외,ID 이력 보존"
+    },
+    {
+      "id": "team-p3-final25--17",
+      "parent": "team-p3-final25",
+      "inheritLegacy": false,
+      "reason": "사용자 승인 하르빈→릴리안 최종25명 교체 · 옛 체크 완료는 릴리안 준비로 상속하지 않음"
+    },
+    {
+      "id": "finish-theodora-war--clear",
+      "parent": "finish-theodora-war",
+      "inheritLegacy": false,
+      "reason": "첫 세오도라 직접 완주의 보존 조건 추가 · 예전 재장착 완료를 새 보관 확인으로 상속하지 않음"
+    },
+    {
+      "id": "war-leda-first--68d4ebbfa6",
+      "parent": "war-leda-first",
+      "inheritLegacy": true,
+      "reason": "레다 첫 직접 완료 선행 대신 이미 해금된 첫 보관 스킵 후 직접 진행으로 분리"
+    },
+    {
+      "id": "war-leda-first--fa9b35c169",
+      "parent": "war-leda-first",
+      "inheritLegacy": true,
+      "reason": "레다 첫 직접 완료 선행 대신 이미 해금된 첫 보관 스킵 후 직접 진행으로 분리"
+    },
+    {
+      "id": "war-leda-first--f3f36f10bb",
+      "parent": "war-leda-first",
+      "inheritLegacy": true,
+      "reason": "레다 첫 직접 완료 선행 대신 이미 해금된 첫 보관 스킵 후 직접 진행으로 분리"
+    },
+    {
+      "id": "theo-12--b4df4fa62c",
+      "parent": "theo-12",
+      "inheritLegacy": true,
+      "reason": "1부 완료 직후 다음 루트 이동 대신 같은2부 직접 완료 뒤 이동으로 변경 · 옛 완료를 새 순서에 상속하지 않음"
+    },
+    {
+      "id": "leda-13--dietrich-hard-next",
+      "parent": "next-leda-to-dietrich",
+      "inheritLegacy": false,
+      "reason": "1부 완료 직후 다음 루트 이동 대신 같은2부 직접 완료 뒤 이동으로 변경 · 옛 완료를 새 순서에 상속하지 않음"
+    },
+    {
+      "id": "entry-leda--reserve",
+      "parent": "entry-leda-boons",
+      "inheritLegacy": false,
+      "reason": "3부 진입 전 융합용 5,100파편 확인으로 기준 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-4-20261108--1",
+      "parent": "sequential-dungeon-theodora-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-4-20261108--2",
+      "parent": "sequential-dungeon-theodora-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-5-20261108--1",
+      "parent": "sequential-dungeon-theodora-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-5-20261108--2",
+      "parent": "sequential-dungeon-theodora-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-6-20261108--1",
+      "parent": "sequential-dungeon-theodora-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-6-20261108--2",
+      "parent": "sequential-dungeon-theodora-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-7-20261108--1",
+      "parent": "sequential-dungeon-theodora-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-7-20261108--2",
+      "parent": "sequential-dungeon-theodora-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-8-20261108--1",
+      "parent": "sequential-dungeon-theodora-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-8-20261108--2",
+      "parent": "sequential-dungeon-theodora-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-9-20261108--1",
+      "parent": "sequential-dungeon-theodora-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-9-20261108--2",
+      "parent": "sequential-dungeon-theodora-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-10-20261108--1",
+      "parent": "sequential-dungeon-theodora-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-10-20261108--2",
+      "parent": "sequential-dungeon-theodora-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-11-20261108--1",
+      "parent": "sequential-dungeon-theodora-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-11-20261108--2",
+      "parent": "sequential-dungeon-theodora-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-12-20261108--1",
+      "parent": "sequential-dungeon-theodora-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-theodora-12-20261108--2",
+      "parent": "sequential-dungeon-theodora-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-4-20261108--1",
+      "parent": "sequential-dungeon-leda-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-4-20261108--2",
+      "parent": "sequential-dungeon-leda-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-5-20261108--1",
+      "parent": "sequential-dungeon-leda-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-5-20261108--2",
+      "parent": "sequential-dungeon-leda-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-6-20261108--1",
+      "parent": "sequential-dungeon-leda-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-6-20261108--2",
+      "parent": "sequential-dungeon-leda-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-7-20261108--1",
+      "parent": "sequential-dungeon-leda-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-7-20261108--2",
+      "parent": "sequential-dungeon-leda-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-8-20261108--1",
+      "parent": "sequential-dungeon-leda-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-8-20261108--2",
+      "parent": "sequential-dungeon-leda-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-9-20261108--1",
+      "parent": "sequential-dungeon-leda-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-9-20261108--2",
+      "parent": "sequential-dungeon-leda-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-10-20261108--1",
+      "parent": "sequential-dungeon-leda-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-10-20261108--2",
+      "parent": "sequential-dungeon-leda-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-11-20261108--1",
+      "parent": "sequential-dungeon-leda-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-11-20261108--2",
+      "parent": "sequential-dungeon-leda-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-12-20261108--1",
+      "parent": "sequential-dungeon-leda-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-leda-12-20261108--2",
+      "parent": "sequential-dungeon-leda-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-4-20261108--1",
+      "parent": "sequential-dungeon-dietrich-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-4-20261108--2",
+      "parent": "sequential-dungeon-dietrich-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-5-20261108--1",
+      "parent": "sequential-dungeon-dietrich-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-5-20261108--2",
+      "parent": "sequential-dungeon-dietrich-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-6-20261108--1",
+      "parent": "sequential-dungeon-dietrich-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-6-20261108--2",
+      "parent": "sequential-dungeon-dietrich-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-7-20261108--1",
+      "parent": "sequential-dungeon-dietrich-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-7-20261108--2",
+      "parent": "sequential-dungeon-dietrich-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-8-20261108--1",
+      "parent": "sequential-dungeon-dietrich-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-8-20261108--2",
+      "parent": "sequential-dungeon-dietrich-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-9-20261108--1",
+      "parent": "sequential-dungeon-dietrich-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-9-20261108--2",
+      "parent": "sequential-dungeon-dietrich-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-10-20261108--1",
+      "parent": "sequential-dungeon-dietrich-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-10-20261108--2",
+      "parent": "sequential-dungeon-dietrich-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-11-20261108--1",
+      "parent": "sequential-dungeon-dietrich-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-11-20261108--2",
+      "parent": "sequential-dungeon-dietrich-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-12-20261108--1",
+      "parent": "sequential-dungeon-dietrich-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-dietrich-12-20261108--2",
+      "parent": "sequential-dungeon-dietrich-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-4-20261108--1",
+      "parent": "sequential-dungeon-cai-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-4-20261108--2",
+      "parent": "sequential-dungeon-cai-4-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-5-20261108--1",
+      "parent": "sequential-dungeon-cai-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-5-20261108--2",
+      "parent": "sequential-dungeon-cai-5-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-6-20261108--1",
+      "parent": "sequential-dungeon-cai-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-6-20261108--2",
+      "parent": "sequential-dungeon-cai-6-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-7-20261108--1",
+      "parent": "sequential-dungeon-cai-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-7-20261108--2",
+      "parent": "sequential-dungeon-cai-7-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-8-20261108--1",
+      "parent": "sequential-dungeon-cai-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-8-20261108--2",
+      "parent": "sequential-dungeon-cai-8-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-9-20261108--1",
+      "parent": "sequential-dungeon-cai-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-9-20261108--2",
+      "parent": "sequential-dungeon-cai-9-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-10-20261108--1",
+      "parent": "sequential-dungeon-cai-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-10-20261108--2",
+      "parent": "sequential-dungeon-cai-10-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-11-20261108--1",
+      "parent": "sequential-dungeon-cai-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-11-20261108--2",
+      "parent": "sequential-dungeon-cai-11-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-12-20261108--1",
+      "parent": "sequential-dungeon-cai-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "sequential-dungeon-cai-12-20261108--2",
+      "parent": "sequential-dungeon-cai-12-20261108",
+      "inheritLegacy": false,
+      "reason": "레벨 보충용 던전 반복에서 시험 직전 필수 기능 보충으로 변경"
+    },
+    {
+      "id": "prep-mount-recruits--9612b4af26",
+      "parent": "prep-mount-recruits",
+      "inheritLegacy": true,
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "leda-02--d613a9a411",
+      "parent": "leda-05",
+      "inheritLegacy": true,
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "mount-prep-leda--io-class",
+      "parent": "mount-prep-leda",
+      "inheritLegacy": false,
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존."
+    },
+    {
+      "id": "cai-04--nujo-20261114",
+      "parent": "cai-04",
+      "inheritLegacy": false,
+      "reason": "2026-11-14 영입 루트 재배정(누조 네 루트·이오 축소)으로 제외. 체크 이력은 보존."
+    }
+  ]
+}

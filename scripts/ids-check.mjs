@@ -10,32 +10,27 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { CHAPTER_STAGES, loadCanon } from '../lib/canon/load.ts';
 import { playbookGroups } from '../lib/canon/legacy-chapters.ts';
-const BASELINE = 'content/canon/ids-baseline.json', LIVE = 'https://fe-fortunes-weave-guide-megi.netlify.app';
+const BASELINE = 'content/canon/ids-baseline.json', RETIRED = 'content/canon/retired-ids.json', LIVE = 'https://fe-fortunes-weave-guide-megi.netlify.app';
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 
-/** 지금 자료의 ID 표: id → {kind, parent, inheritLegacy, retired}. 순서는 content/check-ids.json 순서. */
+/** 지금 자료의 ID 표: id → {kind, parent, inheritLegacy, retired}. 활성은 장 정본(content/canon/chapters, playbookGroups), 은퇴는 content/canon/retired-ids.json
+ *  (7단계 7-3: 옛 playbook.json 은퇴 목록·check-ids.json·react-content.json allTaskIds를 지움). 순서는 기준 목록 순서, 기준 목록에 없는 새 ID는 그 뒤에 자료 순서로. */
 export function currentIds() {
-  const pb = read('content/data/playbook.json'), ids = read('content/check-ids.json'), rc = read('content/source/react-content.json');
-  const map = new Map(), put = (id, v) => { assert.ok(!map.has(id), `playbook에 같은 ID가 두 번: ${id}`); map.set(id, v); };
-  // 5단계: 옮긴 스테이지의 묶음·할 일 id·부모·inheritLegacy는 장 정본에서 읽고 옛 playbook 묶음은 건너뛴다(check-ids.json·allTaskIds 대조는 그대로, Fable 계획 검토 11)
-  const canon = CHAPTER_STAGES.length ? loadCanon() : undefined;
-  const groups = [...pb.groups.filter(g => !CHAPTER_STAGES.includes(g.stage)), ...CHAPTER_STAGES.flatMap(st => playbookGroups(canon, st))];
-  for (const g of groups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: false }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: false }); }
-  for (const g of pb.retiredGroups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: true }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: true }); }
-  for (const a of pb.retiredActions) put(a.id, { kind: 'action', parent: a.parentTask, inheritLegacy: a.inheritLegacy, retired: true });
-  assert.equal(new Set(ids).size, ids.length, 'content/check-ids.json에 같은 ID가 두 번');
-  assert.deepEqual(new Set(rc.allTaskIds), new Set(ids), 'react-content.json allTaskIds와 check-ids.json이 다르다');
-  const missing = ids.filter(id => !map.has(id)), extra = [...map.keys()].filter(id => !ids.includes(id));
-  assert.deepEqual(missing, [], `check-ids.json에만 있는 ID(playbook에 없음): ${missing.join(', ')}`);
-  assert.deepEqual(extra, [], `playbook에만 있는 ID(check-ids.json에 없음): ${extra.join(', ')}`);
-  return new Map(ids.map(id => [id, map.get(id)]));
+  const canon = loadCanon(), retired = read(RETIRED);
+  const map = new Map(), put = (id, v) => { assert.ok(!map.has(id), `할 일 자료에 같은 ID가 두 번: ${id}`); map.set(id, v); };
+  for (const g of CHAPTER_STAGES.flatMap(st => playbookGroups(canon, st))) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: false }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: false }); }
+  for (const g of retired.groups) { put(g.id, { kind: 'group', parent: null, inheritLegacy: null, retired: true }); for (const a of g.actions) put(a.id, { kind: 'action', parent: g.id, inheritLegacy: a.inheritLegacy, retired: true }); }
+  for (const a of retired.actions) put(a.id, { kind: 'action', parent: a.parent, inheritLegacy: a.inheritLegacy, retired: true });
+  const order = existsSync(BASELINE) ? Object.keys(read(BASELINE).ids).filter(id => map.has(id)) : [];
+  const known = new Set(order);
+  return new Map([...order, ...[...map.keys()].filter(id => !known.has(id))].map(id => [id, map.get(id)]));
 }
 
 /** 한 줄에 ID 하나: git diff에서 더한 ID가 줄 단위로 보인다. */
 function writeBaseline(entries) {
   mkdirSync('content/canon', { recursive: true });
   const lines = entries.map(([id, v]) => `    ${JSON.stringify(id)}: ${JSON.stringify(v)}`);
-  writeFileSync(BASELINE, `{\n  "schemaVersion": 1,\n  "note": "체크 ID 기준 목록(2026-12-04 0단계). 더하기만 한다: 지우거나 부모·inheritLegacy를 바꾸지 않는다. 지운 줄은 playbook 은퇴 목록으로 옮긴다(retired는 그 ID를 더한 때의 상태 기록). node scripts/ids-check.mjs --add로 새 ID를 더한다.",\n  "ids": {\n${lines.join(',\n')}\n  }\n}\n`);
+  writeFileSync(BASELINE, `{\n  "schemaVersion": 1,\n  "note": "체크 ID 기준 목록(2026-12-04 0단계). 더하기만 한다: 지우거나 부모·inheritLegacy를 바꾸지 않는다. 지운 줄은 은퇴 목록(content/canon/retired-ids.json)으로 옮긴다(retired는 그 ID를 더한 때의 상태 기록). node scripts/ids-check.mjs --add로 새 ID를 더한다.",\n  "ids": {\n${lines.join(',\n')}\n  }\n}\n`);
 }
 
 const same = (a, b) => a.kind === b.kind && a.parent === b.parent && a.inheritLegacy === b.inheritLegacy;
@@ -51,7 +46,7 @@ function check(add) {
   // 1) 기준 ID는 모두 활성 또는 은퇴로 남아 있고 종류·부모·inheritLegacy가 같다.
   for (const [id, b] of Object.entries(base)) {
     const n = now.get(id);
-    if (!n) errors.push(`사라진 ID: ${id} (기준 ${show(b)}) — 지우지 말고 playbook 은퇴 목록으로 옮긴다`);
+    if (!n) errors.push(`사라진 ID: ${id} (기준 ${show(b)}) — 지우지 말고 은퇴 목록(content/canon/retired-ids.json)으로 옮긴다`);
     else if (!same(b, n)) errors.push(`바뀐 ID: ${id} 기준 ${show(b)} → 지금 ${show(n)}`);
   }
   // 2) 기준 목록은 마지막 배포(origin/main) 판에서 더하기만 했다(줄 삭제·값 변경 금지). origin/main에 파일이 없으면 HEAD 판과 비교한다.

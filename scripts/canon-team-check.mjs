@@ -6,23 +6,14 @@
 //      영입 배정·조건 글은 그 루트 사본 경로(사본이 없으면 인물 경로) 기준. 루트판 description은 scripts/canon-builds-check.mjs가 사본 경로로 본다.
 //   3. 융합 기준판: 같은 인물의 루트판 사본은 모두 같은 base를 가리키고, 그 base 루트에 사본이 있다(팀 화면 인물의 route).
 //   4. [U91] 팀 틀(lib/canon/templates/team.ts) 결과: 루트 편성 머리·부 제목·후보 수·안내·백마술 제목·메모가 명사형(틀 글 조각은 canon-builds-check가 본다)
-//   5. 재생성 자체 검사(다른 줄은 diffs에 넣고 canon-check가 migration-allow.json regen과 정확히 비교):
-//      display-parity.json team(= react-content.json team)·teamWhite · 표시 자료 presentation.json parity.teamWhite·parity.people(트리 제외)·records['recruitment-gates'](표시용 문장 나누기)
-//      · final-roster.json · character-copy.json · recruit-all-plan.json assignments · recruit-only-cards.json · recruitment-gates.json · derived/final25.json
-//      · 팀 루트 편성 카드: 옛 lib/team.ts가 표시 자료 HTML에서 뜯던 결과(scripts/lib/route-teams-legacy.mjs) = lib/canon/views.ts routeRosterView
+//   5. (7단계에 지움) 옛 파일·옛 화면 읽기 재생성 비교 — 옛 파일을 지웠고 검사는 정본에서 만든 모양을 읽는다(scripts/lib/canon-read.mjs). 루트 편성 화면 자료(routeRosterView)의 [U91]만 본다.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { TeamFile, RecruitsFile } from '../lib/canon/schema.ts';
 import { pathClasses } from '../lib/canon/templates/path.ts';
 import { TEAM_PHRASES, partTitle, partCount, introTitle } from '../lib/canon/templates/team.ts';
-import * as L from '../lib/canon/legacy-team.ts';
 import { routeRosterView } from '../lib/canon/views.ts';
-import { readable } from '../lib/canon/readable.ts';
-import { deepDiff } from '../lib/canon/diff.ts';
-import { legacyRouteParts } from './lib/route-teams-legacy.mjs';
 import { checkRefText, nounOnly, strings } from './canon-builds-check.mjs';
 
-const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const plain = v => JSON.parse(JSON.stringify(v));
 const ROUTES = ['theodora', 'leda', 'dietrich', 'cai'];
 /** 글이 아닌 칸(id·주소·그림·열쇠·고정 값). 나머지 글 칸은 모두 참조 글로 본다. */
@@ -31,8 +22,7 @@ const TEXT_SKIP = new Set(['character', 'class', 'skill', 'item', 'id', 'slug', 
 const REF_AT = [/^units\[\d+\]\.role$/, /^units\[\d+\]\.signatureWeapons\[\d+\]\.note$/, /^white\.[a-z0-9_-]+\.note$/, /^scenarios\[\d+\]\.title$/, /^assignments\[\d+\]\.deadline\.chapter$/, /^cards\.note$/, /^cards\.list\[\d+\]\.note$/, /^gates\.materials\.[a-z0-9-]+\.name$/];
 const isText = at => { const key = at.replace(/\[\d+\]$/, '').split('.').at(-1); return REF_AT.some(re => re.test(at)) || !TEXT_SKIP.has(key); };
 
-export function checkTeam(canon, diffs = []) {
-  const before = diffs.length;
+export function checkTeam(canon) {
   // 1. 모양·id
   for (const [name, schema] of [['team', TeamFile], ['recruits', RecruitsFile]]) {
     const r = schema.safeParse(canon[name]);
@@ -112,23 +102,9 @@ export function checkTeam(canon, diffs = []) {
   const out = (text, where) => { outputs++; nounOnly(text, where); };
   for (const v of Object.values(TEAM_PHRASES)) out(v, 'TEAM_PHRASES');
   out(partTitle('1'), 'partTitle'); out(partCount(9), 'partCount'); out(introTitle('X'), 'introTitle');
-  // 5. 재생성 자체 검사
-  const cmp = (file, before, after) => { for (const d of deepDiff(before, plain(after))) diffs.push({ path: `${file}#${d.path}`, before: d.before, after: d.after }); };
-  const dp = read('content/display-parity.json'), pres = read('content/derived/presentation.json'), team = L.displayTeamFile(canon);
-  cmp('content/display-parity.json', { team: dp.team, teamWhite: dp.teamWhite }, { team, teamWhite: L.teamWhiteFile(canon) });
-  cmp('content/source/react-content.json', { team: read('content/source/react-content.json').team }, { team });
-  cmp('content/derived/presentation.json', { 'parity.teamWhite': pres.parity.teamWhite, 'parity.people': pres.parity.people.map(({ tree, ...x }) => x), "records['recruitment-gates']": pres.records['recruitment-gates'] },
-    { 'parity.teamWhite': L.teamWhiteFile(canon, true), 'parity.people': L.peopleCards(canon), "records['recruitment-gates']": readable(L.recruitmentGatesFile(canon)) });
-  cmp('content/derived/final25.json', read('content/derived/final25.json'), { names: Object.keys(team.units) });
-  cmp('content/data/final-roster.json', read('content/data/final-roster.json'), L.finalRosterFile(canon));
-  cmp('content/character-copy.json', read('content/character-copy.json'), L.characterCopyFile(canon));
-  cmp('content/data/recruit-all-plan.json', { assignments: read('content/data/recruit-all-plan.json').assignments }, { assignments: L.recruitAssignments(canon) });
-  cmp('content/data/recruit-only-cards.json', read('content/data/recruit-only-cards.json'), L.recruitOnlyCardsFile(canon));
-  cmp('content/data/recruitment-gates.json', read('content/data/recruitment-gates.json'), L.recruitmentGatesFile(canon));
-  // 팀 루트 편성 카드: 옛 화면 읽기(표시 자료 HTML) = 새 화면 자료
-  const old = legacyRouteParts(canon), made = {};
+  // 5. 팀 루트 편성 화면 자료(routeRosterView): 머리는 부와 상관없고 틀 결과는 명사형
+  const made = {};
   for (const r of ROUTES) { made[r] = { intro: routeRosterView(r, '1', canon).intro, parts: {} }; for (const p of ['1', '2']) { const v = routeRosterView(r, p, canon); made[r].parts[p] = v.part; assert.deepEqual(plain(v.intro), plain(made[r].intro), `루트 편성 머리는 부와 상관없다: ${r}`); for (const u of v.part.units) for (const g of [u.reason, ...u.goal]) assert.ok(typeof g === 'string'); } }
-  cmp('lib/team.ts routeParts(옛 표시 자료 HTML 읽기 → routeRosterView)', old, made);
   for (const r of ROUTES) for (const p of ['1', '2']) { const v = made[r].parts[p]; out(v.title, 'routeRosterView title'); out(v.count, 'routeRosterView count'); out(v.note, 'routeRosterView note'); for (const u of v.units) if (u.white) { out(u.white.title, 'routeRosterView white'); if (!u.white.allowed) out(u.white.notes[0], 'routeRosterView white'); } }
-  return { summary: `팀 단위 ${t.units.length}명(최종 ${t.final.length})·편성안 ${t.scenarios.length}·체험 ${t.trials.length}·백마술 ${Object.keys(t.white).length}명·영입 배정 ${rc.assignments.length}·영입만 카드 ${rc.cards.list.length}·영입 조건 ${rc.gates.characters.length}명·루트판 카드 ${cards}장·글 ${texts}칸(참조 ${refs}·경로 밖 표시 ${others})·[U91] 팀 틀 결과 ${outputs}개·재생성 다른 줄 ${diffs.length - before}개`, outputs };
+  return { summary: `팀 단위 ${t.units.length}명(최종 ${t.final.length})·편성안 ${t.scenarios.length}·체험 ${t.trials.length}·백마술 ${Object.keys(t.white).length}명·영입 배정 ${rc.assignments.length}·영입만 카드 ${rc.cards.list.length}·영입 조건 ${rc.gates.characters.length}명·루트판 카드 ${cards}장·글 ${texts}칸(참조 ${refs}·경로 밖 표시 ${others})·[U91] 팀 틀 결과 ${outputs}개`, outputs };
 }
