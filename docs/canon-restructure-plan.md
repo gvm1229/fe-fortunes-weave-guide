@@ -853,3 +853,24 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 허용 목록: `regen` 합 7,116(스테이지 9 이유: [U91] 손 글 908·1부 틀 391·옛 사본 띄어쓰기 109·인계 메모 자리 89·[U93] 36·gold.json 꼴 표식 31·옛 블록 title 20·묶음 자리 1·자리 id 1). `snapshot` 1,835항목(스테이지 9: [U91] 1,198·옛 사본 띄어쓰기 52·[U93] 16). 도구 `scripts/archive/dietrich-plan-allow-20261207.mjs regen|snapshot`(스테이지 8 항목은 이유를 그대로 둠).
 - 사용자 규칙 대조는 Fable 마지막 검토 때 함께 본다(바뀐 뜻 없음: 명사형·띄어쓰기·꼴 표식만).
 - `node scripts/release.mjs fast` 통과(148.9초).
+
+## 6단계 작업 계획 (2026-12-07, 작성 세션 Opus)
+
+조사(읽기만, 작업 트리 2198ce6): 앱은 `react-content.json`을 직접 읽지 않고 `react-content.json` → `display-parity.json` → `derived/presentation.json`(`parity.{prep,exam,budgets,teamSections,notices,materials}`) 사슬을 읽는다(`scripts/derive-checklist.mjs`가 만듦). 6단계는 앱이 이 사슬 대신 `content/canon/`을 읽게 하는 일이다. 화면 디자인은 바꾸지 않는다. 대조는 탭 스냅숏(`*-{1,2}.prep.txt`·`part3-3.prep.txt`·`*.materials.txt`·`team.spells.txt`·`team.sheets.txt`·`*-1.tasks.txt`·`task-labels.txt`).
+
+| # | 대상 | 지금 읽는 것 | 바꿀 것 |
+|---|---|---|---|
+| 6-1 | 봉사 순서(할 일 틀·준비 탭) | 장 파일 틀 인자 `service.first`·`service-sunday.gods/left`, 준비 탭 `content/data/god-service-plan.json` `priority`·`routes[r].queue`(같은 순서를 글로 한 번 더) | 루트판 `builds/<루트>.json`에 `service`(`gods`·`left`, 카이는 `first`)를 두고 틀·준비 탭이 그 칸을 읽는다. 장 파일 인자 `first`·`gods`·`left`를 지운다. `god-service-plan.json`의 `queue` 글은 그 칸에서 그린다(그 밖의 칸은 그대로 — 7단계 삭제 목록에 없음). 검사: 루트판 칸 = 옛 queue 글, 스테이지 7 같은 순서 검사는 칸이 하나라 지움 |
+| 6-2 | '교대·투자' 주의 줄(1부 장 파일) | 장 파일 손 글 + `canon-builds-check` 빈칸 빼기 예외(`squash`) | '막타 배분'처럼 루트판 `roster.summaries['1']`에서 그린다(장 파일엔 블록 표시만). 예외를 지운다 |
+| 6-3 | 준비 탭 '장을 넘기기 전' 3줄·2·3부 식사 글 | `presentation.parity.prep` 트리를 h3로 찾음(`lib/prep.ts:46-60`) | `content/canon/prep.json`(루트×부 글, 참조 글)로 옮기고 `lib/prep.ts`가 읽는다 |
+| 6-4 | 시험 안내 서랍(`notes/exam.md`) | `presentation.parity.exam` 트리(`lib/documents.ts:19-22`) | `content/canon/docs/exam.json`(정해진 블록: 제목·문단·목록·표, 참조 글)로 옮기고 그리는 쪽은 블록 → 같은 트리 |
+| 6-5 | 재료와 구매 탭 골드 표 아래 공유 안내 | `presentation.parity.notices` | `gold.json`(또는 `content/canon/prep.json`)의 안내 글 칸 |
+| 6-6 | 팀 '백마술' 탭 백마술 책 | `presentation.parity.teamSections.spells` 트리(`views.ts:177`) | `team.json` `spells`(블록)로 옮김. `team-white-spells.json`·`team-white-highlights.json`은 yuphas 검사 2곳만 읽음 → 그 검사가 정본을 읽게 |
+| 6-7 | [U91] 명사형 | 6단계까지 예외였던 루트판 손 글(걸린 칸 597·서로 다른 글 약 266), `gold.json` 글(166칸·약 60가지, 1~3장 안내는 "4장 골드 표부터 적립 준비" 꼴 — 검토 52 L8), `training.json` 2칸, `lib/canon/hand-text.ts`(대부분 필요 없어짐) | 스테이지 6~9와 같은 표·적용 도구 방식(같은 옛 문장 꼴 = 같은 새 꼴), 끝나면 `canon-builds-check`의 예외를 지우고 루트판·gold.json·training.json 글 전부를 끝맺음 검사. 옮긴 글(6-3~6-6)도 같은 검사 |
+| 6-8 | `materialsTree`(`parity.materials`) | 만들기만 하고 아무도 안 씀 | 지움 |
+| 6-9 | 예산 문서(`notes/<루트>-budget.md`, `parity.budgets`) | 여는 단추 없음·스냅숏 밖 | 7단계에 지움(화면에 닿지 않음, 지우기 전 링크 0 확인) |
+
+- 순서: 6-8 → 6-1 → 6-2 → 6-3 → 6-5 → 6-4 → 6-6 → 6-7(글 바꾸기는 자리를 옮긴 뒤 한 번에). 할 일 하나마다 `fast`·커밋.
+- 스냅숏: 6-1~6-6·6-8은 0줄 목표(같은 트리). 6-7은 [U91] 바뀜만(허용 목록 `snapshot`에 이유).
+- 범위 밖(그대로 둠): `recruit-materials.json`·`boon-catalog.json`·`weekly-support.json`·`yuphas-classes.json`(정본 사전 밖 공용 자료, 7단계 삭제 목록에 없음).
+- 7단계로 넘김: `derived/documents`·`reference-documents`·`final25`·`people-display`(앱 부품이 읽음, 대체 필요 여부는 7단계 시작 때 확인).
