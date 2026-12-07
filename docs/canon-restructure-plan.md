@@ -1046,4 +1046,16 @@ Fable 검토 56(원본 해시 722db1f94f4ab20a, 높음 0·중간 3·낮음 6)을
 - 검사 기준을 실제 값에 맞춤: `scripts/canon-chapters-check.mjs` 최소 수 묶음 748→744·할 일 1,966→1,958(머리 주석도), `scripts/verify.mjs` 활성 할 일 1,966→1,958, `content/transfer-manifest.json` oldBlockCounts 1부 네 루트 각 -1(세오도라 179·레다 178·디트리히 201·카이 167). 그림 수 기준(`scripts/lib/image-counts.mjs`)은 바뀌지 않음(fast의 정적 셈 통과). rules-check에 흰 까마귀 기준 없음.
 - 허용 목록: HEAD 판에서 이번 바뀐 줄만 고치는 저장소 밖 일회용 스크립트. 값이 바뀐 기존 항목은 이유 뒤에 "· 12-08 흰 까마귀 먹이 할 일 묶음 삭제", 새 항목은 "사용자 결정 12-08: …". 한쪽이 비게 된 [U91] 항목 8개는 [U91] 비교(전·후 둘 다 필요) 때문에 새 이유 항목으로 바꿈, 바뀐 줄이 기준과 같아져 쓸모없어진 항목 2개(세오도라 '## 글' 줄 수, 카이 그자람 얼굴)는 지움. snapshotBase ab874f9 그대로.
 
-계획과 다른 점: 참고 문서 `content/notes/chapter-route-plan.md`(옛 할 일 목록 사본, 스냅숏 범위 밖)의 같은 묶음 4절과, 사실 메모(`content/data/recruit-all-plan.json` rule, `content/notes/recruit-all-review.md`, `content/notes/support-pairs-by-route.md`의 "이스마르 지원은 1부 흰 까마귀 먹이 주기로만")는 할 일이 아니라 손대지 않음.
+계획과 다른 점: 참고 문서 `content/notes/chapter-route-plan.md`(옛 할 일 목록 사본, 스냅숏 범위 밖)의 같은 묶음 4절은 이 커밋에서 손대지 않음(Fable 검토 57 L1에서 지움). 사실 메모 3곳(`content/data/recruit-all-plan.json` rule, `content/notes/recruit-all-review.md`, `content/notes/support-pairs-by-route.md`의 "이스마르 지원은 1부 흰 까마귀 먹이 주기로만")은 뒤 커밋 10ec5e8에서 "1·2부에서 흰 까마귀 먹이 주기(새가 횃대에 있으면 바로)로, 3부는 미확인"으로 고침. 함께 바뀐 생성물: `content/derived/documents.json`, `content/transfer-manifest.json` 해시, `docs/sentence-preservation.json`.
+
+## Fable 검토 57 반영 계획과 결과 (2026-12-08)
+
+검토(원본 해시 97d306b031df4dd1) 지적 높음 0·중간 2·낮음 4를 한 번에 고치고 재검토 없이 fast로 확인.
+
+- **M1:** 3부 할 일 `p3-support-talks-20261112--eshmel`(`content/canon/chapters/part3-plan.json`) "이스마르 A는 1부에 올린 지원으로 3부에서 보기" → "1·2부에 올린 지원으로". ID 그대로. 1·2부에서 오르는 것은 사용자 확인(12-08)이고, 3부에서 먹이로 오르는지는 여전히 미확인이라 그 말은 더하지 않음. 스냅숏 `part3-3.tasks.txt`·`task-labels.txt` 한 줄씩, 허용 목록 한 쌍(이유 "Fable 검토 57 M1: 이스마르 지원 1·2부(사용자 확인 12-08)").
+- **M2:** 위 "계획과 다른 점"과 HANDOFF.md 흰 까마귀 해결 줄을 10ec5e8 내용에 맞춤.
+- **L1:** `content/notes/chapter-route-plan.md`의 흰 까마귀 묶음 네 절을 지움(화면 단추는 없지만 문서 서랍 자료 `content/derived/documents.json`에 실려 나가고 옛 사실 '1부에서만'을 담음). `node scripts/derive-documents.mjs`·`node scripts/refresh-manifest.mjs`.
+- **L2:** 근거 표시를 나눠 적음(P09): `content/data/recruit-all-plan.json` 그 줄 confidence와 `content/notes/recruit-all-review.md` 표 칸을 "확인(두 출처) · 1·2부·횃대는 사용자 확인 12-08"로. 다시 derive-documents·refresh-manifest.
+- **L3 고치지 않음:** 2부 할 일 "지원은 1부에서 올린 단계 그대로 사용"(`cai-war-plan` 501줄, `dietrich-war-plan` 535줄, `leda-war-plan` 694줄, `theodora-war-plan` 476줄)은 연회 맥락의 일반 지원 이야기이고 이스마르 먹이와 무관해서 그대로 둠.
+- **L4 고치지 않음:** 흰 까마귀 먹이 해금 시점(카이 3장·나머지 4장)은 사용자 결정(12-08, 묶음 삭제)대로 자료에 다시 넣지 않음(위 계획 절 4의 메모만 남음).
+- 커밋 안 된 `docs/browser-results.json`도 함께 커밋.
