@@ -181,7 +181,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2538,
+      "imageCount": 2539,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -2191,7 +2191,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2538,
+      "imageCount": 2539,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -4201,7 +4201,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2538,
+      "imageCount": 2539,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -6211,7 +6211,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2538,
+      "imageCount": 2539,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8221,7 +8221,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2541,
+      "imageCount": 2542,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8283,7 +8283,7 @@
       "transparentButtons": [],
       "background": "#05171B",
       "bgToken": "#231A06",
-      "imageCount": 2541,
+      "imageCount": 2542,
       "aspectRatioViolations": [],
       "faceSizes": [
         {
@@ -8338,17 +8338,9 @@
   "parity": [
     {
       "stage": "theodora-plan",
-      "old": {
-        "portraits": 611,
-        "skills": 360,
-        "gods": 178,
-        "classes": 55,
-        "guides": 45,
-        "locations": 70
-      },
       "expected": {
         "portraits": 522,
-        "skills": 360,
+        "skills": 361,
         "gods": 178,
         "classes": 55,
         "guides": 45,
@@ -8356,7 +8348,7 @@
       },
       "actual": {
         "portraits": 522,
-        "skills": 360,
+        "skills": 361,
         "gods": 178,
         "classes": 55,
         "guides": 45,
@@ -8366,14 +8358,6 @@
     },
     {
       "stage": "leda-plan",
-      "old": {
-        "portraits": 722,
-        "skills": 468,
-        "gods": 235,
-        "classes": 25,
-        "guides": 42,
-        "locations": 55
-      },
       "expected": {
         "portraits": 567,
         "skills": 468,
@@ -8394,14 +8378,6 @@
     },
     {
       "stage": "dietrich-plan",
-      "old": {
-        "portraits": 613,
-        "skills": 413,
-        "gods": 184,
-        "classes": 50,
-        "guides": 57,
-        "locations": 83
-      },
       "expected": {
         "portraits": 536,
         "skills": 413,
@@ -8422,14 +8398,6 @@
     },
     {
       "stage": "cai-plan",
-      "old": {
-        "portraits": 616,
-        "skills": 481,
-        "gods": 109,
-        "classes": 69,
-        "guides": 36,
-        "locations": 58
-      },
       "expected": {
         "portraits": 485,
         "skills": 481,
@@ -8450,14 +8418,6 @@
     },
     {
       "stage": "part3-plan",
-      "old": {
-        "portraits": 120,
-        "skills": 87,
-        "gods": 0,
-        "classes": 75,
-        "guides": 29,
-        "locations": 45
-      },
       "expected": {
         "portraits": 120,
         "skills": 87,
@@ -8478,14 +8438,6 @@
     },
     {
       "stage": "theodora-war-plan",
-      "old": {
-        "portraits": 35,
-        "skills": 1,
-        "gods": 0,
-        "classes": 3,
-        "guides": 0,
-        "locations": 0
-      },
       "expected": {
         "portraits": 35,
         "skills": 1,
@@ -8506,14 +8458,6 @@
     },
     {
       "stage": "leda-war-plan",
-      "old": {
-        "portraits": 34,
-        "skills": 0,
-        "gods": 0,
-        "classes": 3,
-        "guides": 4,
-        "locations": 3
-      },
       "expected": {
         "portraits": 34,
         "skills": 0,
@@ -8534,14 +8478,6 @@
     },
     {
       "stage": "dietrich-war-plan",
-      "old": {
-        "portraits": 31,
-        "skills": 1,
-        "gods": 0,
-        "classes": 5,
-        "guides": 2,
-        "locations": 2
-      },
       "expected": {
         "portraits": 31,
         "skills": 1,
@@ -8562,14 +8498,6 @@
     },
     {
       "stage": "cai-war-plan",
-      "old": {
-        "portraits": 26,
-        "skills": 3,
-        "gods": 0,
-        "classes": 13,
-        "guides": 0,
-        "locations": 0
-      },
       "expected": {
         "portraits": 26,
         "skills": 3,
@@ -8632,7 +8560,7 @@
       "railHeight": 625.6875,
       "railOverflow": "auto",
       "railPosition": "sticky",
-      "chapterClearance": 15.78125,
+      "chapterClearance": 16.1875,
       "passed": true
     },
     {
@@ -8782,7 +8710,7 @@
       "railHeight": 304.671875,
       "railOverflow": "auto",
       "railPosition": "static",
-      "chapterClearance": 16.03125,
+      "chapterClearance": 16.4375,
       "passed": true
     },
     {

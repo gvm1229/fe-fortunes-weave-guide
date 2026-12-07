@@ -1,6 +1,8 @@
 # Fable 검토 54 · 재구성 5단계 스테이지 8·9, 6·7단계, 1.2 업데이트 (2026-12-07)
 
-검토 대상 해시: 90ea70d4e9b22fc4
+검토 대상 해시: 0d3d8bdf0d9a6d46
+
+(Fable 검토는 원본 해시 90ea70d4e9b22fc4에서 받았고, 지적 고침 뒤 마지막 check 해시가 위 값이다.)
 
 ## 이 배포에 든 변경
 
@@ -34,6 +36,8 @@
 
 ## 한 확인 (Windows 11, 이 PC)
 
-(배포 전 check·ids-check --live 결과를 채움)
+- 지적 고침 뒤 첫 check 실패: 인물 카드 초상화 검사 괄호 오류(1.2 이름 목록이 브라우저로 안 넘어감), 화면 전환 건너뜀 경고 1회(타이밍성, 같은 코드 이전·이후 check 통과). 괄호 고침 커밋 47a3655.
+- `node scripts/release.mjs check` 통과(원본 해시 0d3d8bdf0d9a6d46)
+- `node scripts/ids-check.mjs --live` 통과(읽기만, revision 242)
 
 남은 지적(낮음 포함): 0
