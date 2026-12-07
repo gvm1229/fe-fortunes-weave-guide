@@ -2425,7 +2425,7 @@ Fallen General's Barrows↗
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -2502,7 +2502,7 @@ World Map↗
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -2714,7 +2714,7 @@ Lv20에서 실전을 멈추고 중급 시험 · 기능 부족이면 레벨 대�
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -2778,7 +2778,7 @@ World Map↗
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -2845,7 +2845,7 @@ World Map↗
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -3237,7 +3237,7 @@ OFF는 추가 보너스만 0%로 낮추는 설정. 기본 경험치는 계속 �
 마법병
 흑마술백마술지휘술
 세오도라소피아스승 소피아
-단테 흑C·리네 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
+중급 이후 흑B가 필요하면 단테+보나파르트, 백B 회복 준비가 급하면 리네+소피아 · 목표 이상이면 다른 미달자
 미영입·목표 달성 시보나파르트단테리네
 기마·비행
 창술기마술비행술지휘술
@@ -5083,8 +5083,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5151,8 +5151,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5294,8 +5294,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5363,8 +5363,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5430,8 +5430,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 
@@ -5718,8 +5718,8 @@ World Map↗
 /assets/portraits/c06.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c24.webp | 
-/assets/portraits/c30.webp | 
 /assets/portraits/c14.webp | 
+/assets/portraits/c30.webp | 
 /assets/skills/lance.webp | 
 /assets/skills/riding.webp | 
 /assets/skills/flying.webp | 

@@ -77,13 +77,20 @@
       "chapters": [
         7,
         8,
-        9,
+        9
+      ],
+      "type": "마법병",
+      "purpose": "{c:dante} 흑C·{c:ninae} 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 {c:dante}+{c:bonaventure},백B 회복 준비가 급하면 {c:ninae}+{c:sofia} · 목표 이상이면 다른 미달자"
+    },
+    {
+      "route": "theodora",
+      "chapters": [
         10,
         11,
         12
       ],
       "type": "마법병",
-      "purpose": "{c:dante} 흑C·{c:ninae} 백C 확인 · C 반복 없음 · 중급 이후 흑B가 필요하면 {c:dante}+{c:bonaventure},백B 회복 준비가 급하면 {c:ninae}+{c:sofia} · 목표 이상이면 다른 미달자"
+      "purpose": "중급 이후 흑B가 필요하면 {c:dante}+{c:bonaventure},백B 회복 준비가 급하면 {c:ninae}+{c:sofia} · 목표 이상이면 다른 미달자"
     }
   ],
   "table": {
