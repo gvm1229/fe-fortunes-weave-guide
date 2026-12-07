@@ -29,6 +29,11 @@ order.forEach((old, i) => {
   pairs.push([old, neu]);
 });
 for (const k of manual.keys()) if (k >= order.length) problems.push(`${k} 표 번호가 목록 밖`);
+// 같은 옛 문장 꼴 ⇒ 같은 새 글(Fable 검토 54 M1, 스테이지 8에서 더함): 전·후 문장 수가 같은 쌍을 문장(줄 나눔·' · '·마침표 뒤·', '·'이며 ' 뒤)마다 짝지어, 참조·숫자를 자리표로 바꾼 옛 꼴 하나에 새 꼴이 둘 이상이면 문제
+{ const split = t => t.split(/(?<=[.!?])\s+|\n| · |, |이며 /).map(x => x.trim().replace(/\.$/, '')).filter(Boolean), form = t => t.replace(/\{[^}]*\}/g, '{}').replace(/\d+/g, '#');
+  const seen = new Map();
+  for (const [o, n] of pairs) { const a = split(o), b = split(n); if (a.length !== b.length) continue; a.forEach((x, i) => { const k = form(x), v = form(b[i]); if (!seen.has(k)) seen.set(k, new Set()); seen.get(k).add(v); }); }
+  for (const [k, vs] of seen) if (vs.size > 1) problems.push(`같은 옛 문장 꼴의 새 글이 다름: ${k}\n  ${[...vs].join('\n  ')}`); }
 console.log(problems.join('\n') || '문제 없음', `\n쌍 ${pairs.length}개`);
 if (process.argv.includes('--write') && !problems.length) {
   const map = new Map(pairs), counts = {};

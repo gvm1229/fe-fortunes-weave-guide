@@ -167,6 +167,8 @@ function goldText(text: string, ctx: HtmlCtx, where: string): string {
     return s.replace(/(\d[\d,]*)G/g, (m, n: string) => (Number(n.replace(/,/g, '')).toLocaleString('en-US') === n ? `{gold:${n.replace(/,/g, '')}}` : m));
   }).join('');
 }
+/** 골드 항목 이름 줄 나눔: '… 뒤 · ' 바로 뒤(옛 1부·3부 골드 HTML 이름 칸 모두 이 자리, 스테이지 8). canon-gold-check 자체 시험이 쓴다. */
+export const goldLabelBreaks = (t: string) => t.replace(/ 뒤 · (?=\S)/g, ' 뒤 · \n');
 /** 골드 장 메모 문단: 옛 HTML처럼 앞 두 문장은 한 줄, 셋째 문장부터 줄 나눔. */
 const goldNote = (t: string) => sentences(t).map((s, i) => (i < 2 ? s : '\n' + s)).join(' ');
 /** 골드 항목 종류 → 옛 표의 종류 글. */
@@ -176,12 +178,13 @@ const GOLD_KIND = { carry: '지급 전까지 보관', due: '이번 장', buffer:
 function chapterGoldHtml(chapter: number, open: string, ctx: HtmlCtx, where: string): string {
   const c = (ctx.canon.gold.chapters as Record<string, Canon['gold']['chapters']['part3']>)[ctx.route]?.find((x) => x.chapter === chapter);
   if (!c) throw new Error(`${where}: gold.json ${ctx.route}에 ${chapter}장이 없다`);
-  // 줄 나눔(옛 HTML의 br, 스테이지 8): 메모는 '…다.' 문장 뒤마다, 항목 이름은 '… 뒤 · ' 뒤(옛 1부 골드 네 루트 모두 이 자리, 한 문단 최대 2문장). gold.json 글에는 줄 나눔을 적지 않는다.
-  const N = (t: string) => T(t.replace(/(다\.) (?=\S)/g, '$1 \n')), L = (t: string) => T(t.replace(/ 뒤 · (?=\S)/g, ' 뒤 · \n'));
+  // 줄 나눔(옛 HTML의 br): 메모 줄 나눔은 gold.json 글의 줄바꿈 글자가 정한다(끝맺음에 기대지 않음 — 6단계에 gold.json 글을 명사형으로 바꿔도 남음, Fable 검토 54 M2).
+  //   항목 이름은 '… 뒤 · ' 뒤에서 나눈다(goldLabelBreaks, 옛 1부·3부 골드 이름 칸 모두 이 자리).
+  const L = (t: string) => T(goldLabelBreaks(t));
   const T = (t: string) => inlineHtml(goldText(t, ctx, where), ctx, where), G = (v: number) => inlineHtml(`{gold:${v}}`, ctx, where);
   const { target, afterScheduledSpend: after } = goldTotals(c.items);
-  const rows = c.items.map((i) => `<tr><td><span class="gold-kind">${GOLD_KIND[i.kind]}</span><span class="gold-purpose">${L(i.label)}</span><small class="gold-item-note">${N(i.note)}</small></td><td>${G(goldAmount(i))}</td></tr>`).join('');
-  const extras = c.extras.length ? `<h4>해당할 때만 추가</h4><ul class="gold-extras">${c.extras.map((e) => `<li>${L(e.label)} <b>+${G(e.amount)}</b><small>${N(e.note)}</small></li>`).join('')}</ul>` : '';
+  const rows = c.items.map((i) => `<tr><td><span class="gold-kind">${GOLD_KIND[i.kind]}</span><span class="gold-purpose">${L(i.label)}</span><small class="gold-item-note">${T(i.note)}</small></td><td>${G(goldAmount(i))}</td></tr>`).join('');
+  const extras = c.extras.length ? `<h4>해당할 때만 추가</h4><ul class="gold-extras">${c.extras.map((e) => `<li>${L(e.label)} <b>+${G(e.amount)}</b><small>${T(e.note)}</small></li>`).join('')}</ul>` : '';
   // 목표 0G(1부 1~3장)는 유지 줄을 그리지 않는다([U93] 진행 담당 결정 12-07, 3부는 모두 0G가 아님)
   const afterLine = target === 0 ? '' : after < target ? `아래 이번 장 지출을 마치면 ${G(after)} 유지` : '이 금액은 적립금·여유금으로 유지합니다.';
   return `${open}<p class="gold-target">지출 전 권장 최소 ${G(target)}</p>${afterLine ? `<p class="gold-after">${afterLine}</p>` : ''}<table class="gold-table"><thead><tr><th>용도</th><th>준비액</th></tr></thead><tbody>${rows}</tbody></table>${extras}${c.notes.map((t) => `<p class="gold-note">${T(goldNote(t))}</p>`).join('')}<p class="gold-note">${inlineHtml(ctx.canon.gold.screen.notice, ctx, where)}</p></section>`;

@@ -82,7 +82,7 @@ export function chapterOrderMismatch(file, oldGroups) {
     return oldOrder.filter(id => set.has(id)).join() !== mine.join(); }).map(ch => ch.title);
 }
 
-/** 지원 집중 줄의 '이미 영입한 {c:…}·…는 제외' 절(대상이 아니라 뺄 인물, 스테이지 8 theo-08). */
+/** 지원 집중 줄의 '이미 영입한 {c:…}·…는 제외' 절(대상이 아니라 뺄 인물, 스테이지 8 세오도라 1부 9장 theo-08·11장 theo-10). */
 const EXCLUDED_ONLY = /이미 영입한 (?:\{c:[^}]+\}·?)+는 제외/g;
 export function checkChapters(canon, diffs = []) {
   const before = diffs.length;
@@ -148,7 +148,7 @@ export function checkChapters(canon, diffs = []) {
     }
     for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) assert.ok(!('bare' in row), `[U94] ${where} ${g.id}: 지원 집중 대상 칸에 얼굴 없음 표시(bare) 금지(화면 얼굴은 scripts/render-text.mjs [U94]가 봄)`);
     // 지원 집중 줄 빈 대상 칸(레다 1부 5장 leda-03, 스테이지 7, Fable 검토 53 L2): 줄 글에 인물 참조가 없을 때만(인물을 말하면서 대상 단추를 빼지 않게)
-    //   예외(스테이지 8 세오도라 1부 9장 theo-08): '이미 영입한 {c:…}·{c:…}는 제외' 절의 인물은 대상이 아니라 뺄 인물이라 세지 않는다(EXCLUDED_ONLY)
+    //   예외(스테이지 8 세오도라 1부 9장 theo-08·11장 theo-10): '이미 영입한 {c:…}·{c:…}는 제외' 절의 인물은 대상이 아니라 뺄 인물이라 세지 않는다(EXCLUDED_ONLY)
     for (const g of blocksOf('group')) for (const n of g.notes || []) if (n.type === 'handoff') for (const row of n.support || []) if (!row.targets.length) assert.ok(!/\{c:/.test(row.text.replace(EXCLUDED_ONLY, '')), `${where} ${g.id}: 지원 집중 대상 칸이 비었는데 줄 글에 인물 참조가 있다(대상 단추로 적는다)`);
     const r = ChapterFile.safeParse(file);
     assert.ok(r.success, `${where} 모양 오류:\n${r.success ? '' : r.error.issues.slice(0, 20).map(i => `  ${i.path.join('.')}: ${i.message}`).join('\n')}`);
@@ -193,8 +193,8 @@ export function checkChapters(canon, diffs = []) {
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh0 = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon);
-    // 이름 없는 블록의 자리 id(`<stage>-source-N`, N = 스테이지 블록 자리)는 장 파일 블록 순서가 옛 HTML 블록 순서와 다르면 밀린다(스테이지 8 세오도라 1부: 옛 HTML에서 8장 뒤에 있던
-    // ready-theodora-dante를 옛 화면처럼 7장에 두어 8·12장 점검 블록 79→80·148→149). 같은 장·같은 제목의 이름 없는 블록 하나로만 짝짓고 regen #sourceId에 옛·새 id를 적는다.
+    // 이름 없는 블록의 자리 id(`<stage>-source-N`, N = 스테이지 블록 자리)는 장 파일 블록 순서가 옛 HTML 블록 순서와 다르면 밀린다(스테이지 8 세오도라 1부: 옛 HTML 8장 묶음 사이의
+    // ready-theodora-dante를 7장 끝에 두어 8장 점검 79→80, 12장 뒤의 recruit-all-theodora-tialla-plan-20261112를 11장 끝에 두어 12장 점검 148→149, 둘 다 옛 화면 장 그대로). 같은 장·같은 제목의 이름 없는 블록 하나로만 짝짓고 regen #sourceId에 옛·새 id를 적는다.
     const newSource = new Map(view.chapters.flatMap(ch => ch.blocks.filter(b => b.id.startsWith(`${stage}-source-`)).map(b => [b.id, `${ch.title}|${b.title}`])));
     const oldCh = oldCh0.map(ch => ({ ...ch, blocks: ch.blocks.map(b => {
       if (!b.id.startsWith(`${stage}-source-`) || newSource.has(b.id)) return b;

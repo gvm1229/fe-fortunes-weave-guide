@@ -15,6 +15,8 @@ import { readableRecord } from '../lib/canon/readable.ts';
 import { deepDiff } from '../lib/canon/diff.ts';
 import { textOf } from '../lib/canon/legacy-builds.ts';
 import { checkRefText, strings } from './canon-builds-check.mjs';
+import { blockHtml, goldLabelBreaks } from '../lib/canon/chapter-html.ts';
+import { htmlCtx } from '../lib/canon/legacy-chapters.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const plain = v => JSON.parse(JSON.stringify(v));
@@ -83,5 +85,14 @@ export function checkGold(canon, diffs = []) {
   assert.ok(blocks >= 55 && values >= 190, `할 일 골드 블록 비교 수가 너무 적다(블록 ${blocks}·값 ${values})`);
   assert.deepEqual(found, {}, '할 일 저장 골드 블록의 금액이 골드 정본 계산과 다르다(숫자를 고치지 말고 출처 확인 뒤 보고)');
   const chapters = Object.values(g.chapters).reduce((s, l) => s + l.length, 0);
+  // 5. 할 일 화면 골드 칸 줄 나눔 자체 시험(Fable 검토 54 M2): 메모 줄 나눔은 gold.json 글의 줄바꿈 글자만 정하고(끝맺음에 기대지 않음), 이름 줄 나눔은 '… 뒤 · ' 뒤.
+  //    세오도라 1부 5장(스테이지 8): 로레타 영입 메모(세 문장 '…아니다. …준비한다. …예산. …해제') → 줄 나눔 2(셋째 '예산.' 뒤는 없음), 롱 보우 메모('…때만. 이미 보유하면 제외') → 0, 로레타 이름 → 1.
+  { const html = blockHtml({ kind: 'block', id: 'gold-theodora-05', title: 'x', notes: [{ type: 'gold', chapter: 5 }] }, htmlCtx(canon, 'theodora-plan')), $ = load(html, null, false);
+    const brs = el => $(el).find('br').length, li = re => $('ul.gold-extras > li').toArray().find(e => re.test($(e).text()));
+    assert.equal(brs($(li(/로레타/)).children('small')), 2, '[골드 줄 나눔] 세 문장 메모(세오도라 5장 로레타 영입)는 줄 나눔 2');
+    assert.equal(brs($(li(/롱 보우/)).children('small')), 0, "[골드 줄 나눔] '…때만.' 뒤에는 줄 나눔 없음(세오도라 5장 롱 보우)");
+    assert.equal(brs($(li(/로레타/)).clone().children('small,b').remove().end()), 1, "[골드 줄 나눔] 이름 칸은 '… 뒤 · ' 뒤 한 번");
+    assert.equal(goldLabelBreaks('명성 5 뒤 · 로레타 영입용'), '명성 5 뒤 · \n로레타 영입용', '[골드 줄 나눔] 이름 규칙');
+    assert.equal(goldLabelBreaks('외전 클리어 뒤 10/24까지'), '외전 클리어 뒤 10/24까지', "[골드 줄 나눔] ' · ' 없는 '뒤'는 나누지 않음"); }
   return { summary: `골드 장 ${chapters}·구매 계획 ${Object.values(g.purchases.routes).reduce((s, l) => s + l.length, 0)}줄·글 ${texts}칸(참조 ${refs})·할 일 골드 블록 ${blocks}곳 값 ${values}개·재생성 다른 줄 ${diffs.length - before}개` };
 }

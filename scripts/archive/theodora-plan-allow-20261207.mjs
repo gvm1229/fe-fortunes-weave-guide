@@ -21,10 +21,10 @@ export const U94 = `[U94] 사용자 결정 12-07(${ST}): 지원 집중 줄 대�
 const SKILL = `옛 HTML 고침(${ST}): prep-boons 그림 없는 기능 칩 '백마술'(사이트 전체에 하나뿐)을 그림 있는 기능 칩 {skill:white_magic}으로(글 같음, 기능 그림 +1 — 보이는 바뀜)`;
 const GIFT = `옛 HTML 고침(${ST}): theo-03 선물 표식의 다른 이름 '두 자루 생선칼'을 물품 사전 이름 '한 쌍의 회칼'로([U49] 선물 이름은 한 이름, 사이트 다른 화면은 '한 쌍의 회칼'). 선물 그림·모양은 꼴 표식 {item:…|gift}로 그대로`;
 const KOSHA = `옛 HTML 고침(${ST}): theo-08 물품 굵은 글의 다른 이름 '코샤루가 10개'를 물품 사전 이름 '코샬루 가아 10개'로(도감 확정 표기, 같은 화면 다다오 영입 줄과 같은 이름. 참조 글 물품은 사전 이름만 냄)`;
-const BREAK = `1부·3부 골드 메모 줄 나눔 한 벌(${ST}): 그리는 쪽이 메모의 '…다.' 문장 뒤마다 줄을 나눔(옛 세오도라·디트리히·카이 1부 골드 HTML이 모두 이 자리, 한 문단 최대 2문장). 옛 HTML에 줄 나눔이 없던 레다 1부 1곳·3부 2곳(세 문장 메모)에 줄 나눔이 생김 — 보이는 바뀜`;
-const GOLDJSON = `gold.json 세오도라 1부 꼴 표식(${ST}: 할 일 화면 옛 꼴 인물 칩·명성 {renown:}·지원 {n:지원 N}·물품 뒤 글·기능 등급 칩·재료 단추). 맨글이 바뀐 곳은 '궁술C'→'궁술 C'·'명성6'→'명성 6'·'지원3'→'지원 3'(준비 화면은 전부터 띄어 보임)·'뒤10/24'→'뒤 10/24'(옛 할 일 화면 글과 같게)`;
-const SOURCE = `이름 없는 블록 자리 id 밀림(${ST}): 옛 HTML에서 8장 묶음 사이에 있던 ready-theodora-dante를 옛 화면처럼 7장에 두어(장 파일 순서 = 화면 순서) 8·12장 점검 블록의 자리 id가 하나씩 밀림. 화면 글·모양 같음`;
-const ORDER = `장 안 묶음 자리(${ST}): 옛 playbook 순서(옛 HTML 블록 순서)에서 8장 묶음 사이에 있던 ready-theodora-dante가 옛 화면처럼 7장 끝. 화면 장·순서 같음`;
+const GOLDJSON = `gold.json 세오도라 1부 꼴 표식(${ST}: 할 일 화면 옛 꼴 인물 칩·명성 {renown:}·지원 {n:지원 N}·물품 뒤 글·기능 등급 칩·재료 단추, 메모 줄 나눔은 글 속 줄바꿈 글자 20칸 — 옛 할 일 화면 줄 나눔 자리, Fable 검토 54 M2). 맨글이 바뀐 곳은 '궁술C'→'궁술 C'·'명성6'→'명성 6'·'지원3'→'지원 3'(준비 화면은 전부터 띄어 보임)·'뒤10/24'→'뒤 10/24'(옛 할 일 화면 글과 같게)·메모 줄바꿈 글자`;
+const PLACE = `장소 이름 '코샤루 호수' → '코샬루 호수'(${ST}, Fable 검토 54 L4: 영입 정본 recruits.json·옛 자료 다수가 '코샬루 호수', 물품 사전 이름 '코샬루 가아'와 같은 표기)`;
+const SOURCE = `이름 없는 블록 자리 id 밀림(${ST}): 장 파일 순서 = 화면 순서라 옛 HTML 블록 순서와 다름 — ready-theodora-dante(옛 HTML 92번째, 8장 묶음 사이)를 7장 끝에 두어 8장 점검 79→80, recruit-all-theodora-tialla-plan-20261112(옛 HTML 167번째, 12장 뒤)를 11장 끝에 두어 12장 점검 148→149. 화면 글·모양 같음`;
+const ORDER = `장 안 묶음 자리(${ST}): 옛 playbook 순서(옛 HTML 블록 순서)와 장 파일 순서(옛 화면 순서)가 다른 곳 — ready-theodora-dante(8장 묶음 사이 → 7장 끝), 11장 영입 묶음 다섯(부카·세테스·피아나·자스민·마지데)이 옛 순서에서는 theo-12·연회 반복 묶음 뒤, recruit-all-theodora-tialla-plan(12장 뒤 → 11장 끝). 화면 장·순서 같음`;
 const NEWER = ` · 옛 playbook 사본 글('레벨·병종·…등급 확인 · …C면 추가 훈련 생략')은 화면 트리 글('{병종}·{기능 C} 확인 · C 추가 훈련 생략')과 달랐던 줄. 장 파일은 화면 글로(5단계 계획 스테이지 1 메모: 화면 글이 새것, git log -S)`;
 const PLAIN_SP = ` · 표시 대체 글 숫자 앞 띄어씀('지원2'→'지원 2' 등, 새 트리 글과 같게, 화면은 전부터 displayText로 띄어 보임)`;
 const canon = loadCanon(), file = canon.chapters['theodora-plan'], groups = playbookGroups(canon, 'theodora-plan');
@@ -43,7 +43,6 @@ function reason(d) {
   if (/#sourceId\./.test(p)) return SOURCE;
   if (/chapter-gold\.json|presentation\.json/.test(p)) return GOLDJSON;
   const cm = p.match(/checklist\.json\(([a-z0-9-]+)\)#\[(\d+)\]\.blocks\[(\d+)\]\.(\w+)/);
-  if (cm && cm[1] !== 'theodora-plan') return BREAK;
   const blockId = cm && ck.find(s => s.id === 'theodora-plan').chapters[+cm[2]].blocks[+cm[3]].id;
   if (blockId && /^gold-theodora-0[123]$/.test(blockId)) return U93_GOLD;
   if (blockId === 'prep-boons' && /백마술/.test(JSON.stringify([d.before, d.after])) && /skills/.test(JSON.stringify([d.before, d.after]) + p)) return `${SKILL} · ${U91_HAND}`;
@@ -53,6 +52,7 @@ function reason(d) {
   if (blockId && cm[4] === 'raw') return U94;
   if (blockId && cm[4] === 'title') return `옛 react-content 블록 title 칸(${ST}): 날짜 뽑기·장 나누기만 읽음(장 머리 날짜 chapterDates는 날짜만 뽑아 같음), 화면 제목은 h3 글. 옛 title이 h3와 띄어쓰기가 달랐던 낡은 칸`;
   const gm = p.match(/playbook\.json\(theodora-plan\)#\[(\d+)\]\.(notes|actions|title)/), g = gm && groups[+gm[1]];
+  if (/코샤루 호수/.test(JSON.stringify(d.before ?? ''))) return `${PLACE} · ${U91_HAND}`;
   if (gm && /코샤루가/.test(String(d.before))) return `${KOSHA} · ${U91_HAND}`;
   if (gm && /두 자루 생선칼/.test(String(d.before))) return `${GIFT} · ${U91_HAND}`;
   if (gm && gm[2] === 'notes' && memoMoved.has(g.id)) return `인계 메모 자리(${ST}): 옛 playbook은 '막타 배분'·'지원 집중'이 주의 줄 사이, 장 파일은 주의 줄 뒤(HTML은 늘 할 일 목록 앞에 그려 화면 같음). playbook 메모 순서만 다름${sq(d.before) !== sq(d.after) ? ' · 글은 [U91] 명사형·옛 사본 띄어쓰기' : ''}`;
@@ -85,13 +85,14 @@ if (mode === 'regen') {
   for (const e of a.snapshot) {
     const b = e.before ?? '', f = e.after ?? '', both = e.before != null && e.after != null, tasks = /theodora-1\.tasks/.test(e.path);
     e.reason = /theodora-1\.materials/.test(e.path) ? `${GOLDJSON} — 재료와 구매 탭 조건 칩(gold.json 글의 '명성6'·'지원3' 꼴을 그대로 읽음)이 '명성 6'·'지원 3'으로 띄어 보임(보이는 바뀜)`
-      : !/theodora-1\.tasks|task-labels/.test(e.path) ? `${BREAK} — 다른 스테이지 할 일 화면 줄`
-      : tasks && /^## 글 \(/.test(b) && /^## 글 \(/.test(f) ? `${U93_GOLD} · ${BREAK} — 화면 글 줄 수`
+      : !/theodora-1\.tasks|task-labels/.test(e.path) ? `${ST} 다른 화면 줄(확인 필요)`
+      : tasks && /^## 글 \(/.test(b) && /^## 글 \(/.test(f) ? `${U93_GOLD} — 화면 글 줄 수`
       : tasks && /^## 그림 \(/.test(b) && /^## 그림 \(/.test(f) ? `${SKILL} — 그림 수`
       : tasks && !both && e.before == null && (/^(용도|준비액|금액|조건)$/.test(f) || /^실제 출격할 인물의 미보유 자격만 산다\./.test(f)) ? U93_GOLD
       : tasks && /추가 돈벌이 목표/.test(b) && /지출 전 권장 최소 0G/.test(f) ? U93_GOLD
       : /^ready-theodora-(loretta|sirocco|dante|ninae)--readiness-start \| /.test(b) ? `체크 칸 글 = 화면 글(${ST})${NEWER.replace(' · ', ': ')} · 손 글 명사형 함께(사용자 결정 12-05)`
       : /두 자루 생선칼/.test(b) ? `${GIFT} · 손 글 명사형 함께(사용자 결정 12-05)`
+      : /코샤루 호수/.test(b) ? `${PLACE} · 손 글 명사형 함께(사용자 결정 12-05)`
       : /코샤루가/.test(b) ? `${KOSHA} · 손 글 명사형 함께(사용자 결정 12-05)`
       : /white-magic\.webp/.test(f) && !both ? SKILL
       : both && ws(b) === ws(f) ? `옛 사본 띄어쓰기(${ST}: 체크 칸 글은 옛 playbook 사본이 숫자·이름 앞을 붙여 쓴 글, 장 파일 글은 띄어 씀. 글자는 같음)`
