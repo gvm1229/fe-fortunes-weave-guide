@@ -20125,6 +20125,18 @@
       "after": null,
       "count": 1,
       "reason": "사용자 결정 12-08: 흰 까마귀 먹이 할 일 묶음 삭제(인물 서랍 지원 표와 중복)"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "이스마르 A는 1부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
+      "after": "이스마르 A는 1·2부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
+      "reason": "Fable 검토 57 M1: 이스마르 지원 1·2부(사용자 확인 12-08)"
+    },
+    {
+      "path": "content/snapshot/task-labels.txt",
+      "before": "p3-support-talks-20261112--eshmel | 이스마르 A는 1부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
+      "after": "p3-support-talks-20261112--eshmel | 이스마르 A는 1·2부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
+      "reason": "Fable 검토 57 M1: 이스마르 지원 1·2부(사용자 확인 12-08)"
     }
   ],
   "snapshotOrder": [

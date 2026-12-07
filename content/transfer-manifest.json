@@ -54,7 +54,7 @@
     {
       "source": "data/recruit-all-plan.json",
       "target": "content/data/recruit-all-plan.json",
-      "sha256": "5f46e8f5a65dc06e3308e27f264c3c1f893662875276cb6b28560130d50b463c"
+      "sha256": "c13108e1f09d1c5e97fc50f3a174ac64e3265f116096db2dbea0700647f27683"
     },
     {
       "source": "data/recruit-materials.json",
@@ -204,7 +204,7 @@
     {
       "source": "notes/chapter-route-plan.md",
       "target": "content/notes/chapter-route-plan.md",
-      "sha256": "96fc361021a4c1ee69875e1ad7d20fa7246688e7274bb6742ca24e8d6122d479"
+      "sha256": "02ef2091f54e47dffd9e6e786bb8df162506cbdc1ab436224da25aa8d6845fbf"
     },
     {
       "source": "notes/checklist-full-review.md",
@@ -1154,7 +1154,7 @@
     {
       "source": "notes/recruit-all-review.md",
       "target": "content/notes/recruit-all-review.md",
-      "sha256": "d52d7fb04c352788a99ce4e6e81f397320090cbec2197a6816791d8de990a418"
+      "sha256": "8e70293fcc0558e053336484152527ccad1ede857684edb5ed9698d8113d30a6"
     },
     {
       "source": "notes/recruit-material-review.md",
