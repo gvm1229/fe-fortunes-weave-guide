@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "design:tokens": "node scripts/design-tokens.mjs",
-    "derive:checklist": "node scripts/derive-checklist.mjs",
+    "derive:documents": "node scripts/derive-documents.mjs",
     "dev": "node scripts/run.mjs dev",
     "build": "node scripts/run.mjs build",
     "lint": "eslint .",

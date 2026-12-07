@@ -1,6 +1,7 @@
 // 정본 사전 검사가 가장 먼저 돈다(docs/canon-restructure-plan.md 1단계). release.mjs가 먼저 돌렸으면 CANON_CHECK_DONE=1로 건너뛴다.
 import './canon-check.mjs';
 import { canonRead } from './lib/canon-read.mjs';
+import { staleDocuments } from './derive-documents.mjs';
 import { loadCanon } from '../lib/canon/load.ts';
 import { trainingView } from '../lib/canon/views.ts';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
@@ -154,6 +155,8 @@ for(const st of canonRead('content/derived/checklist.json').stages)for(const ch 
 // 2026-11-15: 진행 기록 문서(progress.md, git 무시)는 사이트에 없다.
 // 2026-11-28 사용자 결정(U25 수정): 개인 진행 문장 금지 검사를 없앴다. 개인화 공략이라 개인 사정(예: 진행 중인 디트리히 2부 먼저 완료)을 글로 써도 된다.
 {const documents=read('content/derived/documents.json');assert.ok(!Object.keys(documents).some(d=>/(^|\/)progress\.md$/.test(d)),'진행 문서가 사이트에 있음');}
+// 문서 서랍 생성물(documents·reference-documents·final25)은 원본(마크다운·참고 문서·팀 정본)에서 다시 만든 것과 같다(7단계 7-2, scripts/derive-documents.mjs).
+{const stale=staleDocuments();assert.deepEqual(stale,[],`문서 서랍 생성물이 원본과 다르다(node scripts/derive-documents.mjs): ${stale.join(', ')}`);}
 // 2026-11-15: 바닥 게임 날짜는 순서가 날짜와 어긋나도 뒤로 가지 않고, 체크가 남은 첫 묶음까지의 가장 늦은 날짜를 보인다.
 {const g=(id,title,done)=>({id,title,actions:[{id:id+'-a',done}]});const isDone=(a)=>a.done;
  assert.deepEqual(currentGameDate([g('a','5/1 출발',true),g('b','5/10 결투',true),g('c','5/3 의뢰',false),g('d','5/12 전투',false)],isDone),{m:5,d:10},'어긋난 순서에서 날짜가 뒤로 감');

@@ -44,7 +44,6 @@ export const ALLOWED = {
   'scripts/canon-training-check.mjs': '옛 쪽 대조(저장 훈련 표 = 정본 계산, 4단계)',
   'scripts/verify-readability.mjs': '옛 쪽 대조(react-content → 옛 표시 자료)',
   'scripts/verify-image-parity.mjs': '옛 쪽 대조(react-content 그림 수 → 옛 표시 자료)',
-  'scripts/derive-checklist.mjs': '옛 표시 자료 만들기(게이트 밖)',
   'scripts/ids-check.mjs': '옮기지 않은 스테이지 ID(옮긴 스테이지는 장 정본)',
   'scripts/transfer.mjs': '처음 옮길 때 한 번 쓴 도구(게이트 밖)',
   'scripts/add-recruit-only-cards-20261115.mjs': '한 번 쓴 도구(게이트 밖)',
@@ -103,7 +102,7 @@ export function checkChapters(canon, diffs = []) {
     assert.ok(!ChapterGroup.safeParse(bad).success, `장 파일 모양 검사가 틀린 묶음을 받아들인다: ${name}`);
   // 1. 옛 쪽이 지금 것인지
   const rc = read('content/source/react-content.json'), pbRaw = read('content/data/playbook.json'), ckRaw = read('content/derived/checklist.json'), ovRaw = read('content/display-overrides.json');
-  assert.ok(JSON.stringify(deriveStages(rc, pbRaw)) === JSON.stringify(ckRaw.stages), 'content/derived/checklist.json이 react-content.json·playbook.json을 옛 변환에 넣은 결과와 다르다(node scripts/derive-checklist.mjs로 다시 만들고 차이를 확인한다)');
+  assert.ok(JSON.stringify(deriveStages(rc, pbRaw)) === JSON.stringify(ckRaw.stages), 'content/derived/checklist.json이 react-content.json·playbook.json을 옛 변환에 넣은 결과와 다르다(옛 생성 스크립트는 7단계 7-2에 지웠다. 옛 파일을 고치지 말고 차이를 확인한다)');
   // 2. 옮기지 않은 스테이지: canonRead = 옛 파일
   const pb = canonRead('content/data/playbook.json'), ov = canonRead('content/display-overrides.json'), ck = canonRead('content/derived/checklist.json');
   const stay = g => !CHAPTER_STAGES.includes(g.stage);
