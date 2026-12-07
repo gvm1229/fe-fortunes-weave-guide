@@ -47,8 +47,7 @@ try{
     assert.equal(row.tableFontViolations,0,JSON.stringify(row));assert.equal(row.groupLineViolations,0,JSON.stringify(row));
     // 표 글자는 yuphastemple 값 16px(2026-11-27, [U43] 대체), 인물 얼굴 데스크톱 96px·휴대폰 72px(app/redesign.css).
     // 2026-11-27(U68): 인물 탭은 서랍 머리 카드 격자. 카드마다 큰 초상화 하나.
-    if(view==='people')assert.ok(await page.locator('.people-grid .person-card').count()>0&&await page.locator('.people-grid .person-card').evaluateAll(es=>es.every(e=>e.querySelectorAll('.y-card-portrait').length===1||(e.querySelectorAll('.y-card-portrait').length===0&&['안나','아우로라','주라','스미르노스'].some(n=>e.innerText.split('
-').includes(n))))/* [U95] 사전 밖 1.2 새 동료는 초상화 없음 */),'인물 카드 초상화 하나');
+    if(view==='people')assert.ok(await page.locator('.people-grid .person-card').count()>0&&await page.locator('.people-grid .person-card').evaluateAll(es=>es.every(e=>e.querySelectorAll('.y-card-portrait').length===1||(e.querySelectorAll('.y-card-portrait').length===0&&['안나','아우로라','주라','스미르노스'].some(n=>e.innerText.split(/\r?\n/).includes(n))))/* [U95] 사전 밖 1.2 새 동료는 초상화 없음 */),'인물 카드 초상화 하나');
     // 인물 카드: 계획 쌍은 14개 이하. 카이 루트 전차병 4명(누조 제외, 2026-11-14 영입만)은 옛 경로 병종을 말하지 않는다(마스터 기술용 줄만 예외, 2026-11-14 사용자 결정).
     if(view==='people'&&width===1440&&theme==='dark'){
      // 계획 표·쌍은 인물 서랍에 있다(2026-11-27, U68). 서랍마다 접기를 열어 읽는다.
