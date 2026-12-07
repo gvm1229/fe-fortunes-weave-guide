@@ -885,3 +885,18 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 6-4·6-6: 시험 안내 서랍(`notes/exam.md`)과 팀 '백마술' 탭 백마술 책을 `content/canon/docs.json`(`exam`·`spells.tree`, zod `DocsFile` — 화면 트리 모양을 재귀로 검사)으로 옮기고 `lib/documents.ts`·`lib/canon/views.ts` `teamView`가 읽음. **계획과 다른 점(P07):** 계획은 정해진 블록·참조 글로 나누기였으나, 두 트리는 그림 43·표 6·단추·figure가 섞인 드문 모양(32KB·16KB)이라 블록으로 나눠도 화면은 같고 바꿀 위험만 커서 화면 트리를 그대로 정본에 두었다(`tree` 블록과 같은 생각). 그래서 이 두 트리의 글은 [U91] 대상 밖으로 둔다(6-7 범위 = 루트판·gold.json·training.json·prep.json·hand-text.ts). `team-white-spells.json`·`team-white-highlights.json`은 yuphas 검사 두 곳만 읽고 7단계 삭제 목록에 없어 그대로 둔다. 스냅숏 바뀜 0.
 - 6-7: [U91] 명사형 — 루트판 4개(597칸)·`gold.json`(164칸)·`training.json`(1)·`prep.json`(5)의 229가지 글(옛 `scripts/archive/u91-stage6-old-20261207.tsv` → 새 `u91-stage6-rewrite-20261207.tsv`, 쌍 `u91-stage6-pairs-20261207.json`, 앞 스테이지와 같은 옛 문장 꼴 = 같은 새 꼴 확인). `lib/canon/hand-text.ts`의 "~합니다" 바꾸기 16개를 명사형으로(뜻 그대로). 골드 1~3장 안내는 "4장 자유행동부터 그 장 표의 적립 준비"(검토 52 L8: '다음 표'가 빈 표로 읽힘. 처음 쓴 "4장 골드 표부터"는 재료 탭에서 '골드'가 따로 그려져 줄이 셋으로 나뉘어 바꿈). 새 검사 `checkCanonNoun`(canon-check 9-1): 네 정본의 한글 글 칸 전부(파일 머리 note·출처 칸 뺌) 끝맺음. 허용 목록 regen +1,527·snapshot +617(인물 카드·준비·재료와 구매·할 일 골드 칸). 문서 트리(`docs.json`)는 범위 밖(6-4).
 - 6-9(예산 문서)는 7단계로 넘김.
+
+## 7단계 작업 계획 (2026-12-07, 작성 세션 Opus)
+
+목표: 앱과 검사가 옛 파일(`content/source/react-content.json`·`display-overrides.json`·`display-parity.json`·`content/derived/{checklist,presentation}.json`·옛 `content/data/*` 사본) 대신 `content/canon/`만 읽게 하고 옛 파일·스크립트를 지운다. 화면 글 스냅숏 바뀜 0이 목표(바뀌면 허용 목록에 이유). 읽는 곳 표는 세션 메모 `stage6-7-map-20261207.md`·계획 4절 "마지막에 지울 것".
+
+| # | 할 일 |
+|---|---|
+| 7-0 | 들어가기 전(4절 7단계 줄): ① `render-text.mjs` [U94] 단추 수 기준을 react-content 대신 장 파일 `support[].targets` 합으로 ② 그림 수 기준(`expected`)을 정본 기준 고정 값으로(`canon-read.mjs` shifted 비교 대상이 사라짐) ③ 스냅숏 순서 비교(허용 목록 snapshot이 줄 개수만 봄)와 장마다 옆 칸 '이 장의 인물' 스냅숏 |
+| 7-1 | 앱: `lib/content.ts`의 옮기지 않은 스테이지 갈래(playbook·display-overrides·derived/checklist) 지움(모든 스테이지가 장 파일) · `lib/secondary.ts` 재료 정보는 `presentation.records['recruit-materials']` 대신 `recruit-materials.json`을 `readableRecord`로 직접 · `lib/documents.ts` 예산 문서(6-9, 여는 단추·링크 0 확인 뒤) 지움 · `lib/final25.ts`는 `derived/final25` 대신 정본 팀(`team.json`)에서 · `people-display.json`(앱 3곳)은 `lib/canon/legacy.ts` 재생성 함수와 같은 값을 정본에서 만드는 모듈로(브라우저 묶음 크기 확인) |
+| 7-2 | 문서 서랍 본문 `derived/documents.json`·`reference-documents.json`은 마크다운·`content/source/reference-documents.json`에서 만드는 생성물이라 남기고, `derive-checklist.mjs`를 그 둘(과 필요하면 final25)만 만드는 `derive-documents.mjs`로 줄인다 |
+| 7-3 | 검사: 옛 파일 재생성 대조(`migration-allow.json` regen·`canon-read.mjs`·legacy-* 재생성 비교)와 옛 트리 대조(`canon-chapters-check` 옛 checklist 비교)를 지우고, 남는 검사(rules-check·verify·*-browser-check 등)가 정본·화면 자료를 읽게. 스냅숏·ID 기준 목록·[Uxx] 단언은 그대로 |
+| 7-4 | 지우기(읽는 코드 0 확인 뒤): 4절 "마지막에 지울 것" 자료·스크립트, `react-content.json`, `GameText` 이름 추측·`nameStops`(화면 글이 모두 참조 글이 된 뒤에도 남는 맨글 이름이 있는지 스냅숏으로 확인, 바뀌면 남김·질문). `migration-allow.json`은 snapshot만 남기고 regen 지움 |
+| 7-5 | HANDOFF·AGENTS·계획 문서 갱신 |
+
+- 할 일 하나마다 `node scripts/release.mjs fast`·커밋. 스크립트를 지울 때 `release.mjs` 관문 목록·`package.json` scripts도 함께.
