@@ -54,7 +54,7 @@
     {
       "source": "data/recruit-all-plan.json",
       "target": "content/data/recruit-all-plan.json",
-      "sha256": "2ebd15f0759b7ce65f6358b833e6bb32cc9b55fc1e6d24fd42633e611046e156"
+      "sha256": "5f46e8f5a65dc06e3308e27f264c3c1f893662875276cb6b28560130d50b463c"
     },
     {
       "source": "data/recruit-materials.json",
@@ -1154,7 +1154,7 @@
     {
       "source": "notes/recruit-all-review.md",
       "target": "content/notes/recruit-all-review.md",
-      "sha256": "fbd951c7096d33b428c41b28e3a41dff35d47bc96c9d57418f32b55b5c9cb12f"
+      "sha256": "d52d7fb04c352788a99ce4e6e81f397320090cbec2197a6816791d8de990a418"
     },
     {
       "source": "notes/recruit-material-review.md",
@@ -1329,7 +1329,7 @@
     {
       "source": "notes/support-pairs-by-route.md",
       "target": "content/notes/support-pairs-by-route.md",
-      "sha256": "c8ab273c11f6abb3675600cf5d020acc9e16f44b50a1517b8b0fa6a382354ad4"
+      "sha256": "605e2d3286248459d3e3260063fa45fa4ccf61ff99cef913543e61666048259d"
     },
     {
       "source": "notes/sword-xp-review.md",
