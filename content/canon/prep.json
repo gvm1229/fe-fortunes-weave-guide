@@ -1,5 +1,5 @@
 {
-  "note": "준비 탭 글 정본(6단계 6-3, 옛 derived/presentation.json parity.prep 트리에서 옮김). before = '장을 넘기기 전' 세 줄(모든 루트·부 같음, lib/prep.ts), meals = 주간 식사가 없는 부의 식사 칸(2부·3부, 1부는 weekly-support.json 표). 글은 참조 글.",
+  "note": "준비 탭·재료와 구매 탭 글 정본(6단계 6-3·6-5, 옛 derived/presentation.json parity.prep·parity.notices 트리에서 옮김). before = 준비 탭 '장을 넘기기 전' 세 줄(모든 루트·부 같음, lib/prep.ts), meals = 주간 식사가 없는 부의 식사 칸(2부·3부, 1부는 weekly-support.json 표), goldNotice = 재료와 구매 탭 장별 골드 표 아래 공유 안내(lib/secondary.ts). 글은 참조 글.",
   "before": [
     "기한 의뢰·표식 없는 무기 대화를 먼저 확인합니다.",
     "지금 열려 있는 아직 안 본 지원 대화와 파란 선택 장면을 봅니다. 영입 지원을 이미 채웠다면 선물 반복은 멈춥니다.",
@@ -20,5 +20,6 @@
         "영입 조건용 지원 루프는 추가하지 않습니다. 필요한 지원 대화와 의욕 회복만 식사로 챙깁니다."
       ]
     }
-  }
+  },
+  "goldNotice": "증서 수량은 준비 슬롯입니다. 이미 합격했거나 가진 증서가 있으면 제외하고, 조건·합격률 100%를 갖춘 인물만 시험을 봅니다."
 }

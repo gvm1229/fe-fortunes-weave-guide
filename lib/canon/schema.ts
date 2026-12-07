@@ -258,7 +258,7 @@ const GoldChapter = z.object({ chapter: z.number().int(), anchor: z.string().opt
 const Boon = z.object({ name: z.string(), price: z.number(), taskId: z.string(), reason: Ref }).strict();
 /** 준비 탭 글(6단계 6-3): '장을 넘기기 전' 세 줄과 2·3부 식사 칸. */
 const PrepMeal = z.object({ title: Ref, lines: z.array(Ref).min(1) }).strict();
-export const PrepFile = z.object({ note: z.string(), before: z.array(Ref).length(3), meals: z.object({ '2': PrepMeal, '3': PrepMeal }).strict() }).strict();
+export const PrepFile = z.object({ note: z.string(), before: z.array(Ref).length(3), meals: z.object({ '2': PrepMeal, '3': PrepMeal }).strict(), goldNotice: Ref }).strict();
 export const GoldFile = z.object({
   note: z.string(), reviewed: z.string(), mode: z.string(), unit: z.string(), meaning: Ref, rule: Ref,
   /** 루트 4개(1부 장)·war(2부)·part3(3부 구간). */
