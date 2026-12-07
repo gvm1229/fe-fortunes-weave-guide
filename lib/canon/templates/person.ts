@@ -9,7 +9,7 @@ export type SkillGoal = { skill: string; target: string; kind: string; when: str
 export type Exam = { tier: string; level: string; renown: string; required: string; choice: string; unlock: string; weapons: string[] };
 export type PersonData = {
   avoid: boolean; finalClasses: string[]; classes: string[]; next?: string; skills: SkillGoal[]; skillNote?: string; exams: Record<string, Exam>; steps: Record<string, string>;
-  charioteer?: string; goalText?: string; reasonText?: string; caiAdvice?: { dip: string; part3: string; rule: string; weapon: string };
+  charioteer?: string; goalText?: string; reasonText?: string; noTalk?: boolean; caiAdvice?: { dip: string; part3: string; rule: string; weapon: string };
 };
 export type ClassInfo = { file: string; tier: string; slug?: string; weapons?: string[]; traits?: string[] };
 type Obj = Record<string, unknown>;
@@ -46,6 +46,8 @@ export const PHRASES = {
   goalThunder: '선더 소드 지참품 확보 · 전투 육성 목표 없음',
   goalDungeon: '던전 반복 전투 상시 회복 · 전투 육성 목표 없음',
   goalRecruit: '영입·지원 대화 · 전투 육성 목표 없음',
+  /** 지원 대화 쌍이 없는 사전 밖 영입만 카드([U95], Fable 검토 54 M1). */
+  goalRecruitNoTalk: '영입 · 전투 육성 목표 없음',
   goalPreserve: '보존 상태 확인',
   goalNone: '정해진 목표 없음',
   goalSkillsB: '필요한 기능 B등급 준비',
@@ -78,7 +80,7 @@ export function personSummary(p: SummaryInput, part: string): Summary {
   else if (part === '1') battle = preserve ? PHRASES.battlePreserve1 : lane === '이야기 주력' ? PHRASES.battleStory : lane === '기능 준비·2부 교대' ? PHRASES.battleSkills : lane === '추가 칸·역할 교대' ? PHRASES.battleExtra : PHRASES.battleEarly;
   else if (part === '2') battle = preserve ? PHRASES.battlePreserve2 : PHRASES.battle2;
   else battle = ready.final25 ? PHRASES.battleFinal25 : PHRASES.battleReserve3;
-  const target = p.name === '누조' ? PHRASES.goalThunder : p.badge?.includes('던전') ? PHRASES.goalDungeon : blocked ? PHRASES.goalRecruit : d.goalText ? d.goalText
+  const target = p.name === '누조' ? PHRASES.goalThunder : p.badge?.includes('던전') ? PHRASES.goalDungeon : blocked ? (d.noTalk ? PHRASES.goalRecruitNoTalk : PHRASES.goalRecruit) : d.goalText ? d.goalText
     : part === '1' && preserve ? String(ready.floorLabel || PHRASES.goalPreserve) : proseDots(goal.text) || proseDots(ready.floorLabel) || PHRASES.goalNone;
   const main = d.skills.find((s) => s.kind === '주력');
   const goals = plainCharacterText(target.replace('필요한 B 준비', typeof ready.part1Skills === 'string' ? ready.part1Skills + ' 준비' : PHRASES.goalSkillsB)).split(' · ').filter(Boolean)

@@ -79,7 +79,7 @@ function stripEvidenceWords(text:string){
     .replace(/원문의 /g,'');
 }
 export function verificationTail(text:string){
-  return stripEvidenceWords(stripSources(text)).replace(/\((?:원래 공략 한 곳에서만 확인|출처 한 곳|단일 출처)\)/g,'(미확인)').replace(/\((?:초안 )?1곳[^()]*\)/g,'(미확인)').replace(/\([^()]*Anna's Notebook 초안, 미검증\)/g,'(미확인)').replace(/\.?\s*[^.。]*팀 화면의 전체 참고 문서에서 확인(?:한다\.|(?=$))\s*/g,'').replace(/(?:은|는|이|가) (?:원래 공략 한 곳에서만 확인됐다|아직 확인되지 않았다|확인되지 않았다)(?=[.。]|$)/g,': 미확인');
+  return stripEvidenceWords(stripSources(text)).replace(/\((?:원래 공략 한 곳에서만 확인|출처 한 곳|단일 출처)\)/g,'(미확인)').replace(/\((?:초안 )?1곳[^()]*\)/g,'(미확인)').replace(/\([^()]*Anna's Notebook 초안, 미검증\)/g,'(미확인)').replace(/(^|[.。]\s*)[^.。]*?팀 화면의 전체 참고 문서에서 확인(?:한다)?(?:\.|$)\s*/g,(m,lead:string,at:number,all:string)=>at+m.length>=all.length?'':lead).replace(/(?:은|는|이|가) (?:원래 공략 한 곳에서만 확인됐다|아직 확인되지 않았다|확인되지 않았다)(?=[.。]|$)/g,': 미확인');
 }
 export function displayText(text:string){
   return verificationTail(text).replace(/(세오도라|레다|디트리히|카이)\s*([123])부/g,'$1 $2부').replace(/([123])부(\d+)장/g,'$1부 $2장').replace(/(최종|현재)(\d+)(명|인)/g,'$1 $2$3').replace(/(명성|지원)(\d+)/g,'$1 $2').replaceAll('백마법','백마술');

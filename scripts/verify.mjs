@@ -7,7 +7,7 @@ import { trainingView } from '../lib/canon/views.ts';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 // 사용자 규칙(docs/user-rules.md) 중 이 파일이 검사하는 것: [U16] 장 묶음은 그 장 할 일만(장 제목 검사) · [U21] 12장 연회 반복·외전 반복 없음 · [U23] 이오는 탈것 보존 루트만(이오 없음) · [U25] 사이트에 개인 진행 없음 · [U26] 영입만 카드 싼 선물 6개 · [U29] 바닥 날짜 계산 · [U31] 같은 말 되풀이 · [U32] 지원 대화 인물 거르기. 나머지 자료 규칙은 rules-check.mjs.
 import { createHash } from 'node:crypto';
-import { chapterTitle } from '../lib/canon/derive.mjs';
+import { chapterTitle, safeTree } from '../lib/canon/derive.mjs';
 import assert from 'node:assert/strict';
 import { checked, validateChecks, sanitizeStatus } from '../lib/check-state.ts';
 import { scopeTree, scopeMarkdown } from '../lib/scope.ts';
@@ -146,6 +146,8 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
 }
 // 장 묶음에는 그 장의 할 일만(2026-11-14 사용자 지시). 제목이 "현재 9장", "레다 2부 3장", "3부 2구간"처럼 장으로 시작하면 그 장에 있어야 한다.
 {for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
+// safeTree 위험 태그·속성 거르기(Fable 검토 54 L6, 지운 verify-image-parity.mjs의 단언).
+assert.deepEqual(safeTree('<script>alert(1)</script><img src="javascript:x" onerror="x"><button onclick="x">위치</button>'),[{tag:'img',attrs:{},children:[]},{tag:'button',attrs:{},children:['위치']}]);
 for(const st of checklistNow.stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
 // 2026-11-15: 그 루트 카드가 없던 영입 동료(처음 13명 18장 + 다른 루트 주 카드가 있는 18장 = 36장)에 싼 선물이 있고, 할 일 목록에서 그 루트에 영입한다.
 {const cards=canonRead('content/data/recruit-only-cards.json').cards.filter(c=>!c.named)/* [U95] 사전 밖 1.2 새 동료 카드는 선물 자료 없음 */,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');

@@ -10,6 +10,7 @@ import { canonRead, canonText } from './lib/canon-read.mjs';
 import { routeRosterView, trainingView } from '../lib/canon/views.ts';
 import { spaced } from '../lib/canon/templates/team.ts';
 import { treeText } from '../lib/canon/derive.mjs';
+import { U95_NAMES } from './lib/u95-names.mjs';
 // 정본이 맡은 옛 파일 경로(phase-goals·playbook·weekly-training 등, 7단계에 파일은 지움)는 정본에서 만든 옛 모양 자료를 읽는다(scripts/lib/canon-read.mjs). 나머지는 파일 그대로.
 const read = f => canonRead(f);
 const walk = (d, ext) => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name), ext) : ext.some(x => e.name.endsWith(x)) ? [join(d, e.name).replaceAll('\\', '/')] : []);
@@ -425,7 +426,7 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
 
 // [U95] 사용자 지시 12-07: 1.2 새 동료 안나·아우로라·주라·스미르노스는 네 루트 영입만 카드(recruits.json cards, 사전 밖 name)에 루트마다 넷,
 // 화면 글 스냅숏의 네 루트 1·2부와 3부 인물 화면에 네 이름이 모두 있다(최종 25인 밖).
-{ const U95 = ['안나', '아우로라', '주라', '스미르노스'], list = JSON.parse(readFileSync('content/canon/recruits.json', 'utf8')).cards.list;
+{ const U95 = U95_NAMES, list = JSON.parse(readFileSync('content/canon/recruits.json', 'utf8')).cards.list; assert.equal(U95.length, 4, `[U95] 사전 밖 1.2 새 동료 이름은 넷(${U95})`);
   for (const r of ['theodora', 'leda', 'dietrich', 'cai']) assert.deepEqual(list.filter(c => c.route === r && U95.includes(c.name)).map(c => c.name).sort(), [...U95].sort(), `[U95] recruits.json ${r} 영입만 카드에 1.2 새 동료 넷`);
   for (const f of ['theodora-1', 'theodora-2', 'leda-1', 'leda-2', 'dietrich-1', 'dietrich-2', 'cai-1', 'cai-2', 'part3-3']) { const lines = new Set(readFileSync(`content/snapshot/${f}.people.txt`, 'utf8').split(/\r?\n/)); for (const n of U95) assert.ok(lines.has(n), `[U95] content/snapshot/${f}.people.txt 인물 화면에 ${n} 없음`); }
   const final = JSON.parse(readFileSync('content/canon/team.json', 'utf8')).final; assert.ok(!U95.some(n => final.includes(n)), '[U95] 1.2 새 동료는 최종 25인 밖'); }

@@ -260,7 +260,9 @@ const Boon = z.object({ name: z.string(), price: z.number(), taskId: z.string(),
 const PrepMeal = z.object({ title: Ref, lines: z.array(Ref).min(1) }).strict();
 export const PrepFile = z.object({ note: z.string(), before: z.array(Ref).length(3), meals: z.object({ '2': PrepMeal, '3': PrepMeal }).strict(), goldNotice: Ref }).strict();
 /** 문서 트리 정본(6단계 6-4·6-6): 시험 안내 서랍·백마술 책. 화면 트리(tag·attrs·children) 그대로. */
-const DocTree: z.ZodType<unknown> = z.lazy(() => z.union([z.string(), z.object({ tag: z.string(), attrs: z.record(z.string(), z.string()), children: z.array(DocTree) }).strict()]));
+/** 문서 트리 태그 허용 목록(지금 docs.json에 쓰이는 것만, Fable 검토 54 L6). */
+const DocTag = z.enum(['a', 'article', 'b', 'br', 'button', 'caption', 'div', 'figcaption', 'figure', 'h2', 'h3', 'h4', 'img', 'li', 'ol', 'p', 'section', 'small', 'span', 'strong', 'table', 'tbody', 'td', 'th', 'thead', 'tr', 'ul']);
+const DocTree: z.ZodType<unknown> = z.lazy(() => z.union([z.string(), z.object({ tag: DocTag, attrs: z.record(z.string(), z.string()), children: z.array(DocTree) }).strict()]));
 export const DocsFile = z.object({ note: z.string(), exam: z.array(DocTree).min(1), spells: z.object({ tree: z.array(DocTree).min(1) }).strict() }).strict();
 export const GoldFile = z.object({
   note: z.string(), reviewed: z.string(), mode: z.string(), unit: z.string(), meaning: Ref, rule: Ref,

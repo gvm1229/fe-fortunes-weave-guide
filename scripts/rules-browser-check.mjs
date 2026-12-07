@@ -6,13 +6,13 @@ import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
 import { eachPersonSheet } from './people-sheets.mjs';
 import { canonRead } from './lib/canon-read.mjs';
+import { U95_NAMES } from './lib/u95-names.mjs';
 process.env.TEMP = process.env.TMP = resolve('.tmp');
 const base = process.env.BROWSER_BASE_URL || 'http://localhost:3000', RED = 'rgb(227, 0, 27)';
 // 팀 자료는 정본(content/canon/team.json)에서 만든 것(2026-12-04 3단계, scripts/lib/canon-read.mjs).
 const team = canonRead('content/source/react-content.json').team;
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
 const ROUTES = ['theodora', 'leda', 'dietrich', 'cai'], done = [];
-const U95_NAMES = ['안나', '아우로라', '주라', '스미르노스'];
 const hue = rgb => { const [r, g, b] = rgb.match(/\d+/g).map(Number).map(v => v / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return -1; const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (h * 60 + 360) % 360; };
 try {
   for (const theme of ['dark']) {

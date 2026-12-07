@@ -131,11 +131,11 @@ export function peopleView(route: ViewRoute, part: '1' | '2' | '3', canon: Canon
     const dungeon = !!c.note && /던전/.test(c.note), merge = !!c.note && /능력 융합/.test(c.note);
     // [U95] 사전 밖 1.2 새 동료(안나·신위 셋)는 카드 note가 영입 이유, 3부 합류(할 일 줄 없음), 초상화 없음.
     const reasonText = c.named ? c.note! : recruitOnlyReason({ dungeon, merge, pairs: c.pairs, pairs3: c.pairs3, part, routeKo: ROUTE_KO[c.route] });
-    const d: PersonData = { ...personData(canon, c.route, c.name, part, avoidList), avoid: true, classes: [], finalClasses: [], skills: [], reasonText };
+    const d: PersonData = { ...personData(canon, c.route, c.name, part, avoidList), avoid: true, classes: [], finalClasses: [], skills: [], reasonText, noTalk: c.named && !c.pairs.length && !c.pairs3.length };
     const recruitment = readableGates[c.name]?.routes[c.route] || gates[c.name]?.routes[c.route] || '미확인';
     return finish({ id: `person-${c.route}-recruit-${c.name}`, name: c.name, route: c.route, role: '수집', kind: '보존·수집', order: c.named ? '9-99' : `9-${parseInt(c.chapter, 10)}`, portraitSrc: characters.get(c.name)?.portrait || '',
       gifts: expensive(c.name), cheapGifts: cheapGifts(c.name), classes: [], joinLabel: automatic ? `자동 합류 ${c.chapter}` : undefined, badge: c.badge || (dungeon ? '던전 회복용 영입' : undefined) },
-    d, {}, {}, recruitment, readableGates[c.name]?.gates.filter((g) => g.route === c.route) || [], automatic ? undefined : c.named ? `${c.chapter} 합류` : joinFromTasks(c.chapter));
+    d, {}, {}, recruitment, readableGates[c.name]?.gates.filter((g) => g.route === c.route) || [], automatic ? undefined : c.named ? `${c.chapter}(구세편)` : joinFromTasks(c.chapter));
   });
   return [...cards, ...recruitOnly];
 }

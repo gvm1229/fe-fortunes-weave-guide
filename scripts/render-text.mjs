@@ -241,6 +241,7 @@ async function main() {
   // 단추 수 = 장 파일(content/canon/chapters/*.json) 인계 묶음의 지원 대상(support[].targets) 합(7단계 7-0, 옛 HTML의 support-person 링크 수 50과 같았다). 단추를 고르는 규칙과 따로 센 수와 맞춰 빠진 줄을 잡는다.
   { const targets = v => Array.isArray(v) ? v.reduce((n, x) => n + targets(x), 0) : v && typeof v === 'object' ? (v.type === 'handoff' ? (v.support || []).reduce((n, s) => n + s.targets.length, 0) : 0) + Object.values(v).reduce((n, x) => n + targets(x), 0) : 0;
     const want = readdirSync('content/canon/chapters').filter(f => f.endsWith('.json')).reduce((n, f) => n + targets(JSON.parse(readFileSync(join('content/canon/chapters', f), 'utf8'))), 0), bad = []; let got = 0;
+    if (want !== 50) throw new Error(`[U94] 장 파일 지원 대상 합이 50이 아니다(${want}개, Fable 검토 54 L6: 대상이 늘거나 줄면 이 수를 함께 고친다)`);
     for (const [r, p] of SCOPES) { const $ = load(readFileSync(join(OUT, r, p, 'index.html'), 'utf8'));
       $('[data-support-target]').each((_, e) => { got++; const n = $(e).find('img').length; if (n !== 1) bad.push(`${r} ${p}부 ${squash($(e).text())}: 얼굴 ${n}개`); }); }
     if (bad.length || got !== want) throw new Error(`[U94] 지원 집중 대상 단추는 모두 얼굴 하나(단추 ${got}개 · 장 파일 대상 ${want}개): ${bad.join(' / ')}`); }
