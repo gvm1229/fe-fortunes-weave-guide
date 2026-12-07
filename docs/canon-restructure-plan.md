@@ -912,6 +912,8 @@ Fable 검토(P12: Fable은 검토, 코드는 Opus 5.5 중간 강도): 단계마�
 - 남은 것(일회용, 실행하지 않음): `scripts/yuphas/match.mjs`·`images-map.mjs`·`reference-docs.mjs`와 `scripts/transfer.mjs`는 지운 파일을 읽는 코드가 남아 있어 다시 돌리면 실패한다. 검사·빌드는 읽지 않는다.
 - 스냅숏 바뀜: 0(7-0의 새 옆 칸 스냅숏 9개 더함만).
 - 7-5: 이 결과와 HANDOFF 6절(7단계 끝 줄·옛 파일 글)을 고침. AGENTS.md에는 옛 파일 글이 없어 그대로.
+- 약해진 검사(Fable 검토 54 L6, 스냅숏이 대신 잡음): 옛 파일 대조를 지우며 문단 2문장 검사 범위(옛 표시 자료 글 → 지금 남은 자료만), 그림 수 합계(옛 HTML 셈 → 고정 기준 `image-counts.mjs`), [U42] 표시 자료 단언(옛 display 사본 → 남은 화면 자료)이 좁아졌다. 화면 글·그림 바뀜은 스냅숏과 고정 기준이 잡아 고치지 않음. 되살린 것: `safeTree` 위험 태그·속성 거르기 단언(`verify.mjs`), [U94] 장 파일 지원 대상 합 = 50 단언(`render-text.mjs`), `docs.json` 트리 태그 허용 목록(zod `DocTag`).
+- `docs/feature-parity.json`의 `buttons: 0`은 뜻이 바뀌었다(Fable 검토 54 L8): 옛 원본 HTML 조각 대조(버튼 1,830개)를 7단계에 지워 지금은 남은 참고 문서 33조각(`content/reference-source` 원본 ⇄ 트리) 대조의 버튼 수다(0 = 그 조각에 버튼이 없음, 검사 실패 아님). 생성기가 지워져 낡은 `docs/image-parity.json`은 읽는 곳이 없어 지움.
 
 ## 1.2 업데이트 반영 계획 (2026-12-07, 작성 세션 Opus)
 
