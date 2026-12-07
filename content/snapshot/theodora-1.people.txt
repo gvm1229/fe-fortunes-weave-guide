@@ -1,11 +1,11 @@
 # theodora 1부 · 인물 탭
-## 글 (383)
+## 글 (411)
 인물
 전체
 본대
 보완
 수집
-27명
+31명
 시험 안내
 AI용 복사
 세오도라
@@ -383,6 +383,34 @@ Tialla
 3
 명성
 10
+안나
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+아우로라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+주라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+스미르노스
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
 ## 그림 (407)
 /yuphas/portraits/theodora.webp | 
 /yuphas/classes/female/noble.webp | 
@@ -791,7 +819,7 @@ Tialla
 /yuphas/icons/skills/riding.png | 기마술
 /yuphas/icons/skills/armor.png | 중갑술
 /yuphas/icons/skills/flying.png | 비행술
-## 단추 (33)
+## 단추 (37)
 전체
 본대
 보완
@@ -825,6 +853,10 @@ AI용 복사
 마지데
 디에고
 티아라
+안나
+아우로라
+주라
+스미르노스
 ## 링크 (27)
 https://yuphastemple.com/theodora/ | Theodora ↗
 https://yuphastemple.com/bonaventure/ | Bonaventure ↗

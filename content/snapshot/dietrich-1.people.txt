@@ -1,12 +1,12 @@
 # dietrich 1부 · 인물 탭
-## 글 (412)
+## 글 (440)
 인물
 전체
 본대
 보완
 선택
 수집
-29명
+33명
 시험 안내
 AI용 복사
 디트리히
@@ -412,6 +412,34 @@ Dadao
 3
 명성
 10
+안나
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+아우로라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+주라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+스미르노스
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
 ## 그림 (435)
 /yuphas/portraits/dietrich.webp | 
 /yuphas/classes/male/commoner.webp | 
@@ -848,7 +876,7 @@ Dadao
 /yuphas/icons/skills/riding.png | 기마술
 /yuphas/icons/skills/armor_boon.png | 중갑술 장점
 /yuphas/icons/skills/flying.png | 비행술
-## 단추 (36)
+## 단추 (40)
 전체
 본대
 보완
@@ -885,6 +913,10 @@ AI용 복사
 루루디아
 하르빈
 대도
+안나
+아우로라
+주라
+스미르노스
 ## 링크 (29)
 https://yuphastemple.com/dietrich/ | Dietrich ↗
 https://yuphastemple.com/fabio/ | Fabio ↗

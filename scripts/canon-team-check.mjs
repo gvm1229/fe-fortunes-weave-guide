@@ -54,7 +54,7 @@ export function checkTeam(canon) {
   for (const a of rc.assignments) { if (a.character) need('c', a.character, 'recruits.json 배정'); assert.ok([...ROUTES, 'part3'].includes(a.route), `recruits.json 배정 루트: ${a.route}`); }
   const assigned = rc.assignments.map(a => a.character || a.name); assert.equal(new Set(assigned).size, assigned.length, 'recruits.json 배정은 한 인물 한 번');
   for (const [r, list] of Object.entries(rc.byRoute)) for (const id of list) need('c', id, `recruits.json byRoute ${r}`);
-  for (const c of rc.cards.list) { need('c', c.character, 'recruits.json 카드'); for (const p of [...c.pairs, ...c.pairs3]) for (const id of p) need('c', id, 'recruits.json 카드 대화 쌍'); }
+  for (const c of rc.cards.list) { if (c.character) need('c', c.character, 'recruits.json 카드'); else assert.ok(rc.gates.characters.some(g => g.name === c.name), `recruits.json 사전 밖 카드 인물은 영입 조건(gates name)이 있다: ${c.name}`); for (const p of [...c.pairs, ...c.pairs3]) for (const id of p) need('c', id, 'recruits.json 카드 대화 쌍'); }
   for (const c of rc.gates.characters) { if (c.character) need('c', c.character, 'recruits.json 조건'); for (const x of Object.values(c.routes)) need('class', x.init, `recruits.json 조건 ${c.character || c.name} 첫 병종`); for (const m of c.materials || []) assert.ok(rc.gates.materials[m], `recruits.json 조건 재료가 materials에 없다: ${m}`); }
   // 루트판 카드 칸
   let cards = 0;

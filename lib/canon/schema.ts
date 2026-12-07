@@ -219,8 +219,8 @@ export const RecruitsFile = z.object({
   assignments: z.array(z.object({ ...Who, route: z.enum(['theodora', 'leda', 'dietrich', 'cai', 'part3']), fame: z.number().nullable(), sup: z.number().nullable(), items: z.array(Ref), gold: z.number().nullable(), prerequisite: Ref, deadline: z.object({ chapter: Ref, dates: Ref }).strict(), role: z.string(), avoid: z.boolean(), reason: Ref, sources: z.array(z.string()) }).strict().refine(oneWho, 'character·name 중 하나')),
   /** 루트별 영입 명단(옛 final-roster recruitByRoute, 지원 대화·융합용 중복 포함). */
   byRoute: z.record(RouteId, z.array(id)),
-  /** 영입만 카드(그 루트 카드가 없던 영입 동료). pairs = 그 루트 1·2부 지원 대화 쌍, pairs3 = 3부 대화 쌍. */
-  cards: z.object({ date: z.string(), note: Ref, list: z.array(z.object({ route: RouteId, character: id, chapter: z.string().regex(/^\d+장$/), pairs: z.array(z.tuple([id, id])), pairs3: z.array(z.tuple([id, id])), note: Ref.optional() }).strict()) }).strict(),
+  /** 영입만 카드(그 루트 카드가 없던 영입 동료). pairs = 그 루트 1·2부 지원 대화 쌍, pairs3 = 3부 대화 쌍. 사전에 없는 인물(1.2 새 동료, [U95])은 name·chapter '3부'·note(영입 이유)·badge(목적 배지). */
+  cards: z.object({ date: z.string(), note: Ref, list: z.array(z.object({ ...Who, route: RouteId, chapter: z.string().regex(/^(\d+장|3부)$/), pairs: z.array(z.tuple([id, id])), pairs3: z.array(z.tuple([id, id])), note: Ref.optional(), badge: z.string().optional() }).strict().refine(oneWho, 'character·name 중 하나').refine((x) => !x.name || (!!x.note && !!x.badge), '사전 밖 인물 카드는 note·badge가 있다')) }).strict(),
   /** 영입 조건(옛 recruitment-gates 전부). routes = 루트별 지원·명성·첫 병종(병종 id), gates = 추가 조건 글. */
   gates: z.object({
     reviewed: z.string(), scope: Ref,

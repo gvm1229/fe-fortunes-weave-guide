@@ -34,7 +34,8 @@ export function CharacterHeader({ name, profile, portrait, children, nameSlot, l
   const picked = profile && classBySlug(build?.classId);
   const cls = picked ? { ko: picked.ko || picked.en, icon: classIcon(picked.slug, profile.gender), moves: picked.moves } : profile?.cls;
   return <div className="y-card" style={style} data-character-header>
-    <img className="y-card-portrait" src={profile?.portrait || portrait} alt={nameSlot ? '' : name} loading={lazy ? 'lazy' : undefined} />
+    {/* 초상화가 없는 인물(사전 밖 1.2 새 동료, U95)은 얼굴 없이 */}
+    {(profile?.portrait || portrait.replace(/^\/$/, '')) && <img className="y-card-portrait" src={profile?.portrait || portrait} alt={nameSlot ? '' : name} loading={lazy ? 'lazy' : undefined} />}
     <div className="y-card-body">
       <p className="y-card-name">{nameSlot ?? name}{profile && <YLink en={profile.en} href={personUrl(profile.slug)} className="y-card-en" />}</p>
       {cls && <p className="y-card-class" data-recorded={picked ? true : undefined}><img className="y-class-icon" src={cls.icon || ''} alt="" />{cls.ko}{cls.moves.map((m) => <img key={m} className="y-move-icon" src={`/yuphas/icons/skills/${m}-flat.png`} alt={moveKo[m]} title={moveKo[m]} />)}{build?.level && <span className="y-card-level">Lv {build.level}</span>}</p>}

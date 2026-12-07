@@ -148,7 +148,7 @@ if(progress)assert.deepEqual(validateChecks(JSON.parse(JSON.stringify(progress))
 {for(const [t,c] of [['현재 9장 · 예시 묶음','9장'],['레다 2부 3장 · 실제 미달에 맞춘 군행동','3장'],['3부 2구간 · 골드','2구간'],['11~12장 · 티아라 영입 일정 점검','11장'],['축복 준비 뒤 · 레다 1장 시작','시작 전'],['6장 이후 선택 · 8장 군비증강 미리 대비','6장']])assert.equal(chapterTitle(t,c==='시작 전'?'시작 전':c==='11장'?'10장':c==='6장'?'6장':'0장'),c,t);}
 for(const st of checklistNow.stages)for(const ch of st.chapters)for(const b of ch.blocks){const m=b.title.match(/^(?:현재\s*)?(?:(?:세오도라|레다|디트리히|카이)\s*)?(?:\d+부\s*)?(\d+)(?:~\d+)?\s*(장|구간)/);if(m)assert.equal(ch.title,m[1]+m[2],`${st.id} ${b.title}이 ${ch.title}에 있음`);}
 // 2026-11-15: 그 루트 카드가 없던 영입 동료(처음 13명 18장 + 다른 루트 주 카드가 있는 18장 = 36장)에 싼 선물이 있고, 할 일 목록에서 그 루트에 영입한다.
-{const cards=canonRead('content/data/recruit-only-cards.json').cards,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
+{const cards=canonRead('content/data/recruit-only-cards.json').cards.filter(c=>!c.named)/* [U95] 사전 밖 1.2 새 동료 카드는 선물 자료 없음 */,gifts=read('content/data/affordable-gifts.json');assert.equal(cards.length,36,'영입만 카드 36장');assert.equal(new Set(cards.map(c=>c.route+':'+c.name)).size,36,'루트·이름 중복');
  const have=new Set(people.map(p=>p.route+':'+p.name));for(const c of cards){assert.ok(!have.has(c.route+':'+c.name),'카드 중복 '+c.name);const g=gifts.people[c.name];assert.ok(g?.cheap?.length===6&&g.cheap.every(id=>gifts.items[id]&&gifts.items[id].cost<=500),c.name+' 싼 선물 6개');}}
 // 2026-11-15: 진행 기록 문서(progress.md, git 무시)는 사이트에 없다.
 // 2026-11-28 사용자 결정(U25 수정): 개인 진행 문장 금지 검사를 없앴다. 개인화 공략이라 개인 사정(예: 진행 중인 디트리히 2부 먼저 완료)을 글로 써도 된다.

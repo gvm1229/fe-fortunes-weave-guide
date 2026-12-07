@@ -423,6 +423,13 @@ for (const f of readdirSync('app').filter(f => f.endsWith('.css'))) { const css 
   { const g = read('content/data/chapter-gold.json').routes.dietrich, has2 = (c, w) => g.find(x => x.chapter === c).items.some(i => i.label.includes('울턴드') && i.label.includes(w)); assert.ok(has2(10, '천익병') && has2(12, '드래군'), '[U90] 울턴드 시험비 기본 항목'); assert.ok(!g.some(c => (c.extras || []).some(x => x.label.includes('울턴드'))), '[U90] 울턴드 시험비가 선택 추가에 남음'); }
   for (const ch of read('content/data/chapter-gold.json').routes.dietrich) for (const x of [...ch.items, ...(ch.extras || [])]) { const t = x.label + ' ' + (x.note || ''); if (t.includes('울턴드')) assert.ok((t.includes('천익병') || t.includes('드래군')) && !/물리판|검B/.test(t) && x.kind === 'due', `[U90] 디트리히 ${ch.chapter}장 골드 울턴드 줄`); } }
 
+// [U95] 사용자 지시 12-07: 1.2 새 동료 안나·아우로라·주라·스미르노스는 네 루트 영입만 카드(recruits.json cards, 사전 밖 name)에 루트마다 넷,
+// 화면 글 스냅숏의 네 루트 1·2부와 3부 인물 화면에 네 이름이 모두 있다(최종 25인 밖).
+{ const U95 = ['안나', '아우로라', '주라', '스미르노스'], list = JSON.parse(readFileSync('content/canon/recruits.json', 'utf8')).cards.list;
+  for (const r of ['theodora', 'leda', 'dietrich', 'cai']) assert.deepEqual(list.filter(c => c.route === r && U95.includes(c.name)).map(c => c.name).sort(), [...U95].sort(), `[U95] recruits.json ${r} 영입만 카드에 1.2 새 동료 넷`);
+  for (const f of ['theodora-1', 'theodora-2', 'leda-1', 'leda-2', 'dietrich-1', 'dietrich-2', 'cai-1', 'cai-2', 'part3-3']) { const lines = new Set(readFileSync(`content/snapshot/${f}.people.txt`, 'utf8').split(/\r?\n/)); for (const n of U95) assert.ok(lines.has(n), `[U95] content/snapshot/${f}.people.txt 인물 화면에 ${n} 없음`); }
+  const final = JSON.parse(readFileSync('content/canon/team.json', 'utf8')).final; assert.ok(!U95.some(n => final.includes(n)), '[U95] 1.2 새 동료는 최종 25인 밖'); }
+
 // 규칙 문서: 모든 규칙 줄은 '검사' 칸에 하나 이상의 파일을 적고, 그 파일에는 규칙 번호가 있다.
 { const doc = readFileSync('docs/user-rules.md', 'utf8'), rows = doc.split('\n').filter(l => /^\| [UP]\d\d \|/.test(l)), ids = new Set();
   assert.ok(rows.length >= 40, '규칙 줄 수');

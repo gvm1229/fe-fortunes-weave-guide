@@ -1,11 +1,11 @@
 # leda 2부 · 인물 탭
-## 글 (288)
+## 글 (316)
 인물
 전체
 본대
 선택
 수집
-21명
+25명
 시험 안내
 AI용 복사
 레다
@@ -288,6 +288,34 @@ Diego
 3
 명성
 8
+안나
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+아우로라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+주라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+스미르노스
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
 ## 그림 (316)
 /yuphas/portraits/leda.webp | 
 /yuphas/classes/female/commoner.webp | 
@@ -605,7 +633,7 @@ Diego
 /yuphas/icons/skills/riding.png | 기마술
 /yuphas/icons/skills/armor.png | 중갑술
 /yuphas/icons/skills/flying.png | 비행술
-## 단추 (27)
+## 단추 (31)
 전체
 본대
 선택
@@ -633,6 +661,10 @@ AI용 복사
 골라이어스
 울턴드
 디에고
+안나
+아우로라
+주라
+스미르노스
 ## 링크 (21)
 https://yuphastemple.com/leda/ | Leda ↗
 https://yuphastemple.com/mu/ | Mu ↗

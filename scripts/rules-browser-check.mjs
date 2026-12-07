@@ -12,6 +12,7 @@ const base = process.env.BROWSER_BASE_URL || 'http://localhost:3000', RED = 'rgb
 const team = canonRead('content/source/react-content.json').team;
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
 const ROUTES = ['theodora', 'leda', 'dietrich', 'cai'], done = [];
+const U95_NAMES = ['안나', '아우로라', '주라', '스미르노스'];
 const hue = rgb => { const [r, g, b] = rgb.match(/\d+/g).map(Number).map(v => v / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return -1; const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (h * 60 + 360) % 360; };
 try {
   for (const theme of ['dark']) {
@@ -216,7 +217,7 @@ try {
     for (const r of ROUTES) { await p.goto(base + `/${r}/1/`); await p.locator('.route-head').waitFor(); await p.getByRole('navigation', { name: '공략 화면' }).getByRole('button', { name: '인물', exact: true }).click(); await p.waitForTimeout(600);
       // 2026-11-27(U68): 인물 탭 카드는 머리 카드만이라 싼 선물·계획 글은 서랍에서 본다.
       const g = await eachPersonSheet(p, async (d, n) => ({ n, c: await d.locator('.y-gift[data-cheap], .gift-chips li').count() }));
-      assert.ok(g.length > 5, `[U26] ${r} 인물 카드 수`); const miss = g.filter(x => !x.c).map(x => x.n); assert.deepEqual(miss, [], `[U26] ${r} 싼 선물 없는 인물`);
+      assert.ok(g.length > 5, `[U26] ${r} 인물 카드 수`); const miss = g.filter(x => !x.c && !U95_NAMES.includes(x.n)).map(x => x.n);/* [U95] 1.2 새 동료는 선물 자료 없음 */ assert.deepEqual(miss, [], `[U26] ${r} 싼 선물 없는 인물`);
       // [U42] 누조 서랍은 '영입만·투자 없음'으로 보이고, 전력·실전 주력 같은 말이 없다(접기를 펼쳐도).
       const nz = (await eachPersonSheet(p, async d => { for (let i = 0; i < 6 && await d.locator('.person-more button[aria-expanded=false]').count(); i++) await d.locator('.person-more button[aria-expanded=false]').first().click(); return d.innerText(); }, ['누조']))[0] || null;
       if (nz) { // 2026-12-04 [U91]: 멈출 때 문장이 명사형 "출격·훈련·시험 투자 없음"(lib/canon/templates/person.ts PHRASES.stopRecruitOnly).

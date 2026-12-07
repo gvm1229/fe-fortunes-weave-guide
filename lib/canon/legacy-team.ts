@@ -120,7 +120,7 @@ export function recruitAssignments(canon: Canon) {
 /** 옛 content/data/recruit-only-cards.json. */
 export function recruitOnlyCardsFile(canon: Canon) {
   const c = canon.recruits.cards, K = (id: string) => ko(canon, id), pair = (p: [string, string]) => p.map(K).join('–');
-  return { date: c.date, note: T(canon, c.note), cards: c.list.map((x) => opt({ route: x.route, name: K(x.character), chapter: x.chapter, pairs: x.pairs.map(pair), pairs3: x.pairs3.map(pair), note: T(canon, x.note) })) };
+  return { date: c.date, note: T(canon, c.note), cards: c.list.map((x) => opt({ route: x.route, name: who(canon, x), named: x.character ? undefined : true, chapter: x.chapter, pairs: x.pairs.map(pair), pairs3: x.pairs3.map(pair), note: T(canon, x.note), badge: x.badge })) };
 }
 /** 옛 content/data/recruitment-gates.json. */
 export function recruitmentGatesFile(canon: Canon) {

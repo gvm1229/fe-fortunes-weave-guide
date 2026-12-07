@@ -1,10 +1,10 @@
 # cai 2부 · 인물 탭
-## 글 (256)
+## 글 (284)
 인물
 전체
 본대
 수집
-18명
+22명
 시험 안내
 AI용 복사
 카이
@@ -256,6 +256,34 @@ Peppe
 1
 명성
 9
+안나
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+아우로라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+주라
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
+스미르노스
+수집
+1.2 새 동료 영입
+지원
+미확인
+명성
+미확인
 ## 그림 (270)
 /yuphas/portraits/cai.webp | 
 /yuphas/classes/male/commoner.webp | 
@@ -527,7 +555,7 @@ Peppe
 /yuphas/icons/skills/riding.png | 기마술
 /yuphas/icons/skills/armor.png | 중갑술
 /yuphas/icons/skills/flying.png | 비행술
-## 단추 (23)
+## 단추 (27)
 전체
 본대
 수집
@@ -551,6 +579,10 @@ AI용 복사
 골라이어스
 무우
 페페
+안나
+아우로라
+주라
+스미르노스
 ## 링크 (18)
 https://yuphastemple.com/cai/ | Cai ↗
 https://yuphastemple.com/tialla/ | Tialla ↗
