@@ -567,7 +567,7 @@
                 "초기 무기와 회복 도구를 보유 인원에게 나누기",
                 "처음 보는 이야기와 컷신은 보기",
                 "새 루트의 골드·유닛 레벨은 이전 루트에서 이어지지 않음",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "주의",
@@ -804,7 +804,7 @@
               "items": [
                 "게스트가 쓰러지면 패배하는 전투인지 승리·패배 조건부터 읽기",
                 "캐주얼도 게스트 패배 조건은 막을 수 없음",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "주의",
@@ -951,7 +951,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": "교대·투자"
             },
@@ -1197,7 +1197,7 @@
                 "시험은 합격률 100%에서만.",
                 "한 외출에 가까운 두 목적 묶기",
                 "이 장은 {date:3/1}~{date:3/7}로 짧음",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "개방 시점",
@@ -2017,7 +2017,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": "교대·투자"
             },
@@ -2550,7 +2550,7 @@
                 "{renown:3}이면 아직 초급 사용. {renown:4}·기능·합격률 100%가 준비된 뒤에만 마법 딜러 {class:shaman}·회복 담당 {class:priest}로 나누기",
                 "{item:옥강|plain} 20·{item:멜라라|+ 10} 납품",
                 "{item:선더 소드}는 1자루당 {item:태양 열매|+ 10}·{item:유나메이|+ 1}.2자루면 20·2,7장 군비증강 30까지 새로 준비하면 {item:태양 열매} 합계 50. 아래 재료 수집 체크에서 보유분 빼기",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "개방 시점",
@@ -3313,7 +3313,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": "교대·투자"
             },
@@ -4306,7 +4306,7 @@
                 "{c:dante}·{c:alexandra}와 출격을 교대하며 세 인물 모두에게 매 전투 출격을 강제하지 않음",
                 "{item:강철어|plain} 10·{item:라돈 잉어|+ 35} 납품",
                 "전용 페가수스 보관판의 {c:alexandra}에게 상급 시험을 합격시키지 않음",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "주의",
@@ -5230,7 +5230,7 @@
                 "{item:로카|+ 35}·{item:코샬루 가아|+ 10} 납품",
                 "{date:8/25}~{date:9/21}의 배 이용 제한에 대비",
                 "모든 {item:해성석|plain}을 바다에서만 구해야 한다고 생각해 마지막 장까지 미루지 않음",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "주의",
@@ -5828,7 +5828,7 @@
             {
               "type": "caution",
               "items": [
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": "교대·투자"
             },
@@ -6409,7 +6409,7 @@
                 "안나 외전과 원정은 이미 잡은 기한을 침범하지 않는 날로 잡기",
                 "판자 만·노어의 동굴 파견 수량이 모자라면 부족분만 채우기, 모든 재료를 처음부터 다시 모으지 않음",
                 "{c:alexandra}의 보관판은 중급까지만 유지",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "이동 순서",
@@ -7270,7 +7270,7 @@
               "items": [
                 "기간이 짧음",
                 "이 루트의 자유행동은 {date:10/24}까지",
-                "{c:theodora}·{c:bonaventure}·{c:tobias}·{c:noctula}·{c:lilian}·{c:sofia} 우선 · \n명단 크기는 출격 수와 별개 · \n보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 · \n신규 대상은 실제 출격과 기능을 확인해 교대"
+                ""
               ],
               "category": [
                 "주의",

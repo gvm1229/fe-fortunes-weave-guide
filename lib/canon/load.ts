@@ -10,6 +10,8 @@ const FILES = ['skills', 'classes', 'items', 'characters'] as const;
 export const BUILD_ROUTE_FILES = ['theodora', 'leda', 'dietrich', 'cai'] as const;
 /** 옮긴 할 일 스테이지(5단계, content/canon/chapters/<stage>.json). schema.ts CHAPTER_FILES와 같다(canon-check가 비교). 스테이지를 옮길 때 둘 다 더한다. */
 export const CHAPTER_STAGES: readonly string[] = ['leda-war-plan', 'theodora-war-plan', 'dietrich-war-plan', 'cai-war-plan', 'part3-plan', 'cai-plan', 'leda-plan', 'theodora-plan', 'dietrich-plan'];
+/** 1부 '교대·투자' 주의 줄 분류(6단계 6-2, 글은 루트판 summaries['1']). */
+export const ROTATION = '교대·투자';
 let cache: { root: string; canon: Canon } | undefined;
 /** 정본 네 파일과 루트판·팀·영입. */
 export function loadCanon(root: string = process.cwd()): Canon {
@@ -25,6 +27,11 @@ export function loadCanon(root: string = process.cwd()): Canon {
   canon.gold = read('gold');
   // 할 일 장 정본(5단계): 옮긴 스테이지만
   canon.chapters = Object.fromEntries(CHAPTER_STAGES.map((st) => [st, read('chapters/' + st)])) as Canon['chapters'];
+  // 1부 '교대·투자' 주의 줄(6단계 6-2): 장 파일에는 빈 글("")만 두고 루트판 명단 요약 summaries['1']에서 채운다(' · ' 뒤 줄 나눔, 옛 화면 자리).
+  for (const [st, file] of Object.entries(canon.chapters)) { const route = st.match(/^(theodora|leda|dietrich|cai)-plan$/)?.[1] as keyof Canon['builds'] | undefined; if (!route || !file) continue;
+    const text = String(canon.builds[route].roster.summaries['1']).replaceAll(' · ', ' · \n');
+    const fill = (v: unknown): void => { if (Array.isArray(v)) v.forEach(fill); else if (v && typeof v === 'object') { const o = v as { items?: unknown; category?: unknown }; if (Array.isArray(o.items)) o.items.forEach((t, i) => { const c = Array.isArray(o.category) ? o.category[i] : o.category; if (c === ROTATION && t === '') (o.items as string[])[i] = text; }); Object.values(o).forEach(fill); } };
+    fill(file); }
   cache = { root, canon };
   return canon;
 }

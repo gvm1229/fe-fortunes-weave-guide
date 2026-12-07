@@ -17,7 +17,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { ChapterFile, ChapterGroup, CHAPTER_FILES } from '../lib/canon/schema.ts';
-import { CHAPTER_STAGES } from '../lib/canon/load.ts';
+import { CHAPTER_STAGES, ROTATION } from '../lib/canon/load.ts';
 import { deriveStages, treeText } from '../lib/canon/derive.mjs';
 import { withTraining, chapterView } from '../lib/canon/views.ts';
 import { playbookGroups, overridesOf, actionLinksOf, stageRoute, stagePart } from '../lib/canon/legacy-chapters.ts';
@@ -187,6 +187,10 @@ export function checkChapters(canon, diffs = []) {
       if (title) nounOnly(title, `${where} ${g.id} 제목`); }
     // 봉사 신 순서는 루트판 service 한 칸(6단계 6-1)이라 장 파일 묶음끼리 같은지 볼 필요가 없다. 장 파일에 옛 순서 인자가 남으면 실패.
     for (const g of file.chapters.flatMap(ch => ch.blocks)) if (g.kind === 'group' && /^service/.test(g.gen || '')) for (const k of ['first', 'rest', 'gods', 'left']) assert.ok(g.args?.[k] === undefined, `${where} ${g.id}: 봉사 신 순서 인자 ${k}는 루트판 service 칸에 둔다(6단계 6-1)`);
+    // '교대·투자' 주의 줄(6단계 6-2): 장 파일 원본에는 빈 글만(글은 불러올 때 루트판 summaries['1']에서 채움, lib/canon/load.ts)
+    { const raw = JSON.parse(readFileSync(`content/canon/chapters/${stage}.json`, 'utf8')); let rot = 0;
+      const walk = v => { if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === 'object') { if (Array.isArray(v.items)) v.items.forEach((t, i) => { if ((Array.isArray(v.category) ? v.category[i] : v.category) === ROTATION) { assert.equal(t, '', `${where}: '교대·투자' 주의 줄은 빈 글로 둔다(루트판 summaries['1']에서 채움)`); rot++; } }); Object.values(v).forEach(walk); } };
+      walk(raw); if (/^(theodora|leda|dietrich|cai)-plan$/.test(stage)) assert.ok(rot >= 12, `${where}: '교대·투자' 주의 줄이 너무 적다(${rot})`); }
     // 트리 대조(옛 = checklist.json 원본 + 1부 훈련 표 계산)
     const oldSt = ckRaw.stages.find(s => s.id === stage), oldCh0 = stagePart(stage) === '1' ? withTraining(stageRoute(stage), oldSt.chapters, canon) : oldSt.chapters;
     const view = chapterView(stage, canon);
