@@ -32,7 +32,7 @@ const playbook=canonRead('content/data/playbook.json');
 const ids=Object.keys(read('content/canon/ids-baseline.json').ids),retired=read('content/canon/retired-ids.json');
 const people=canonRead('content/derived/presentation.json').parity.people,checklistNow=canonRead('content/derived/checklist.json');
 const hash=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
-assert.equal(playbook.groups.flatMap(g=>g.actions).length,1966);// 2026-12-03 +1: 디트리히 2부 울턴드 드래군 줄
+assert.equal(playbook.groups.flatMap(g=>g.actions).length,1958);// 2026-12-08 -8: 네 루트 흰 까마귀 먹이 묶음 할 일 지움(은퇴 ID로 보존) ·// 2026-12-03 +1: 디트리히 2부 울턴드 드래군 줄
 assert.ok(new Set(ids).size>=2969);// 2026-12-03 +1: team-war-dietrich--ultand-dragoon ·// 2026-12-01 +10: 자코네 디트리히·마지데 세오도라 새 영입 묶음(옛 ID는 은퇴로 보존)
 assert.equal(canonRead('content/data/recruit-all-plan.json').assignments.length,63);
 assert.equal(playbook.stages.length,9);
@@ -165,4 +165,4 @@ for(const st of checklistNow.stages)for(const ch of st.chapters)for(const b of c
 // 2026-11-15: 문서의 Markdown 표는 머리줄이 있고, 줄마다 칸 수가 같다(진행 글을 지우다 표가 깨지지 않게).
 {const walkMd=d=>readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walkMd(d+'/'+e.name):e.name.endsWith('.md')?[d+'/'+e.name]:[]);
  for(const f of [...walkMd('content/notes'),...walkMd('content/routes')]){const L=readFileSync(f,'utf8').split(/\r?\n/);L.forEach((l,i)=>{const t=l.trim();if(/^\|?\s*:?-{3,}/.test(t)&&t.includes('|'))assert.ok((L[i-1]||'').trim().startsWith('|'),f+':'+(i+1)+' 표 머리줄 없음');if(t.startsWith('|')&&(L[i-1]||'').trim().startsWith('|'))assert.equal(l.split('|').length,L[i-1].split('|').length,f+':'+(i+1)+' 표 칸 수');});}}
-console.log(JSON.stringify({status:'passed',host:'Windows / Node.js',activeActions:1966,checkIds:ids.length,recruitAssignments:63,referenceDocs:318,peopleByStage:manifest.peopleByStage,sourceFiles:manifest.sourceFiles.length,referencedMedia:media.size,checks:'개별 false 우선·상속 거부·형식 검사·JSON 왕복 통과'},null,2));
+console.log(JSON.stringify({status:'passed',host:'Windows / Node.js',activeActions:1958,checkIds:ids.length,recruitAssignments:63,referenceDocs:318,peopleByStage:manifest.peopleByStage,sourceFiles:manifest.sourceFiles.length,referencedMedia:media.size,checks:'개별 false 우선·상속 거부·형식 검사·JSON 왕복 통과'},null,2));

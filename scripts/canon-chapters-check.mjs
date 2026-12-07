@@ -1,7 +1,7 @@
 // 할 일 장 정본 검사(docs/canon-restructure-plan.md 5단계 계획 '새 검사', 2026-12-04 공통 기반). scripts/canon-check.mjs가 부른다.
 // 7단계(2026-12-07): 모든 스테이지가 장 파일이고 옛 파일(react-content·playbook·derived/checklist·display-overrides)을 지웠다. 옛 쪽 대조(옛 1·2·4번, 5번의 트리·ID·대체·playbook 대조)를 지우고 정본 자체 검사만 남겼다.
 //   0. 등록: schema.ts CHAPTER_FILES = load.ts CHAPTER_STAGES
-//   3. 최소 수(화면 자료 chapterView 기준): 묶음 748·할 일 1,966·골드 블록 55·'막타 배분' 109·'지원 집중' 24
+//   3. 최소 수(화면 자료 chapterView 기준): 묶음 744·할 일 1,958·골드 블록 55·'막타 배분' 109·'지원 집중' 22
 //   5. 스테이지마다: zod·참조 글(문법·id·맨이름)·ID(기준 목록에 활성으로 있음, 묶음·할 일 id 겹침 없음)·틀 이름표 집합·[U91] 틀 결과·화면 장·블록 순서 = 장 파일·표시 대체 줄 새 트리 글 = 대체 글·지도 단추 자리·action-links 정확히
 //      ·[U91] 손 글 명사형(사용자 결정 12-05 1번, handTexts 전부를 틀 글과 같은 끝맺음 검사로)
 //   6. [U91] 허용 항목(이유에 [U91])의 전·후 줄은 참조 묶음(인물·병종·기능+등급·물품)과 숫자 묶음이 같다(Fable 계획 검토 3)
@@ -59,7 +59,7 @@ export function checkChapters(canon) {
     if (n.tag === 'tr' && kids[0]?.tag === 'th') { const t = treeText(kids[0].children); if (t === '막타 배분') finish++; if (t === '지원 집중') support++; }
     rows(n.children); } };
   for (const st of ck.stages) for (const ch of st.chapters) for (const b of ch.blocks) { if (/^gold-/.test(b.id)) gold++; rows(b.notes); }
-  assert.ok(groups >= 748 && actions >= 1966 && gold >= 55 && finish >= 109 && support >= 22 /* 사용자 결정 12-07 질문 9: 세오도라 9·11장 대상 없는 줄 2개 지움 */, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
+  assert.ok(groups >= 744 && actions >= 1958 && gold >= 55 && finish >= 109 && support >= 22 /* 사용자 결정 12-07 질문 9: 세오도라 9·11장 대상 없는 줄 2개 지움 · 12-08: 네 루트 흰 까마귀 먹이 묶음 4개·할 일 8개 지움 */, `할 일 화면 자료 수가 너무 적다(묶음 ${groups}·할 일 ${actions}·골드 ${gold}·막타 배분 ${finish}·지원 집중 ${support})`);
   // 5. 스테이지마다
   const baseline = read('content/canon/ids-baseline.json').ids, links = read('content/action-links.json');
   let lines = 0, refs = 0, gens = 0, hand = 0;

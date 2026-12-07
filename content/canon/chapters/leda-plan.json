@@ -2977,44 +2977,6 @@
               "type": "training"
             }
           ]
-        },
-        {
-          "kind": "group",
-          "id": "eshmel-bird-leda-20261112",
-          "title": "1부 · 흰 까마귀 먹이로 {c:eshmel} 지원",
-          "actions": [
-            {
-              "id": "eshmel-bird-leda-20261112--feed",
-              "inheritLegacy": false,
-              "cat": "이스마르 지원",
-              "text": "흰 까마귀 먹이 주기가 열리면 주 1회 먹이 주기. {c:eshmel}와의 지원은 1부에서만 이 방법으로 오름"
-            },
-            {
-              "id": "eshmel-bird-leda-20261112--check",
-              "inheritLegacy": false,
-              "cat": "확인",
-              "text": "3부 {c:eshmel} A·S 대화 준비용. 2·3부 합류 인물과 {c:troy}·{c:seteth}·{c:kiroc}·{c:nuzzuo}는 {c:eshmel} A 없음"
-            }
-          ],
-          "notes": [
-            {
-              "type": "doc",
-              "url": "notes/support-pairs-by-route.html",
-              "label": "루트별 지원 대화"
-            },
-            {
-              "type": "doc",
-              "url": "notes/recruit-all-review.html",
-              "label": "전원 영입 검토"
-            },
-            {
-              "type": "caution",
-              "items": [
-                "흰 까마귀 먹이 주기 해금: 4장 지방 흥행 뒤 · 주 1회"
-              ],
-              "category": "근거"
-            }
-          ]
         }
       ]
     },

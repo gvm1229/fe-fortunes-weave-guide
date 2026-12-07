@@ -627,6 +627,70 @@
           "inheritLegacy": false
         }
       ]
+    },
+    {
+      "id": "eshmel-bird-theodora-20261112",
+      "stage": "theodora-plan",
+      "title": "1부 · 흰 까마귀 먹이로 이스마르 지원",
+      "reason": "2026-12-08 사용자 결정: 1·2부는 새가 횃대에 있으면 바로 먹이를 줄 수 있고 인물별 이스마르 지원은 인물 서랍 지원 표에 있어 중복이라 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "eshmel-bird-theodora-20261112--feed",
+          "inheritLegacy": false
+        },
+        {
+          "id": "eshmel-bird-theodora-20261112--check",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "eshmel-bird-leda-20261112",
+      "stage": "leda-plan",
+      "title": "1부 · 흰 까마귀 먹이로 이스마르 지원",
+      "reason": "2026-12-08 사용자 결정: 1·2부는 새가 횃대에 있으면 바로 먹이를 줄 수 있고 인물별 이스마르 지원은 인물 서랍 지원 표에 있어 중복이라 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "eshmel-bird-leda-20261112--feed",
+          "inheritLegacy": false
+        },
+        {
+          "id": "eshmel-bird-leda-20261112--check",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "eshmel-bird-dietrich-20261112",
+      "stage": "dietrich-plan",
+      "title": "1부 · 흰 까마귀 먹이로 이스마르 지원",
+      "reason": "2026-12-08 사용자 결정: 1·2부는 새가 횃대에 있으면 바로 먹이를 줄 수 있고 인물별 이스마르 지원은 인물 서랍 지원 표에 있어 중복이라 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "eshmel-bird-dietrich-20261112--feed",
+          "inheritLegacy": false
+        },
+        {
+          "id": "eshmel-bird-dietrich-20261112--check",
+          "inheritLegacy": false
+        }
+      ]
+    },
+    {
+      "id": "eshmel-bird-cai-20261112",
+      "stage": "cai-plan",
+      "title": "1부 · 흰 까마귀 먹이로 이스마르 지원",
+      "reason": "2026-12-08 사용자 결정: 1·2부는 새가 횃대에 있으면 바로 먹이를 줄 수 있고 인물별 이스마르 지원은 인물 서랍 지원 표에 있어 중복이라 제외. 체크 이력은 보존.",
+      "actions": [
+        {
+          "id": "eshmel-bird-cai-20261112--feed",
+          "inheritLegacy": false
+        },
+        {
+          "id": "eshmel-bird-cai-20261112--check",
+          "inheritLegacy": false
+        }
+      ]
     }
   ],
   "actions": [
