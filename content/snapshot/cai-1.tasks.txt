@@ -1,6 +1,6 @@
 # cai 1부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (3159)
+## 글 (3160)
 첫 화면팀 25인
 카이
 1부2부
@@ -2750,8 +2750,9 @@ World Map↗
 명단 크기는 출격 수와 별개 ·
 보통 진영장 외 6~7명, 최종전 무렵 8명 범위와 실제 준비창 우선 ·
 신규 대상은 실제 출격과 기능을 확인해 교대
+2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지
 세계지도 상인 메뉴 예시.
-제도의 반다르 상회에서는 실제 교환 목록의 선더 소드Levin Sword↗ 재고와 재료 따로 확인.
+제도의 반다르 상회에서는 실제 교환 목록의 선더 소드 재고와 재료 따로 확인.
 12장 자유행동 직후 · 연회 반복으로 지원 올리기(필수)
 0/7
 저장
@@ -3160,7 +3161,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2295)
+## 그림 (2300)
 /assets/portraits/c04.webp | 
 /yuphas/emblems/ribeira-winds.webp | 
 /assets/portraits/pre-timeskip/large/cai.webp | 
@@ -5115,6 +5116,11 @@ World Map↗
 /assets/portraits/c13.webp | 
 /assets/portraits/c10.webp | 
 /assets/portraits/c45.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
 /assets/guide/trade-ui.png | 세계지도 상인 메뉴 예시. 제도의 반다르 상회에서는 실제 교환 목록의 선더 소드 재고와 재료 따로 확인
 /yuphas/icons/items/sword.webp | 
 /assets/portraits/c35.webp | 
@@ -6302,7 +6308,7 @@ World Map↗
  [알렉산드라 인물 보기]
 루트별 지원 대화
  [맨 위로]
-## 링크 (108)
+## 링크 (112)
 / | 첫 화면
 /team/ | 팀 25인
 /cai/1/ | 1부
@@ -6400,8 +6406,12 @@ https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
 https://yuphastemple.com/map/cai/ | World Map↗
 https://yuphastemple.com/?item=ursas-right-claw | Ursa's Right Claw↗
 https://yuphastemple.com/map/cai/ | World Map↗
-https://yuphastemple.com/map/cai/?q=Levin%20Sword | World Map↗
+https://yuphastemple.com/map/cai/ | World Map↗
+https://yuphastemple.com/?item=ridersbane | Ridersbane↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
+https://yuphastemple.com/?item=longbow | Longbow↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
+https://yuphastemple.com/?item=zanbato | Zanbato↗
 https://yuphastemple.com/?item=iron-sword | Iron Sword↗
 https://yuphastemple.com/?item=iron-bow | Iron Bow↗
 https://yuphastemple.com/?item=longbow | Longbow↗

@@ -1,6 +1,6 @@
 # leda 1부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (3045)
+## 글 (3046)
 첫 화면팀 25인
 레다
 1부2부
@@ -2986,6 +2986,7 @@ World Map↗
 0/1
 이동 순서
 제도에서 늦은 영입·검·장비를 정리하고 12장 완료
+2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지
 1부 완료 뒤 · 첫 보상 수령
 0/1
 공유 자원
@@ -3046,7 +3047,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2622)
+## 그림 (2627)
 /assets/portraits/c07.webp | 
 /yuphas/emblems/rose-tempest.webp | 
 /assets/portraits/pre-timeskip/large/leda.webp | 
@@ -5641,6 +5642,11 @@ World Map↗
 /assets/portraits/c47.webp | 
 /assets/portraits/c45.webp | 
 /assets/portraits/c07.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
 /assets/portraits/c07.webp | 
 /assets/skills/sword.webp | 
 /assets/skills/sword.webp | 
@@ -6646,7 +6652,7 @@ World Map↗
  [하르빈 인물 보기]
 루트별 지원 대화
  [맨 위로]
-## 링크 (117)
+## 링크 (122)
 / | 첫 화면
 /team/ | 팀 25인
 /leda/1/ | 1부
@@ -6764,3 +6770,8 @@ https://yuphastemple.com/?item=longbow | Longbow↗
 https://yuphastemple.com/map/leda/ | World Map↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/?item=iron-bow | Iron Bow↗
+https://yuphastemple.com/?item=ridersbane | Ridersbane↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
+https://yuphastemple.com/?item=longbow | Longbow↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword↗
+https://yuphastemple.com/?item=zanbato | Zanbato↗

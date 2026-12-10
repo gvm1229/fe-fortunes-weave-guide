@@ -1,6 +1,6 @@
 # dietrich 1부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (3325)
+## 글 (3326)
 첫 화면팀 25인
 디트리히
 1부2부
@@ -3300,6 +3300,7 @@ World Map↗
 0/1
 1부 완료
 동료·장비 준비를 끝냈으면 11/27 최종전에 들어가 디트리히 1부 완료. 같은 루트 재완료에 첫 보상 5,000을 다시 더하지 않음
+2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지
 12장 완료 뒤
 0/4
 저장
@@ -3326,7 +3327,7 @@ World Map↗
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (2547)
+## 그림 (2552)
 /assets/portraits/c05.webp | 
 /yuphas/emblems/house-lamine.webp | 
 /assets/portraits/pre-timeskip/large/dietrich.webp | 
@@ -5857,6 +5858,11 @@ World Map↗
 /assets/portraits/c47.webp | 
 /assets/portraits/c31.webp | 
 /assets/portraits/c05.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
 /assets/portraits/c05.webp | 디트리히 초상화
 /assets/portraits/c05.webp | 
 /assets/portraits/c05.webp | 
@@ -6865,7 +6871,7 @@ World Map↗
  [카타냐 인물 보기]
 루트별 지원 대화
  [맨 위로]
-## 링크 (153)
+## 링크 (158)
 / | 첫 화면
 /team/ | 팀 25인
 /dietrich/1/ | 1부
@@ -7018,4 +7024,9 @@ https://yuphastemple.com/map/dietrich/?q=Kothar%20Gar | Kothar Gar↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/?item=physic | Physic↗
 https://yuphastemple.com/map/dietrich/ | World Map↗
+https://yuphastemple.com/?item=ridersbane | Ridersbane↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
+https://yuphastemple.com/?item=longbow | Longbow↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword↗
+https://yuphastemple.com/?item=zanbato | Zanbato↗
 https://yuphastemple.com/map/dietrich/ | World Map↗
