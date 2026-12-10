@@ -12,3 +12,5 @@
 | content/derived/checklist.json | 상점의 고정 해금 날짜는 확인되지 않았다. |
 | content/derived/checklist.json | 놓친 1·2부 대화는 오벨리스크로 해당 장을 다시 해서 볼 수 있다는 자료가 있다(단일 출처). |
 | content/display-overrides.json | 이 C가 실제로 열렸다는 확인은 아직 없다(출처 한 곳). |
+| content/canon/chapters/*-war-plan.json | 2부에서 기본 철 무기를 장마다 지급한다는 내용은 블로그(Lv1 INFP 「만자천홍 공략 10편」) 한 곳에서만 나왔다. 게임 안내 화면은 "장마다 아이템 지급·무기 수리"까지만 말한다(2026-12-10). |
+| content/canon/chapters/*-war-plan.json | 전투 준비 화면에 들어간 뒤에는 길잡이 예언을 다시 볼 수 없다는 내용은 같은 블로그 한 곳에서만 나왔다(2026-12-10). |

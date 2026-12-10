@@ -40,3 +40,21 @@
 
 - arena-training-menu.webp: https://game8.jp/fe-banshisenko/816482 의 실제 메뉴 그림 https://img.game8.jp/13009695/71810cabc67f16ddc2f91444f0e9a6b0.webp/original · 일본어 화면 · 경험치 결과 화면이던 training-ui.png를 훈련 메뉴로 잘못 설명한 참조를 이 그림으로 정정
 
+## 2부 전투 요령 화면
+
+출처: [Lv1 INFP 네이버 블로그 「만자천홍 공략 10편」](https://blog.naver.com/skywhale0630/224459497787). 게임 이미지 © Nintendo / INTELLIGENT SYSTEMS.
+
+- assets/guide/part2-army-level.jpg · 전군 행동 · 전력 향상 단련 설명 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-army-notice.jpg · 행군 관리관 안내 · 전군 행동은 각 장마다 한 번 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-army-skill.jpg · 전군 행동 · 전군 기술 능력 훈련 설명 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-equip.jpg · 정비 화면 · 나이트 킬러와 장신구 소지 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-exam-esmeralda-after.jpg · 자격 시험 · 에스메랄다 트루바두르 선택 미리 보기 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-exam-esmeralda-before.jpg · 자격 시험 · 에스메랄다 칼라드리오스 마력 10 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-exam-noctula-after.jpg · 자격 시험 · 녹투라 트루바두르 선택 미리 보기 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-exam-noctula-before.jpg · 자격 시험 · 녹투라 바딩거 마력 11 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-iron-weapons.jpg · 소지품 화면 · 철의 활 여러 자루 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-main-quest.jpg · 행군 관리관 메뉴 · 메인 퀘스트를 고르면 자유행동 종료 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-prophecy.jpg · 길잡이 예언 · 아그리스 관문 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-sortie.jpg · 정비 화면 · GUEST 표시 게스트 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-supply-notice.jpg · 전투 준비 기간 안내 · 장마다 아이템 지급·무기 수리 · https://blog.naver.com/skywhale0630/224459497787
+- assets/guide/part2-terrain.jpg · 수풀 지형의 아군 · https://blog.naver.com/skywhale0630/224459497787
