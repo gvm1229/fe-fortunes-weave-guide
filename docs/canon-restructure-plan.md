@@ -1083,5 +1083,5 @@ Fable 검토 56(원본 해시 722db1f94f4ab20a, 높음 0·중간 3·낮음 6)을
 
 ### 1부 12장 반입 경고 (2026-12-10, 사용자 결정 "넣어 줘", Fable 검토 58 L8)
 
-- 네 루트 1부 마지막 완료 묶음(`cai-06`·`finish-dietrich-part1`·`finish-leda-part1`·`finish-theodora-part1`)에 `caution`(2부 반입) 한 줄: 2부는 12장 종료 시점 부대·소지품 그대로(원본 `archive/part2.html` "부대 · 아이템" 줄로 확인), 완료 전에 유효·장거리 무기와 장신구 장착, 기본 철 무기에 칸 낭비 금지.
-- 카이는 기존 주의 상자 뒤·그림 앞, 나머지는 빈 notes에 더함. 체크 칸 없음.
+- 네 루트 1부 마지막 완료 묶음(`cai-06`·`finish-dietrich-part1`·`finish-leda-part1`·`finish-theodora-part1`)에 `caution`(2부 반입) 한 줄: 2부는 12장 종료 시점 부대 그대로·장비 중인 물품만 반입(원본 `archive/part2.html` "부대"·"아이템" 줄로 확인), 완료 전에 유효·장거리 무기와 장신구 장착, 기본 철 무기에 칸 낭비 금지.
+- 카이는 `team-cai-recruit-audit`("1부 종료 전 · 2부 육성·3부 확보 명단") notes에 둠(Fable 검토 59 M2: cai-06에 넣으면 묶음 물품 수가 1→6이 되어 지도 단추 ?q=Levin Sword와 그림 설명 물품 링크가 빠짐. 새 블록은 표시 블록 수 고정 검사(verify oldBlockCounts)에 걸리고, |plain도 링크를 없애지 못함). 나머지는 완료 묶음 notes에 더함(할 일 아래에 그려짐, 검토 59 L3 그대로). 체크 칸 없음.

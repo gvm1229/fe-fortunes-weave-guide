@@ -1,363 +1,342 @@
 {
   "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). (regen = 옛 파일 재생성 차이 목록은 옛 파일을 지운 7단계에 지웠다.) snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotOrder = 개수가 같은 줄의 차례가 바뀐 파일(7단계 7-0, 없으면 칸 없음). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
-  "stage": "5단계 할 일 스테이지 8 theodora-plan·스테이지 9 dietrich-plan(2026-12-07, 배포 전 묶음)",
+  "stage": "1부 12장 2부 반입 경고(2026-12-10, 배포 전 묶음 · 기준 bb40f1b)",
   "snapshot": [
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 글 (3159)",
       "after": "## 글 (3160)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
-    },
-    {
-      "path": "content/snapshot/cai-1.tasks.txt",
-      "before": "제도의 반다르 상회에서는 실제 교환 목록의 선더 소드Levin Sword↗ 재고와 재료 따로 확인.",
-      "after": null,
-      "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 그림 (2295)",
       "after": "## 그림 (2300)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 링크 (108)",
-      "after": "## 링크 (112)",
+      "after": "## 링크 (113)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
-    },
-    {
-      "path": "content/snapshot/cai-1.tasks.txt",
-      "before": "https://yuphastemple.com/map/cai/?q=Levin%20Sword | World Map↗",
-      "after": null,
-      "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
-      "after": "2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
+      "after": "2부는 1부 12장 종료 시점의 부대 그대로 · 장비 중인 물품만 반입 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기(가진 것)와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
-    },
-    {
-      "path": "content/snapshot/cai-1.tasks.txt",
-      "before": null,
-      "after": "제도의 반다르 상회에서는 실제 교환 목록의 선더 소드 재고와 재료 따로 확인.",
-      "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/bow.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/sword.webp | ",
       "count": 3,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/spear.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
-    },
-    {
-      "path": "content/snapshot/cai-1.tasks.txt",
-      "before": null,
-      "after": "https://yuphastemple.com/map/cai/ | World Map↗",
-      "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
+      "count": 1,
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 글 (3325)",
       "after": "## 글 (3326)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 그림 (2547)",
       "after": "## 그림 (2552)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 링크 (153)",
       "after": "## 링크 (158)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
-      "after": "2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
+      "after": "2부는 1부 12장 종료 시점의 부대 그대로 · 장비 중인 물품만 반입 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기(가진 것)와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/sword.webp | ",
       "count": 3,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/bow.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/spear.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 글 (3045)",
       "after": "## 글 (3046)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 그림 (2622)",
       "after": "## 그림 (2627)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 링크 (117)",
       "after": "## 링크 (122)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
-      "after": "2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
+      "after": "2부는 1부 12장 종료 시점의 부대 그대로 · 장비 중인 물품만 반입 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기(가진 것)와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/bow.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/sword.webp | ",
       "count": 3,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/spear.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 글 (3367)",
       "after": "## 글 (3368)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 그림 (2517)",
       "after": "## 그림 (2522)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 링크 (168)",
       "after": "## 링크 (173)",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
-      "after": "2부는 1부 12장 종료 시점의 부대·소지품 그대로 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
+      "after": "2부는 1부 12장 종료 시점의 부대 그대로 · 장비 중인 물품만 반입 · 완료 전에 2부 출격할 동료에게 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기(가진 것)와 장신구 장착 · 기본 철 무기에 칸 낭비 금지",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/spear.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/bow.webp | ",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "/yuphas/icons/items/sword.webp | ",
       "count": 3,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
-      "reason": "사용자 결정 12-10: 1부 12장 완료 묶음에 2부 반입 장착 경고(Fable 검토 58 L8)"
+      "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     }
   ],
   "snapshotOrder": [],
