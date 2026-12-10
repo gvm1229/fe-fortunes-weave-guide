@@ -1,6 +1,6 @@
 # leda 2부 · 할 일 탭(정적 HTML, 접힌 장 포함)
 제목: 만자천홍 · 나의 공략
-## 글 (275)
+## 글 (280)
 첫 화면팀 25인
 레다
 1부2부
@@ -26,6 +26,11 @@
 기능과 역할을 준비해 합류
 피아나 소피아 하르빈
 루트별 육성·중단 기준첫 완료·군단/탈것 보존
+2부에는 장비 중인 물품만 반입 · 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지
+매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인
+남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: 바딩거 녹투라 마력 11 → 트루바두르 합격으로 12) · 합격률 100%만 응시
+전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)
+적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인
 2부는 1부에서 물품을 준비하고 지급 증서를 쓰는 기본안. 아래 6장 표는 네 루트에 공통 적용
 1장현재0/13
 레다 2부 1장 · 첫 보관 스킵 전 물품 확인
@@ -276,7 +281,7 @@ Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자
 0개
 기록을 가져오는 중입니다
 끝날 때까지 창을 닫거나 다른 곳을 누르지 마세요.
-## 그림 (190)
+## 그림 (198)
 /assets/portraits/c07.webp | 
 /yuphas/emblems/rose-tempest.webp | 
 /assets/portraits/pre-timeskip/large/leda.webp | 
@@ -303,6 +308,14 @@ Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자
 /assets/portraits/c50.webp | 
 /assets/portraits/c42.webp | 
 /assets/portraits/c51.webp | 
+/yuphas/icons/items/spear.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/bow.webp | 
+/yuphas/icons/items/sword.webp | 
+/yuphas/icons/items/sword.webp | 
+/assets/classes/bardinger.webp | 
+/assets/portraits/c41.webp | 
+/assets/classes/troubadour.webp | 
 /assets/portraits/c07.webp | 레다 초상화
 /assets/portraits/c05.webp | 디트리히 초상화
 /assets/portraits/c07.webp | 
@@ -548,11 +561,16 @@ Lv35 이상·필수 기능·시험 100%인 실제 투입 후보의 미합격 자
  [알렉산드라 인물 보기]
 루트별 지원 대화
  [맨 위로]
-## 링크 (13)
+## 링크 (18)
 / | 첫 화면
 /team/ | 팀 25인
 /leda/1/ | 1부
 /leda/2/ | 2부
+https://yuphastemple.com/?item=ridersbane | Ridersbane↗
+https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗
+https://yuphastemple.com/?item=longbow | Longbow↗
+https://yuphastemple.com/?item=levin-sword | Levin Sword↗
+https://yuphastemple.com/?item=zanbato | Zanbato↗
 https://yuphastemple.com/?item=kallas-bow | Kalla's Bow↗
 https://yuphastemple.com/?item=levin-sword | Levin Sword↗
 https://yuphastemple.com/map/leda/ | World Map↗

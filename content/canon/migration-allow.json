@@ -20137,6 +20137,531 @@
       "before": "p3-support-talks-20261112--eshmel | 이스마르 A는 1부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
       "after": "p3-support-talks-20261112--eshmel | 이스마르 A는 1·2부에 올린 지원으로 3부에서 보기. S는 지원 Lv5와 A 대화가 필요하며 여관이 아닌 곳에서 등장",
       "reason": "Fable 검토 57 M1: 이스마르 지원 1·2부(사용자 확인 12-08)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "## 글 (180)",
+      "after": "## 글 (185)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "## 그림 (168)",
+      "after": "## 그림 (176)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": "## 링크 (8)",
+      "after": "## 링크 (13)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "2부에는 장비 중인 물품만 반입 · 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: 바딩거 녹투라 마력 11 → 트루바두르 합격으로 12) · 합격률 100%만 응시",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/spear.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/sword.webp | ",
+      "count": 3,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/bow.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/bardinger.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c41.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/troubadour.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": "## 글 (177)",
+      "after": "## 글 (182)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": "## 그림 (179)",
+      "after": "## 그림 (187)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": "## 링크 (9)",
+      "after": "## 링크 (14)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "2부에는 장비 중인 물품만 반입 · 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: 바딩거 녹투라 마력 11 → 트루바두르 합격으로 12) · 합격률 100%만 응시",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/spear.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/sword.webp | ",
+      "count": 3,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/bow.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/bardinger.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c41.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/troubadour.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": "## 글 (275)",
+      "after": "## 글 (280)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": "## 그림 (190)",
+      "after": "## 그림 (198)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": "## 링크 (13)",
+      "after": "## 링크 (18)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "2부에는 장비 중인 물품만 반입 · 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: 바딩거 녹투라 마력 11 → 트루바두르 합격으로 12) · 합격률 100%만 응시",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/spear.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/sword.webp | ",
+      "count": 3,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/bow.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/bardinger.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/assets/portraits/c41.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/troubadour.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": "## 글 (175)",
+      "after": "## 글 (180)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": "## 그림 (164)",
+      "after": "## 그림 (171)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": "## 링크 (5)",
+      "after": "## 링크 (10)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "2부에는 장비 중인 물품만 반입 · 나이트 킬러Ridersbane↗·재계의 검Cleansing Blade↗·롱 보우Longbow↗·선더 소드Levin Sword↗·참마도Zanbato↗ 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: 바딩거 녹투라 마력 11 → 트루바두르 합격으로 12) · 합격률 100%만 응시",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/spear.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/sword.webp | ",
+      "count": 3,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "/yuphas/icons/items/bow.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/bardinger.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "/assets/classes/troubadour.webp | ",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=ridersbane | Ridersbane↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=cleansing-blade | Cleansing Blade↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=longbow | Longbow↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=levin-sword | Levin Sword↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
+      "count": 1,
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
     }
   ],
   "snapshotOrder": [
