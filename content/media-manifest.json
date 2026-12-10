@@ -1097,7 +1097,7 @@
   {
     "source": "assets/guide/SOURCES.md",
     "target": "assets/guide/SOURCES.md",
-    "sha256": "2046862ded3fe8d60cb09d6cc89ac9c3bf6d0077e86aa4d414cfae33619ac7d5"
+    "sha256": "ce43c476753c35ac78d3baf23bff6366ee9df8e18028144ce80042b08ac17459"
   },
   {
     "source": "assets/guide/theater-ui.png",
@@ -2503,5 +2503,75 @@
     "source": "assets/weapons/SOURCES.md",
     "target": "assets/weapons/SOURCES.md",
     "sha256": "1447b33d8f2a245927575fd8c89a4c09636b9387863564e70e8757144fad0fd6"
+  },
+  {
+    "source": "assets/guide/part2-army-level.jpg",
+    "target": "assets/guide/part2-army-level.jpg",
+    "sha256": "7a515cb438df955b76be08d6e7e7305f8585df1d25d55a26e8c8900482a05ba8"
+  },
+  {
+    "source": "assets/guide/part2-army-notice.jpg",
+    "target": "assets/guide/part2-army-notice.jpg",
+    "sha256": "66a63ff38eb85ba11f4f2033fba3fcfcac8d22adaa5aee2c94715cf95b714de4"
+  },
+  {
+    "source": "assets/guide/part2-army-skill.jpg",
+    "target": "assets/guide/part2-army-skill.jpg",
+    "sha256": "d5262d93fe77ec44595212886622ccc6970a30edbf69b804cc8dae397d5950f8"
+  },
+  {
+    "source": "assets/guide/part2-equip.jpg",
+    "target": "assets/guide/part2-equip.jpg",
+    "sha256": "2e526f812028e171f55864e69382cf9fa793852143089ba6abcb29376572f266"
+  },
+  {
+    "source": "assets/guide/part2-exam-esmeralda-after.jpg",
+    "target": "assets/guide/part2-exam-esmeralda-after.jpg",
+    "sha256": "1ab180207eb6d50ec26c22996d79eefe63f6949b1f4c1cfa645764f59b756cd4"
+  },
+  {
+    "source": "assets/guide/part2-exam-esmeralda-before.jpg",
+    "target": "assets/guide/part2-exam-esmeralda-before.jpg",
+    "sha256": "74aa0c351df8f66b0fd85c5ba5f326f5f94fed2ea211eb8e4f510e9593ae3894"
+  },
+  {
+    "source": "assets/guide/part2-exam-noctula-after.jpg",
+    "target": "assets/guide/part2-exam-noctula-after.jpg",
+    "sha256": "d49fa756cd10b401728180667a017ff3b81359f15d9322eacec7a5d30f881162"
+  },
+  {
+    "source": "assets/guide/part2-exam-noctula-before.jpg",
+    "target": "assets/guide/part2-exam-noctula-before.jpg",
+    "sha256": "e6605cb434778ccb2085c8734c5fd6f249aa152fb21f05a8a2896499ea95f382"
+  },
+  {
+    "source": "assets/guide/part2-iron-weapons.jpg",
+    "target": "assets/guide/part2-iron-weapons.jpg",
+    "sha256": "c17c0216b7a291dc34f95b41d2804d62ae7880d913bc154fdef9db9a50a263af"
+  },
+  {
+    "source": "assets/guide/part2-main-quest.jpg",
+    "target": "assets/guide/part2-main-quest.jpg",
+    "sha256": "971d852824b8311e336856b0e8a0b8d11eb11d2e4b90465df837c20517ace9d0"
+  },
+  {
+    "source": "assets/guide/part2-prophecy.jpg",
+    "target": "assets/guide/part2-prophecy.jpg",
+    "sha256": "ed4df85c392c79fd19dcd8b67d68dc2018ae7f5b01bee6f3ef3fa65322d8842c"
+  },
+  {
+    "source": "assets/guide/part2-sortie.jpg",
+    "target": "assets/guide/part2-sortie.jpg",
+    "sha256": "95d03cba2e2564e020da8232e96fd6ce95d89a57960184ec9d304a81ca900763"
+  },
+  {
+    "source": "assets/guide/part2-supply-notice.jpg",
+    "target": "assets/guide/part2-supply-notice.jpg",
+    "sha256": "22ef18e07a4dc77a5b04d7c0258680b606b998912d5b71bdc322bae2c28d59dc"
+  },
+  {
+    "source": "assets/guide/part2-terrain.jpg",
+    "target": "assets/guide/part2-terrain.jpg",
+    "sha256": "85238e394780c1b1dfded156877b9fab7791db5f3d7d2958c9fd68f54e522b4d"
   }
 ]

@@ -39,3 +39,4 @@
 - assets/guide/cai-custom-axle.png · 메가이라 시장 차축 구매 · 같은 Game8 원문의 실제 화면. 한국어판 아이템명은 미확인.
 
 - arena-training-menu.webp: https://game8.jp/fe-banshisenko/816482 의 실제 메뉴 그림 https://img.game8.jp/13009695/71810cabc67f16ddc2f91444f0e9a6b0.webp/original · 일본어 화면 · 경험치 결과 화면이던 training-ui.png를 훈련 메뉴로 잘못 설명한 참조를 이 그림으로 정정
+

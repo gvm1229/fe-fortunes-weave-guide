@@ -35,11 +35,11 @@
             {
               "type": "caution",
               "items": [
-                "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 미루지 말고 1~4장에 사용",
+                "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 행군 관리관에서 메인 퀘스트를 고르면 자유행동이 끝나니 군행동 먼저 · 미루지 말고 1~4장에 사용",
                 "2부에는 장비 중인 물품만 반입 · {item:나이트 킬러}·{item:재계의 검}·{item:롱 보우}·{item:선더 소드}·{item:참마도} 같은 유효·장거리 무기와 장신구를 우선 장착 · 기본 철 무기·흔한 무기에 칸 낭비 금지",
-                "매 전투 뒤 무기 내구 자동 회복·기본 철 무기 무한 지급(미확인, 블로그 단일 출처) · 맞으면 철 무기 2~3개로 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
+                "상점 없음 · 장마다 아이템 지급·무기 수리(게임 안내 화면) · 기본 철 무기 지급으로 철 무기 2~3개 들고 전투 기술 위주 운용 · 장마다 장비가 바뀔 수 있어 준비 화면에서 소지품 재확인",
                 "남은 증서로 현재 능력이 병종 최저 능력치보다 낮은 병종 응시 → 합격 시 모자란 만큼 기본 능력 영구 상승(예: {class:bardinger|plain} {c:noctula} 마력 11 → {class:troubadour|plain} 합격으로 12) · 합격률 100%만 응시",
-                "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 병종·맵 장치 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
+                "전투 준비 화면 진입 전 흰 까마귀의 횃대에서 길잡이 예언으로 추천 레벨·병과·무기 등급·출격 인원·맵 확인 · 준비 화면에 들어간 뒤에는 다시 보기 불가(미확인, 블로그 단일 출처)",
                 "적 능력이 높아 평지 맞대결 불리 · 수풀(회피)·마법진(방어) 칸에 먼저 자리 잡고 적을 조금씩 유인"
               ],
               "category": [
@@ -49,6 +49,48 @@
                 "증서",
                 "횃대 예언",
                 "지형"
+              ]
+            },
+            {
+              "type": "image",
+              "group": true,
+              "images": [
+                {
+                  "src": "assets/guide/part2-equip.jpg",
+                  "alt": "2부 장비 화면 · 나이트 킬러와 장신구",
+                  "zoom": "그림 크게 보기",
+                  "caption": "2부 반입 장비 예 · {item:나이트 킬러}·장신구 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-supply-notice.jpg",
+                  "alt": "2부 전투 준비 기간 안내 · 장마다 아이템 지급과 무기 수리",
+                  "zoom": "그림 크게 보기",
+                  "caption": "게임 안내 · 상점 없음, 장마다 아이템 지급·무기 수리 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-iron-weapons.jpg",
+                  "alt": "2부 소지품 화면 · 지급된 철의 활",
+                  "zoom": "그림 크게 보기",
+                  "caption": "지급된 철 무기 · 전투 기술용 여분 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-sortie.jpg",
+                  "alt": "2부 출격 화면 · 아군과 게스트",
+                  "zoom": "그림 크게 보기",
+                  "caption": "출격 화면 · 아군 13명 + 게스트 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-prophecy.jpg",
+                  "alt": "길잡이 예언 화면 · 추천 레벨·병과·출격 인원·맵",
+                  "zoom": "그림 크게 보기",
+                  "caption": "길잡이 예언 · {c:cai} 2부 2장 예(추천 {lv:37}·상급직·비행 병과·아군 13 + 게스트 2) {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-terrain.jpg",
+                  "alt": "수풀 지형에 자리 잡은 아군",
+                  "zoom": "그림 크게 보기",
+                  "caption": "수풀 칸에 먼저 자리 잡고 유인 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                }
               ]
             }
           ]
@@ -270,6 +312,66 @@
               "type": "doc",
               "url": "notes/army-readiness-review.html",
               "label": "평준화·증서 근거"
+            },
+            {
+              "type": "image",
+              "group": true,
+              "images": [
+                {
+                  "src": "assets/guide/part2-army-notice.jpg",
+                  "alt": "행군 관리관 안내 · 전군 행동은 장마다 한 번",
+                  "zoom": "그림 크게 보기",
+                  "caption": "게임 안내 · 전군 행동은 장마다 한 번, 세 가지 중 하나 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-army-level.jpg",
+                  "alt": "전군 행동 · 전력 향상 단련",
+                  "zoom": "그림 크게 보기",
+                  "caption": "전력 향상 단련(평준화) · 상위권 수준까지 레벨 올림 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-army-skill.jpg",
+                  "alt": "전군 행동 · 전군 기술 능력 훈련",
+                  "zoom": "그림 크게 보기",
+                  "caption": "전군 기술 능력 훈련 · 동료 전원 기술 능력 향상 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-main-quest.jpg",
+                  "alt": "행군 관리관 메뉴 · 메인 퀘스트를 고르면 자유행동 종료",
+                  "zoom": "그림 크게 보기",
+                  "caption": "메인 퀘스트를 고르면 자유행동 끝 · 전군 행동 먼저 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "group": true,
+              "images": [
+                {
+                  "src": "assets/guide/part2-exam-noctula-before.jpg",
+                  "alt": "녹투라 자격 시험 전 · 마력 11",
+                  "zoom": "그림 크게 보기",
+                  "caption": "{c:noctula} {class:bardinger|plain} · 마력 11 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-exam-noctula-after.jpg",
+                  "alt": "녹투라 트루바두르 합격 뒤 · 마력 12",
+                  "zoom": "그림 크게 보기",
+                  "caption": "{class:troubadour|plain} 합격 뒤 · 마력 12 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-exam-esmeralda-before.jpg",
+                  "alt": "에스메랄다 자격 시험 전 · 마력 10",
+                  "zoom": "그림 크게 보기",
+                  "caption": "{c:esmeralda} {class:caladrius|plain} · 마력 10 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                },
+                {
+                  "src": "assets/guide/part2-exam-esmeralda-after.jpg",
+                  "alt": "에스메랄다 트루바두르 합격 뒤 · 마력 12",
+                  "zoom": "그림 크게 보기",
+                  "caption": "{class:troubadour|plain} 합격 뒤 · 마력 12 {a:https://blog.naver.com/skywhale0630/224459497787|그림 출처}"
+                }
+              ]
             }
           ]
         }
@@ -441,7 +543,7 @@
             {
               "type": "caution",
               "items": [
-                "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 미뤄 둔 평준화·기술 훈련은 지금 실행"
+                "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 메인 퀘스트 고르기 전에 미뤄 둔 평준화·기술 훈련 실행"
               ],
               "category": "군행동"
             }

@@ -6,9 +6,9 @@ export const IMAGE_COUNTS = {
   'leda-plan': {portraits: 567, skills: 468, gods: 235, classes: 25, guides: 42, locations: 55},
   'dietrich-plan': {portraits: 536, skills: 413, gods: 184, classes: 50, guides: 57, locations: 83},
   'cai-plan': {portraits: 485, skills: 481, gods: 109, classes: 69, guides: 36, locations: 58},
-  'theodora-war-plan': {portraits: 35, skills: 1, gods: 0, classes: 3, guides: 0, locations: 0},
-  'leda-war-plan': {portraits: 34, skills: 0, gods: 0, classes: 3, guides: 4, locations: 3},
-  'dietrich-war-plan': {portraits: 31, skills: 1, gods: 0, classes: 5, guides: 2, locations: 2},
-  'cai-war-plan': {portraits: 26, skills: 3, gods: 0, classes: 14, guides: 0, locations: 0},
+  'theodora-war-plan': {portraits: 35, skills: 1, gods: 0, classes: 3, guides: 14, locations: 0},
+  'leda-war-plan': {portraits: 34, skills: 0, gods: 0, classes: 3, guides: 18, locations: 3},
+  'dietrich-war-plan': {portraits: 31, skills: 1, gods: 0, classes: 5, guides: 16, locations: 2},
+  'cai-war-plan': {portraits: 26, skills: 3, gods: 0, classes: 14, guides: 14, locations: 0},
   'part3-plan': {portraits: 120, skills: 88, gods: 0, classes: 75, guides: 29, locations: 45},
 };
