@@ -20141,9 +20141,9 @@
     {
       "path": "content/snapshot/cai-2.tasks.txt",
       "before": "## 글 (180)",
-      "after": "## 글 (185)",
+      "after": "## 글 (187)",
       "count": 1,
-      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형) · 군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
     },
     {
       "path": "content/snapshot/cai-2.tasks.txt",
@@ -20274,9 +20274,9 @@
     {
       "path": "content/snapshot/dietrich-2.tasks.txt",
       "before": "## 글 (177)",
-      "after": "## 글 (182)",
+      "after": "## 글 (184)",
       "count": 1,
-      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형) · 군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
     },
     {
       "path": "content/snapshot/dietrich-2.tasks.txt",
@@ -20407,9 +20407,9 @@
     {
       "path": "content/snapshot/leda-2.tasks.txt",
       "before": "## 글 (275)",
-      "after": "## 글 (280)",
+      "after": "## 글 (282)",
       "count": 1,
-      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형) · 군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
     },
     {
       "path": "content/snapshot/leda-2.tasks.txt",
@@ -20540,9 +20540,9 @@
     {
       "path": "content/snapshot/theodora-2.tasks.txt",
       "before": "## 글 (175)",
-      "after": "## 글 (180)",
+      "after": "## 글 (182)",
       "count": 1,
-      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+      "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형) · 군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
     },
     {
       "path": "content/snapshot/theodora-2.tasks.txt",
@@ -20662,6 +20662,62 @@
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
       "reason": "2부 전투 요령 블로그 반영 12-10: 네 루트 2부 시작 전 주의 상자(반입·내구·증서·횃대 예언·지형)"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 미루지 말고 1~4장에 사용",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/cai-2.tasks.txt",
+      "before": null,
+      "after": "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 미뤄 둔 평준화·기술 훈련은 지금 실행",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 미루지 말고 1~4장에 사용",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/dietrich-2.tasks.txt",
+      "before": null,
+      "after": "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 미뤄 둔 평준화·기술 훈련은 지금 실행",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 미루지 말고 1~4장에 사용",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/leda-2.tasks.txt",
+      "before": null,
+      "after": "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 미뤄 둔 평준화·기술 훈련은 지금 실행",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "군행동(평준화·기술 훈련·봉사)은 2부 4장까지만 · 5장부터 메뉴가 사라지고 게임 안에 미리 알림 없음(블로그) · 미루지 말고 1~4장에 사용",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
+    },
+    {
+      "path": "content/snapshot/theodora-2.tasks.txt",
+      "before": null,
+      "after": "이번 4장이 마지막 군행동 · 5~6장은 메뉴 없음 · 미뤄 둔 평준화·기술 훈련은 지금 실행",
+      "count": 1,
+      "reason": "군행동 4장 마감 경고 12-10: 2부 시작 전 주의 상자 첫 줄·4장 군행동 묶음 주의"
     }
   ],
   "snapshotOrder": [
