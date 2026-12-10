@@ -8443,7 +8443,7 @@
         "skills": 1,
         "gods": 0,
         "classes": 3,
-        "guides": 0,
+        "guides": 14,
         "locations": 0
       },
       "actual": {
@@ -8451,7 +8451,7 @@
         "skills": 1,
         "gods": 0,
         "classes": 3,
-        "guides": 0,
+        "guides": 14,
         "locations": 0
       },
       "passed": true
@@ -8463,7 +8463,7 @@
         "skills": 0,
         "gods": 0,
         "classes": 3,
-        "guides": 4,
+        "guides": 18,
         "locations": 3
       },
       "actual": {
@@ -8471,7 +8471,7 @@
         "skills": 0,
         "gods": 0,
         "classes": 3,
-        "guides": 4,
+        "guides": 18,
         "locations": 3
       },
       "passed": true
@@ -8483,7 +8483,7 @@
         "skills": 1,
         "gods": 0,
         "classes": 5,
-        "guides": 2,
+        "guides": 16,
         "locations": 2
       },
       "actual": {
@@ -8491,7 +8491,7 @@
         "skills": 1,
         "gods": 0,
         "classes": 5,
-        "guides": 2,
+        "guides": 16,
         "locations": 2
       },
       "passed": true
@@ -8503,7 +8503,7 @@
         "skills": 3,
         "gods": 0,
         "classes": 14,
-        "guides": 0,
+        "guides": 14,
         "locations": 0
       },
       "actual": {
@@ -8511,7 +8511,7 @@
         "skills": 3,
         "gods": 0,
         "classes": 14,
-        "guides": 0,
+        "guides": 14,
         "locations": 0
       },
       "passed": true
