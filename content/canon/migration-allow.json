@@ -5,7 +5,7 @@
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 글 (3159)",
-      "after": "## 글 (3167)",
+      "after": "## 글 (3166)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -89,7 +89,7 @@
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 글 (3325)",
-      "after": "## 글 (3339)",
+      "after": "## 글 (3338)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -173,7 +173,7 @@
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 글 (3045)",
-      "after": "## 글 (3055)",
+      "after": "## 글 (3054)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -257,7 +257,7 @@
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 글 (3367)",
-      "after": "## 글 (3387)",
+      "after": "## 글 (3385)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -341,7 +341,7 @@
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 단추 (845)",
-      "after": "## 단추 (852)",
+      "after": "## 단추 (851)",
       "count": 1,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
@@ -349,13 +349,13 @@
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": null,
       "after": "미루기",
-      "count": 14,
+      "count": 12,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 단추 (990)",
-      "after": "## 단추 (1003)",
+      "after": "## 단추 (1002)",
       "count": 1,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
@@ -363,13 +363,13 @@
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": null,
       "after": "미루기",
-      "count": 26,
+      "count": 24,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 단추 (976)",
-      "after": "## 단추 (985)",
+      "after": "## 단추 (984)",
       "count": 1,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
@@ -377,7 +377,7 @@
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": null,
       "after": "미루기",
-      "count": 18,
+      "count": 16,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
     {
@@ -404,7 +404,7 @@
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 단추 (892)",
-      "after": "## 단추 (911)",
+      "after": "## 단추 (909)",
       "count": 1,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     },
@@ -412,7 +412,7 @@
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": null,
       "after": "미루기",
-      "count": 38,
+      "count": 34,
       "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     }
   ],
