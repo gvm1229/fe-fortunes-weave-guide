@@ -10,7 +10,7 @@
 
 ## 사용자 규칙(강제)
 
-[docs/user-rules.md](docs/user-rules.md)의 규칙을 모두 지킨다. 화면·자료 규칙은 검사가 막고, 아래 P04~P12는 사람이 지키는 절차다(자동 검사 아님). 배포는 `node scripts/release.mjs check` → Fable 5.2 검토 → 커밋 → `node scripts/release.mjs deploy`로만 한다.
+[docs/user-rules.md](docs/user-rules.md)의 규칙을 모두 지킨다. 화면·자료 규칙은 검사가 막고, 아래 P04~P12는 사람이 지키는 절차다(자동 검사 아님). 배포는 `node scripts/release.mjs check` → 검토 기록 → 커밋 → `node scripts/release.mjs deploy`로만 한다. **Fable 검토·자문은 2026-12-14부터 다시 말할 때까지 하지 않는다(사용자 지시, 비용)**: 검토 기록은 진행 담당이 직접 확인(fast·check)한 내용으로 쓴다.
 
 - 수정 중에는 `node scripts/release.mjs fast`(ID 기준 목록·화면 글 스냅숏·자료 검사·tsc, 관문 기록 안 씀), 배포 전 한 번만 `check`. 화면 글이 일부러 바뀌면 `fast` 뒤 `node scripts/render-text.mjs --out .tmp/fast-preview/out`(check 뒤면 `--out` 없이)으로 `content/snapshot/`을 새로 쓰고 diff를 함께 커밋한다. 새 체크 ID는 `node scripts/ids-check.mjs --add`(기준 목록 `content/canon/ids-baseline.json`은 더하기만).
 
