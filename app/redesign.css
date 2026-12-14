@@ -712,23 +712,23 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 /* ---------- 여기부터 어두운 테마 그림 조각 ---------- */
 
 /* 7. 3조각 알약(buttonLeft 왼쪽 끝 + buttonCenter 늘림 + 뒤집은 buttonLeft 오른쪽 끝): 열린 탭·주 단추 */
-.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]){
+.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]){
   position:relative;border-color:transparent;
   background:url('/yuphas/buttonLeft.png') left top/18px 100% no-repeat,url('/yuphas/buttonCenter.png') center/calc(100% - 34px) 100% no-repeat;
   color:#FFF4D9;
 }
-.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on])::after{
+.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on])::after{
   content:'';position:absolute;inset-block:0;inset-inline-end:0;inline-size:18px;background:url('/yuphas/buttonLeft.png') 0 0/100% 100% no-repeat;transform:scaleX(-1);pointer-events:none;
 }
-.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top):hover{filter:brightness(1.12);text-shadow:0 0 2px #CAB99D,0 0 8px rgb(202 185 157 / .6)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) .button-primary:not(.to-top):hover{filter:brightness(1.12);text-shadow:0 0 2px #CAB99D,0 0 8px rgb(202 185 157 / .6)}
 .dark .team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]{padding-inline:22px}
 /* 휴대폰 아래 탭 줄: 안 고른 탭 = 그 사이트 좁은 화면 메뉴 단추 그림 */
 @media(max-width:767px){.dark .guide-navigation button:not([aria-current]){background:url('/yuphas/buttonInactiveBG5.png') 0 0/100% 100% no-repeat}}
 
 /* 8. 판 단추(tileBg3 질감 + 1px 테두리), 호버 = 올리브 바탕 */
-.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) :is(.button:not(.button-primary):not(.button-accent),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
 .dark .team-page .ui-tabs-list button.ui-press:not([data-state=active]):not([data-state=on]){background:transparent;border-color:transparent}
-.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) :is(.button:not(.button-primary):not(.button-accent),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
 .dark :is(.app-shell,.sheet) .checklist input{border-color:var(--accent)}
 .dark .to-top{border:1px solid var(--edge)}
 
@@ -819,8 +819,8 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
    뒤집은 규칙 목록은 docs/yuphas-sample-plan.md '사이트 우선' 절. 내용·자료·동작은 그대로. */
 
 /* 19a. 글꼴: 그 사이트는 글 전체가 명조 한 벌 → 본문도 Nocturne(라틴·숫자) + Gowun Batang 400(한글) */
-:is(.app-shell,.sheet,.team-page,.home){font-family:'Nocturne',var(--font-heading),var(--font-pretendard),serif}
-:is(.app-shell,.sheet,.team-page,.home) :is(input,select,textarea,button){font-family:inherit}
+:is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog){font-family:'Nocturne',var(--font-heading),var(--font-pretendard),serif}
+:is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(input,select,textarea,button){font-family:inherit}
 
 /* 19b. 글 크기: 그 사이트 1440px 기준값(본문 15~16px, 작은 글 92%, 장 이름 28.8px, 탭·단추 15.84~16px, 구역 제목 16.2px 700 자간 .08em).
    휴대폰에서 글을 0.78배로 줄이는 맞춤 축소 스크립트는 화면 배치 장치라 가져오지 않고, 같은 px를 그대로 쓴다. */
@@ -832,8 +832,8 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 .page-heading h1{font-size:28.8px}
 .group-title{font-size:18px}
 .context-rail h2,.prep-content>h2,.workspace main>h2,.gold-tables>section>h3{font-size:16.2px;letter-spacing:.08em;color:var(--heading-ink)}
-:is(.app-shell,.sheet,.team-page,.home) :is(.button,.text-link,select,.check-control,.backup-menu>summary,.guide-navigation button,.ui-press,.search,.search input){font-size:16px}
-:is(.app-shell,.sheet,.team-page) :is(.reference-chip,.condition-chip,[data-condition-chip],.game-badge,.progress-chip,.person-inline,.source-markup .text-link){font-size:15px}
+:is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button,.text-link,select,.check-control,.backup-menu>summary,.guide-navigation button,.ui-press,.search,.search input){font-size:16px}
+:is(.app-shell,.sheet,.team-page,.yuphas-dialog) :is(.reference-chip,.condition-chip,[data-condition-chip],.game-badge,.progress-chip,.person-inline,.source-markup .text-link){font-size:15px}
 
 /* 19c. 누를 곳 크기: 그 사이트 값(채운 단추 36px, 탭 32px, 목록 줄 위아래 .3em) */
 :is(.app-shell,.sheet,.team-page,.home) :is(.button,.text-link,select,.check-control,.route-head .check-control,.backup-menu>summary,.ui-press,.route-head .status-button){min-block-size:36px;padding-block:4px}
@@ -853,7 +853,7 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 
 /* 19f. 글 외곽선·빛(어두운 테마, 그 사이트에는 어두운 테마만 있음): 모든 글에 4방향 검정 48% 외곽선, 이름에는 두꺼운 외곽선 + 빛.
    탭 호버·본문 링크 호버도 빛. */
-.dark :is(.app-shell,.sheet,.team-page,.home){text-shadow:-1px -1px 0 #0000007a,1px -1px 0 #0000007a,-1px 1px 0 #0000007a,1px 1px 0 #0000007a}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog){text-shadow:-1px -1px 0 #0000007a,1px -1px 0 #0000007a,-1px 1px 0 #0000007a,1px 1px 0 #0000007a}
 .dark .unit-name{text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000}
 .dark :is(.route-banner-art h1,.home .route-card-content h2){text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000,0 0 2px #CAB99D,0 0 5px #CAB99D,0 0 10px #CAB99D,0 0 20px #CAB99D}
 .dark :is(.guide-navigation button,.team-page .ui-tabs-list button):hover,.dark :is(.reference-chip,.person-inline,.source-markup .text-link,.text-link):hover{text-shadow:0 0 2px #CAB99D,0 0 4px #CAB99D,0 0 5px #CAB99D}
@@ -1105,27 +1105,28 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 .person-card:has(.person-card-open:focus-visible){outline:2px solid #FFE8C4;outline-offset:2px}
 @media(max-width:767px){.person-card .y-card{min-block-size:200px}.role-tabs{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.person-card{transition:none}}
-/* 로그인 창(2026-11-28): 시트(z 50·51) 위에 뜬다. */
-.login-overlay{position:fixed;inset:0;z-index:60;background:rgb(0 0 0 / .6)}
-.login-box{position:fixed;z-index:61;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:12px;inline-size:min(420px,calc(100vw - 32px));max-block-size:calc(100dvh - 32px);overflow:auto;padding:28px 24px;border-radius:16px;background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:0 8px 24px #0006;font-size:18px;text-align:center}
-.login-box p{margin:0}.login-title{margin:0;font-size:22px;font-weight:700}
-.login-form{display:grid;gap:12px;inline-size:100%;text-align:start}
-.login-form label{display:grid;gap:6px}
-.login-form input{min-block-size:48px;padding:8px 12px;font:inherit;color:var(--text);background:var(--surface-2);border:1px solid var(--line);border-radius:10px}
-.login-form input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.login-error{color:#ff9b8f;font-weight:600}
-.login-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.login-actions .button{min-block-size:48px;min-inline-size:120px;justify-content:center}
+/* 로그인 창(2026-11-28): 시트(z 50·51) 위에 뜬다. 2026-12-14 사용자 요청으로 미루기 창과 같은 판(.yuphas-dialog). */
+.login-box{inline-size:min(480px,calc(100vw - 16px))}
+.login-form{display:grid;gap:12px;padding:0 20px 12px}
+.login-form label{display:grid;gap:6px;color:var(--text)}
+.login-form input{min-block-size:48px;padding:8px 12px;font:inherit;font-size:16px;color:var(--text);background:#192D34;border:2px solid #484E44;border-radius:0}
+.login-form input:focus-visible{outline:2px solid #FFE8C4;outline-offset:1px;border-color:#60593E}
+.login-error{margin:0;color:#ff9b8f;font-weight:600}
+.login-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.login-actions .button{min-block-size:48px;justify-content:center}
 /* 변경 기록(2026-11-28, U76) */
 .history-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:16px}.history-list>li{border-block-start:1px solid var(--line);padding-block-start:12px}.history-when{margin:0 0 6px;font-weight:700}.history-list ul{margin:0;padding-inline-start:20px;display:grid;gap:4px}.history-list a{color:inherit;text-decoration:underline}
-/* 영입 미루기(2026-12-14): 묶음 안 한 줄(표시 칩·단추). 창은 병종 고르기 창과 같은 판(질감 + 위·아래 테두리 그림, 각진 모서리),
-   주 단추 두 개 첫 줄·취소 둘째 줄. 창은 body에 붙으므로 단추 그림 규칙(7·8)에 .postpone-box를 더했다. */
+/* 영입 미루기(2026-12-14): 묶음 안 한 줄(표시 칩·단추).
+   화면 안 창(.yuphas-dialog, 미루기·로그인): 병종 고르기 창과 같은 판(질감 + 위·아래 테두리 그림, 각진 모서리). 창은 body에 붙으므로
+   사이트 글꼴·글 크기·단추 그림·글 그림자 규칙의 범위에 .yuphas-dialog를 더했다. 취소 단추는 늘 빨간 바탕·흰 글(사용자 요청 12-14). */
 .postpone-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}.postpone-row .button{min-block-size:44px}
-.postpone-box{position:fixed;z-index:61;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;inline-size:min(560px,calc(100vw - 16px));max-block-size:calc(100dvh - 16px);overflow:auto;background:#142324 url('/yuphas/listCenter2.png') center/100% auto;color:var(--text);box-shadow:0 8px 32px rgb(0 0 0 / .6)}
-.postpone-box:focus{outline:none}
-.postpone-box::before{content:'';display:block;block-size:12px;background:url('/yuphas/listTop.png') center top/100% 100% no-repeat;flex-shrink:0}
-.postpone-box::after{content:'';display:block;block-size:12px;background:url('/yuphas/listBottom.png') center bottom/100% 100% no-repeat;flex-shrink:0}
-.postpone-title{margin:0;padding:8px 20px 4px;font-family:'Nocturne',var(--font-heading),var(--font-pretendard),serif;font-weight:700;font-size:22px;color:var(--text)}
-.postpone-desc{margin:0;padding:0 20px 16px;font-size:18px;line-height:1.6;color:var(--muted);word-break:keep-all}
-.postpone-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 12px}.postpone-actions .button{min-block-size:48px;justify-content:center;word-break:keep-all}.postpone-actions .postpone-cancel{grid-column:1/-1}
-.postpone-actions .button:focus-visible{outline:2px solid #FFE8C4;outline-offset:2px}
-@media (max-width:479px){.postpone-actions{grid-template-columns:1fr}}
+.yuphas-dialog{position:fixed;z-index:61;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;inline-size:min(560px,calc(100vw - 16px));max-block-size:calc(100dvh - 16px);overflow:auto;background:#142324 url('/yuphas/listCenter2.png') center/100% auto;color:var(--text);box-shadow:0 8px 32px rgb(0 0 0 / .6);font-size:16px;line-height:1.5}
+.yuphas-dialog:focus{outline:none}
+.yuphas-dialog::before{content:'';display:block;block-size:12px;background:url('/yuphas/listTop.png') center top/100% 100% no-repeat;flex-shrink:0}
+.yuphas-dialog::after{content:'';display:block;block-size:12px;background:url('/yuphas/listBottom.png') center bottom/100% 100% no-repeat;flex-shrink:0}
+.yuphas-dialog-title{margin:0;padding:8px 20px 4px;font-family:'Nocturne',var(--font-heading),var(--font-pretendard),serif;font-weight:700;font-size:22px;color:var(--text)}
+.yuphas-dialog-desc{margin:0;padding:0 20px 16px;color:var(--text);word-break:keep-all}
+.yuphas-dialog .button:focus-visible{outline:2px solid #FFE8C4;outline-offset:2px}
+.dark .yuphas-dialog .button.dialog-cancel{background:#B3261E;border:1px solid #B3261E;color:#FFFFFF;text-shadow:none}
+.dark .yuphas-dialog .button.dialog-cancel:hover{background:#C93128;border-color:#C93128;color:#FFFFFF}
+.postpone-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 12px}.postpone-actions .button{min-block-size:48px;justify-content:center;word-break:keep-all}.postpone-actions .dialog-cancel{grid-column:1/-1}
+@media (max-width:479px){.postpone-actions,.login-actions{grid-template-columns:1fr}}
