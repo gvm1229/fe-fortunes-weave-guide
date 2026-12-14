@@ -1117,3 +1117,7 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 .login-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.login-actions .button{min-block-size:48px;min-inline-size:120px;justify-content:center}
 /* 변경 기록(2026-11-28, U76) */
 .history-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:16px}.history-list>li{border-block-start:1px solid var(--line);padding-block-start:12px}.history-when{margin:0 0 6px;font-weight:700}.history-list ul{margin:0;padding-inline-start:20px;display:grid;gap:4px}.history-list a{color:inherit;text-decoration:underline}
+/* 영입 미루기(2026-12-14): 묶음 안 한 줄(표시 칩·단추), 창 단추는 첫 줄 두 개·둘째 줄 취소 */
+.postpone-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}.postpone-row .button{min-block-size:44px}
+.postpone-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;inline-size:100%}.postpone-actions .button{min-block-size:48px;justify-content:center}.postpone-actions .postpone-cancel{grid-column:1/-1}
+@media (max-width:420px){.postpone-actions{grid-template-columns:1fr}}

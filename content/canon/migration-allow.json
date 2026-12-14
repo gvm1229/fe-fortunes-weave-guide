@@ -1,11 +1,11 @@
 {
   "note": "정본 재구성 단계마다 일부러 바꾼 것(docs/canon-restructure-plan.md 4절). (regen = 옛 파일 재생성 차이 목록은 옛 파일을 지운 7단계에 지웠다.) snapshot = 화면 글 스냅숏의 바뀐 줄(같은 바뀜은 count로 묶음, snapshotBase 커밋과 비교). snapshotOrder = 개수가 같은 줄의 차례가 바뀐 파일(7단계 7-0, 없으면 칸 없음). snapshotAdded = snapshotBase에 없던 새 스냅숏 파일의 비교 기준(그 단계 바꾸기 전 코드로 만든 사본). 단계를 배포하면 snapshot·snapshotAdded를 비우고 snapshotBase를 그 배포 커밋으로 옮긴다.",
-  "stage": "1부 12장 2부 반입 경고(2026-12-10, 배포 전 묶음 · 기준 bb40f1b)",
+  "stage": "1부 12장 2부 반입 경고(2026-12-10, 배포 전 묶음 · 기준 bb40f1b) · 영입 미루기(2026-12-14)",
   "snapshot": [
     {
       "path": "content/snapshot/cai-1.tasks.txt",
       "before": "## 글 (3159)",
-      "after": "## 글 (3160)",
+      "after": "## 글 (3167)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -89,7 +89,7 @@
     {
       "path": "content/snapshot/dietrich-1.tasks.txt",
       "before": "## 글 (3325)",
-      "after": "## 글 (3326)",
+      "after": "## 글 (3339)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -173,7 +173,7 @@
     {
       "path": "content/snapshot/leda-1.tasks.txt",
       "before": "## 글 (3045)",
-      "after": "## 글 (3046)",
+      "after": "## 글 (3055)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -257,7 +257,7 @@
     {
       "path": "content/snapshot/theodora-1.tasks.txt",
       "before": "## 글 (3367)",
-      "after": "## 글 (3368)",
+      "after": "## 글 (3387)",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
     },
@@ -337,6 +337,83 @@
       "after": "https://yuphastemple.com/?item=zanbato | Zanbato↗",
       "count": 1,
       "reason": "사용자 결정 12-10: 1부 12장 2부 반입 경고(Fable 검토 58 L8 · 검토 59 반영: 부대 그대로·장비 중 물품만, 카이는 완료 묶음 앞 블록)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": "## 단추 (845)",
+      "after": "## 단추 (852)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/cai-1.tasks.txt",
+      "before": null,
+      "after": "미루기",
+      "count": 14,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": "## 단추 (990)",
+      "after": "## 단추 (1003)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/dietrich-1.tasks.txt",
+      "before": null,
+      "after": "미루기",
+      "count": 26,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": "## 단추 (976)",
+      "after": "## 단추 (985)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/leda-1.tasks.txt",
+      "before": null,
+      "after": "미루기",
+      "count": 18,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "## 글 (1219)",
+      "after": "## 글 (1223)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": "## 단추 (257)",
+      "after": "## 단추 (261)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/part3-3.tasks.txt",
+      "before": null,
+      "after": "미루기",
+      "count": 8,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": "## 단추 (892)",
+      "after": "## 단추 (911)",
+      "count": 1,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
+    },
+    {
+      "path": "content/snapshot/theodora-1.tasks.txt",
+      "before": null,
+      "after": "미루기",
+      "count": 38,
+      "reason": "사용자 요청 12-14: 영입 묶음 미루기 단추(이 장 끝·다음 장으로 미루기)"
     }
   ],
   "snapshotOrder": [],

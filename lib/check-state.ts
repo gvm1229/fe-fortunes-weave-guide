@@ -1,6 +1,9 @@
 /** 내 상태(2026-11-15 사용자 요청): 축복 단계·가호 레벨·파편·골드. 사이트 자료에는 넣지 않고 진행 기록 서버(2026-11-28 U75)와 JSON 백업에 있다. */
 export type Status = { boons: Record<string, number>; gods: Record<string, number>; shards?: number; gold?: number };
-export type CheckState = { schemaVersion: 1; revision: number; updatedAt?: string; checks: Record<string, boolean>; status?: Status; builds?: Builds };
+export type CheckState = { schemaVersion: 1; revision: number; updatedAt?: string; checks: Record<string, boolean>; status?: Status; builds?: Builds; postponed?: Postponed };
+/** 영입 미루기(2026-12-14 사용자 요청): 할 일 묶음 ID → 그 묶음을 그릴 장 제목(같은 장이면 그 장 끝, 다른 장이면 그 장 끝으로 옮김). */
+export type Postponed = Record<string, string>;
+export const POSTPONE_KEY_MAX = 200, POSTPONE_TITLE_MAX = 40;
 /**
  * 인물 육성 기록(2026-11-27 사용자 요청, U72): 루트마다(1·2부는 같은 회차라 한 기록, 3부는 part3) 인물 슬러그 → 레벨·병종·숙련 등급·메모.
  * 내보내기 파일에서는 체크 기록과 같은 파일의 선택 필드다(필드가 없어도 유효하므로 schemaVersion은 1 그대로). 브라우저 저장소에서는 체크 기록과 다른 열쇠에 둔다
@@ -31,7 +34,18 @@ export function validateChecks(value: unknown, limits?: StatusLimits, strict = f
   if(d.schemaVersion!==1 || !Number.isInteger(d.revision) || d.revision<0 || !d.checks || typeof d.checks!=='object' || Array.isArray(d.checks) || Object.values(d.checks).some(x=>typeof x!=='boolean') || (d.updatedAt!==undefined && typeof d.updatedAt!=='string')) throw new Error('기존 checklist.json 형식의 파일을 선택하세요.');
   const status = d.status === undefined ? undefined : validateStatus(d.status, limits);
   const builds = d.builds === undefined ? undefined : strict ? validateBuilds(d.builds) : sanitizeBuilds(d.builds);
-  return {schemaVersion:1,revision:d.revision,...(d.updatedAt?{updatedAt:d.updatedAt}:{}),checks:migrateRouteIds(d.checks),...(status?{status}:{}),...(builds&&Object.keys(builds).length?{builds}:{})};
+  const postponed = d.postponed === undefined ? undefined : readPostponed(d.postponed, strict);
+  return {schemaVersion:1,revision:d.revision,...(d.updatedAt?{updatedAt:d.updatedAt}:{}),checks:migrateRouteIds(d.checks),...(status?{status}:{}),...(builds&&Object.keys(builds).length?{builds}:{}),...(postponed&&Object.keys(postponed).length?{postponed}:{})};
+}
+/** 미루기 기록 읽기. strict(가져오기·서버)면 틀린 칸에서 오류, 아니면 틀린 칸만 버린다. */
+function readPostponed(value: unknown, strict: boolean): Postponed {
+  if (!isObj(value)) { if (strict) throw new Error('미루기 기록(postponed)이 객체가 아닙니다.'); return {}; }
+  const out: Postponed = {};
+  for (const [id, title] of Object.entries(value)) {
+    const ok = id.length > 0 && id.length <= POSTPONE_KEY_MAX && typeof title === 'string' && title.length > 0 && title.length <= POSTPONE_TITLE_MAX;
+    if (ok) out[id] = title as string; else if (strict) throw new Error(`미루기 기록 "${id.slice(0, 40)}"의 장 이름이 틀렸습니다.`);
+  }
+  return out;
 }
 const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
 /** 가져오기 파일의 육성 기록 엄격 검사(모양만: 루트·칸 이름, 레벨 범위, 숙련·등급 값, 메모 길이). 틀리면 이유를 말하는 오류(파일 전체 거절, 지금 기록은 그대로). 빈 인물·루트는 결과에서 뺀다. */

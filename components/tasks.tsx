@@ -2,9 +2,10 @@
 import { DateOdometer } from './date-odometer';
 import { currentGameDate, formatGameDate, PART1_YEAR } from '@/lib/game-date';
 import { useEffect, useRef, useState, ViewTransition } from 'react';
-import { Check, Download, Upload, ArrowDown, ChevronDown, Archive, Trash2, LogIn, LogOut } from 'lucide-react';
+import { Check, Download, Upload, ArrowDown, ChevronDown, Archive, Trash2, LogIn, LogOut, CalendarClock } from 'lucide-react';
+import * as Dialog from '@radix-ui/react-dialog';
 import type { Group } from '@/lib/content';
-import type { Chapter } from '@/lib/checklist';
+import type { Chapter, SourceBlock } from '@/lib/checklist';
 import { chapterGroups } from '@/lib/checklist';
 import { checked } from '@/lib/check-state';
 import { autoChecked, groupSteps } from '@/lib/status';
@@ -24,8 +25,8 @@ import { YuphasGroup } from './yuphas';
 import { verificationTail } from '@/lib/display';
 import { lordEmblems, blockMapTarget } from '@/lib/yuphas';
 import { blockMapText } from '@/lib/map-target';
-export function Tasks({route,label,part,chapters,groups,onDoc,onPerson,people=[],context}:{route:string;label:string;part:string;chapters:Chapter[];groups:Group[];onDoc:(url:string)=>void;onPerson?:(name:string)=>void;people?:string[];context?:(chapter:Chapter)=>React.ReactNode}){
-  const checks=useChecks(),[announce,setAnnounce]=useState(''),[selected,setSelected]=useState<string|null>(null),[importPhase,setImportPhase]=useState<ImportPhase>({state:'idle'}),[imported,setImported]=useState(''),upload=useRef<HTMLInputElement>(null),toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
+export function Tasks({route,label,part,chapters:source,groups,onDoc,onPerson,people=[],context}:{route:string;label:string;part:string;chapters:Chapter[];groups:Group[];onDoc:(url:string)=>void;onPerson?:(name:string)=>void;people?:string[];context?:(chapter:Chapter)=>React.ReactNode}){
+  const checks=useChecks(),[postponing,setPostponing]=useState<{id:string;title:string;here:string;next:string|null}|null>(null),[announce,setAnnounce]=useState(''),[selected,setSelected]=useState<string|null>(null),[importPhase,setImportPhase]=useState<ImportPhase>({state:'idle'}),[imported,setImported]=useState(''),upload=useRef<HTMLInputElement>(null),toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
   /** 가져오기: 전체 화면을 막고(최소 0.6초 보여 깜빡이지 않게) 파일을 읽어 검사한 뒤 저장한다. 실패 이유는 막는 창에 보인다.
    *  성공 알림은 파일 내용으로 만든다: 파일에 내 상태가 없으면 '내 상태 없음'이라고 알려 예전 파일·오래된 탭을 구별할 수 있게 한다. */
   async function importFile(file:File,afterLogin=false){
@@ -68,6 +69,8 @@ export function Tasks({route,label,part,chapters,groups,onDoc,onPerson,people=[]
     let io:IntersectionObserver|undefined;
     if(!CSS.supports('container-type: scroll-state')){io=new IntersectionObserver(([e])=>element.classList.toggle('is-stuck',e.intersectionRatio<1&&e.boundingClientRect.top<1),{threshold:[1],rootMargin:'-1px 0px 0px 0px'});io.observe(element);}
     return ()=>{observer.disconnect();io?.disconnect();removeEventListener('scroll',flag);removeEventListener('resize',flag);document.documentElement.removeAttribute('data-head-stuck');document.documentElement.style.removeProperty('--task-header-height');};},[]);
+  /* 영입 미루기(2026-12-14): 미룬 묶음은 옮긴 장 끝에 그린다. 현재 장·다음 할 일·이동·장 완료는 모두 옮긴 자리 기준. */
+  const {chapters,origin}=placeChapters(source,checks.data.postponed||{});
   const active=chapters.find(c=>chapterGroups(c,groups).some(g=>g.actions.some(a=>!checked(a,g.id,checks.effective))))||chapters.at(-1)!;
   useEffect(()=>{
     if(!checks.ready||scrolled.current)return;
@@ -119,11 +122,38 @@ export function Tasks({route,label,part,chapters,groups,onDoc,onPerson,people=[]
     {c.event&&<GuideImage className="chapter-event" source src={'/'+c.event.src} alt={c.event.alt}/>}
     {c.blocks.map(b=>{const g=groups.find(g=>g.id===b.id),Container=g?'details':'section',Header=g?'summary':'header';return <YuphasGroup key={b.id}><Container open={g?true:undefined} className={g?'action-group':'chapter-supplement'} data-source-block={b.id} id={b.id}>
       {(g||b.portraits.length>0)&&<Header>{g&&<ChevronDown size={22}/ >}{g&&<span className="group-title">{b.heading.length&&!g.plainTitle?<SourceMarkup nodes={b.heading} {...markupProps} skip={new Set(b.portraits.map(p=>p.name.replace(/ 초상화.*$/,'')))}/>:<GameText text={g.title} skip={new Set(b.portraits.map(p=>p.name.replace(/ 초상화.*$/,'')))}/>}</span>}<div className="group-portraits">{b.portraits.map(p=>{const name=p.name.replace(/ 초상화.*$/,''),img=<img key={p.src} data-source-image className={final25Class(p.name)} src={'/'+personPortrait(p.src,part,p.name)} alt={p.name} title={p.name} loading="lazy"/>;/* 제목 초상화도 인물 서랍을 연다(2026-11-15 사용자 결정). 접기 단추(summary)는 움직이지 않는다. */return onPerson&&people.includes(name)?<button type="button" key={p.src} className="portrait-button" aria-label={`${name} 인물 보기`} onClick={e=>{e.preventDefault();e.stopPropagation();onPerson(name);}}>{img}</button>:img;})}</div>{g&&<span className="group-count">{g.actions.filter(a=>checked(a,g.id,checks.effective)).length}/{g.actions.length}</span>}</Header>}
+      {g&&/영입/.test(g.title)&&(()=>{const from=origin.get(g.id),groupDone=g.actions.every(a=>checked(a,g.id,checks.effective));if(groupDone&&!from)return null;const at=chapters.findIndex(x=>x.title===c.title);return <div className="postpone-row">{from&&<span className="progress-chip">{from===c.title?'장 끝으로 미룸':`${from}에서 미룸`}</span>}{!groupDone&&<Button variant="secondary" disabled={!checks.ready} onClick={()=>setPostponing({id:g.id,title:g.title,here:c.title,next:chapters[at+1]?.title??null})}><CalendarClock size={20} aria-hidden="true"/> 미루기</Button>}{from&&<Button variant="secondary" disabled={!checks.ready} onClick={()=>checks.postpone(g.id,null)}>미루기 취소</Button>}</div>;})()}
       {g&&groupSteps(g.actions.map(a=>a.id)).length>0&&<BoonSummary ids={g.actions.map(a=>a.id)}/>}{g&&<ol className="checklist">{g.actions.map(a=><li key={a.id} tabIndex={-1} hidden={hideDone&&checked(a,g.id,checks.effective)} data-complete={checked(a,g.id,checks.effective)}><input id={a.id} type="checkbox" checked={checked(a,g.id,checks.effective)} disabled={!checks.ready||autoChecked(a.id,checks.data.status)} aria-label={a.text} onChange={e=>{const value=e.target.checked;void celebrate(cg,c.title,a.id,value,e.currentTarget);checks.toggle(a.id,value);}}/><div><span className="action-category">{a.category}</span>{autoChecked(a.id,checks.data.status)&&<span className="status-owned">내 상태에서 보유</span>}<div className="action-text"><SourceMarkup nodes={actionNodes(c,g,a)} {...markupProps}/></div></div></li>)}</ol>}
       <div className="action-notes">{g?.plainNotes?g.notes.map((n,i)=><p key={i}>{verificationTail(n.text)}</p>):<SourceMarkup nodes={b.notes} {...markupProps} map={blockMapTarget(blockMapText(b),route)}/>}</div>
     </Container></YuphasGroup>;})}
-  </details>;})}</div></div>{context&&context(chapter)}</div>{gameDate&&<DateOdometer value={formatGameDate(PART1_YEAR,gameDate)} label={`게임 날짜 ${PART1_YEAR}년 ${gameDate.m}월 ${gameDate.d}일`}/>}<ImportOverlay phase={importPhase} onClose={()=>setImportPhase({state:'idle'})}/>{/* 알림 칸은 늘 두어 화면 읽기 프로그램이 새 문구를 읽게 한다. */}<p className={imported?'import-toast':'sr-only'} aria-live="polite">{imported}</p></>;
+  </details>;})}</div></div>{context&&context(chapter)}</div>{gameDate&&<DateOdometer value={formatGameDate(PART1_YEAR,gameDate)} label={`게임 날짜 ${PART1_YEAR}년 ${gameDate.m}월 ${gameDate.d}일`}/>}<ImportOverlay phase={importPhase} onClose={()=>setImportPhase({state:'idle'})}/><PostponeDialog target={postponing} onClose={()=>setPostponing(null)} onPick={chapter=>{if(postponing)checks.postpone(postponing.id,chapter);setPostponing(null);}}/>{/* 알림 칸은 늘 두어 화면 읽기 프로그램이 새 문구를 읽게 한다. */}<p className={imported?'import-toast':'sr-only'} aria-live="polite">{imported}</p></>;
 }
 export function chapterDates(chapter:Chapter){const dates=chapter.blocks.flatMap(b=>b.title.match(/\d{1,2}\/\d{1,2}(?:\s*~\s*\d{1,2}\/\d{1,2})?/g)||[]);return [...new Set(dates)].join(' · ');}
 
 function reveal(target:Element){let parent:Element|null=target;while(parent){if(parent instanceof HTMLDetailsElement)parent.open=true;parent=parent.parentElement;}}
+
+/** 미룬 묶음(묶음 ID → 장 제목)을 그 장 끝으로 옮긴 장 목록과, 옮긴 묶음의 원래 장. 없는 장 이름은 무시한다. */
+export function placeChapters(chapters:Chapter[],postponed:Record<string,string>){
+  const titles=new Set(chapters.map(c=>c.title)),origin=new Map<string,string>(),moving:SourceBlock[]=[];
+  const stripped=chapters.map(c=>({...c,blocks:c.blocks.filter(b=>{const to=postponed[b.id];if(!b.group||!to||!titles.has(to))return true;origin.set(b.id,c.title);moving.push(b);return false;})}));
+  return {chapters:stripped.map(c=>({...c,blocks:[...c.blocks,...moving.filter(b=>postponed[b.id]===c.title)]})),origin};
+}
+
+/** 미루기 창(2026-12-14 사용자 요청): 알림창이 아닌 화면 안 창. 첫 줄 '장 끝으로'·'다음 장으로', 둘째 줄 '취소'. 로그인 창과 같은 모양. */
+function PostponeDialog({target,onClose,onPick}:{target:{title:string;here:string;next:string|null}|null;onClose:()=>void;onPick:(chapter:string)=>void}){
+  return <Dialog.Root open={!!target} onOpenChange={open=>{if(!open)onClose();}}>
+    <Dialog.Portal>
+      <Dialog.Overlay className="login-overlay"/>
+      <Dialog.Content className="login-box postpone-box" aria-describedby="postpone-desc">
+        <CalendarClock size={36} aria-hidden="true"/>
+        <Dialog.Title className="login-title">영입 미루기</Dialog.Title>
+        <p id="postpone-desc" className="muted">{target&&<GameText text={target.title}/>}</p>
+        <div className="postpone-actions">
+          <Button onClick={()=>target&&onPick(target.here)}>이 장 끝으로 미루기</Button>
+          <Button onClick={()=>target?.next&&onPick(target.next)} disabled={!target?.next}>{target?.next?`다음 장(${target.next})으로 미루기`:'다음 장 없음'}</Button>
+          <Button variant="secondary" className="postpone-cancel" onClick={onClose}>취소</Button>
+        </div>
+      </Dialog.Content>
+    </Dialog.Portal>
+  </Dialog.Root>;
+}

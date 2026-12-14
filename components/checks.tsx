@@ -181,6 +181,8 @@ export function useChecks() {
         // 내 상태가 없는 예전 파일은 지금의 내 상태를 지우지 않는다. 육성 기록이 없는(또는 빈) 파일도 지금 육성 기록을 지우지 않는다(2026-11-27 U72).
         ...(!data.status && d.status ? { status: d.status } : {}),
         ...(!data.builds && d.builds ? { builds: d.builds } : {}),
+        // 미루기 기록이 없는 파일도 지금 미루기를 지우지 않는다(2026-12-14).
+        ...(!data.postponed && d.postponed ? { postponed: d.postponed } : {}),
       }), (saved, message) => saved ? ok(!!data.builds) : fail(new Error(message || '저장하지 못했습니다.')), false));
     },
     retry: () => { void load(true); },
@@ -188,6 +190,8 @@ export function useChecks() {
     clear: () => commit(d => ({ ...empty, ...(d.builds ? { builds: d.builds } : {}) })),
     /** 인물 육성 기록 한 사람 고치기. patch가 null이면 그 사람 기록을 지운다. */
     setBuild: (route: BuildRoute, slug: string, patch: Partial<Build> | null, name?: string) => commit(d => { const { builds: old, ...rest } = d; const builds = nextBuilds(old, route, slug, patch); return { ...rest, ...(builds ? { builds } : {}) }; }, undefined, true, name ? { [`build:${route}/${slug}`]: name } : undefined),
+    /** 영입 미루기(2026-12-14): 묶음을 chapter 장 끝에 그린다. null이면 미루기를 취소한다. */
+    postpone: (groupId: string, chapter: string | null) => commit(d => { const { postponed: old, ...rest } = d; const next = { ...old }; if (chapter === null) delete next[groupId]; else next[groupId] = chapter; return { ...rest, ...(Object.keys(next).length ? { postponed: next } : {}) }; }),
     /** 로그인 창을 연다. then이 있으면 로그인 뒤 이어서 한다. */
     login: (then?: () => void) => requestLogin(then),
     logout,
