@@ -712,23 +712,23 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 /* ---------- 여기부터 어두운 테마 그림 조각 ---------- */
 
 /* 7. 3조각 알약(buttonLeft 왼쪽 끝 + buttonCenter 늘림 + 뒤집은 buttonLeft 오른쪽 끝): 열린 탭·주 단추 */
-.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]){
+.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]){
   position:relative;border-color:transparent;
   background:url('/yuphas/buttonLeft.png') left top/18px 100% no-repeat,url('/yuphas/buttonCenter.png') center/calc(100% - 34px) 100% no-repeat;
   color:#FFF4D9;
 }
-.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on])::after{
+.dark :is(.guide-navigation button[aria-current],.team-page .ui-tabs-list button[data-state=active],:is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top),.team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on])::after{
   content:'';position:absolute;inset-block:0;inset-inline-end:0;inline-size:18px;background:url('/yuphas/buttonLeft.png') 0 0/100% 100% no-repeat;transform:scaleX(-1);pointer-events:none;
 }
-.dark :is(.app-shell,.sheet,.team-page,.home) .button-primary:not(.to-top):hover{filter:brightness(1.12);text-shadow:0 0 2px #CAB99D,0 0 8px rgb(202 185 157 / .6)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) .button-primary:not(.to-top):hover{filter:brightness(1.12);text-shadow:0 0 2px #CAB99D,0 0 8px rgb(202 185 157 / .6)}
 .dark .team-page .scenario-toggles button[data-state=on],.app-shell .role-tabs button[data-state=on]{padding-inline:22px}
 /* 휴대폰 아래 탭 줄: 안 고른 탭 = 그 사이트 좁은 화면 메뉴 단추 그림 */
 @media(max-width:767px){.dark .guide-navigation button:not([aria-current]){background:url('/yuphas/buttonInactiveBG5.png') 0 0/100% 100% no-repeat}}
 
 /* 8. 판 단추(tileBg3 질감 + 1px 테두리), 호버 = 올리브 바탕 */
-.dark :is(.app-shell,.sheet,.team-page,.home) :is(.button:not(.button-primary):not(.button-accent),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) :is(.button:not(.button-primary):not(.button-accent),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
 .dark .team-page .ui-tabs-list button.ui-press:not([data-state=active]):not([data-state=on]){background:transparent;border-color:transparent}
-.dark :is(.app-shell,.sheet,.team-page,.home) :is(.button:not(.button-primary):not(.button-accent),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.postpone-box) :is(.button:not(.button-primary):not(.button-accent),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
 .dark :is(.app-shell,.sheet) .checklist input{border-color:var(--accent)}
 .dark .to-top{border:1px solid var(--edge)}
 
@@ -1117,7 +1117,15 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 .login-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.login-actions .button{min-block-size:48px;min-inline-size:120px;justify-content:center}
 /* 변경 기록(2026-11-28, U76) */
 .history-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:16px}.history-list>li{border-block-start:1px solid var(--line);padding-block-start:12px}.history-when{margin:0 0 6px;font-weight:700}.history-list ul{margin:0;padding-inline-start:20px;display:grid;gap:4px}.history-list a{color:inherit;text-decoration:underline}
-/* 영입 미루기(2026-12-14): 묶음 안 한 줄(표시 칩·단추), 창 단추는 첫 줄 두 개·둘째 줄 취소 */
+/* 영입 미루기(2026-12-14): 묶음 안 한 줄(표시 칩·단추). 창은 병종 고르기 창과 같은 판(질감 + 위·아래 테두리 그림, 각진 모서리),
+   주 단추 두 개 첫 줄·취소 둘째 줄. 창은 body에 붙으므로 단추 그림 규칙(7·8)에 .postpone-box를 더했다. */
 .postpone-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}.postpone-row .button{min-block-size:44px}
-.postpone-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;inline-size:100%}.postpone-actions .button{min-block-size:48px;justify-content:center}.postpone-actions .postpone-cancel{grid-column:1/-1}
-@media (max-width:420px){.postpone-actions{grid-template-columns:1fr}}
+.postpone-box{position:fixed;z-index:61;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;inline-size:min(560px,calc(100vw - 16px));max-block-size:calc(100dvh - 16px);overflow:auto;background:#142324 url('/yuphas/listCenter2.png') center/100% auto;color:var(--text);box-shadow:0 8px 32px rgb(0 0 0 / .6)}
+.postpone-box:focus{outline:none}
+.postpone-box::before{content:'';display:block;block-size:12px;background:url('/yuphas/listTop.png') center top/100% 100% no-repeat;flex-shrink:0}
+.postpone-box::after{content:'';display:block;block-size:12px;background:url('/yuphas/listBottom.png') center bottom/100% 100% no-repeat;flex-shrink:0}
+.postpone-title{margin:0;padding:8px 20px 4px;font-family:'Nocturne',var(--font-heading),var(--font-pretendard),serif;font-weight:700;font-size:22px;color:var(--text)}
+.postpone-desc{margin:0;padding:0 20px 16px;font-size:18px;line-height:1.6;color:var(--muted);word-break:keep-all}
+.postpone-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 12px}.postpone-actions .button{min-block-size:48px;justify-content:center;word-break:keep-all}.postpone-actions .postpone-cancel{grid-column:1/-1}
+.postpone-actions .button:focus-visible{outline:2px solid #FFE8C4;outline-offset:2px}
+@media (max-width:479px){.postpone-actions{grid-template-columns:1fr}}

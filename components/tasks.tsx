@@ -139,15 +139,14 @@ export function placeChapters(chapters:Chapter[],postponed:Record<string,string>
   return {chapters:stripped.map(c=>({...c,blocks:[...c.blocks,...moving.filter(b=>postponed[b.id]===c.title)]})),origin};
 }
 
-/** 미루기 창(2026-12-14 사용자 요청): 알림창이 아닌 화면 안 창. 첫 줄 '장 끝으로'·'다음 장으로', 둘째 줄 '취소'. 로그인 창과 같은 모양. */
+/** 미루기 창(2026-12-14 사용자 요청): 알림창이 아닌 화면 안 창. 첫 줄 '장 끝으로'·'다음 장으로', 둘째 줄 '취소'. 병종 고르기 창과 같은 yuphastemple 판 모양(app/redesign.css .postpone-box). */
 function PostponeDialog({target,onClose,onPick}:{target:{title:string;here:string;next:string|null}|null;onClose:()=>void;onPick:(chapter:string)=>void}){
   return <Dialog.Root open={!!target} onOpenChange={open=>{if(!open)onClose();}}>
     <Dialog.Portal>
-      <Dialog.Overlay className="login-overlay"/>
-      <Dialog.Content className="login-box postpone-box" aria-describedby="postpone-desc">
-        <CalendarClock size={36} aria-hidden="true"/>
-        <Dialog.Title className="login-title">영입 미루기</Dialog.Title>
-        <p id="postpone-desc" className="muted">{target&&<GameText text={target.title}/>}</p>
+      <Dialog.Overlay className="class-picker-overlay"/>
+      <Dialog.Content className="postpone-box" aria-describedby="postpone-desc">
+        <Dialog.Title className="postpone-title">영입 미루기</Dialog.Title>
+        <p id="postpone-desc" className="postpone-desc">{target&&<GameText text={target.title}/>}</p>
         <div className="postpone-actions">
           <Button onClick={()=>target&&onPick(target.here)}>이 장 끝으로 미루기</Button>
           <Button onClick={()=>target?.next&&onPick(target.next)} disabled={!target?.next}>{target?.next?`다음 장(${target.next})으로 미루기`:'다음 장 없음'}</Button>
