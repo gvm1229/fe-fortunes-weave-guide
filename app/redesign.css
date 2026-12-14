@@ -3,7 +3,7 @@
   --portrait-bg:#16272D;
   color:var(--text); background:var(--bg);
 }
-.dark .app-shell[data-route],.dark .sheet[data-route],.dark .team-page {
+.dark .app-shell[data-route],.dark .sheet[data-route],.dark .team-page,.dark .yuphas-dialog {
   --bg:#191918; --surface:#232322; --surface-2:#2C2C2A;
   --text:#ECEAE4; --muted:#B4B1A8; --line:#3A3A37; --table-line:#4A4A46;
   --primary:#C9C3DA; --primary-fg:#1F1D26; --secondary:#343432;
@@ -661,12 +661,12 @@ body{word-break:keep-all;overflow-wrap:break-word}
 @font-face{font-family:'Nocturne';src:url('/yuphas/NocturneSerif-Regular.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;ascent-override:95%;descent-override:25%;line-gap-override:0%;unicode-range:U+0020-007E,U+00A0-00FF,U+2010-2027,U+2030-205E,U+20AC,U+2122}
 
 /* 1. 토큰 */
-.app-shell[data-route],.sheet[data-route],.team-page,.home{
+.app-shell[data-route],.sheet[data-route],.team-page,.home,.yuphas-dialog{
   --tab-open:var(--surface);
   --r-panel:0px; --r-control:0px;
   --y-divider:url('/yuphas/dividerT.png');
 }
-.dark .app-shell[data-route],.dark .sheet[data-route],.dark .team-page{
+.dark .app-shell[data-route],.dark .sheet[data-route],.dark .team-page,.dark .yuphas-dialog{
   --bg:#05171B; --surface:#142324; --surface-2:#192D34;
   --text:#FFE8C4; --muted:#ACAAB9; --line:#383D38; --table-line:#484E44;
   --primary:#CAB99D; --primary-fg:#142324; --secondary:#192D34;
@@ -726,9 +726,9 @@ html.dark body:has(.app-shell),html.dark body:has(.team-page),html.dark body:has
 @media(max-width:767px){.dark .guide-navigation button:not([aria-current]){background:url('/yuphas/buttonInactiveBG5.png') 0 0/100% 100% no-repeat}}
 
 /* 8. 판 단추(tileBg3 질감 + 1px 테두리), 호버 = 올리브 바탕 */
-.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent):not(.dialog-cancel),select,.check-control,.backup-menu>summary,.team-page .ui-press:not([data-state=active]):not([data-state=on]),.role-tabs .ui-press:not([data-state=on])){background:url('/yuphas/tileBg3.png') center/cover #192D34;border:1px solid var(--edge)}
 .dark .team-page .ui-tabs-list button.ui-press:not([data-state=active]):not([data-state=on]){background:transparent;border-color:transparent}
-.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
+.dark :is(.app-shell,.sheet,.team-page,.home,.yuphas-dialog) :is(.button:not(.button-primary):not(.button-accent):not(.dialog-cancel),.backup-menu>summary,select):hover{background:#3B453A;border-color:var(--edge-hi);color:var(--text)}
 .dark :is(.app-shell,.sheet) .checklist input{border-color:var(--accent)}
 .dark .to-top{border:1px solid var(--edge)}
 
