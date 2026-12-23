@@ -1102,3 +1102,24 @@ Fable 검토 56(원본 해시 722db1f94f4ab20a, 높음 0·중간 3·낮음 6)을
 결과(2026-12-16): `recruits.json` 조건 16줄(안나 4·신 셋 12)과 출처 4개, U95 줄 미확인 목록을 고침. 스냅숏 9개 파일 60줄 바뀜(허용 목록 `snapshot` 92항목, 기준 24a9e28). fast 통과. 배포 안 함(다음 배포에 함께).
 
 사용자 결정(12-16): 신 셋 병종은 일본판 이름과 발음이 같은 한국어 이름으로 — 사전에 이미 있는 `{class:the-trident}`(더 트라이던트, 아우로라)·`{class:the-avatar}`(디 아바타르, 주라·스미르노스) 참조로 바꿈. 미확인에서 뺌. 허용 목록 다시 만듦(209항목).
+
+## 새 동료 넷 남은 미확인 채우기 (2026-12-23, 작성 세션 Opus)
+
+사용자 지시(12-20·12-23): 남은 미확인 4개를 다시 찾고, 새 동료 넷을 실제로 쓴 사람들의 평가도 찾는다.
+
+찾은 것(출처끼리 다르면 어느 쪽을 왜 썼는지 적음):
+- 안나 합류 레벨은 합류 시점에 따라 다름: 3부 2구간 42·4구간 50·5구간 55·6구간 60([annasnotebook 안나](https://annasnotebook.net/en/characters/anna/), 2구간 42는 [yuphastemple](https://yuphastemple.com/recruiting/)과 영상 댓글의 실제 플레이어도 같음). [outputlag](https://outputlag.com/guides/fire-emblem-fortunes-weave-recruit-aurora-smyrnos-jurah-anna/)의 "Lv60"은 늦게 영입한 값과 같음. 3구간 값은 못 찾음.
+- 3부 비밀 상점은 하루 종일 영업, 밤 18:00~5:59는 1부 안나([annasnotebook DLC 2탄](https://annasnotebook.net/en/guides/dlc-wave2/)·[The Click](https://www.theclick.gg/how-to-recruit-anna-in-fire-emblem-fortunes-weave/)). outputlag의 "밤 노점"은 1부 글과 섞인 것으로 보고 쓰지 않음.
+- 가격: 정가 20,000G×6 = 120,000G. 지금까지 적은 14,000G는 축복 '도구 가격 할인' 30% 값(84,000G)이었음 → 고침(annasnotebook 표).
+- 레다편: 레다 1부에는 외전이 없고 10장 안나 상점은 외전 클리어로 치지 않음. 카이·디트리히·세오도라 가운데 한 루트에서 외전 클리어 뒤 그 루트 12장까지 완료하면 기록이 공유되어 3부에서 합류(annasnotebook·The Click). yuphastemple의 레다 "Not recruitable"은 레다 1부에서 조건을 못 채운다는 뜻으로 봄.
+- 지원: 넷 모두 지원 대화 없음(annasnotebook, 신 셋은 Eurogamer 인용 기사도 같음). 영입에 필요한 지원·명성 조건은 yuphastemple·annasnotebook·outputlag 어디에도 없음 → 배지 '지원·명성 미확인'을 뺌(자동 합류 인물과 같은 값 0). 12-07 "배지는 지금대로" 결정은 자료가 없을 때의 것이라 대체.
+
+할 일: `recruits.json` 안나·신 셋 조건·카드 이유·routes·출처 → U95 줄 → fast → 스냅숏·허용 목록 → 커밋. 사용자 평가는 화면에 넣지 않고 아래 결과에 적음.
+
+결과(2026-12-23): 조건 16줄·카드 이유 1줄·routes·출처, U95 줄. 스냅숏 18개 파일(새 동료 넷 카드만), 허용 목록 기준 ee3e49f. fast의 여섯 검사 모두 통과(`canon-check`는 허용 목록 `snapshotOrder` 9개를 적은 뒤 따로 통과). 배포 안 함.
+
+사용자 평가(화면에 넣지 않음, 이야기 결말을 말하는 댓글은 뺌):
+- 직접 읽은 것: 영상 댓글 71개([신 소개](https://www.youtube.com/watch?v=WTkfjyyN5rE) 37, [1.2 소개](https://www.youtube.com/watch?v=rGf_kdvQ52M) 11, [결말 모음](https://www.youtube.com/watch?v=9YPQKmbtsME) 23), 직접 해 본 [블로그](https://lushgreengame.com/fe-bnssnk-kamisama/) 1. 영상은 배포일(12-16)에 올라와 첫인상이 많음. Reddit·game8·fire-emblem-matome는 접속이 막혀 못 읽음.
+- 불만(가장 많음): 지원 대화 없음(추천 58로 1위), 레벨업·병종 변경 불가, 후반에 들어와 쓸 시간이 짧음. "능력을 융합한 내 동료보다 훨씬 약함" 1명, "스미르노스가 끝판의 내 카이만큼 강함" 1명.
+- 호평: 가호 백사 소비 절반("그것만으로도 아주 좋음"), 아우로라가 가장 많이 언급됨. 블로그는 스미르노스 추천.
+- 공략 사이트 평가(사용자 의견 아님): GameWith 스미르노스 SS·아우로라 S·주라 A·안나 B. annasnotebook은 한 자리면 아우로라, 둘이면 스미르노스, 셋이면 주라. 안나는 키운 코끼리병이 있으면 뺌.
